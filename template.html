@@ -366,7 +366,7 @@ async function loadLive(force=false){
   const q='("Hong Kong International Races" OR "Ka Ying Rising" OR "Saudi Cup" OR "Pegasus World Cup" OR "Cheltenham Festival" OR "Dubai World Cup" OR "Grand National" OR Meydan) sourcelang:english';
   const g=new URL('https://api.gdeltproject.org/api/v2/doc/doc');
   g.search=new URLSearchParams({query:q,mode:'ArtList',format:'json',maxrecords:60,timespan:'3d',sort:'DateDesc'});
-  const [w,n]=await Promise.allSettled([getJSON(u),getJSON(g,12000)]);
+  const [w,n]=await Promise.allSettled([getJSON(u),Promise.reject(new Error('Headlines come from the scheduled collector'))]);
   if(w.status==='fulfilled'){const arr=Array.isArray(w.value)?w.value:[w.value];LIVE.weather={};R.forEach((r,i)=>LIVE.weather[r.id]={current:arr[i]?.current,daily:arr[i]?.daily});LIVE.weatherAt=Date.now();LIVE.weatherErr=null}else LIVE.weatherErr=String(w.reason?.message||w.reason);
   if(n.status==='fulfilled'&&Array.isArray(n.value?.articles)){const seen=new Set();LIVE.news=n.value.articles.map(a=>{const t=String(a.title||'').trim();const rid=Object.keys(NEWS_MATCH).find(k=>NEWS_MATCH[k].test(t));const s=String(a.seendate||'');const d=s.length>=8?`${s.slice(0,4)}-${s.slice(4,6)}-${s.slice(6,8)}`:'Unknown';return {id:'live-'+t.toLowerCase().replace(/\W+/g,' ').trim(),race_id:rid||'global',title:t,source:a.url,publisher:a.domain||'',date:d,origin:'Live'}}).filter(a=>a.title&&a.race_id!=='global'&&!seen.has(a.id)&&seen.add(a.id)).slice(0,20);LIVE.newsAt=Date.now();LIVE.newsErr=null}else LIVE.newsErr=n.status==='rejected'?String(n.reason?.message||n.reason):'No articles returned';
   if(LIVE.weather||LIVE.news)store.set('rs-live',{at:Date.now(),data:{weather:LIVE.weather,weatherAt:LIVE.weatherAt,news:LIVE.news,newsAt:LIVE.newsAt}});
@@ -377,9 +377,11 @@ const wxFor=id=>(LIVE.weather&&LIVE.weather[id])||D.outlook?.[id]||null;
 const wxSource=()=>LIVE.weatherAt?`Live, updated ${new Date(LIVE.weatherAt).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}`:D.outlook&&Object.keys(D.outlook).length?'From last scheduled update':'Not available';
 
 /* ---------- news pool ---------- */
+const isAuto=a=>a.origin==='GDELT'||a.origin==='Google News';
+const autoCount=()=>D.alerts.filter(isAuto).length;
 const isNews=a=>!/checked date/i.test(a.evidence||'');
 function newsPool(){
-  const research=D.alerts.filter(isNews).map(a=>({...a,origin:a.origin||'Research'}));
+  const research=D.alerts.filter(a=>isNews(a)).map(a=>({...a,origin:a.origin||'Research'}));
   const live=(LIVE.news||[]).map(a=>({...a,category:'Live headline',priority:'Info',fact:'',implication:'',evidence:'Automated headline, unverified'}));
   return [...live,...research].sort((a,b)=>String(b.date).localeCompare(String(a.date))||((a.priority==='Critical')?-1:1));
 }
@@ -438,7 +440,7 @@ function notes(){
   });
   D.key_dates.forEach(k=>{const d=diffDays(k.date,today);if(d>=0&&d<=10)out.push({tone:'info',icon:'cal',rank:3,t:`${d===0?'Today':d===1?'Tomorrow':fmtDate(k.date,{weekday:'short',day:'numeric',month:'short'})}: ${k.title}`,d:k.note,url:k.source,lt:'Source'})});
   D.clashes.forEach(c=>{const r=byId(c.race_id),f=fixById(c.fixture_id);const d=daysTo(r);if(d>=0&&d<=14&&c.status==='Overlap')out.push({tone:'caution',icon:'cal',rank:2,t:`${f.name} overlaps ${r.short}`,d:`${c.overlap_minutes} minutes of overlap in ${c.markets.join(', ')}${c.estimated?' (estimated times)':''}.`,go:r.id})});
-  D.alerts.filter(a=>a.origin!=='GDELT'&&isNews(a)&&diffDays(today,a.date)<=3&&diffDays(today,a.date)>=0).forEach(a=>out.push({tone:a.priority==='Critical'?'risk':'info',icon:'news',rank:2,t:`New: ${a.title}`,d:a.fact,url:a.source,lt:a.publisher}));
+  D.alerts.filter(a=>!isAuto(a)&&isNews(a)&&diffDays(today,a.date)<=3&&diffDays(today,a.date)>=0).forEach(a=>out.push({tone:a.priority==='Critical'?'risk':'info',icon:'news',rank:2,t:`New: ${a.title}`,d:a.fact,url:a.source,lt:a.publisher}));
   D.horses.forEach(h=>{const r=byId(h.race_id);const m=h.target.match(/(\d{1,2}) (Dec|Jan|Feb|Mar|Apr)/);if(!m)return;const mo={Dec:'12',Jan:'01',Feb:'02',Mar:'03',Apr:'04'}[m[2]];const yr=mo==='12'?'2026':'2027';const dt=`${yr}-${mo}-${m[1].padStart(2,'0')}`;const d=diffDays(dt,today);if(d>=0&&d<=14)out.push({tone:'info',icon:'shoe',rank:3,t:`${h.name}: ${h.target}`,d:h.note,url:h.source,lt:'Source'})});
   return out.sort((a,b)=>a.rank-b.rank).slice(0,9);
 }
@@ -447,13 +449,13 @@ function notes(){
 function today(){
   const up=upcoming(),next=up[0];const n=notes();
   const now=new Date();const hr=now.getHours();const greet=hr<12?'Good morning':hr<18?'Good afternoon':'Good evening';
-  const news=newsPool().slice(0,4);
+  const pool=newsPool();const news=[];let geo=0;for(const a of pool){if(news.length>=4)break;if(isAuto(a)&&a.category==='Geopolitical'){if(geo>=1)continue;geo++}news.push(a)}
   const agenda=agendaItems(todayStr(),30);
   return `
   <div class="today-top">
     <div><div class="today-date">${esc(now.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}))}</div>
     <p class="today-sub">${greet}. ${next?`Next off: <b>${esc(next.name)}</b> ${daysTo(next)<=0?'is racing today':`in ${daysTo(next)} days`}, ${esc(fmtDate(next.start,{weekday:'long',day:'numeric',month:'long'}))} at ${esc(next.venue)}.`:'No meetings left in this portfolio.'} ${up.filter(r=>sc(r.id).risk_band==='Severe').map(r=>`${esc(r.short)} remains the one to watch.`).join(' ')}</p></div>
-    <div class="livebox"><div><b>Weather:</b> ${esc(wxSource())}</div><div><b>Headlines:</b> ${LIVE.newsAt?`live, ${LIVE.news.length} found in the last 3 days`:LIVE.loading?'fetching…':'saved research only'}</div>${LIVE.weatherErr&&LIVE.newsErr&&!LIVE.loading?'<div class="small">Live sources could not be reached from here. Open the page from your browser or the published site.</div>':''}</div>
+    <div class="livebox"><div><b>Weather:</b> ${esc(wxSource())}</div><div><b>Headlines:</b> ${autoCount()?`${autoCount()} collected, last update ${esc(new Date(D.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}`:'research items only'}</div>${LIVE.weatherErr&&!LIVE.loading?'<div class="small">Live weather could not be reached from here; showing the last scheduled update.</div>':''}</div>
   </div>
   <div class="field-wrap"><div class="field-head"><b>The road to each meeting</b><span>Furlong poles mark weeks. Select a jacket to open the meeting.</span></div><div class="field-scroll">${field()}</div></div>
 
@@ -468,7 +470,7 @@ function today(){
   </div>
 
   <section class="sec"><div class="sec-head"><h2>Latest news</h2><a href="#" data-tab="news">All news and evidence</a></div>
-    <div class="news">${news.map(a=>{const r=byId(a.race_id);const fresh=diffDays(todayStr(),a.date)<=2;return `<article class="${a.priority==='Critical'?'risk':''}"><div class="row">${fresh?'<span class="chip new">New</span>':''}<span class="chip">${esc(r?r.short:'All meetings')}</span><span class="small muted">${esc(ago(a.date))}</span></div><h3>${link(a.source,a.title)}</h3><p>${esc(a.fact||'')}</p><div class="src" style="margin-top:6px">${esc(a.publisher)}${a.origin==='Live'?' · automated headline':''}</div></article>`}).join('')}</div>
+    <div class="news">${news.map(a=>{const r=byId(a.race_id);const fresh=diffDays(todayStr(),a.date)<=2;return `<article class="${a.priority==='Critical'?'risk':''}"><div class="row">${fresh?'<span class="chip new">New</span>':''}<span class="chip">${esc(r?r.short:'All meetings')}</span><span class="small muted">${esc(ago(a.date))}</span></div><h3>${link(a.source,a.title)}</h3><p>${esc(a.fact||'')}</p><div class="src" style="margin-top:6px">${esc(a.publisher)}${isAuto(a)?' · automated headline, unverified':''}</div></article>`}).join('')}</div>
   </section>
 
   <section class="sec"><div class="sec-head"><h2>Going and weather</h2><p>${esc(wxSource())}. Racecourses publish the official going; rainfall here is a guide to the ground.</p></div>
@@ -640,9 +642,9 @@ function news(){
   const cats=['All',...new Set(D.alerts.map(a=>a.category))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
   const live=LIVE.news||[];
   return `<h1 class="page-h">News and evidence</h1><p class="page-sub">Live headlines from the last three days, then the hand-checked research behind every dossier.</p>
-  <section class="sec"><div class="sec-head"><h2>Live headlines</h2><p>${LIVE.newsAt?`${live.length} matched in the last 3 days. Automated and unverified.`:LIVE.loading?'Fetching…':'Not available from here. The scheduled collector adds them to the published site.'}</p></div>
+  <section class="sec"><div class="sec-head"><h2>Live headlines</h2><p>${autoCount()} collected automatically from Google News and GDELT, refreshed every two hours. Unverified: open the original before relying on one.</p></div>
   ${live.length?live.map(a=>{const r=byId(a.race_id);return `<article class="alert"><div class="row"><span class="chip">${esc(r?r.short:'')}</span><span class="small muted">${esc(ago(a.date))}</span></div><h3>${link(a.source,a.title)}</h3><div class="src">${esc(a.publisher)}</div></article>`}).join(''):''}
-  ${D.alerts.filter(a=>a.origin==='GDELT').slice(0,10).map(alertHTML).join('')}</section>
+  ${D.alerts.filter(isAuto).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,30).map(alertHTML).join('')}</section>
   <section class="sec"><div class="sec-head"><h2>Research evidence</h2></div>
   <div class="toolbar"><input id="q" type="search" placeholder="Search titles and facts" value="${esc(state.q)}" aria-label="Search evidence">
   <select id="evf" aria-label="Meeting"><option value="All">All meetings</option><option value="global" ${state.evf==='global'?'selected':''}>Cross-portfolio</option>${R.map(r=>`<option value="${esc(r.id)}" ${state.evf===r.id?'selected':''}>${esc(r.name)}</option>`).join('')}</select>
@@ -652,21 +654,21 @@ function news(){
 }
 function filterEvidence(){
   const q=state.q.toLowerCase();
-  const list=D.alerts.filter(a=>a.origin!=='GDELT'&&(state.cat==='All'||a.category===state.cat)&&(state.pri==='All'||a.priority===state.pri)&&(state.evf==='All'||a.race_id===state.evf)&&[a.title,a.fact,a.implication,a.publisher].join(' ').toLowerCase().includes(q)).sort((a,b)=>b.date.localeCompare(a.date));
+  const list=D.alerts.filter(a=>!isAuto(a)&&(state.cat==='All'||a.category===state.cat)&&(state.pri==='All'||a.priority===state.pri)&&(state.evf==='All'||a.race_id===state.evf)&&[a.title,a.fact,a.implication,a.publisher].join(' ').toLowerCase().includes(q)).sort((a,b)=>b.date.localeCompare(a.date));
   $('results').innerHTML=`<p class="small muted">${list.length} items</p>`+(list.map(alertHTML).join('')||'<p class="empty">Nothing matches. Clear the search or pick another meeting.</p>');
 }
 
 function about(){
   return `<div class="method"><h1 class="page-h">About the data</h1>
   <section class="sec"><div class="sec-head"><h2>What updates and when</h2></div>
-  <p>Weather and headlines are fetched live in your browser each time you open the page, cached for 30 minutes. If your browser blocks them (some previews and locally opened files do), the page shows the last scheduled update instead. "Things to note" and every countdown are recalculated from today's date on each visit.</p>
+  <p>Weather is fetched live in your browser each time you open the page and cached for 30 minutes. If your browser blocks it, the page shows the last scheduled update instead. Headlines are collected every two hours by the scheduled job on GitHub: Google News for each meeting, GDELT for security and weather news near the venues. "Things to note" and every countdown are recalculated from today's date on each visit.</p>
   <p>The research behind the dossiers, the evidence list and the risk ratings was checked by hand on ${esc(fmtDate(A.as_of))}. It changes only when someone edits the data files and rebuilds.</p></section>
   <section class="sec"><div class="sec-head"><h2>Status and scores</h2></div>
   <p>${esc(A.analyst_note)}</p>
   <div class="formula">Factor weight = 0.8 × (likelihood ÷ 5) × (impact ÷ 5)²<br>Score = 100 × (1 − product of (1 − weight) across factors)</div>
   <p>Status labels follow the risk score: below 30 clear run, 30 to 49 keep watching, 50 to 69 concerns, 70 and above major concerns. Scores rank exposure across the portfolio. They are not probabilities, and nothing here forecasts viewing figures.</p></section>
   <section class="sec"><div class="sec-head"><h2>Scheduled feeds</h2><p>${esc(D.mode)} · built ${esc(D.generated_at)}</p></div>
-  <div class="scroll"><table><thead><tr><th>Meeting</th><th>Feed</th><th>Status</th><th>Last attempt</th></tr></thead><tbody>${D.feed_status.map(s=>`<tr><td>${esc(byId(s.race_id)?.name||(s.feed==='outlook'?'All venues':'All meetings'))}</td><td>${esc({news:'Event headlines',regional:'Regional risk headlines',weather:'Race-day weather',outlook:'Venue weather'}[s.feed]||s.feed)}</td><td><span class="chip ${s.error?'caution':''}">${esc(s.state)}</span>${s.error?`<div class="small muted">${esc(s.error)}</div>`:''}</td><td>${esc(s.checked_at||'Not attempted')}</td></tr>`).join('')}</tbody></table></div>
+  <div class="scroll"><table><thead><tr><th>Meeting</th><th>Feed</th><th>Status</th><th>Last attempt</th></tr></thead><tbody>${D.feed_status.map(s=>`<tr><td>${esc(byId(s.race_id)?.name||(s.feed==='outlook'?'All venues':'All meetings'))}</td><td>${esc({news:'Event headlines (Google News)',regional:'Regional risk headlines (GDELT)',weather:'Race-day weather',outlook:'Venue weather'}[s.feed]||s.feed)}</td><td><span class="chip ${s.error?'caution':''}">${esc(s.state)}</span>${s.error?`<div class="small muted">${esc(s.error)}</div>`:''}</td><td>${esc(s.checked_at||'Not attempted')}</td></tr>`).join('')}</tbody></table></div>
   <p class="small muted" style="margin-top:12px">${link('https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/','GDELT documentation')} · ${link('https://open-meteo.com/en/terms','Open-Meteo terms')}</p></section>
   <section class="sec"><div class="sec-head"><h2>Limits</h2></div>
   <p>Independent prototype built from public sources, not an HBA Media product. Monitoring markets are illustrative, not HBA's rights territories. Not a safety or travel advice service. Racing silks shown are decorative designs, not owners' registered colours.</p></section>

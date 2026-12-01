@@ -5,7 +5,7 @@ Standard library only: no API keys, no paid services. Run `python3 monitor.py`
 to collect headlines and forecasts, or `python3 monitor.py --offline` to rebuild
 the site from the research files without network calls.
 """
-import urllib.error, argparse, datetime as dt, hashlib, json, math, pathlib, re, time, urllib.request, urllib.parse, concurrent.futures
+import email.utils, xml.etree.ElementTree as ET, urllib.error, argparse, datetime as dt, hashlib, json, math, pathlib, re, time, urllib.request, urllib.parse, concurrent.futures
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -198,6 +198,32 @@ def headlines(races, regional=False):
     return out
 
 
+NEWS_TERMS = {'hkir': '"Hong Kong International Races" OR "Ka Ying Rising" OR "Hong Kong Cup"', 'pegasus': '"Pegasus World Cup"',
+              'saudi': '"Saudi Cup"', 'cheltenham': '"Cheltenham Festival" OR "Cheltenham Gold Cup"', 'dubai': '"Dubai World Cup" OR Meydan',
+              'national': '"Grand National" Aintree'}
+
+
+def google_news(race, days=7):
+    """Recent headlines for one meeting from the Google News RSS search feed (no key needed)."""
+    q = f"({NEWS_TERMS.get(race['id'], race['name'])}) when:{days}d"
+    url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode(dict(q=q, hl='en-GB', gl='GB', ceid='GB:en'))
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 RaceSignalPrototype/2.1'})
+    with urllib.request.urlopen(req, timeout=20) as r: root = ET.fromstring(r.read(3_000_000))
+    out = []
+    for item in root.iter('item'):
+        title = (item.findtext('title') or '').strip(); link = (item.findtext('link') or '').strip()
+        src = item.find('source'); publisher = (src.text if src is not None and src.text else '').strip()
+        if publisher and title.endswith(' - ' + publisher): title = title[: -len(publisher) - 3].strip()
+        if not title or not url_ok(link): continue
+        try: stamp = email.utils.parsedate_to_datetime(item.findtext('pubDate')).date().isoformat()
+        except Exception: stamp = 'Unknown'
+        cat, p, imp = classify(title)
+        key = hashlib.sha256((race['id'] + '|' + re.sub(r'\W+', ' ', title.lower()).strip()).encode()).hexdigest()[:20]
+        out.append(dict(id=key, race_id=race['id'], category=cat, priority=p, title=title[:350], fact='', implication=imp, source=link, publisher=publisher or 'Google News',
+                        date=stamp, evidence='Google News search result; headline only, unverified', origin='Google News', collected_at=iso()))
+    return out[:15]
+
+
 # ---------------------------------------------------------------- weather
 
 def weather(race, now):
@@ -240,7 +266,7 @@ def run(offline=False):
     analysis = read('analysis.json'); themes = read('themes.json')
     for rid, entry in analysis['races'].items(): entry['scores'] = assess(entry)
     path = ROOT / 'site' / 'snapshot.json'; previous = json.loads(path.read_text()) if path.exists() else {}
-    history = {a['id']: a for a in previous.get('alerts', []) if a.get('origin') == 'GDELT'}
+    history = {a['id']: a for a in previous.get('alerts', []) if a.get('origin') in ('GDELT', 'Google News')}
     status = []; forecasts = {}; alerts = [dict(a, origin='Research snapshot') for a in read('seed.json')]; old_weather = previous.get('weather', {})
     jobs = []
     for r in races:
@@ -274,7 +300,15 @@ def run(offline=False):
             if not row.get('flags'): continue
             alerts.append(dict(id='weather-' + rid + '-' + row['date'], race_id=rid, category='Weather', priority='Review', title='Forecast crosses a screening threshold', fact=f"Model forecast for {row['date']}: {', '.join(row['flags'])}. High {row['temperature_2m_max']} C, low {row['temperature_2m_min']} C, rain {row['precipitation_sum']} mm, gusts {row['wind_gusts_10m_max']} km/h.", implication='Check official warnings and organiser updates; review contingency plans. No disruption confirmed.', source='https://open-meteo.com/', publisher='Open-Meteo', date=now.date().isoformat(), evidence='Model forecast; screening thresholds', origin='Weather screening'))
     watched = [r for r in races if day(r['end']) >= local_date(now, r) and days_until(now, r) <= cfg['news_horizon_days']]
-    for kind, regional in (('news', False), ('regional', True)):
+    for r in ([] if offline else watched):
+        try:
+            found = google_news(r)
+            for a in found: history[a['id']] = a
+            status.append(dict(race_id=r['id'], feed='news', state=f'OK · {len(found)} headlines', checked_at=iso(), error=None))
+        except Exception as e:
+            status.append(dict(race_id=r['id'], feed='news', state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:180]}'))
+        time.sleep(2)
+    for kind, regional in (('regional', True),):
         if offline or not watched: status.append(dict(race_id=None, feed=kind, state='Not run (offline build)' if offline else 'Nothing in horizon', checked_at=None)); continue
         try:
             found = headlines(watched, regional)

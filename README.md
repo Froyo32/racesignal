@@ -17,7 +17,9 @@ Built to be opened every morning before work. Views:
 - **News and evidence**: live headlines plus 47 hand-checked research items.
 - **Themes** and **About the data**.
 
-Weather (Open-Meteo) and headlines (GDELT) load live in the browser and are cached for 30 minutes. If a browser or preview blocks them, the page falls back to the last scheduled update.
+Weather (Open-Meteo) loads live in the browser and is cached for 30 minutes. Headlines are collected every two hours by the GitHub workflow: Google News RSS for each meeting and one combined GDELT search for security and weather news near the venues.
+
+Live site: https://froyo32.github.io/racesignal/
 
 ## Where the analysis lives
 

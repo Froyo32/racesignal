@@ -99,6 +99,17 @@ class TestFeeds(unittest.TestCase):
         with patch.object(m, 'fetch', side_effect=[err, {'articles': []}]), patch.object(m.time, 'sleep'):
             self.assertEqual(m.fetch_retry('u', {}), {'articles': []})
 
+    def test_google_news_parse(self):
+        xml = b'''<rss><channel><item><title>Ka Ying Rising on track for Sprint - SCMP</title><link>https://news.google.com/x</link>
+        <pubDate>Tue, 01 Dec 2026 07:00:00 GMT</pubDate><source url="https://scmp.com">SCMP</source></item></channel></rss>'''
+        class R:
+            def __enter__(s): return s
+            def __exit__(s, *a): pass
+            def read(s, n): return xml
+        with patch.object(m.urllib.request, 'urlopen', return_value=R()):
+            a = m.google_news(m.read('races.json')[0])[0]
+        self.assertEqual(a['title'], 'Ka Ying Rising on track for Sprint'); self.assertEqual(a['publisher'], 'SCMP'); self.assertEqual(a['date'], '2026-12-01')
+
     def test_rumour_never_confirmation(self):
         self.assertEqual(m.classify('Saudi Cup cancellation rumours')[1], 'Review')
 
