@@ -199,8 +199,25 @@ def headlines(races, regional=False):
 
 
 NEWS_TERMS = {'hkir': '"Hong Kong International Races" OR "Ka Ying Rising" OR "Hong Kong Cup"', 'pegasus': '"Pegasus World Cup"',
-              'saudi': '"Saudi Cup"', 'cheltenham': '"Cheltenham Festival" OR "Cheltenham Gold Cup"', 'dubai': '"Dubai World Cup" OR Meydan',
+              'saudi': '"Saudi Cup"', 'cheltenham': '"Cheltenham Festival" OR "Cheltenham Gold Cup"', 'dubai': '"Dubai World Cup" OR "Dubai Racing Carnival" OR "Meydan racecourse"',
               'national': '"Grand National" Aintree'}
+
+
+RACING_WORDS = re.compile(r'\b(rac\w*|horse\w*|jockey\w*|trainer\w*|stakes|derby|handicap|gold cup|sprint|vase|mile|carnival|festival|chase|hurdle|novice|ride|rider|stud|thoroughbred|g1|grade 1|group 1|furlong\w*|gallop\w*|world cup|grand national|ka ying|winner|odds|tipster|tips|nap)\b', re.I)
+
+
+RACING_PLACES = re.compile(r'\b(gulfstream|hkir|sha tin|happy valley|ballydoyle|aintree|cheltenham|meydan|pegasus|riyadh racing|king abdulaziz|longines|g[123]|gi{1,3}|grade [123]|group [123])\b', re.I)
+OFF_TOPIC = re.compile(r'\b(premier league|arsenal|man city|manchester|football|soccer|league round|free zone|cricket|boxing|orchestra|benidorm|film|actor)\b', re.I)
+HORSE_NAMES = None
+
+
+def racing_headline(title):
+    global HORSE_NAMES
+    if HORSE_NAMES is None:
+        names = [h['name'] for h in read('horses.json')]
+        HORSE_NAMES = re.compile('|'.join(re.escape(n) for n in names), re.I) if names else re.compile('$^')
+    if len(title.split()) < 4 or OFF_TOPIC.search(title): return False
+    return bool(RACING_WORDS.search(title) or RACING_PLACES.search(title) or HORSE_NAMES.search(title))
 
 
 def google_news(race, days=7):
@@ -214,7 +231,7 @@ def google_news(race, days=7):
         title = (item.findtext('title') or '').strip(); link = (item.findtext('link') or '').strip()
         src = item.find('source'); publisher = (src.text if src is not None and src.text else '').strip()
         if publisher and title.endswith(' - ' + publisher): title = title[: -len(publisher) - 3].strip()
-        if not title or not url_ok(link): continue
+        if not title or not url_ok(link) or not racing_headline(title): continue
         try: stamp = email.utils.parsedate_to_datetime(item.findtext('pubDate')).date().isoformat()
         except Exception: stamp = 'Unknown'
         cat, p, imp = classify(title)
