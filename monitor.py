@@ -340,6 +340,7 @@ def run(offline=False):
             venue_outlook = outlook(races); status.append(dict(race_id=None, feed='outlook', state='OK', checked_at=iso(), error=None))
         except Exception as e:
             status.append(dict(race_id=None, feed='outlook', state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:180]}'))
+    history = {k: a for k, a in history.items() if a.get('origin') != 'Google News' or racing_headline(a['title'])}
     cutoff = (now.date() - dt.timedelta(days=30)).isoformat()
     history = {k: a for k, a in history.items() if a.get('date', '') >= cutoff or a.get('date') == 'Unknown'}
     alerts += sorted(history.values(), key=lambda a: a.get('collected_at', ''), reverse=True)[:500]
