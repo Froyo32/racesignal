@@ -27,8 +27,10 @@ def url_ok(url): return isinstance(url, str) and urllib.parse.urlsplit(url).sche
 def fetch(base, params):
     url = base + '?' + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={'User-Agent': 'RaceSignalPrototype/2.0', 'Accept': 'application/json'})
-    with urllib.request.urlopen(req, timeout=15) as r:
-        return json.loads(r.read(2_000_000))
+    with urllib.request.urlopen(req, timeout=20) as r:
+        body = r.read(2_000_000)
+    try: return json.loads(body)
+    except ValueError: raise ValueError('Not JSON: ' + body[:140].decode('utf-8', 'replace').strip())
 
 
 def day(value): return dt.date.fromisoformat(value)
@@ -167,7 +169,11 @@ REGION_MATCH = {'hkir': r'hong kong|sha tin', 'pegasus': r'gulfstream|hallandale
                 'cheltenham': r'cheltenham|gloucestershire', 'dubai': r'dubai|emirates|\buae\b', 'national': r'aintree|liverpool|merseyside'}
 
 
-def fetch_retry(base, params, tries=3, wait=20):
+EVENT_QUERY = '("Hong Kong International Races" OR "Ka Ying Rising" OR "Pegasus World Cup" OR "Saudi Cup" OR "Cheltenham Festival" OR "Dubai World Cup" OR "Grand National" OR Meydan OR Aintree) sourcelang:english'
+REGION_QUERY = '(Riyadh OR Dubai OR "Sha Tin" OR Cheltenham OR Aintree OR "Gulfstream Park") (drone OR missile OR Houthi OR flooding OR typhoon OR "flight cancellations" OR "airspace" OR "rail strike") sourcelang:english'
+
+
+def fetch_retry(base, params, tries=3, wait=30):
     """GDELT allows about one request every five seconds and often answers shared
     cloud runners with HTTP 429, so back off and retry a few times."""
     for n in range(tries):
@@ -179,8 +185,9 @@ def fetch_retry(base, params, tries=3, wait=20):
 
 def headlines(races, regional=False):
     """One combined GDELT search for all meetings (or all venue regions), split back out by title."""
-    cfg = read('config.json'); key = 'region_query' if regional else 'query'; match = REGION_MATCH if regional else EVENT_MATCH
-    q = ' OR '.join('(' + r[key] + ')' for r in races)
+    cfg = read('config.json'); match = REGION_MATCH if regional else EVENT_MATCH
+    # GDELT rejects nested brackets, so build flat OR groups.
+    q = REGION_QUERY if regional else EVENT_QUERY
     result = fetch_retry('https://api.gdeltproject.org/api/v2/doc/doc', dict(query=q, mode='ArtList', format='json', timespan=cfg['news_lookback'], maxrecords=75, sort='DateDesc'))
     if not isinstance(result.get('articles'), list): raise ValueError('Unexpected GDELT response')
     out = []
@@ -275,7 +282,7 @@ def run(offline=False):
             status.append(dict(race_id=None, feed=kind, state=f'OK · {len(found)} headlines', checked_at=iso(), error=None))
         except Exception as e:
             status.append(dict(race_id=None, feed=kind, state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:180]}'))
-        time.sleep(8)
+        time.sleep(20)
     venue_outlook = previous.get('outlook', {})
     if not offline:
         try:
