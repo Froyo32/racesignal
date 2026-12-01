@@ -1,5 +1,41 @@
 {
-  "generated_at": "2026-12-01T22:53:42+00:00",
+  "generated_at": "2026-12-01T23:20:12+00:00",
+  "score_history": {
+    "2026-12-01": {
+      "hkir": {
+        "risk": 24,
+        "opportunity": 70
+      },
+      "pegasus": {
+        "risk": 30,
+        "opportunity": 47
+      },
+      "saudi": {
+        "risk": 96,
+        "opportunity": 23
+      },
+      "cheltenham": {
+        "risk": 39,
+        "opportunity": 43
+      },
+      "dubai": {
+        "risk": 53,
+        "opportunity": 44
+      },
+      "national": {
+        "risk": 39,
+        "opportunity": 47
+      }
+    }
+  },
+  "changelog": [
+    {
+      "date": "2026-12-01",
+      "race_id": null,
+      "summary": "First full research pass published for all six meetings.",
+      "kind": "review"
+    }
+  ],
   "mode": "Collection attempted",
   "snapshot_date": "2026-12-01",
   "races": [
@@ -17,8 +53,6 @@
       "prize": "HK$130m across four Group 1s",
       "source": "https://campaigns.hkjc.com/racing-event-hub-hkir/en/hkvase-racing-info",
       "organiser": "Hong Kong Jockey Club",
-      "hba_link": "HBA agreed a deal with HKJC in 2023 to distribute its international Group 1 days. Current term not verified here.",
-      "hba_source": "https://www.sportcal.com/media/hba-media-ties-up-deals-in-hong-kong-and-for-triple-crown",
       "window": {
         "start": "2026-12-13T14:00:00+08:00",
         "end": "2026-12-13T17:30:00+08:00",
@@ -51,8 +85,6 @@
       "prize": "US$2m feature, US$4.5m card",
       "source": "https://www.pegasusworldcup.com/news/2027-pegasus-world-cup-announces-4-5-million",
       "organiser": "1/ST Racing",
-      "hba_link": "HBA has distributed Pegasus World Cup rights internationally in previous editions.",
-      "hba_source": "https://www.sportcal.com/media/hba-media-ties-up-deals-in-hong-kong-and-for-triple-crown",
       "window": {
         "start": "2027-01-30T16:30:00-05:00",
         "end": "2027-01-30T18:00:00-05:00",
@@ -84,8 +116,6 @@
       "prize": "US$20m feature, US$38m+ meeting",
       "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/",
       "organiser": "Jockey Club of Saudi Arabia",
-      "hba_link": "HBA managed all broadcast elements of the 2026 Saudi Cup, with coverage on 35 outlets in 200+ territories.",
-      "hba_source": "https://www.hbamedia.tv/global-interest-at-record-level-for-2026-saudi-cup-as-forever-young-retains-his-crown",
       "window": {
         "start": "2027-02-06T18:30:00+03:00",
         "end": "2027-02-06T21:00:00+03:00",
@@ -125,8 +155,6 @@
       "prize": "28 races over four days",
       "source": "https://www.thejockeyclub.co.uk/cheltenham-festival/ever-evolving/experience/",
       "organiser": "The Jockey Club",
-      "hba_link": "Distributed internationally by HBA through its Racecourse Media Group partnership, renewed for three years in December 2024.",
-      "hba_source": "https://sportcal.com/newsletters/hba-media-and-rmg-renew-global-distribution-deal",
       "window": {
         "start": "2027-03-17T13:20:00+00:00",
         "end": "2027-03-17T17:20:00+00:00",
@@ -158,8 +186,6 @@
       "prize": "US$30.5m card, US$12m feature (2026 levels)",
       "source": "https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-and-31st-edition-of-dubai-world-cup",
       "organiser": "Dubai Racing Club",
-      "hba_link": "HBA's RMG partnership covers Dubai racing distribution.",
-      "hba_source": "https://sbcnews.co.uk/retail/2024/12/18/rmg-extends-hba-media-deal/",
       "window": {
         "start": "2027-03-27T17:30:00+04:00",
         "end": "2027-03-27T21:30:00+04:00",
@@ -198,8 +224,6 @@
       "prize": "Three days, feature on Saturday 10 April",
       "source": "https://www.thejockeyclub.co.uk/the-grand-national/about-the-event",
       "organiser": "The Jockey Club",
-      "hba_link": "Distributed internationally by HBA through its Racecourse Media Group partnership.",
-      "hba_source": "https://advanced-television.com/2021/12/16/racecourse-media-group-hba-media-unite-to-market-british-irish-horseracing/",
       "window": {
         "start": "2027-04-10T13:15:00+01:00",
         "end": "2027-04-10T17:00:00+01:00",
@@ -224,7 +248,7 @@
     "races": {
       "hkir": {
         "verdict": "On track. The Sprint is now the headline act.",
-        "summary": "Twelve days out, nothing points to disruption. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook moves to Ka Ying Rising's bid for a record third Sprint and to a Vase stacked with European Group 1 winners.",
+        "summary": "Nothing points to disruption. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook moves to Ka Ying Rising's bid for a record third Sprint and to a Vase stacked with European Group 1 winners.",
         "confidence": "High",
         "storylines": [
           "Ka Ying Rising, rated 135, tries to become the first horse to win three Hong Kong Sprints after his 21-race streak ended in The Everest",
@@ -348,6 +372,7 @@
           "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
           "Clear G.E.M. performance rights before cutting any music content"
         ],
+        "reviewed": "2026-12-01",
         "scores": {
           "risk": 24,
           "opportunity": 70,
@@ -470,6 +495,7 @@
           "Watch invitations in early January for horses that would normally go to Riyadh",
           "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
         ],
+        "reviewed": "2026-12-01",
         "scores": {
           "risk": 30,
           "opportunity": 47,
@@ -521,13 +547,12 @@
             "type": "risk",
             "category": "Production",
             "title": "Crew travel and insurance",
-            "detail": "Travelling against FCDO advice can invalidate travel insurance. HBA produced all broadcast elements in 2026, so this falls directly on its operation.",
+            "detail": "Travelling against FCDO advice can invalidate travel insurance. The international broadcast relies on travelling production crews, presenters and commentators.",
             "likelihood": 4,
             "impact": 4,
             "trend": "rising",
             "evidence": [
-              "sa-fcdo",
-              "sa-2026reach"
+              "sa-fcdo"
             ]
           },
           {
@@ -632,11 +657,12 @@
         ],
         "prepare": [
           "Draw up three production plans by 18 December: full, remote-heavy, postponed",
-          "Review force majeure and make-good terms with all 35 broadcast outlets used in 2026",
+          "Review force majeure and make-good terms with broadcast and betting partners",
           "Confirm crew insurance and duty-of-care position under the current FCDO advice",
           "Set go and no-go checkpoints at 8 January and 22 January",
           "Prepare a schedule-swap offer for partners in case the meeting moves"
         ],
+        "reviewed": "2026-12-01",
         "scores": {
           "risk": 96,
           "opportunity": 23,
@@ -721,7 +747,7 @@
             "type": "risk",
             "category": "Audience",
             "title": "Domestic TV audience softness",
-            "detail": "Sportcal reported ITV's 2026 Cheltenham coverage dipped even as crowds rose. Domestic viewing is not HBA's market but it affects how the event is perceived abroad.",
+            "detail": "Sportcal reported ITV's 2026 Cheltenham coverage dipped even as crowds rose. It shapes how the event is perceived abroad, even for viewers outside the UK.",
             "likelihood": 3,
             "impact": 2,
             "trend": "stable",
@@ -757,6 +783,7 @@
           "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
           "Begin weather screening on 1 March"
         ],
+        "reviewed": "2026-12-01",
         "scores": {
           "risk": 39,
           "opportunity": 43,
@@ -878,6 +905,7 @@
           "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
           "Track overseas entries after Super Saturday on 27 February"
         ],
+        "reviewed": "2026-12-01",
         "scores": {
           "risk": 53,
           "opportunity": 44,
@@ -984,6 +1012,7 @@
           "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
           "Build an I Am Maximus treble trailer once he is entered"
         ],
+        "reviewed": "2026-12-01",
         "scores": {
           "risk": 39,
           "opportunity": 47,
@@ -1426,11 +1455,11 @@
   "outlook": {
     "hkir": {
       "current": {
-        "time": "2026-12-02T06:45",
+        "time": "2026-12-02T07:15",
         "interval": 900,
-        "temperature_2m": 17.6,
+        "temperature_2m": 18.2,
         "weather_code": 1,
-        "wind_speed_10m": 5.1
+        "wind_speed_10m": 5.6
       },
       "daily": {
         "time": [
@@ -1530,15 +1559,15 @@
           42.5
         ]
       },
-      "checked_at": "2026-12-01T22:53:42+00:00"
+      "checked_at": "2026-12-01T23:20:12+00:00"
     },
     "pegasus": {
       "current": {
-        "time": "2026-12-01T17:45",
+        "time": "2026-12-01T18:15",
         "interval": 900,
-        "temperature_2m": 25.3,
+        "temperature_2m": 25.2,
         "weather_code": 3,
-        "wind_speed_10m": 9.8
+        "wind_speed_10m": 4.7
       },
       "daily": {
         "time": [
@@ -1638,15 +1667,15 @@
           26.6
         ]
       },
-      "checked_at": "2026-12-01T22:53:42+00:00"
+      "checked_at": "2026-12-01T23:20:12+00:00"
     },
     "saudi": {
       "current": {
-        "time": "2026-12-02T01:45",
+        "time": "2026-12-02T02:15",
         "interval": 900,
-        "temperature_2m": 20.8,
+        "temperature_2m": 20.7,
         "weather_code": 0,
-        "wind_speed_10m": 18.6
+        "wind_speed_10m": 18.5
       },
       "daily": {
         "time": [
@@ -1746,15 +1775,15 @@
           29.2
         ]
       },
-      "checked_at": "2026-12-01T22:53:42+00:00"
+      "checked_at": "2026-12-01T23:20:12+00:00"
     },
     "cheltenham": {
       "current": {
-        "time": "2026-12-01T22:45",
+        "time": "2026-12-01T23:15",
         "interval": 900,
         "temperature_2m": 13.8,
-        "weather_code": 51,
-        "wind_speed_10m": 23.4
+        "weather_code": 3,
+        "wind_speed_10m": 22.7
       },
       "daily": {
         "time": [
@@ -1854,13 +1883,13 @@
           19.4
         ]
       },
-      "checked_at": "2026-12-01T22:53:42+00:00"
+      "checked_at": "2026-12-01T23:20:12+00:00"
     },
     "dubai": {
       "current": {
-        "time": "2026-12-02T02:45",
+        "time": "2026-12-02T03:15",
         "interval": 900,
-        "temperature_2m": 22.5,
+        "temperature_2m": 22.4,
         "weather_code": 0,
         "wind_speed_10m": 6.2
       },
@@ -1962,15 +1991,15 @@
           31.3
         ]
       },
-      "checked_at": "2026-12-01T22:53:42+00:00"
+      "checked_at": "2026-12-01T23:20:12+00:00"
     },
     "national": {
       "current": {
-        "time": "2026-12-01T22:45",
+        "time": "2026-12-01T23:15",
         "interval": 900,
-        "temperature_2m": 14.8,
-        "weather_code": 3,
-        "wind_speed_10m": 15.8
+        "temperature_2m": 13.5,
+        "weather_code": 51,
+        "wind_speed_10m": 16.2
       },
       "daily": {
         "time": [
@@ -2070,7 +2099,7 @@
           26.3
         ]
       },
-      "checked_at": "2026-12-01T22:53:42+00:00"
+      "checked_at": "2026-12-01T23:20:12+00:00"
     }
   },
   "market_tz": {
@@ -2463,20 +2492,6 @@
       "origin": "Research snapshot"
     },
     {
-      "id": "sa-2026reach",
-      "race_id": "saudi",
-      "category": "Broadcast",
-      "priority": "Info",
-      "title": "2026 Saudi Cup reached 200+ territories",
-      "fact": "HBA managed all broadcast elements in 2026, with coverage on 35 outlets across more than 200 territories.",
-      "implication": "Any change to the meeting has to be managed across a large partner base.",
-      "source": "https://www.hbamedia.tv/global-interest-at-record-level-for-2026-saudi-cup-as-forever-young-retains-his-crown",
-      "publisher": "HBA Media",
-      "date": "2026-02-18",
-      "evidence": "Rights holder press release",
-      "origin": "Research snapshot"
-    },
-    {
       "id": "sa-airlines",
       "race_id": "saudi",
       "category": "Logistics",
@@ -2741,6 +2756,651 @@
       "date": "2026-12-01",
       "evidence": "Official organiser; checked date",
       "origin": "Research snapshot"
+    },
+    {
+      "id": "8b74021d1fa9192d4cfd",
+      "race_id": "dubai",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "How Dubai Racing Carnival is cementing itself in the city\u2019s social calendar",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWxJU2d6VEhzaklJMmRjakpuTE0teGFkb0wtZXYxY1dyUktwMlBxQktIdGl0MGQxY3VEQm45Y3pPNkl1OEZUUGRIM2hkWDJqck1SMi1tcTJ2Yk8wR3E3ZDNEOUk5OGVWaGtKT01RbjFQaWN4LXJzMG5jcDdycTlRVkZLX210ZEMwcjluekxwdTA2OFp6Y1JyaUpZMjdaVnFFT3g0d01vWjQtOVpvVFJBZHZURnBzU3BfVTJtVTdHNmNEYTFiSUl5QQ?oc=5",
+      "publisher": "CNN",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:46+00:00"
+    },
+    {
+      "id": "22f9e18530a52d5148e6",
+      "race_id": "dubai",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Dubai Racing Carnival: Your guide to dressing for race days at Meydan",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOENGNDRPWDJoS3NKUUMwRFVpTUJZTWQ2bGd3d2Y0SFEyamFpOXBqTnJHem5PZTNsejZLaTcyWTlPc2tXZDBROFV1SHMwakI1WlVtSXFNTlE2aEpOd0ZOUTdwNU1TT0VjUnBnblo2RFdnZlJ5NXJVdkNrcm5zV2xkVnV6YzFiXzJVMjc1NzhoenlPMVBVTjU3TENRWlJIZVpxNGJtRWVVUDFKQTRtLVZNS3Y4a1VyUdIBvgFBVV95cUxOZXdhNEJJSjBLazdWaGdkQmRHbmwxNGlBRnpvVkNOTnVnRHBiSExsRzFpSGRHVDBsOWxYUGpiZVZjME1uSXVJY0FyWUFIdGlfNDFrSkNqZXhEeXlwZm9CLXIxMmMwN19UWVUzUkRxaVkycXNnUWd3VzV1bWpuTktsdGRXd1JWbjY4YkVQVjVING80eUlLSGtaUHE2UUw5aEJvZ2RCNnFMLTlNS3NKUDF1S0RTLUNqUThVdHJ6eGt3?oc=5",
+      "publisher": "Khaleej Times",
+      "date": "2026-11-26",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:46+00:00"
+    },
+    {
+      "id": "8890a77fab55335ab667",
+      "race_id": "dubai",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "How Horse Racing Connects Australia and the Arab World Through Sport and Tradition",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEdZeEtQOHQ3UENzV2VyLThabHNDU3VDVnpZZTNvQWhRaFJGek1OX0hidGEwaWpLdERRRllMclNJemMxVE80YVBjY2lLU1NuZG9iMDZmVnBlandLaVJGbXkwUVRDMzB3OUFVN2JGdVlJaDBDWVdaNlNhVUVnS1dBbTR0eTFKUEFzakFEMFpmSUY4VDNINEpqdGxOMTBWbWlBY0VvdFg4UQ?oc=5",
+      "publisher": "Oz Arab Media",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:46+00:00"
+    },
+    {
+      "id": "9d6712827673afab3372",
+      "race_id": "dubai",
+      "category": "Field",
+      "priority": "Info",
+      "title": "Dubai World Cup 2027 | Secure Your Early Bird Tickets",
+      "fact": "",
+      "implication": "Review for editorial or promotional use.",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakhKa0U4ek4tSVFsTVFqZ295ZVVpeEhDV0Rfb3VyMnBuNjZPcEtUclZXd3RQaEoyaEFhXzRob3BaenQ3U1hnX0hvTlhvUy1ZeEx0NnlmdkFyYXlWUDdaTmoweUhYWWVNZl9GREg2TU5qVVFtdXJkZkdWQzNJZS03RHlqMmVSWFAzRDRMSkkyaXZ3NzFWdFhXQ3VJcE9Rb1dlNzNYWUFKaE02OXNMU2w4YXhnZTlfUQ?oc=5",
+      "publisher": "Racing and Sports",
+      "date": "2026-11-26",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:46+00:00"
+    },
+    {
+      "id": "76b54ba9192136a63331",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Cheltenham Festival hero King Rasko Grey makes chasing debut - plus five other exciting horses to note at Fairyhouse on Saturday",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRTFZNVFVMWgyd2VPbnBWM2FURzNteVVRaHQ4Q1Jvb1MxWWp4M1M5el9hTVYtSUdJWjBhY1pJaXR3blJmUjYydkNGcVhjcG1vbHBQOElJU1VvV3Rkdll3VEhEcTFKd2FWNEJ2czVpZHY0WnNXNnVCSjhqLWhPTGN0TzI5ek5HNGxXTEhLUDBEUFNNV19uaDdrd3RZbGhnZVdQR05mNUtBZld2RURKQ2pSbGU4NTlKbmJpbnBWM0ZGVG5iRzdBRlM3aXZ1NEduNDRES0hDVGVyUE5SZUdIRXF5VDJwRzFUMG1FMTNROUx6QUJtc05DZ2k5Y0xvbjBIQkhRRnpibS01MVpRdmZwZEpDY1hsZy0?oc=5",
+      "publisher": "Racing Post",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "f5461e8e591a6fb23384",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Paul Nicholls: \"I would love to win a fifth Cheltenham Gold Cup\"",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU2tWMkVSM1FpeEJtUXdsUTBSd283c0FEVmNpUng5Q0xVT2RRMV9XUERrNy03VEsyNnBlSWV6ZHJlRGJLSHlFS3pRMGg2WkJlYXZVRTF1UEJpOGl2RHJFYUcyOFZFSkoweDdzS2Q3bFUxVld3anozbnFaMElZOXlwV2ZVajc?oc=5",
+      "publisher": "Racing TV",
+      "date": "2026-11-26",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "65548ecef39553c2a0aa",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Paul Townend names Cheltenham Festival horse to follow over fences",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEZZcDQzb21XbEViX3hXZHh3djZndFVRYk9UeGcya0ZsRUZPMWFWRk5wNTU0cWMybGJ3VE9NUWJiQ2RMeXNrLWZOY1RVbF9UMW0yY0plNzhPYlU0YzJXNlB6bW1jUC00WG43dHVydzRTSWtsdC1RRzB4LTlVU2dRNHZvX2VmYmYyeVZCRGQxTFBBeF8tQ0E?oc=5",
+      "publisher": "talkSPORT",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "82cf32b4e9a7f28572c3",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Nicky Henderson's Old Park Star plan for Cheltenham Festival puts bookies on 'red alert'",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWkZfOGhrWV9TWUVfWnpDNV9lcHo1RTNyUmxjNHNteEV6eTFxaG1TX1IzN3ludF9aV3ZjekM0LWpnWHF4TmdwMlhMUnNxV2ZXWXN3ZjVOOS1IdGg5VXdFanRLdTB6WEdNMFhQanBGNGhPTHRzMWxhWTZPMUl2VkM0WnR3?oc=5",
+      "publisher": "AOL.co.uk",
+      "date": "2026-11-28",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "6a9a5266d2a580c5658a",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Cheltenham Tracker: Another week in review from Racing Lee as he enjoys winning runs from two antepost tips",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSFFHTHFveXZrX3p5eG1SLUdEQVJkZTJuSFpyQ3BaVWdEY0l6ZjBqV2J5Zng0V0RlR3dlMWpvZjdOU1FKUEZaYnk4blQ0NWcteWF6ZXRqR1kzTFA5a1h2LWpEY3k0T1dSaXFrUF9UbXMxaFdHV2x1Y3FuekNZaTE0VExUenpCdjUtUGhRNUgyWXMwaEIyUzZzYVNKb3dpbFVOWmxqclVsak43NGpIQnB3S1RwekpCVVdyZXpXbFpZNzFkdHlHNUJKUG1mNlQ0QWlROHZBZjVYNHVMU3otNTF3SHBGbVXSAeQBQVVfeXFMTUhRR0xxb3l2a196eXhtUi1HREFSZGUybkhackNwWlVnRGNJemYwaldieWZ4NFdEZUd3ZTFqb2Y3TlNRSlBGWmJ5OG5UNDVnLXlhemV0akdZM0xQOWtYdi1qRGN5NE9XUmlxa1BfVG1zMWhXR1dsdWNxbnpDWWkxNFRMVHp6QnY1LVBoUTVIMllzMGhCMlM2c2FTSm93aWxVTlpsanJVbGpONzRqSEJwd0tUcHpKQlVXcmV6V2xaWTcxZHR5RzVCSlBtZjZUNEFpUTh2QWY1WDR1TFN6LTUxd0hwRm1V?oc=5",
+      "publisher": "Betfair",
+      "date": "2026-11-29",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "e8e1308051cb7f7734be",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Murphy considering Cheltenham return for National hopeful Resplendent Grey",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYjhxbDdKNGhGRDNJeDQ2Q2NaSVpFYkdOVWJTS3kzVTU0bEFURlJCMW9iQ3hOSUVSNHBPOWVPNENEb2VRRTlIdUZmdENWd1VSQXBCbzRsaXJoakt1WGsxNkdONk5aYnZPUDNSMkh3TmdsenpnYUtrd2M3T1Z6MS1wem5qVm9fanI0Vy1nRzl1SERSdWd0XzFMU0EyTHNISXBEeGc2UUhsQndOZGdCNE1oN3RxTnA5NVB5dDFNM0k2OGtrZVNtSFJ0azZNWFJ2QVllV2dvOHFqM3ZJd2s4?oc=5",
+      "publisher": "At The Races",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "0b302cd3f219b8f8a15e",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Liam Firkin Cheltenham Festival: 5 Festival Changes to make Cheltenham Better",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdFNRZjdXNWJJbV9raHgtT0NsVDJXOE00TWkyYW1JTWlWcFdCVGdqb0pGajI0cHZyX1ZDOWk5b1l5d1MzeE5MSnF5WDh6aThlVkJHTGxxU00yVVgyRjF0RmdlbmRfQlJPWVBZSktTTGVsTjQtV3pUblRNSnlqRWJiamZyNlY1c1lRZzJ1M3V2NHgwaml5VG5VQWhta09mQVhSUU9HSWhwTDFoNDM5N1luSTdOU2pVNjJWRFMtczUwdzNaZTFtR3ZCWHNfaG1XZ1k?oc=5",
+      "publisher": "Oddschecker",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "9c2594b9b4ba41bd692d",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Venetia Williams\u2019 Cheltenham Festival winner Martator takes another placing at Ascot",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMTY3VUV3aUtCX3Z4bDNHMURBUXQ3Z0JiQ0JCSjVkNlZmbVlBbGl0T04tMkU0X3N6M09DNlJhNFVDVzVUWHM2RjhnTjVKN21peThpV2xOZE1GN3JDRUQwam8wM19JT0VmQkFqdFFyZ0prcGgzUEVMWEdaQ3RhcTRBdDRaNHcxMU1QaHRFQjlxT1MwUFV4aXJyeVhFQmMxNE0zRzZCcW5sbkJyT3lKczBfYkVBTnpJS2FGVDVHRHJ4NTdSd1RMaEkxOU9YUnlFSmItNGZFNWhUQl83VFZNNUNjaw?oc=5",
+      "publisher": "Monmouthshire Beacon",
+      "date": "2026-11-29",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "2ec21b8d2201dd6967e5",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Wodhooh Stayers' Hurdle odds at Cheltenham following Fairyhouse win",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVFMaVNlWmhoQ0pPUkE4UjF3cHAwcjFSM1RndEhDZmJGS21PNTdrbFBNN25POEo2eXFsUDdZNk1zT3N6cVpuRmREQ3VtOGozbGFueDVXMkhwQXpJNF85UUprdkFyeFpNa3lOSWtOeWlYcnFJZ0laSVdwdTVJdm14b21XZjRmZlRDYWlyMmg0cHduZXJLVkg4TTdOb1hpcF9Ya2gxUkZqLW9BcXNFdHMxZjFjNnRBSkxrbEZ3MTQ0enBRQQ?oc=5",
+      "publisher": "Sports & Betting News - bet365",
+      "date": "2026-11-29",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "7d70b88f2e9de5cee63e",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "'He looks wildly overpriced' - Harry Wilson returns with three weekend fancies and an early value play at the Cheltenham Festival",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQbFdoMGVwU2lJWHQxOGRMbVdZeDFHUG5vSUgyRDBzOGxHd1h3aUNtR0NsdWp3b3ZUSWdEVTQzZlZlbGZBdzN5dllWRnRMQ0o1am15SWk4NUV4d2tEa005dmVQM0JFWE1uVWowaHFjOGxtWXY5WTNPdUJVY0ZYTWZDNHdaTmNXQWJUbnNMQkk0dlBNYzN1NzBmb2hpSlRsb1M5UlVEYUNfNTJlLThHdHN3X0d2aEhGTi1uRXNQTldIdXlmU0lHdlJSNlBEUHlIVmRxQTYwUVpUQU1iMkVjTERfWVFCRjhBMlI3aGd4SnhOUi1iQzYtbnZCYVdnTlhZT3hPenNHODM4M2xrbTNoU1FZOWJYc0FzLUZUTzJBWDhTWmU2c2xmRUhWR2VMdnE4WjBGS0F3ZDI5LTdtNUlVMjFfcEdLQ2VpTDg?oc=5",
+      "publisher": "Racing Post",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "9610d16e00ed43dfa385",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "'Top class' Willie Mullins horse Paul Townend rode at Cheltenham Festival switches to Dan Skelton",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1pwNUhCaEZuNF9wWFZXN3VxS0NRVVFIWlhHOEtXNUtobUxUZE5qb0YwV1NLa0xNOWJJZURWZDByZHE1aUtCZVdIMHV4RmhzYWV5ZEJPTVBVMDZ5V2JuMTZQVTM3NmRvMVJUY3ZSQmExQnZBU1BPVUh0YzJDbURYY3BkVDFvMllyRmRNcmhxeVZzQjlVUXJ4Z2IyQy0yNy1CTFE?oc=5",
+      "publisher": "The Sun",
+      "date": "2026-11-30",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "7158a2e2d3f9021bdfdf",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Jake Price's Cheltenham Festival Ante-Post Tips: Punchestown Review and Triumph Hurdle Pick",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVdXVVprMHhocm1vMkxGX2dIeVVCd2ZPbDlZU3FpQTRqY3VFSVVSTTVHanlfMjJJVVUxakY1TkE4bmZuR3g3N1NGMUgzSzhwcURlWEVKelNsODJIQTRBUHRpTW5KV0JYLTh4VDB2dExUQzZ2aUxTQlBLeE1RNFJnN3NPaHBpbHlJQUtrZG5scTdyMTVBcUliY2lnQjQyWndZWnBPTDRqbFIwZ2w4cU1YVl9Ec0RfaTNHXzREb3dUYU1nRlI2VlkyLW95NTlrcmluUkN5OC0xOVBHN0dq?oc=5",
+      "publisher": "Oddschecker",
+      "date": "2026-11-25",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "b3184fa6b2e56b86c407",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "When is next year\u2019s Cheltenham Festival? Dates for 2027 meeting",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTzJtT0RINVhSQTZuaUNBeWxQZ3MtX2NKOV9rQlJyNkN3VjdlZFI5ZjFHbWVrcFcwN3dIZmlBOUlGQ1ZDREpwbkRDM05naHNoOGNHaXNHaHpQQmwzZVBJVDZZMmh1NnZEb3JTeUdkVXUtU2VFcE1zWEJkVXlwRW1ra1F2dnc3Qm9qRVc4ZWthZlNuTkFINGU4Umk3QjlBekdWWm9vemdR?oc=5",
+      "publisher": "Paddy Power News",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "83c44ae1c2b805149e1a",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "talkSPORT Saturday racing tips \u2013 Best bets and expert advice at Newbury and Fairyhouse",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3JEYUl6LVNGa1dkdlhzeDBrOF90aTJpVGllR0NUQ24wdVA1WE9NR0d3cGRMdWJmcWdsMW01bm9yUklFYWpESy01dHV1QXVnNm0tNWNyTUpmMEpibU1Cbzc0ejd5Q3ZUS1NnUEhZQkl1aVlDMmV3bkFhempmYzQwcTBKUnFXRWkwR1FNZHhFRQ?oc=5",
+      "publisher": "talkSPORT",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "fe0ef9aaf3014de02867",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Our Five Most Popular Cheltenham Festival Bets in November",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ2ZhZFNKSnB1SlpaM01IZHJaTlkzOXk5eXZXMzlPMmxsVkc4dzd1akRvMWhoWXU4OVZlWTJEbVREelRITEJ0S2M1M3VHdnZNZnpnaFhMM1FrbHlzNVlXdHpEVDJZSGpFc2JYdTVpdnlrczAzY1RRSW44ekxlc094WDg4ZFN5azdWcXNudDJxVjFteDZNMS10bHZVR3JEbmpSSThIQ1VNS1BZUTM4Y3lyQ3B2SkFnWW9WNzBGaHl0V3lHWFFfQmtCZGloczJDZw?oc=5",
+      "publisher": "Oddschecker",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:43+00:00"
+    },
+    {
+      "id": "1c67db86a5ac548d3e4a",
+      "race_id": "saudi",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Crown Prince Cup lures star international jockeys to King Abdulaziz Racecourse",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3J4NzlaS0NrMGwzRVFSQmFtazVCVGNCTnI5UEx1bmJqTklZUGNyVHMyaTJxbm9JRm1PS3l6RTl6SThDamhMMzJNamtYYVV3ZjZBLWF3X1l5Y3p5OVZiWV9Xd0RDMHQ4LUxRSE5GQ3B2SHpKcmdCMGdEY1pDRTJjRzhzMjZyYXpURS12bzRLMmJEVmdTSWVxQVdyMnBIbVVGdXNrclZlNlpiTEhVbW1WR0gzUEtFeXRw?oc=5",
+      "publisher": "Arab News",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:41+00:00"
+    },
+    {
+      "id": "e19a522a86682bb2d056",
+      "race_id": "saudi",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "How Horse Racing Connects Australia and the Arab World Through Sport and Tradition",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEdZeEtQOHQ3UENzV2VyLThabHNDU3VDVnpZZTNvQWhRaFJGek1OX0hidGEwaWpLdERRRllMclNJemMxVE80YVBjY2lLU1NuZG9iMDZmVnBlandLaVJGbXkwUVRDMzB3OUFVN2JGdVlJaDBDWVdaNlNhVUVnS1dBbTR0eTFKUEFzakFEMFpmSUY4VDNINEpqdGxOMTBWbWlBY0VvdFg4UQ?oc=5",
+      "publisher": "Oz Arab Media",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:41+00:00"
+    },
+    {
+      "id": "9d37f2f6c1b48a5ba4d6",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Gulfstream's GII Inside Information Added To '27 Breeders' Cup Challenge Series",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTERCbGJpeGt3dnM0YXBBeWZRTWstVUFrcmZvM3ZkVXpDLW95SWs1UmRuZ3dYRDA2WHZPSWVtZTFjeFI3NU9tTUY4WHJqZTVlWnRKRE1mVE5OLWZmS2lRRGJSeTZINC1wb1pITlVyMUN0SzlmellSWWI1d2ptdmlKV3NyX0ZDYU5NU0ZKcWJrVVRDZ2FlVERUcEt2cGR2LS0zMFppamQ2azlKeWFMYjJjNmgwSVJ4UQ?oc=5",
+      "publisher": "Thoroughbred Daily News",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:39+00:00"
+    },
+    {
+      "id": "943f073a55439a57005f",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Skippylongstocking eyes another Pegasus",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XN1p3NVBjTU9GOGlkNXdrMWZJMWl4bzJfMlVQSmJoc05jUmh2VWdhWkhMWV9Wb0tnSTdhaFBLWE9RaEZSN2dTdHdESU1tVC16ZWlhT1BITFZpUnlyM2tGVzFkRHRPZUdnRXh5ZGJObVBxdw?oc=5",
+      "publisher": "Daily Racing Form",
+      "date": "2026-11-26",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:39+00:00"
+    },
+    {
+      "id": "6b6ba6adb097f06ee7d3",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Gulfstream\u2019s Championship Meet Kicks Off Thanksgiving Day",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVU1RMW00WTJWNHhZcEJ4VlBacW9DZmNBTEFXZkJUYUxXTEF1MnZCaU9NSnNLeUdvUlZvcElLZlhTazlxNDhvSVo4ZWhrVnBsRlFHZHZPOUs2OXJENjJFOU9FeDliVV9qMzdZUU1BbHlpOV9TTTJhOGdmdS1ESlh2bjhpWVM?oc=5",
+      "publisher": "FTBOA",
+      "date": "2026-11-25",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:39+00:00"
+    },
+    {
+      "id": "b6603dd100f914bd3f02",
+      "race_id": "pegasus",
+      "category": "Field",
+      "priority": "Info",
+      "title": "2027 Kentucky Derby Prep Races Schedule: December Preps, From the Remsen to the Gun Runner",
+      "fact": "",
+      "implication": "Review for editorial or promotional use.",
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtdFJnejVoQXlIUEFVMy0wb2dhTUtKU21FNkZGNzZVbHpKWV96SVhEUXFBRXpzaW8xelZDNk1EeURXcVBQUFI0d3VDaEk2dTFMdV9OdjJ2STNxaXZTLWRidXBseU1ycUZVY0tJRU5DU2JHLUE?oc=5",
+      "publisher": "US Racing",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:39+00:00"
+    },
+    {
+      "id": "a2fda9544b70e112c31e",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Golden Rod Stakes 2026 Odds, Post Positions and Picks",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KUDIyMGJrT0l0NXl4c2hpT1JDcTRqODQyd2NNM1ZYaHpoZzc2NHQ5bkdqTVFqVjhZZE1yVlZ1eVg3TFJYRHVENUI2aFlyYjRYTGx0WUQ1N1JvVmNYM1hVWEFNSkhtNHBpNF9fbDVfQURWLWctWTBTRndaOEVMZVU?oc=5",
+      "publisher": "US Racing",
+      "date": "2026-11-28",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:39+00:00"
+    },
+    {
+      "id": "c0f98828101e402dac77",
+      "race_id": "pegasus",
+      "category": "Field",
+      "priority": "Info",
+      "title": "2027 Kentucky Derby Leaderboard: Points Standings After the Kentucky Jockey Club",
+      "fact": "",
+      "implication": "Review for editorial or promotional use.",
+      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjJMSjZ0WWJZU0tidHQ4V09ubnp2NmZBcllrRFhSWURHTmJ3Z21scEpmd3Y0NVR5ci1tel93ekdlb0tuMTZYanlvMmRGOU9TTzI5OWRVdC1QWkdtWGdRYk9vc25xaV9IZTZMQ2tlV0RWOHVNMFR5RXotYVB5cTVaaTZQR0Y?oc=5",
+      "publisher": "usracing.com",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:39+00:00"
+    },
+    {
+      "id": "c1d343ed79599f75d2b8",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Bracket Buster Wins Clark Stakes at Churchill",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcHVMZjBxZGs3dk80VnY3SDFzeE1xeGg5S25IeUdzeXNaMHlkc1dBTE04b2NLclAyU0lLN1ZJaEU1ZVlQaGRpOEZFMVZ6TXg4c3FJbExSeWNHXzFuczRnUFFwN05tWW85bmRIRnVYZ3ZnUmhtVDdmUlA1XzAtY0p1Q3o4R2N5Q1NSSlQyeDRHTHVQU0tGaHQzdGE0SlJJVkU?oc=5",
+      "publisher": "Wisevoter",
+      "date": "2026-11-28",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:39+00:00"
+    },
+    {
+      "id": "d12c3b7b965280224866",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Horses Rankings Review w/e 22 Nov: Erdenali, Cosmic Crusader, Ka Ying Rising and more",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HQzJadXFYUFBYMnZvQ2xXQm5QYWFEZEo3NTlWOC1hTXV2ZlhlU0RFbUJCT2lFdmVLVTQ4QWlGeUNvdHhWVmdVa2JyVTNjMFRCdDBQbXh3UkxqNHdJS3c?oc=5",
+      "publisher": "Thoroughbred Racing Commentary",
+      "date": "2026-11-26",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "d25f6aeeeb82c6f4217c",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Hong Kong International Races Fields Are Out: Here\u2019s What You Need To Know",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM3Z2UVdVWFdCeGJtejI1TW1STG1VMUxqRGZCaTlnVzZ0bHhRamhseG1RMGlGMkM2am5iX055RGFlNEFRRzFxdmwwWWFfSWxfWTFaMEVFRl9qcXh1Y2J5bVFtMW01T2hGY09BNlJrMzd5ajV2VjNyTU5vcmRENlZBTWRpdWZ1N2VHMl9ubWFJaEtDR2FFVzRCMzVPem1oeEFUZFRnVWNJVzFjdVdMVjZNSm93WS1UZmVRQUd6bzFNNUo?oc=5",
+      "publisher": "Idol Horse",
+      "date": "2026-11-25",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "056601fbc31a2334778c",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Hayes \u2018very happy\u2019 as Ka Ying Rising breezes through key trial",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaE0xVGpBTk1LRnhUZWZ3Nmc4Y0d5QzdjX3RDUXBnZ0JOeVYwNU5NR3hyaFl2MjBsSjRlblJIZldnNUtvUm9KNEZnQ29uSEFkeVhSX3ZzdGxGQjhLTnZrNzBHUEItWC0xMWZ5bFVJaDRPTlZ6X0NPWUdNRWJfcmQ1dDJyTjQ5QmpVVG5PWDFJLUFqcGxaNFp3czJIWHV2TTJKMkJYc1dsY2JjeUNXWmNfUmVETXVRZ2ZpNU9QSmhn0gG-AUFVX3lxTFBMcmZfcWlVOGFmcGREVFoyYlNwQ3FIbWNHZlM3djNSaHBpYnZHMjdvRmhjdkhDbnRHR0t5dTVCdDlqNWFDY1JuQlJLdHpOa0JHclFMTTJkLS1TN3dzckxjSG5ySjRUUmVyMlJ5VVRnVTRwam1GaEh6QzBWcUk4WGRDNE90M2E3NjF6bWZNY0RUb182amlwQjdZcWtyYTlNRmV6MzJ3OUJuWnk3WFFrSlFMWmp0Q1FSTTY1b2cxSVE?oc=5",
+      "publisher": "South China Morning Post",
+      "date": "2026-11-28",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "f51ea8c64a73469c77ca",
+      "race_id": "hkir",
+      "category": "Field",
+      "priority": "Info",
+      "title": "Hong Kong Cup 2026 Runners: Entries For Sha Tin",
+      "fact": "",
+      "implication": "Review for editorial or promotional use.",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94RTJHb0JlakkydmdsVkpYcnpWS1o0eTI3aWpSUE5ITm9uVFFBUE9JMGdmT1VIdXZCbGNSaFFxLURjcmxqdWRoTzdYaF9qY0FBUXJBdWszc0RhRnJObW51amQ5Qzh2dXN1Zk16MHJST2hDMGNBM2c?oc=5",
+      "publisher": "HorseRacing.net",
+      "date": "2026-11-30",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "5a285b166d8317ba3015",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Ka Ying Rising Leads 18 Group 1 Winners for Hong Kong International Races",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90di1aOEQ3ZFhicmFIbzdFS2Y3MElhVU0zbVhGbHN5ZWlaR0N3OXY1R05INFpfNzJqa1RnSU9pWXE2OEhZX29xcGVoTVNIRXA4UDJoYmFUZWp4SjR6MDBDMw?oc=5",
+      "publisher": "SAHorseracing.COM",
+      "date": "2026-11-25",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "7f93a6477b975f75a100",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "HONG KONG: Ka Ying back with a win 27 November 2026 Premium",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3U4aVFCckZCZHY5alpsZ09TeGUzeUpWMkNwTEFpYzRMeFFZcHFBQTBJLUJqalFDT3hXbTdxUVZZQnVseHNvdExSc2hjeWtLNFlOc2xnRVpZMGh5N3JQNkNkZVlGSmZRb1NRMlFnNVhvR043U1BwdV8xRndsYUhnZnJzalpZbkpuWXFLdW9B?oc=5",
+      "publisher": "The Irish Field",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "12361b2c64007374549e",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "See the world\u2019s best horses in Hong Kong with luxury 5-star racing packages",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNam9tLVo5bjhmLXl5OEUzUnhVQVVka3dxbkVmNmZyeUFhSjBqQXN5eXk5NTQ5VUtTc0l2elF2YXpqSnpQaEdieFFldGNIbEVfX2UzMndiNlJndEljSDc1TzVrVS1yYUhOczh1NDYxaFdzakxtTkx2Z3JzSEdhYVItaVpqR01tTHpvXzk3OFYyMDFFNG4zOVE?oc=5",
+      "publisher": "The Sun",
+      "date": "2026-11-25",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "833a2aac0db410135933",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Aidan O\u2019Brien seeks record-breaking success at LONGINES Hong Kong International Races",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTdjNlJGWV9NYjJUN3JlTDVBdWR4Slh5N0d3TWpvUGFnQ0lwa3VvWVc0WW5PdFVGcm5MOEo5NGY2S3cwa0hGTVRzM290dGcwaDVoQW9oNjM3Yk1SLUJnNmhVcFJJRGpOcWtRUjZNYnhJLV96cnkwNkUySUFmTnRqVzQwTG9Qb3dRdFVnY2g0X3VCZEhfemJKSFBlNFVlZmlyVUVmZEpKd1A?oc=5",
+      "publisher": "Daily Racing Form",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "0ca1b2bf22eb6f343582",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "INSIDE TRACK: Ka Ying Rising and the other side of the hill",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZERjbVlBSGd0dUdMV0lsald5SkF0V3ctRE1Cc3V2Qk9lbWIwcHJpMFhtWTFaQ2F2MndDU2pORnNNYzNjVnRaeXl6VXFOcmVvU2EyVHBFWFVYd2dFQVcyS29EWUhIVFFnUTZ1R0xxWW9xLVlLZGZIQlV3NVRYT3JmQWtmeWFzZ04xeDF3VFFKcnA5YXBLbUJOdlRUenZadmdKbU82TnFWMUtVSUJCeTBVWENfcEw3NGRfTVdvS013?oc=5",
+      "publisher": "The Standard (HK)",
+      "date": "2026-11-28",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "de5fd63954dd0fe60f4e",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Hayes plans to tinker with winkers in Ka Ying\u2019s Everest redemption bid",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQTFMY3ZpeWhRNFlGMjNBckplcnRuTDB0V3Z4UF9xZ2F3NHdvOTBUQ0g4TXRBMUdlYUNJNlNOWVBzbzNGMTBjZkFCUHozSTFjOTlRd2thbUFUZTl2d1dteExoS25qRWxZSnYwY1U1MWlsV3JXY3RDVlh1Z1Q2UEJNSVA0Yjl0OWhybWFxUHJMZlBFMThsOFl5dzZXSnNGVzRyMlh4a19VRlBxa3JDakw4d0hvSmVzZE12Rl81WE9n0gG-AUFVX3lxTE5KVjdUREdtMmFWZ01kTVY5bTJVYnBxTkdZOElrSFgzNGNNdVF3YjQwU01hRElESWZmZExwbHUtcjRLVTNsWXl6Yk1vM1ZBbkd2RS1MSUY5RGE4RGNYclhpMElMdXRoNGRSNkVpbFBPamptMUczZEdYc2VMcDZydXBmTlo2N3VfSFFMaUxfSjRQUFVvNzhxbXBNOFZrbnRHZ1pOaXpsRGRJd0E3UEVhcWFrdmpjMnJTS0VYMkd1QlE?oc=5",
+      "publisher": "South China Morning Post",
+      "date": "2026-11-28",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "4f5235120b6bbed18129",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Purton Gets Hot Delight Ride For Hong Kong International Races Day",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlpISGJYNE5oNzBIQng5X2ZpWHVSSmpqcWtNTlJrWFRrUVJmaVlBR3RuM1hPN01kVV9RTmk1N3VNam11dExBelNWaWxlUlZMUXpwdFFHdUxQMkozeTFOX2ZNMEVIQnpuV3FNT21ONFhyV3pxelVMMGF2U3UyMWtZdTlRVU5leGdyRmtpVDlTRHhTR2NTYkhzYW95dkpLZnJSVWltWUw0cDhvcWtDeWl2NjBYay05ZFRu?oc=5",
+      "publisher": "Idol Horse",
+      "date": "2026-11-30",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "9c8b997adaf9f1604879",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Francis Lui aiming for more Sha Tin success ahead of LONGINES Hong Kong International Races",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTBaREk1OW5qTGdfVHAxMTV1dUx1SlBQeHdXZnJ6U0FSaVZIc3E0dC1kOU9fVlFGZllpdlRYczhGZ2cyUXVQb2hlT0lxSXQwbjNnZE9nemcyRHdySGRiNVNrckpsdVQtVk93Z2RyMHgzemZLaVQydzVkYkFnUUc2UUxJMmZyMS1VQUlBLVdrYk5tSVdib3dWcnZvRHRzdDNzVmlXWTRRQmhnUjluOW0wcmlIQUlrWTlsVzNtZ3lsMVVHeDYwNktSbVdQTHl4VThnV3lXMjRB?oc=5",
+      "publisher": "\u9999\u6e2f\u8cfd\u99ac\u6703",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "dc8834e43b6a0a081ab8",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Ka Ying Rising, Benvenuto Cellini among global stars selected for LONGINES Hong Kong International Races featuring 18 Group 1 winners",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRUYwejNFc2tLMWZJUU1nUm9mVUF0WDBQd0lBdGZYMHluaW11dWpuUTlwV1ZvNFN4eGVlc2tfQTBFLW9DUDFQZ3pQcmM2eWQ4UU04RTRyaVM1eUd2YThMMnNwZVN6M0FsY0lpLXY5WXJHOWhfRjJQY0tSSWdKTEpOeDRFNmhjMHU2c3hrSDBscmZZcVlQMU8teUlrVmZOeUR0Qjc4TFgzZlhxWFhBenI1U2NDREJxTklVdVR5MFQzd2N2Wl9VbjRkUU1Ob1Vva29UM0U1RnNsaHJTRmJmT0JPdW5OSDhITDAwNFFqVVBoTk94dl9lWHhldUtCLUFMLVF6NlVaUlN2TlhzRmdl?oc=5",
+      "publisher": "\u9999\u6e2f\u8cfd\u99ac\u6703",
+      "date": "2026-11-25",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "9880d671ee5b401c4e05",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Ka Ying Rising Set To Make A Statement In Hk International Sprint",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOajBlWko1a2ZYTTMyblYwZFh2bzE2bUhGcVlKLVNxb1Vld1VHTUp4TmM5Q2t5VVBHS3Y2ZTZGc2RlY2dGSnhydmIyNW5JR1FkS0RQckYzZ09veHl4Q1pEbVp3allrUG5jX3RDR25kQjU1eFZOMkpPUnhIWnFTZlJGdEtSblA5VWlCa0JacGFCLXFjSGZCVENtX1FlbFUxbkdPV1FuTXFCLWZmSkc4bFZ3M196ZzR0aUNQOEFMWXBMS2liOXBoczdtcVRudlRmbkFs?oc=5",
+      "publisher": "Racing and Sports",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
+    },
+    {
+      "id": "1d5fd8228dd8d198a371",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Photo Release \u2013 Overseas contenders arrive for LONGINES Hong Kong International Races",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDNRZE9KWEtzTDhXUl8zZEpNVzFFUjBOZzZ1bGdVYkVtQkdNMjh6RC1VcUJJMW5XNzcwZ2FnQ0ZwejRHT0M1WlVGd19TaUgyZENqSHI3VEYtMVZYd1ROZUN4MU9SNGJPblZFQ0FEYlMxX1JXVlgySWxSOGRwTE94OExWRXJyTTVZWFZ1b2d1SnFlRjRnWE1ZTklfMUk0d2p4bXhsZThPREVNMkRSbkUyX0o1VVhHdnkweGh4UjVhMW5rcXY1bUh5dHE4NA?oc=5",
+      "publisher": "\u9999\u6e2f\u8cfd\u99ac\u6703",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-01T23:17:36+00:00"
     },
     {
       "id": "da55847ee935bf9ec224",
@@ -3163,321 +3823,6 @@
       "collected_at": "2026-12-01T22:53:22+00:00"
     },
     {
-      "id": "8b74021d1fa9192d4cfd",
-      "race_id": "dubai",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "How Dubai Racing Carnival is cementing itself in the city\u2019s social calendar",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWxJU2d6VEhzaklJMmRjakpuTE0teGFkb0wtZXYxY1dyUktwMlBxQktIdGl0MGQxY3VEQm45Y3pPNkl1OEZUUGRIM2hkWDJqck1SMi1tcTJ2Yk8wR3E3ZDNEOUk5OGVWaGtKT01RbjFQaWN4LXJzMG5jcDdycTlRVkZLX210ZEMwcjluekxwdTA2OFp6Y1JyaUpZMjdaVnFFT3g0d01vWjQtOVpvVFJBZHZURnBzU3BfVTJtVTdHNmNEYTFiSUl5QQ?oc=5",
-      "publisher": "CNN",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:22+00:00"
-    },
-    {
-      "id": "22f9e18530a52d5148e6",
-      "race_id": "dubai",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Dubai Racing Carnival: Your guide to dressing for race days at Meydan",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOENGNDRPWDJoS3NKUUMwRFVpTUJZTWQ2bGd3d2Y0SFEyamFpOXBqTnJHem5PZTNsejZLaTcyWTlPc2tXZDBROFV1SHMwakI1WlVtSXFNTlE2aEpOd0ZOUTdwNU1TT0VjUnBnblo2RFdnZlJ5NXJVdkNrcm5zV2xkVnV6YzFiXzJVMjc1NzhoenlPMVBVTjU3TENRWlJIZVpxNGJtRWVVUDFKQTRtLVZNS3Y4a1VyUdIBvgFBVV95cUxOZXdhNEJJSjBLazdWaGdkQmRHbmwxNGlBRnpvVkNOTnVnRHBiSExsRzFpSGRHVDBsOWxYUGpiZVZjME1uSXVJY0FyWUFIdGlfNDFrSkNqZXhEeXlwZm9CLXIxMmMwN19UWVUzUkRxaVkycXNnUWd3VzV1bWpuTktsdGRXd1JWbjY4YkVQVjVING80eUlLSGtaUHE2UUw5aEJvZ2RCNnFMLTlNS3NKUDF1S0RTLUNqUThVdHJ6eGt3?oc=5",
-      "publisher": "Khaleej Times",
-      "date": "2026-11-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:22+00:00"
-    },
-    {
-      "id": "8890a77fab55335ab667",
-      "race_id": "dubai",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "How Horse Racing Connects Australia and the Arab World Through Sport and Tradition",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEdZeEtQOHQ3UENzV2VyLThabHNDU3VDVnpZZTNvQWhRaFJGek1OX0hidGEwaWpLdERRRllMclNJemMxVE80YVBjY2lLU1NuZG9iMDZmVnBlandLaVJGbXkwUVRDMzB3OUFVN2JGdVlJaDBDWVdaNlNhVUVnS1dBbTR0eTFKUEFzakFEMFpmSUY4VDNINEpqdGxOMTBWbWlBY0VvdFg4UQ?oc=5",
-      "publisher": "Oz Arab Media",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:22+00:00"
-    },
-    {
-      "id": "9d6712827673afab3372",
-      "race_id": "dubai",
-      "category": "Field",
-      "priority": "Info",
-      "title": "Dubai World Cup 2027 | Secure Your Early Bird Tickets",
-      "fact": "",
-      "implication": "Review for editorial or promotional use.",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakhKa0U4ek4tSVFsTVFqZ295ZVVpeEhDV0Rfb3VyMnBuNjZPcEtUclZXd3RQaEoyaEFhXzRob3BaenQ3U1hnX0hvTlhvUy1ZeEx0NnlmdkFyYXlWUDdaTmoweUhYWWVNZl9GREg2TU5qVVFtdXJkZkdWQzNJZS03RHlqMmVSWFAzRDRMSkkyaXZ3NzFWdFhXQ3VJcE9Rb1dlNzNYWUFKaE02OXNMU2w4YXhnZTlfUQ?oc=5",
-      "publisher": "Racing and Sports",
-      "date": "2026-11-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:22+00:00"
-    },
-    {
-      "id": "76b54ba9192136a63331",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Cheltenham Festival hero King Rasko Grey makes chasing debut - plus five other exciting horses to note at Fairyhouse on Saturday",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRTFZNVFVMWgyd2VPbnBWM2FURzNteVVRaHQ4Q1Jvb1MxWWp4M1M5el9hTVYtSUdJWjBhY1pJaXR3blJmUjYydkNGcVhjcG1vbHBQOElJU1VvV3Rkdll3VEhEcTFKd2FWNEJ2czVpZHY0WnNXNnVCSjhqLWhPTGN0TzI5ek5HNGxXTEhLUDBEUFNNV19uaDdrd3RZbGhnZVdQR05mNUtBZld2RURKQ2pSbGU4NTlKbmJpbnBWM0ZGVG5iRzdBRlM3aXZ1NEduNDRES0hDVGVyUE5SZUdIRXF5VDJwRzFUMG1FMTNROUx6QUJtc05DZ2k5Y0xvbjBIQkhRRnpibS01MVpRdmZwZEpDY1hsZy0?oc=5",
-      "publisher": "Racing Post",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "f5461e8e591a6fb23384",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Paul Nicholls: \"I would love to win a fifth Cheltenham Gold Cup\"",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU2tWMkVSM1FpeEJtUXdsUTBSd283c0FEVmNpUng5Q0xVT2RRMV9XUERrNy03VEsyNnBlSWV6ZHJlRGJLSHlFS3pRMGg2WkJlYXZVRTF1UEJpOGl2RHJFYUcyOFZFSkoweDdzS2Q3bFUxVld3anozbnFaMElZOXlwV2ZVajc?oc=5",
-      "publisher": "Racing TV",
-      "date": "2026-11-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "65548ecef39553c2a0aa",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Paul Townend names Cheltenham Festival horse to follow over fences",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEZZcDQzb21XbEViX3hXZHh3djZndFVRYk9UeGcya0ZsRUZPMWFWRk5wNTU0cWMybGJ3VE9NUWJiQ2RMeXNrLWZOY1RVbF9UMW0yY0plNzhPYlU0YzJXNlB6bW1jUC00WG43dHVydzRTSWtsdC1RRzB4LTlVU2dRNHZvX2VmYmYyeVZCRGQxTFBBeF8tQ0E?oc=5",
-      "publisher": "talkSPORT",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "82cf32b4e9a7f28572c3",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Nicky Henderson's Old Park Star plan for Cheltenham Festival puts bookies on 'red alert'",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWkZfOGhrWV9TWUVfWnpDNV9lcHo1RTNyUmxjNHNteEV6eTFxaG1TX1IzN3ludF9aV3ZjekM0LWpnWHF4TmdwMlhMUnNxV2ZXWXN3ZjVOOS1IdGg5VXdFanRLdTB6WEdNMFhQanBGNGhPTHRzMWxhWTZPMUl2VkM0WnR3?oc=5",
-      "publisher": "AOL.co.uk",
-      "date": "2026-11-28",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "6a9a5266d2a580c5658a",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Cheltenham Tracker: Another week in review from Racing Lee as he enjoys winning runs from two antepost tips",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSFFHTHFveXZrX3p5eG1SLUdEQVJkZTJuSFpyQ3BaVWdEY0l6ZjBqV2J5Zng0V0RlR3dlMWpvZjdOU1FKUEZaYnk4blQ0NWcteWF6ZXRqR1kzTFA5a1h2LWpEY3k0T1dSaXFrUF9UbXMxaFdHV2x1Y3FuekNZaTE0VExUenpCdjUtUGhRNUgyWXMwaEIyUzZzYVNKb3dpbFVOWmxqclVsak43NGpIQnB3S1RwekpCVVdyZXpXbFpZNzFkdHlHNUJKUG1mNlQ0QWlROHZBZjVYNHVMU3otNTF3SHBGbVXSAeQBQVVfeXFMTUhRR0xxb3l2a196eXhtUi1HREFSZGUybkhackNwWlVnRGNJemYwaldieWZ4NFdEZUd3ZTFqb2Y3TlNRSlBGWmJ5OG5UNDVnLXlhemV0akdZM0xQOWtYdi1qRGN5NE9XUmlxa1BfVG1zMWhXR1dsdWNxbnpDWWkxNFRMVHp6QnY1LVBoUTVIMllzMGhCMlM2c2FTSm93aWxVTlpsanJVbGpONzRqSEJwd0tUcHpKQlVXcmV6V2xaWTcxZHR5RzVCSlBtZjZUNEFpUTh2QWY1WDR1TFN6LTUxd0hwRm1V?oc=5",
-      "publisher": "Betfair",
-      "date": "2026-11-29",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "e8e1308051cb7f7734be",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Murphy considering Cheltenham return for National hopeful Resplendent Grey",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYjhxbDdKNGhGRDNJeDQ2Q2NaSVpFYkdOVWJTS3kzVTU0bEFURlJCMW9iQ3hOSUVSNHBPOWVPNENEb2VRRTlIdUZmdENWd1VSQXBCbzRsaXJoakt1WGsxNkdONk5aYnZPUDNSMkh3TmdsenpnYUtrd2M3T1Z6MS1wem5qVm9fanI0Vy1nRzl1SERSdWd0XzFMU0EyTHNISXBEeGc2UUhsQndOZGdCNE1oN3RxTnA5NVB5dDFNM0k2OGtrZVNtSFJ0azZNWFJ2QVllV2dvOHFqM3ZJd2s4?oc=5",
-      "publisher": "At The Races",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "0b302cd3f219b8f8a15e",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Liam Firkin Cheltenham Festival: 5 Festival Changes to make Cheltenham Better",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdFNRZjdXNWJJbV9raHgtT0NsVDJXOE00TWkyYW1JTWlWcFdCVGdqb0pGajI0cHZyX1ZDOWk5b1l5d1MzeE5MSnF5WDh6aThlVkJHTGxxU00yVVgyRjF0RmdlbmRfQlJPWVBZSktTTGVsTjQtV3pUblRNSnlqRWJiamZyNlY1c1lRZzJ1M3V2NHgwaml5VG5VQWhta09mQVhSUU9HSWhwTDFoNDM5N1luSTdOU2pVNjJWRFMtczUwdzNaZTFtR3ZCWHNfaG1XZ1k?oc=5",
-      "publisher": "Oddschecker",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "9c2594b9b4ba41bd692d",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Venetia Williams\u2019 Cheltenham Festival winner Martator takes another placing at Ascot",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMTY3VUV3aUtCX3Z4bDNHMURBUXQ3Z0JiQ0JCSjVkNlZmbVlBbGl0T04tMkU0X3N6M09DNlJhNFVDVzVUWHM2RjhnTjVKN21peThpV2xOZE1GN3JDRUQwam8wM19JT0VmQkFqdFFyZ0prcGgzUEVMWEdaQ3RhcTRBdDRaNHcxMU1QaHRFQjlxT1MwUFV4aXJyeVhFQmMxNE0zRzZCcW5sbkJyT3lKczBfYkVBTnpJS2FGVDVHRHJ4NTdSd1RMaEkxOU9YUnlFSmItNGZFNWhUQl83VFZNNUNjaw?oc=5",
-      "publisher": "Monmouthshire Beacon",
-      "date": "2026-11-29",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "2ec21b8d2201dd6967e5",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Wodhooh Stayers' Hurdle odds at Cheltenham following Fairyhouse win",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVFMaVNlWmhoQ0pPUkE4UjF3cHAwcjFSM1RndEhDZmJGS21PNTdrbFBNN25POEo2eXFsUDdZNk1zT3N6cVpuRmREQ3VtOGozbGFueDVXMkhwQXpJNF85UUprdkFyeFpNa3lOSWtOeWlYcnFJZ0laSVdwdTVJdm14b21XZjRmZlRDYWlyMmg0cHduZXJLVkg4TTdOb1hpcF9Ya2gxUkZqLW9BcXNFdHMxZjFjNnRBSkxrbEZ3MTQ0enBRQQ?oc=5",
-      "publisher": "Sports & Betting News - bet365",
-      "date": "2026-11-29",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "7d70b88f2e9de5cee63e",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "'He looks wildly overpriced' - Harry Wilson returns with three weekend fancies and an early value play at the Cheltenham Festival",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQbFdoMGVwU2lJWHQxOGRMbVdZeDFHUG5vSUgyRDBzOGxHd1h3aUNtR0NsdWp3b3ZUSWdEVTQzZlZlbGZBdzN5dllWRnRMQ0o1am15SWk4NUV4d2tEa005dmVQM0JFWE1uVWowaHFjOGxtWXY5WTNPdUJVY0ZYTWZDNHdaTmNXQWJUbnNMQkk0dlBNYzN1NzBmb2hpSlRsb1M5UlVEYUNfNTJlLThHdHN3X0d2aEhGTi1uRXNQTldIdXlmU0lHdlJSNlBEUHlIVmRxQTYwUVpUQU1iMkVjTERfWVFCRjhBMlI3aGd4SnhOUi1iQzYtbnZCYVdnTlhZT3hPenNHODM4M2xrbTNoU1FZOWJYc0FzLUZUTzJBWDhTWmU2c2xmRUhWR2VMdnE4WjBGS0F3ZDI5LTdtNUlVMjFfcEdLQ2VpTDg?oc=5",
-      "publisher": "Racing Post",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "9610d16e00ed43dfa385",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "'Top class' Willie Mullins horse Paul Townend rode at Cheltenham Festival switches to Dan Skelton",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1pwNUhCaEZuNF9wWFZXN3VxS0NRVVFIWlhHOEtXNUtobUxUZE5qb0YwV1NLa0xNOWJJZURWZDByZHE1aUtCZVdIMHV4RmhzYWV5ZEJPTVBVMDZ5V2JuMTZQVTM3NmRvMVJUY3ZSQmExQnZBU1BPVUh0YzJDbURYY3BkVDFvMllyRmRNcmhxeVZzQjlVUXJ4Z2IyQy0yNy1CTFE?oc=5",
-      "publisher": "The Sun",
-      "date": "2026-11-30",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "7158a2e2d3f9021bdfdf",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Jake Price's Cheltenham Festival Ante-Post Tips: Punchestown Review and Triumph Hurdle Pick",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQVdXVVprMHhocm1vMkxGX2dIeVVCd2ZPbDlZU3FpQTRqY3VFSVVSTTVHanlfMjJJVVUxakY1TkE4bmZuR3g3N1NGMUgzSzhwcURlWEVKelNsODJIQTRBUHRpTW5KV0JYLTh4VDB2dExUQzZ2aUxTQlBLeE1RNFJnN3NPaHBpbHlJQUtrZG5scTdyMTVBcUliY2lnQjQyWndZWnBPTDRqbFIwZ2w4cU1YVl9Ec0RfaTNHXzREb3dUYU1nRlI2VlkyLW95NTlrcmluUkN5OC0xOVBHN0dq?oc=5",
-      "publisher": "Oddschecker",
-      "date": "2026-11-25",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "b3184fa6b2e56b86c407",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "When is next year\u2019s Cheltenham Festival? Dates for 2027 meeting",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTzJtT0RINVhSQTZuaUNBeWxQZ3MtX2NKOV9rQlJyNkN3VjdlZFI5ZjFHbWVrcFcwN3dIZmlBOUlGQ1ZDREpwbkRDM05naHNoOGNHaXNHaHpQQmwzZVBJVDZZMmh1NnZEb3JTeUdkVXUtU2VFcE1zWEJkVXlwRW1ra1F2dnc3Qm9qRVc4ZWthZlNuTkFINGU4Umk3QjlBekdWWm9vemdR?oc=5",
-      "publisher": "Paddy Power News",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "83c44ae1c2b805149e1a",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "talkSPORT Saturday racing tips \u2013 Best bets and expert advice at Newbury and Fairyhouse",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3JEYUl6LVNGa1dkdlhzeDBrOF90aTJpVGllR0NUQ24wdVA1WE9NR0d3cGRMdWJmcWdsMW01bm9yUklFYWpESy01dHV1QXVnNm0tNWNyTUpmMEpibU1Cbzc0ejd5Q3ZUS1NnUEhZQkl1aVlDMmV3bkFhempmYzQwcTBKUnFXRWkwR1FNZHhFRQ?oc=5",
-      "publisher": "talkSPORT",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "fe0ef9aaf3014de02867",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Our Five Most Popular Cheltenham Festival Bets in November",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ2ZhZFNKSnB1SlpaM01IZHJaTlkzOXk5eXZXMzlPMmxsVkc4dzd1akRvMWhoWXU4OVZlWTJEbVREelRITEJ0S2M1M3VHdnZNZnpnaFhMM1FrbHlzNVlXdHpEVDJZSGpFc2JYdTVpdnlrczAzY1RRSW44ekxlc094WDg4ZFN5azdWcXNudDJxVjFteDZNMS10bHZVR3JEbmpSSThIQ1VNS1BZUTM4Y3lyQ3B2SkFnWW9WNzBGaHl0V3lHWFFfQmtCZGloczJDZw?oc=5",
-      "publisher": "Oddschecker",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:20+00:00"
-    },
-    {
-      "id": "1c67db86a5ac548d3e4a",
-      "race_id": "saudi",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Crown Prince Cup lures star international jockeys to King Abdulaziz Racecourse",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3J4NzlaS0NrMGwzRVFSQmFtazVCVGNCTnI5UEx1bmJqTklZUGNyVHMyaTJxbm9JRm1PS3l6RTl6SThDamhMMzJNamtYYVV3ZjZBLWF3X1l5Y3p5OVZiWV9Xd0RDMHQ4LUxRSE5GQ3B2SHpKcmdCMGdEY1pDRTJjRzhzMjZyYXpURS12bzRLMmJEVmdTSWVxQVdyMnBIbVVGdXNrclZlNlpiTEhVbW1WR0gzUEtFeXRw?oc=5",
-      "publisher": "Arab News",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:18+00:00"
-    },
-    {
-      "id": "e19a522a86682bb2d056",
-      "race_id": "saudi",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "How Horse Racing Connects Australia and the Arab World Through Sport and Tradition",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEdZeEtQOHQ3UENzV2VyLThabHNDU3VDVnpZZTNvQWhRaFJGek1OX0hidGEwaWpLdERRRllMclNJemMxVE80YVBjY2lLU1NuZG9iMDZmVnBlandLaVJGbXkwUVRDMzB3OUFVN2JGdVlJaDBDWVdaNlNhVUVnS1dBbTR0eTFKUEFzakFEMFpmSUY4VDNINEpqdGxOMTBWbWlBY0VvdFg4UQ?oc=5",
-      "publisher": "Oz Arab Media",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:18+00:00"
-    },
-    {
       "id": "d97618ec847bc2dfbd44",
       "race_id": "saudi",
       "category": "Race news",
@@ -3493,291 +3838,6 @@
       "collected_at": "2026-12-01T22:52:18+00:00"
     },
     {
-      "id": "9d37f2f6c1b48a5ba4d6",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Gulfstream's GII Inside Information Added To '27 Breeders' Cup Challenge Series",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTERCbGJpeGt3dnM0YXBBeWZRTWstVUFrcmZvM3ZkVXpDLW95SWs1UmRuZ3dYRDA2WHZPSWVtZTFjeFI3NU9tTUY4WHJqZTVlWnRKRE1mVE5OLWZmS2lRRGJSeTZINC1wb1pITlVyMUN0SzlmellSWWI1d2ptdmlKV3NyX0ZDYU5NU0ZKcWJrVVRDZ2FlVERUcEt2cGR2LS0zMFppamQ2azlKeWFMYjJjNmgwSVJ4UQ?oc=5",
-      "publisher": "Thoroughbred Daily News",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:15+00:00"
-    },
-    {
-      "id": "943f073a55439a57005f",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Skippylongstocking eyes another Pegasus",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XN1p3NVBjTU9GOGlkNXdrMWZJMWl4bzJfMlVQSmJoc05jUmh2VWdhWkhMWV9Wb0tnSTdhaFBLWE9RaEZSN2dTdHdESU1tVC16ZWlhT1BITFZpUnlyM2tGVzFkRHRPZUdnRXh5ZGJObVBxdw?oc=5",
-      "publisher": "Daily Racing Form",
-      "date": "2026-11-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:15+00:00"
-    },
-    {
-      "id": "6b6ba6adb097f06ee7d3",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Gulfstream\u2019s Championship Meet Kicks Off Thanksgiving Day",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVU1RMW00WTJWNHhZcEJ4VlBacW9DZmNBTEFXZkJUYUxXTEF1MnZCaU9NSnNLeUdvUlZvcElLZlhTazlxNDhvSVo4ZWhrVnBsRlFHZHZPOUs2OXJENjJFOU9FeDliVV9qMzdZUU1BbHlpOV9TTTJhOGdmdS1ESlh2bjhpWVM?oc=5",
-      "publisher": "FTBOA",
-      "date": "2026-11-25",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:15+00:00"
-    },
-    {
-      "id": "b6603dd100f914bd3f02",
-      "race_id": "pegasus",
-      "category": "Field",
-      "priority": "Info",
-      "title": "2027 Kentucky Derby Prep Races Schedule: December Preps, From the Remsen to the Gun Runner",
-      "fact": "",
-      "implication": "Review for editorial or promotional use.",
-      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtdFJnejVoQXlIUEFVMy0wb2dhTUtKU21FNkZGNzZVbHpKWV96SVhEUXFBRXpzaW8xelZDNk1EeURXcVBQUFI0d3VDaEk2dTFMdV9OdjJ2STNxaXZTLWRidXBseU1ycUZVY0tJRU5DU2JHLUE?oc=5",
-      "publisher": "US Racing",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:15+00:00"
-    },
-    {
-      "id": "a2fda9544b70e112c31e",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Golden Rod Stakes 2026 Odds, Post Positions and Picks",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KUDIyMGJrT0l0NXl4c2hpT1JDcTRqODQyd2NNM1ZYaHpoZzc2NHQ5bkdqTVFqVjhZZE1yVlZ1eVg3TFJYRHVENUI2aFlyYjRYTGx0WUQ1N1JvVmNYM1hVWEFNSkhtNHBpNF9fbDVfQURWLWctWTBTRndaOEVMZVU?oc=5",
-      "publisher": "US Racing",
-      "date": "2026-11-28",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:15+00:00"
-    },
-    {
-      "id": "c0f98828101e402dac77",
-      "race_id": "pegasus",
-      "category": "Field",
-      "priority": "Info",
-      "title": "2027 Kentucky Derby Leaderboard: Points Standings After the Kentucky Jockey Club",
-      "fact": "",
-      "implication": "Review for editorial or promotional use.",
-      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjJMSjZ0WWJZU0tidHQ4V09ubnp2NmZBcllrRFhSWURHTmJ3Z21scEpmd3Y0NVR5ci1tel93ekdlb0tuMTZYanlvMmRGOU9TTzI5OWRVdC1QWkdtWGdRYk9vc25xaV9IZTZMQ2tlV0RWOHVNMFR5RXotYVB5cTVaaTZQR0Y?oc=5",
-      "publisher": "usracing.com",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:15+00:00"
-    },
-    {
-      "id": "c1d343ed79599f75d2b8",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Bracket Buster Wins Clark Stakes at Churchill",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcHVMZjBxZGs3dk80VnY3SDFzeE1xeGg5S25IeUdzeXNaMHlkc1dBTE04b2NLclAyU0lLN1ZJaEU1ZVlQaGRpOEZFMVZ6TXg4c3FJbExSeWNHXzFuczRnUFFwN05tWW85bmRIRnVYZ3ZnUmhtVDdmUlA1XzAtY0p1Q3o4R2N5Q1NSSlQyeDRHTHVQU0tGaHQzdGE0SlJJVkU?oc=5",
-      "publisher": "Wisevoter",
-      "date": "2026-11-28",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:15+00:00"
-    },
-    {
-      "id": "d12c3b7b965280224866",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Horses Rankings Review w/e 22 Nov: Erdenali, Cosmic Crusader, Ka Ying Rising and more",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HQzJadXFYUFBYMnZvQ2xXQm5QYWFEZEo3NTlWOC1hTXV2ZlhlU0RFbUJCT2lFdmVLVTQ4QWlGeUNvdHhWVmdVa2JyVTNjMFRCdDBQbXh3UkxqNHdJS3c?oc=5",
-      "publisher": "Thoroughbred Racing Commentary",
-      "date": "2026-11-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "d25f6aeeeb82c6f4217c",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Hong Kong International Races Fields Are Out: Here\u2019s What You Need To Know",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM3Z2UVdVWFdCeGJtejI1TW1STG1VMUxqRGZCaTlnVzZ0bHhRamhseG1RMGlGMkM2am5iX055RGFlNEFRRzFxdmwwWWFfSWxfWTFaMEVFRl9qcXh1Y2J5bVFtMW01T2hGY09BNlJrMzd5ajV2VjNyTU5vcmRENlZBTWRpdWZ1N2VHMl9ubWFJaEtDR2FFVzRCMzVPem1oeEFUZFRnVWNJVzFjdVdMVjZNSm93WS1UZmVRQUd6bzFNNUo?oc=5",
-      "publisher": "Idol Horse",
-      "date": "2026-11-25",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "056601fbc31a2334778c",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Hayes \u2018very happy\u2019 as Ka Ying Rising breezes through key trial",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaE0xVGpBTk1LRnhUZWZ3Nmc4Y0d5QzdjX3RDUXBnZ0JOeVYwNU5NR3hyaFl2MjBsSjRlblJIZldnNUtvUm9KNEZnQ29uSEFkeVhSX3ZzdGxGQjhLTnZrNzBHUEItWC0xMWZ5bFVJaDRPTlZ6X0NPWUdNRWJfcmQ1dDJyTjQ5QmpVVG5PWDFJLUFqcGxaNFp3czJIWHV2TTJKMkJYc1dsY2JjeUNXWmNfUmVETXVRZ2ZpNU9QSmhn0gG-AUFVX3lxTFBMcmZfcWlVOGFmcGREVFoyYlNwQ3FIbWNHZlM3djNSaHBpYnZHMjdvRmhjdkhDbnRHR0t5dTVCdDlqNWFDY1JuQlJLdHpOa0JHclFMTTJkLS1TN3dzckxjSG5ySjRUUmVyMlJ5VVRnVTRwam1GaEh6QzBWcUk4WGRDNE90M2E3NjF6bWZNY0RUb182amlwQjdZcWtyYTlNRmV6MzJ3OUJuWnk3WFFrSlFMWmp0Q1FSTTY1b2cxSVE?oc=5",
-      "publisher": "South China Morning Post",
-      "date": "2026-11-28",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "f51ea8c64a73469c77ca",
-      "race_id": "hkir",
-      "category": "Field",
-      "priority": "Info",
-      "title": "Hong Kong Cup 2026 Runners: Entries For Sha Tin",
-      "fact": "",
-      "implication": "Review for editorial or promotional use.",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94RTJHb0JlakkydmdsVkpYcnpWS1o0eTI3aWpSUE5ITm9uVFFBUE9JMGdmT1VIdXZCbGNSaFFxLURjcmxqdWRoTzdYaF9qY0FBUXJBdWszc0RhRnJObW51amQ5Qzh2dXN1Zk16MHJST2hDMGNBM2c?oc=5",
-      "publisher": "HorseRacing.net",
-      "date": "2026-11-30",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "5a285b166d8317ba3015",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Ka Ying Rising Leads 18 Group 1 Winners for Hong Kong International Races",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90di1aOEQ3ZFhicmFIbzdFS2Y3MElhVU0zbVhGbHN5ZWlaR0N3OXY1R05INFpfNzJqa1RnSU9pWXE2OEhZX29xcGVoTVNIRXA4UDJoYmFUZWp4SjR6MDBDMw?oc=5",
-      "publisher": "SAHorseracing.COM",
-      "date": "2026-11-25",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "7f93a6477b975f75a100",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "HONG KONG: Ka Ying back with a win 27 November 2026 Premium",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3U4aVFCckZCZHY5alpsZ09TeGUzeUpWMkNwTEFpYzRMeFFZcHFBQTBJLUJqalFDT3hXbTdxUVZZQnVseHNvdExSc2hjeWtLNFlOc2xnRVpZMGh5N3JQNkNkZVlGSmZRb1NRMlFnNVhvR043U1BwdV8xRndsYUhnZnJzalpZbkpuWXFLdW9B?oc=5",
-      "publisher": "The Irish Field",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "12361b2c64007374549e",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "See the world\u2019s best horses in Hong Kong with luxury 5-star racing packages",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNam9tLVo5bjhmLXl5OEUzUnhVQVVka3dxbkVmNmZyeUFhSjBqQXN5eXk5NTQ5VUtTc0l2elF2YXpqSnpQaEdieFFldGNIbEVfX2UzMndiNlJndEljSDc1TzVrVS1yYUhOczh1NDYxaFdzakxtTkx2Z3JzSEdhYVItaVpqR01tTHpvXzk3OFYyMDFFNG4zOVE?oc=5",
-      "publisher": "The Sun",
-      "date": "2026-11-25",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "833a2aac0db410135933",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Aidan O\u2019Brien seeks record-breaking success at LONGINES Hong Kong International Races",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTdjNlJGWV9NYjJUN3JlTDVBdWR4Slh5N0d3TWpvUGFnQ0lwa3VvWVc0WW5PdFVGcm5MOEo5NGY2S3cwa0hGTVRzM290dGcwaDVoQW9oNjM3Yk1SLUJnNmhVcFJJRGpOcWtRUjZNYnhJLV96cnkwNkUySUFmTnRqVzQwTG9Qb3dRdFVnY2g0X3VCZEhfemJKSFBlNFVlZmlyVUVmZEpKd1A?oc=5",
-      "publisher": "Daily Racing Form",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "0ca1b2bf22eb6f343582",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "INSIDE TRACK: Ka Ying Rising and the other side of the hill",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZERjbVlBSGd0dUdMV0lsald5SkF0V3ctRE1Cc3V2Qk9lbWIwcHJpMFhtWTFaQ2F2MndDU2pORnNNYzNjVnRaeXl6VXFOcmVvU2EyVHBFWFVYd2dFQVcyS29EWUhIVFFnUTZ1R0xxWW9xLVlLZGZIQlV3NVRYT3JmQWtmeWFzZ04xeDF3VFFKcnA5YXBLbUJOdlRUenZadmdKbU82TnFWMUtVSUJCeTBVWENfcEw3NGRfTVdvS013?oc=5",
-      "publisher": "The Standard (HK)",
-      "date": "2026-11-28",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "de5fd63954dd0fe60f4e",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Hayes plans to tinker with winkers in Ka Ying\u2019s Everest redemption bid",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQTFMY3ZpeWhRNFlGMjNBckplcnRuTDB0V3Z4UF9xZ2F3NHdvOTBUQ0g4TXRBMUdlYUNJNlNOWVBzbzNGMTBjZkFCUHozSTFjOTlRd2thbUFUZTl2d1dteExoS25qRWxZSnYwY1U1MWlsV3JXY3RDVlh1Z1Q2UEJNSVA0Yjl0OWhybWFxUHJMZlBFMThsOFl5dzZXSnNGVzRyMlh4a19VRlBxa3JDakw4d0hvSmVzZE12Rl81WE9n0gG-AUFVX3lxTE5KVjdUREdtMmFWZ01kTVY5bTJVYnBxTkdZOElrSFgzNGNNdVF3YjQwU01hRElESWZmZExwbHUtcjRLVTNsWXl6Yk1vM1ZBbkd2RS1MSUY5RGE4RGNYclhpMElMdXRoNGRSNkVpbFBPamptMUczZEdYc2VMcDZydXBmTlo2N3VfSFFMaUxfSjRQUFVvNzhxbXBNOFZrbnRHZ1pOaXpsRGRJd0E3UEVhcWFrdmpjMnJTS0VYMkd1QlE?oc=5",
-      "publisher": "South China Morning Post",
-      "date": "2026-11-28",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "4f5235120b6bbed18129",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Purton Gets Hot Delight Ride For Hong Kong International Races Day",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlpISGJYNE5oNzBIQng5X2ZpWHVSSmpqcWtNTlJrWFRrUVJmaVlBR3RuM1hPN01kVV9RTmk1N3VNam11dExBelNWaWxlUlZMUXpwdFFHdUxQMkozeTFOX2ZNMEVIQnpuV3FNT21ONFhyV3pxelVMMGF2U3UyMWtZdTlRVU5leGdyRmtpVDlTRHhTR2NTYkhzYW95dkpLZnJSVWltWUw0cDhvcWtDeWl2NjBYay05ZFRu?oc=5",
-      "publisher": "Idol Horse",
-      "date": "2026-11-30",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "9c8b997adaf9f1604879",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Francis Lui aiming for more Sha Tin success ahead of LONGINES Hong Kong International Races",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTBaREk1OW5qTGdfVHAxMTV1dUx1SlBQeHdXZnJ6U0FSaVZIc3E0dC1kOU9fVlFGZllpdlRYczhGZ2cyUXVQb2hlT0lxSXQwbjNnZE9nemcyRHdySGRiNVNrckpsdVQtVk93Z2RyMHgzemZLaVQydzVkYkFnUUc2UUxJMmZyMS1VQUlBLVdrYk5tSVdib3dWcnZvRHRzdDNzVmlXWTRRQmhnUjluOW0wcmlIQUlrWTlsVzNtZ3lsMVVHeDYwNktSbVdQTHl4VThnV3lXMjRB?oc=5",
-      "publisher": "\u9999\u6e2f\u8cfd\u99ac\u6703",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
       "id": "9530991adf6a539e524e",
       "race_id": "hkir",
       "category": "Race news",
@@ -3788,36 +3848,6 @@
       "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWG0yejdJT3pwWjNQT3dWdHBvUVRaUWhVYV82RldQOHkzM1FlZU5RM2p3R3k5ZHVLYVlTVlBvb0d6dkp5Z1E4X1hCRUE1MXBCR3NOOV9jTTcxT1B2UXczb3BHTlVrMERma2J0bUpRMzl4S3FnS01EaEhaUzBYRzN6QXRJU2FSRXRqbUZPdEVScHBvYU5aWWpnLUtlNE5VdjVndlVTZDh4bF9OM2piRHFabENR0gGyAUFVX3lxTE5YbTJ6N0lPenBaM1BPd1Z0cG9RVFpRaFVhXzZGV1A4eTMzUWVlTlEzandHeTlkdUthWVNWUG9vR3p2SnlnUThfWEJFQTUxcEJHc045X2NNNzFPUHZRdzNvcEdOVWswRGZrYnRtSlEzOXhLcWdLTURoSFpTMFhHM3pBdElTYVJFdGptRk90RVJwcG9hTlpZamctS2U0TlV2NWd2VVNkOHhsX04zamJEcVpsQ1E?oc=5",
       "publisher": "South China Morning Post",
       "date": "2026-11-30",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "dc8834e43b6a0a081ab8",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Ka Ying Rising, Benvenuto Cellini among global stars selected for LONGINES Hong Kong International Races featuring 18 Group 1 winners",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRUYwejNFc2tLMWZJUU1nUm9mVUF0WDBQd0lBdGZYMHluaW11dWpuUTlwV1ZvNFN4eGVlc2tfQTBFLW9DUDFQZ3pQcmM2eWQ4UU04RTRyaVM1eUd2YThMMnNwZVN6M0FsY0lpLXY5WXJHOWhfRjJQY0tSSWdKTEpOeDRFNmhjMHU2c3hrSDBscmZZcVlQMU8teUlrVmZOeUR0Qjc4TFgzZlhxWFhBenI1U2NDREJxTklVdVR5MFQzd2N2Wl9VbjRkUU1Ob1Vva29UM0U1RnNsaHJTRmJmT0JPdW5OSDhITDAwNFFqVVBoTk94dl9lWHhldUtCLUFMLVF6NlVaUlN2TlhzRmdl?oc=5",
-      "publisher": "\u9999\u6e2f\u8cfd\u99ac\u6703",
-      "date": "2026-11-25",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-01T22:52:13+00:00"
-    },
-    {
-      "id": "9880d671ee5b401c4e05",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Ka Ying Rising Set To Make A Statement In Hk International Sprint",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOajBlWko1a2ZYTTMyblYwZFh2bzE2bUhGcVlKLVNxb1Vld1VHTUp4TmM5Q2t5VVBHS3Y2ZTZGc2RlY2dGSnhydmIyNW5JR1FkS0RQckYzZ09veHl4Q1pEbVp3allrUG5jX3RDR25kQjU1eFZOMkpPUnhIWnFTZlJGdEtSblA5VWlCa0JacGFCLXFjSGZCVENtX1FlbFUxbkdPV1FuTXFCLWZmSkc4bFZ3M196ZzR0aUNQOEFMWXBMS2liOXBoczdtcVRudlRmbkFs?oc=5",
-      "publisher": "Racing and Sports",
-      "date": "2026-12-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-01T22:52:13+00:00"
@@ -3941,7 +3971,7 @@
           "wind_gusts_10m_max": 31.0
         }
       ],
-      "checked_at": "2026-12-01T22:52:13+00:00",
+      "checked_at": "2026-12-01T23:17:36+00:00",
       "source": "https://open-meteo.com/",
       "note": "Model forecast at approximate venue coordinates; thresholds are screening rules, not official warnings."
     },
@@ -4108,96 +4138,95 @@
       "race_id": "hkir",
       "feed": "weather",
       "state": "Forecast screening",
-      "checked_at": "2026-12-01T22:52:13+00:00",
+      "checked_at": "2026-12-01T23:17:36+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:52:13+00:00",
+      "checked_at": "2026-12-01T23:17:36+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:52:13+00:00",
+      "checked_at": "2026-12-01T23:17:36+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:52:13+00:00",
+      "checked_at": "2026-12-01T23:17:36+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:52:13+00:00",
+      "checked_at": "2026-12-01T23:17:36+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:52:13+00:00",
+      "checked_at": "2026-12-01T23:17:36+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-01T22:52:13+00:00",
+      "checked_at": "2026-12-01T23:17:36+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
       "state": "OK \u00b7 7 headlines",
-      "checked_at": "2026-12-01T22:52:15+00:00",
+      "checked_at": "2026-12-01T23:17:39+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
-      "state": "OK \u00b7 3 headlines",
-      "checked_at": "2026-12-01T22:52:18+00:00",
+      "state": "OK \u00b7 2 headlines",
+      "checked_at": "2026-12-01T23:17:41+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-01T22:52:20+00:00",
+      "checked_at": "2026-12-01T23:17:43+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "news",
       "state": "OK \u00b7 4 headlines",
-      "checked_at": "2026-12-01T22:52:22+00:00",
+      "checked_at": "2026-12-01T23:17:46+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "regional",
-      "state": "OK \u00b7 63 headlines",
-      "checked_at": "2026-12-01T22:53:22+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-01T23:19:52+00:00",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-01T22:53:42+00:00",
+      "checked_at": "2026-12-01T23:20:12+00:00",
       "error": null
     }
   ],
   "config": {
-    "portfolio_source": "https://www.hbamedia.tv/our-partners",
     "snapshot_date": "2026-12-01",
     "forecast_days": 16,
     "news_horizon_days": 120,
@@ -4209,6 +4238,6 @@
       "max_temp_c": 35,
       "min_temp_c": 0
     },
-    "notes": "Coordinates approximate; monitoring markets are illustrative selections, not confirmed HBA rights territories. Weather thresholds are screening rules, not racing authority standards."
+    "notes": "Coordinates approximate; monitoring markets are the main betting and broadcast markets for each meeting, chosen by the analyst. Weather thresholds are screening rules, not racing authority standards."
   }
 }
