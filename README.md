@@ -1,8 +1,8 @@
 # RaceSignal v2
 
-An intelligence dashboard for HBA Media's winter racing portfolio: Hong Kong International Races, Pegasus World Cup, Saudi Cup, Cheltenham Festival, Dubai World Cup and the Grand National. It tells a rights and scheduling team what could change each meeting, how much it matters, and what to do about it.
+A morning brief for international big-race racing this winter: Hong Kong International Races, Pegasus World Cup, Saudi Cup, Cheltenham Festival, Dubai World Cup and the Grand National. It shows what could change each meeting, how much it matters, and what is coming up, for anyone who works in or follows the sport.
 
-Independent prototype built from public sources. Not an HBA Media product.
+Independent project built from public sources.
 
 ## Open it
 
@@ -29,11 +29,16 @@ All judgement is in plain JSON so an analyst can update it without touching code
 | --- | --- |
 | `data/analysis.json` | For each meeting: verdict, summary, confidence, storylines, rated factors, scenarios, things worth preparing, signals to watch |
 | `data/seed.json` | Sourced evidence items. Every factor cites items from here by id |
-| `data/races.json` | Meeting dates, venue, HBA relationship, feature broadcast window, monitoring markets, news queries |
+| `data/races.json` | Meeting dates, venue, organiser, feature broadcast window, monitoring markets, news queries |
 | `data/fixtures.json` | Rival fixtures and cultural dates with start and end times |
 | `data/themes.json` | Cross-portfolio themes and per-meeting exposure (0 to 3) |
 | `data/key_dates.json` | Trial days, feature days and other dates that feed the racecard and daily notes |
 | `data/horses.json` | Horses to follow, with targets and sources |
+| `data/changelog.json` | Every change made by the daily review, with sources and before/after risk scores |
+
+## Daily review
+
+A scheduled analyst run re-researches every meeting each morning and pushes updated ratings, evidence and key dates. Its standing instructions are in `RESEARCH.md`; edit that file to change how it works. Each change is logged in `data/changelog.json` and shown on the site, and the collector keeps a daily history of each meeting's risk score for the trend lines.
 | `data/config.json` | Feed lookbacks and weather thresholds |
 
 To update a call: change a factor's `likelihood` or `impact` (1 to 5), add evidence to `seed.json`, and rebuild. Scores recalculate.
@@ -56,7 +61,7 @@ Standard library only; no keys. The GitHub Actions workflow in `.github/workflow
 
 - Research snapshot dated 1 December 2026. The Saudi Cup situation is moving weekly; recheck FCDO advice and organiser statements before acting.
 - Broadcast windows marked "estimated" are based on prior-year timings. Replace them when 2027 schedules are published.
-- Monitoring markets are illustrative, not HBA's actual rights territories.
+- Monitoring markets are the main broadcast and betting markets for each meeting, chosen by the analyst.
 - Rival fixtures are a hand-picked list of the biggest events, not complete schedules.
 - Automated headlines (GDELT) are unverified and labelled as such.
 - Not a safety or travel advice service.

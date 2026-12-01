@@ -344,7 +344,10 @@ def run(offline=False):
     cutoff = (now.date() - dt.timedelta(days=30)).isoformat()
     history = {k: a for k, a in history.items() if a.get('date', '') >= cutoff or a.get('date') == 'Unknown'}
     alerts += sorted(history.values(), key=lambda a: a.get('collected_at', ''), reverse=True)[:500]
-    snapshot = dict(generated_at=iso(), mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
+    score_history = previous.get('score_history', {})
+    score_history[now.date().isoformat()] = {rid: dict(risk=e['scores']['risk'], opportunity=e['scores']['opportunity']) for rid, e in analysis['races'].items()}
+    score_history = dict(sorted(score_history.items())[-180:])
+    snapshot = dict(generated_at=iso(), score_history=score_history, changelog=read('changelog.json'), mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
                     fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'), outlook=venue_outlook, market_tz=MARKET_TZ, alerts=alerts, weather=forecasts, clashes=clashes(races, fixtures), feed_status=status, config=cfg)
     build(snapshot)
     print(f"Built {len(races)} races, {len(alerts)} evidence items, {len(snapshot['clashes'])} calendar comparisons; {sum(s['state'] == 'Error' for s in status)} feed errors.")

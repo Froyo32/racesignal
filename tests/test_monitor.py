@@ -73,6 +73,15 @@ class TestScoring(unittest.TestCase):
         for t in m.read('themes.json'):
             for e in t['evidence']: self.assertIn(e, ids)
 
+    def test_changelog_shape(self):
+        ids = {r['id'] for r in m.read('races.json')}
+        for c in m.read('changelog.json'):
+            m.day(c['date']); self.assertTrue(c['summary'])
+            self.assertTrue(c['race_id'] is None or c['race_id'] in ids)
+
+    def test_reviewed_dates(self):
+        for v in m.read('analysis.json')['races'].values(): m.day(v['reviewed'])
+
     def test_sources_are_urls(self):
         for x in m.read('seed.json') + m.read('fixtures.json') + m.read('races.json') + m.read('key_dates.json') + m.read('horses.json'): self.assertTrue(m.url_ok(x['source']), x.get('id') or x.get('name') or x.get('title'))
 

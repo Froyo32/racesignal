@@ -4,7 +4,7 @@
  "races": {
   "hkir": {
    "verdict": "On track. The Sprint is now the headline act.",
-   "summary": "Twelve days out, nothing points to disruption. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook moves to Ka Ying Rising's bid for a record third Sprint and to a Vase stacked with European Group 1 winners.",
+   "summary": "Nothing points to disruption. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook moves to Ka Ying Rising's bid for a record third Sprint and to a Vase stacked with European Group 1 winners.",
    "confidence": "High",
    "storylines": [
     "Ka Ying Rising, rated 135, tries to become the first horse to win three Hong Kong Sprints after his 21-race streak ended in The Everest",
@@ -127,7 +127,8 @@
     "Offer UK and Irish partners a Vase-led Sunday morning package",
     "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
     "Clear G.E.M. performance rights before cutting any music content"
-   ]
+   ],
+   "reviewed": "2026-12-01"
   },
   "pegasus": {
    "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
@@ -240,7 +241,8 @@
     "Sell the confirmed NBC Saturday window and the Breeders' Cup link to international partners",
     "Watch invitations in early January for horses that would normally go to Riyadh",
     "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
-   ]
+   ],
+   "reviewed": "2026-12-01"
   },
   "saudi": {
    "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
@@ -283,13 +285,12 @@
      "type": "risk",
      "category": "Production",
      "title": "Crew travel and insurance",
-     "detail": "Travelling against FCDO advice can invalidate travel insurance. HBA produced all broadcast elements in 2026, so this falls directly on its operation.",
+     "detail": "Travelling against FCDO advice can invalidate travel insurance. The international broadcast relies on travelling production crews, presenters and commentators.",
      "likelihood": 4,
      "impact": 4,
      "trend": "rising",
      "evidence": [
-      "sa-fcdo",
-      "sa-2026reach"
+      "sa-fcdo"
      ]
     },
     {
@@ -394,11 +395,12 @@
    ],
    "prepare": [
     "Draw up three production plans by 18 December: full, remote-heavy, postponed",
-    "Review force majeure and make-good terms with all 35 broadcast outlets used in 2026",
+    "Review force majeure and make-good terms with broadcast and betting partners",
     "Confirm crew insurance and duty-of-care position under the current FCDO advice",
     "Set go and no-go checkpoints at 8 January and 22 January",
     "Prepare a schedule-swap offer for partners in case the meeting moves"
-   ]
+   ],
+   "reviewed": "2026-12-01"
   },
   "cheltenham": {
    "verdict": "Recovering, with a calendar gift on Wednesday.",
@@ -474,7 +476,7 @@
      "type": "risk",
      "category": "Audience",
      "title": "Domestic TV audience softness",
-     "detail": "Sportcal reported ITV's 2026 Cheltenham coverage dipped even as crowds rose. Domestic viewing is not HBA's market but it affects how the event is perceived abroad.",
+     "detail": "Sportcal reported ITV's 2026 Cheltenham coverage dipped even as crowds rose. It shapes how the event is perceived abroad, even for viewers outside the UK.",
      "likelihood": 3,
      "impact": 2,
      "trend": "stable",
@@ -509,7 +511,8 @@
     "Package Wednesday as a St Patrick's Day product for US and Australian partners",
     "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
     "Begin weather screening on 1 March"
-   ]
+   ],
+   "reviewed": "2026-12-01"
   },
   "dubai": {
    "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
@@ -621,7 +624,8 @@
     "Prepare a Dubai upside offer for partners who hold Saudi Cup rights",
     "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
     "Track overseas entries after Super Saturday on 27 February"
-   ]
+   ],
+   "reviewed": "2026-12-01"
   },
   "national": {
    "verdict": "The largest audience on the slate, up against the Masters.",
@@ -718,7 +722,8 @@
     "Brief betting-partner channels on the duty change and its timing",
     "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
     "Build an I Am Maximus treble trailer once he is entered"
-   ]
+   ],
+   "reviewed": "2026-12-01"
   }
  }
 }

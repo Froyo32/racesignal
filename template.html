@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RaceSignal · Morning racing brief</title>
+<title>RaceSignal · The morning brief for international big-race racing</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -182,7 +182,9 @@ td{padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .scorebar>div+div{border-left:1px solid var(--line)}
 .scorebar .big{font:500 38px/1 var(--serif)}
 .scorebar .cap{font-size:13px;color:var(--ink-2);margin-top:6px}
-.hba{margin-top:12px;font-size:13.5px;color:var(--ink-2)}
+.org{margin-top:12px;font-size:13.5px;color:var(--ink-2)}
+.reviewed{display:flex;gap:28px;flex-wrap:wrap;align-items:center;margin-top:14px;font-size:13.5px;color:var(--ink-2)}
+.reviewed span{display:inline-flex;align-items:center;gap:10px}
 .travel{margin-top:14px;padding:10px 14px;border-radius:8px;font-size:14px}
 .travel.risk{background:var(--risk-tint);color:var(--risk)}
 .travel.caution{background:var(--caution-tint);color:var(--caution)}
@@ -283,7 +285,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding-top:18px;color:v
 <body>
 <header class="mast">
   <div class="wrap mast-in">
-    <div class="brand"><span id="brandSilks"></span><div><div class="wordmark">Race<i>Signal</i></div><div class="tagline">The morning racing brief for HBA Media's winter portfolio</div></div></div>
+    <div class="brand"><span id="brandSilks"></span><div><div class="wordmark">Race<i>Signal</i></div><div class="tagline">The morning brief for international big-race racing</div></div></div>
     <div class="mast-meta" id="mastMeta"></div>
   </div>
   <svg class="mast-rail" viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true" id="mastRail"></svg>
@@ -321,6 +323,11 @@ const riskColor=s=>s>=70?'var(--risk)':s>=50?'var(--caution)':s>=30?'var(--royal
 const STATUS={Low:['Clear run','var(--royal)'],Moderate:['Keep watching','var(--royal-mid)'],High:['Concerns','var(--caution)'],Severe:['Major concerns','var(--risk)']};
 const status=id=>STATUS[sc(id).risk_band];
 const upcoming=()=>R.filter(r=>!isPast(r)).sort((a,b)=>a.start.localeCompare(b.start));
+const HIST=Object.entries(D.score_history||{}).sort((a,b)=>a[0].localeCompare(b[0]));
+function trend(id,days=7){const pts=HIST.filter(([,v])=>v[id]);if(pts.length<2)return null;const last=pts[pts.length-1];const cut=new Date(Date.parse(last[0]+'T00:00:00Z')-days*DAY).toISOString().slice(0,10);const base=[...pts].reverse().find(([d])=>d<=cut)||pts[0];const delta=last[1][id].risk-base[1][id].risk;return {delta,since:base[0]}}
+function trendText(id){const t=trend(id);if(!t||t.delta===0)return '';return `<span style="color:${t.delta>0?'var(--risk)':'var(--royal)'};font-weight:700"> ${t.delta>0?'▲':'▼'} ${Math.abs(t.delta)}</span><span class="muted" style="font-weight:500"> since ${esc(fmtDate(t.since,{day:'numeric',month:'short'}))}</span>`}
+function spark(id){const pts=HIST.filter(([,v])=>v[id]).slice(-60);if(pts.length<2)return '<span class="small muted">Trend builds as daily reviews accumulate.</span>';const W=180,H=36;const xs=i=>4+(W-8)*i/(pts.length-1);const ys=v=>H-4-(H-8)*v/100;const d=pts.map(([,v],i)=>`${i?'L':'M'}${xs(i).toFixed(1)} ${ys(v[id].risk).toFixed(1)}`).join(' ');return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Risk score over time"><path d="${d}" fill="none" stroke="var(--royal)" stroke-width="2"/><circle cx="${xs(pts.length-1)}" cy="${ys(pts[pts.length-1][1][id].risk)}" r="3" fill="var(--royal)"/></svg>`}
+const CHANGES=(D.changelog||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
 const clothNo=id=>R.slice().sort((a,b)=>a.start.localeCompare(b.start)).findIndex(r=>r.id===id)+1;
 
 /* ---------- silks: each meeting gets its own racing-silks jacket ---------- */
@@ -438,6 +445,7 @@ function notes(){
     else if(d<=23)out.push({tone:'info',icon:'sky',rank:4,t:`Race-day forecast for ${r.short} in ${d-16} days`,d:`Forecasts reach 16 days ahead, so ${fmtDate(r.start,{day:'numeric',month:'short'})} comes into range on ${fmtDate(new Date(Date.parse(r.start+'T00:00:00Z')-16*DAY).toISOString(),{day:'numeric',month:'short'})}.`,go:r.id});
     if([7,14,30,60,90].includes(d))out.push({tone:'info',icon:'clock',rank:3,t:`${d} days to ${r.name}`,d:`${range(r)} at ${r.venue}.`,go:r.id});
   });
+  CHANGES.forEach(c=>{const d=diffDays(today,c.date);if(d>=0&&d<=3){const r=byId(c.race_id);out.push({tone:'info',icon:'news',rank:1,t:`Updated${r?' '+r.short:''}: ${c.summary}`,d:`${ago(c.date)}${c.risk_before!=null&&c.risk_after!=null?`. Risk score ${c.risk_before} to ${c.risk_after}.`:'.'}`,go:r?r.id:null,url:c.source,lt:'Source'})}});
   D.key_dates.forEach(k=>{const d=diffDays(k.date,today);if(d>=0&&d<=10)out.push({tone:'info',icon:'cal',rank:3,t:`${d===0?'Today':d===1?'Tomorrow':fmtDate(k.date,{weekday:'short',day:'numeric',month:'short'})}: ${k.title}`,d:k.note,url:k.source,lt:'Source'})});
   D.clashes.forEach(c=>{const r=byId(c.race_id),f=fixById(c.fixture_id);const d=daysTo(r);if(d>=0&&d<=14&&c.status==='Overlap')out.push({tone:'caution',icon:'cal',rank:2,t:`${f.name} overlaps ${r.short}`,d:`${c.overlap_minutes} minutes of overlap in ${c.markets.join(', ')}${c.estimated?' (estimated times)':''}.`,go:r.id})});
   D.alerts.filter(a=>!isAuto(a)&&isNews(a)&&diffDays(today,a.date)<=3&&diffDays(today,a.date)>=0).forEach(a=>out.push({tone:a.priority==='Critical'?'risk':'info',icon:'news',rank:2,t:`New: ${a.title}`,d:a.fact,url:a.source,lt:a.publisher}));
@@ -465,7 +473,7 @@ function today(){
     </section>
     <section><div class="sec-head"><h2>Status board</h2><p>By date. Status reflects the rated risks in each dossier.</p></div>
       <ol class="board">${R.slice().sort((a,b)=>a.start.localeCompare(b.start)).map(r=>{const st=status(r.id);const latest=D.alerts.filter(a=>a.race_id===r.id&&isNews(a)).sort((a,b)=>b.date.localeCompare(a.date))[0];const d=daysTo(r);
-        return `<li data-go="${esc(r.id)}" tabindex="0"><span class="cloth">${clothNo(r.id)}</span>${raceSilks(r,38)}<div><div class="nm">${esc(r.name)}</div><div class="state" style="color:${st[1]}">${esc(st[0])}</div><div class="sub">${latest?esc(latest.title):esc(r.venue)}</div></div><div class="right"><div class="days">${isPast(r)?'Run':d<=0?'Live':d}<small>${isPast(r)?esc(fmtDate(r.end,{day:'numeric',month:'short'})):d<=0?'today':'days'}</small></div></div></li>`}).join('')}</ol>
+        return `<li data-go="${esc(r.id)}" tabindex="0"><span class="cloth">${clothNo(r.id)}</span>${raceSilks(r,38)}<div><div class="nm">${esc(r.name)}</div><div class="state" style="color:${st[1]}">${esc(st[0])}${trendText(r.id)}</div><div class="sub">${latest?esc(latest.title):esc(r.venue)}</div></div><div class="right"><div class="days">${isPast(r)?'Run':d<=0?'Live':d}<small>${isPast(r)?esc(fmtDate(r.end,{day:'numeric',month:'short'})):d<=0?'today':'days'}</small></div></div></li>`}).join('')}</ol>
     </section>
   </div>
 
@@ -537,7 +545,7 @@ function meetings(){
   <article>
     <div class="d-head">
       <div><div class="d-title"><span class="cloth">${clothNo(r.id)}</span>${raceSilks(r,48)}<h1>${esc(r.name)}</h1></div><div class="d-sub">${esc(r.venue)} · ${esc(range(r))} · ${esc(r.prize)}</div>
-        <div class="hba"><b>HBA connection.</b> ${esc(r.hba_link)} ${link(r.hba_source,'Source')}</div></div>
+        <div class="org">Organiser: ${esc(r.organiser)} · ${link(r.source,'Official page')}</div></div>
       <div class="countdown">${isPast(r)?'<b>Run</b>':d<=0?'<b>Live</b>':`<b>${d}</b><span>days to go</span>`}</div>
     </div>
     ${r.travel?`<div class="travel ${esc(r.travel.tone)}"><b>Travel advice:</b> ${esc(r.travel.level)}. Updated ${esc(fmtDate(r.travel.updated))}. ${link(r.travel.source,'Check the live FCDO page')}</div>`:''}
@@ -545,8 +553,9 @@ function meetings(){
     <div class="scorebar">
       <div><div class="big" style="color:${riskColor(S.risk)}">${S.risk}</div><div class="cap">Risk exposure · ${esc(S.risk_band)}<br>Biggest: ${esc(S.top_risk||'none')}</div></div>
       <div><div class="big" style="color:var(--royal)">${S.opportunity}</div><div class="cap">Opportunity · ${esc(S.opportunity_band)}<br>Biggest: ${esc(S.top_opportunity||'none')}</div></div>
-      <div><div class="big">${esc(a.confidence)}</div><div class="cap">Confidence in this read<br>${a.confidence==='Low'?'Moving fast; recheck weekly':a.confidence==='Medium'?'Key facts still open':'Few open questions'}</div></div>
+      <div><div class="big">${esc(a.confidence)}</div><div class="cap">Confidence in this read<br>${a.confidence==='Low'?'Moving fast; reviewed daily':a.confidence==='Medium'?'Key facts still open':'Few open questions'}</div></div>
     </div>
+    <div class="reviewed"><span>Last reviewed <b>${esc(fmtDate(a.reviewed||A.as_of,{day:'numeric',month:'short',year:'numeric'}))}</b></span><span>Risk trend ${spark(r.id)}${trendText(r.id)}</span></div>
     <section class="sec"><div class="sec-head"><h2>Storylines</h2></div><div class="stories">${a.storylines.map(x=>`<span>${esc(x)}</span>`).join('')}</div></section>
     <section class="sec"><div class="sec-head"><h2>What could change the meeting</h2><p>Each factor is rated 1 to 5 for likelihood and impact. Numbers in the grid match the list.</p></div>
       <div class="two"><div>${matrix(a.factors)}</div>
@@ -572,10 +581,15 @@ function meetings(){
     </section>
     <section class="sec"><div class="sec-head"><h2>Calendar clashes</h2><a href="#" data-tab="racecard">Full racecard</a></div>${clashTable(cl,false)}</section>
     <section class="sec"><div class="sec-head"><h2>Going and weather</h2></div><div class="venues" style="grid-template-columns:minmax(0,1fr)">${venueCard(r)}</div></section>
+    <section class="sec"><div class="sec-head"><h2>Change log</h2><p>What the daily review changed, newest first</p></div>${changeList(CHANGES.filter(c=>c.race_id===r.id||c.race_id==null).slice(0,15))}</section>
     <section class="sec"><div class="sec-head"><h2>Evidence</h2><p>${evidenceFor.length} sourced items</p></div>${evidenceFor.map(alertHTML).join('')||'<p class="empty">No items yet. That is not an all-clear.</p>'}</section>
   </article></div>`;
 }
 
+function changeList(list){
+  if(!list.length)return '<p class="empty">No changes recorded yet.</p>';
+  return `<ul class="agenda">${list.map(c=>{const r=byId(c.race_id);return `<li><div class="dt"><span>${esc(fmtDate(c.date,{weekday:'short'}))}</span><b>${esc(fmtDate(c.date,{day:'numeric'}))}</b><span>${esc(fmtDate(c.date,{month:'short'}))}</span></div><div><div class="what">${esc(r?r.short+': ':'')}${esc(c.summary)}</div><div class="why">${c.risk_before!=null&&c.risk_after!=null?`Risk score ${c.risk_before} to ${c.risk_after}. `:''}${c.source?link(c.source,'Source'):''}</div></div></li>`}).join('')}</ul>`;
+}
 function clashTable(list,showRace=true){
   if(!list.length)return '<p class="empty">No competing dates found in the selected markets. The fixture list is hand-picked, not complete.</p>';
   const cls=s=>s==='Overlap'?'risk':s==='Same day'?'caution':s.startsWith('Cultural')?'opp':'';
@@ -662,7 +676,7 @@ function about(){
   return `<div class="method"><h1 class="page-h">About the data</h1>
   <section class="sec"><div class="sec-head"><h2>What updates and when</h2></div>
   <p>Weather is fetched live in your browser each time you open the page and cached for 30 minutes. If your browser blocks it, the page shows the last scheduled update instead. Headlines are collected every two hours by the scheduled job on GitHub: Google News for each meeting, GDELT for security and weather news near the venues. "Things to note" and every countdown are recalculated from today's date on each visit.</p>
-  <p>The research behind the dossiers, the evidence list and the risk ratings was checked by hand on ${esc(fmtDate(A.as_of))}. It changes only when someone edits the data files and rebuilds.</p></section>
+  <p>The dossiers, evidence list and risk ratings are re-researched every morning by an automated analyst run. It checks official travel advice, organiser announcements and racing news, updates the ratings where the evidence has changed, and records each change in the change log with its source. Last full review: ${esc(fmtDate(A.as_of))}.</p></section>
   <section class="sec"><div class="sec-head"><h2>Status and scores</h2></div>
   <p>${esc(A.analyst_note)}</p>
   <div class="formula">Factor weight = 0.8 × (likelihood ÷ 5) × (impact ÷ 5)²<br>Score = 100 × (1 − product of (1 − weight) across factors)</div>
@@ -671,14 +685,14 @@ function about(){
   <div class="scroll"><table><thead><tr><th>Meeting</th><th>Feed</th><th>Status</th><th>Last attempt</th></tr></thead><tbody>${D.feed_status.map(s=>`<tr><td>${esc(byId(s.race_id)?.name||(s.feed==='outlook'?'All venues':'All meetings'))}</td><td>${esc({news:'Event headlines (Google News)',regional:'Regional risk headlines (GDELT)',weather:'Race-day weather',outlook:'Venue weather'}[s.feed]||s.feed)}</td><td><span class="chip ${s.error?'caution':''}">${esc(s.state)}</span>${s.error?`<div class="small muted">${esc(s.error)}</div>`:''}</td><td>${esc(s.checked_at||'Not attempted')}</td></tr>`).join('')}</tbody></table></div>
   <p class="small muted" style="margin-top:12px">${link('https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/','GDELT documentation')} · ${link('https://open-meteo.com/en/terms','Open-Meteo terms')}</p></section>
   <section class="sec"><div class="sec-head"><h2>Limits</h2></div>
-  <p>Independent prototype built from public sources, not an HBA Media product. Monitoring markets are illustrative, not HBA's rights territories. Not a safety or travel advice service. Racing silks shown are decorative designs, not owners' registered colours.</p></section>
+  <p>Independent project built from public sources. Monitoring markets are the main broadcast and betting markets for each meeting, chosen by the analyst. Not a safety or travel advice service. Racing silks shown are decorative designs, not owners' registered colours.</p></section>
   <section class="sec"><div class="sec-head"><h2>Export</h2></div><p><button class="btn primary" id="export">Download today's brief</button> <button class="btn" id="print">Print this page</button></p></section></div>`;
 }
 
 function briefText(){
   const out=[`RaceSignal morning brief, ${new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}`,'','THINGS TO NOTE',...notes().map(n=>` - ${n.t}: ${n.d}`),'','STATUS'];
   upcoming().forEach(r=>out.push(` ${clothNo(r.id)}. ${r.name} (${range(r)}, ${daysTo(r)} days): ${status(r.id)[0]}. ${A.races[r.id].verdict}`));
-  out.push('','LATEST NEWS',...newsPool().slice(0,6).map(a=>` - ${a.title} (${a.publisher}, ${fmtDate(a.date)}) ${a.source}`),'','Independent prototype, not an HBA Media product.');
+  out.push('','LATEST NEWS',...newsPool().slice(0,6).map(a=>` - ${a.title} (${a.publisher}, ${fmtDate(a.date)}) ${a.source}`),'','Independent project built from public sources.');
   return out.join('\n');
 }
 
@@ -687,7 +701,7 @@ function render(){
   $('tabs').innerHTML=tabs.map(([k,l])=>`<button class="tab" data-tab="${k}" ${state.view===k?'aria-current="page"':''}>${l}</button>`).join('');
   const views={today,meetings,racecard,going,news,themes,about};
   try{$('view').innerHTML=views[state.view]()}catch(e){console.error(e);$('view').innerHTML=`<p class="empty">This view failed to load (${esc(e.message)}). <a href="#" data-tab="today">Back to Today</a></p>`}
-  $('view').insertAdjacentHTML('beforeend',`<footer>${silks('hoops',26)}<span>RaceSignal is an independent prototype built from public sources. Not affiliated with or reviewed by HBA Media.</span></footer>`);
+  $('view').insertAdjacentHTML('beforeend',`<footer>${silks('hoops',26)}<span>RaceSignal is an independent project built from public sources. Not affiliated with any racecourse, broadcaster or betting operator.</span></footer>`);
   bind();
 }
 function go(view,race){state.view=view;if(race&&byId(race))state.race=race;try{history.replaceState(null,'','#'+view+(view==='meetings'?'/'+state.race:''))}catch{}render();try{window.scrollTo({top:0})}catch{}}
