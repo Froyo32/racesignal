@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:39:33+00:00",
+  "generated_at": "2026-12-01T22:42:29+00:00",
   "mode": "Collection attempted",
   "snapshot_date": "2026-12-01",
   "races": [
@@ -1530,7 +1530,7 @@
           42.5
         ]
       },
-      "checked_at": "2026-12-01T22:39:33+00:00"
+      "checked_at": "2026-12-01T22:42:29+00:00"
     },
     "pegasus": {
       "current": {
@@ -1638,7 +1638,7 @@
           26.6
         ]
       },
-      "checked_at": "2026-12-01T22:39:33+00:00"
+      "checked_at": "2026-12-01T22:42:29+00:00"
     },
     "saudi": {
       "current": {
@@ -1746,7 +1746,7 @@
           29.2
         ]
       },
-      "checked_at": "2026-12-01T22:39:33+00:00"
+      "checked_at": "2026-12-01T22:42:29+00:00"
     },
     "cheltenham": {
       "current": {
@@ -1854,7 +1854,7 @@
           19.4
         ]
       },
-      "checked_at": "2026-12-01T22:39:33+00:00"
+      "checked_at": "2026-12-01T22:42:29+00:00"
     },
     "dubai": {
       "current": {
@@ -1962,7 +1962,7 @@
           31.3
         ]
       },
-      "checked_at": "2026-12-01T22:39:33+00:00"
+      "checked_at": "2026-12-01T22:42:29+00:00"
     },
     "national": {
       "current": {
@@ -2070,7 +2070,7 @@
           26.3
         ]
       },
-      "checked_at": "2026-12-01T22:39:33+00:00"
+      "checked_at": "2026-12-01T22:42:29+00:00"
     }
   },
   "market_tz": {
@@ -2741,6 +2741,441 @@
       "date": "2026-12-01",
       "evidence": "Official organiser; checked date",
       "origin": "Research snapshot"
+    },
+    {
+      "id": "da55847ee935bf9ec224",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan sends troops to Saudi Arabia to defend against Houthi attacks",
+      "fact": "Indexed headline: Pakistan sends troops to Saudi Arabia to defend against Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.foxnews.com/world/iran-backed-attacks-saudi-arabia-nuclear-armed-nation-sends-troops",
+      "publisher": "foxnews.com",
+      "date": "2026-12-01",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "edd4625d41099ac895be",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Saudi coalition says it downed Houthi missiles fired toward Riyadh",
+      "fact": "Indexed headline: Saudi coalition says it downed Houthi missiles fired toward Riyadh",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "publisher": "cnbc.com",
+      "date": "2026-12-01",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "19a33f0d4c42ed4cac33",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Saudi - led coalition says Yemen Houthis attacked gas facility",
+      "fact": "Indexed headline: Saudi - led coalition says Yemen Houthis attacked gas facility",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.freemalaysiatoday.com/category/world/2026/12/01/saudi-led-coalition-says-yemen-s-houthis-attacked-gas-facility",
+      "publisher": "freemalaysiatoday.com",
+      "date": "2026-12-01",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "aaaee47e499446b76658",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthi drone attack attempt sparks fire at Saudi gas facility",
+      "fact": "Indexed headline: Houthi drone attack attempt sparks fire at Saudi gas facility",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.arabtimesonline.com/news/houthi-drone-attack-attempt-sparks-fire-at-saudi-gas-facility/",
+      "publisher": "arabtimesonline.com",
+      "date": "2026-11-30",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "692e33c322e17b719033",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan confirms Saudi Arabia troop deployment under defence pact",
+      "fact": "Indexed headline: Pakistan confirms Saudi Arabia troop deployment under defence pact",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://timesofoman.com/article/179759-pakistan-confirms-saudi-arabia-troop-deployment-under-defence-pact",
+      "publisher": "timesofoman.com",
+      "date": "2026-11-30",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "b32b37f23c2d31b0fe2a",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis set conditions for ending hostilities with Saudi Arabia",
+      "fact": "Indexed headline: Houthis set conditions for ending hostilities with Saudi Arabia",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.israelnationalnews.com/news/437421",
+      "publisher": "israelnationalnews.com",
+      "date": "2026-11-30",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "6dca83f1c91d01d2eff6",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis , Saudi - led coalition trade cross - border attacks as Yemen government forces acknowledge setbacks",
+      "fact": "Indexed headline: Houthis , Saudi - led coalition trade cross - border attacks as Yemen government forces acknowledge setbacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.calcuttanews.net/news/279473813/houthis-saudi-led-coalition-trade-cross-border-attacks-as-yemen-government-forces-acknowledge-setbacks",
+      "publisher": "calcuttanews.net",
+      "date": "2026-11-30",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "9629f20a49bc72a8681a",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan to Deploy Troops to Saudi Arabia to Strengthen Defenses as Houthi Attacks Escalate",
+      "fact": "Indexed headline: Pakistan to Deploy Troops to Saudi Arabia to Strengthen Defenses as Houthi Attacks Escalate",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.theepochtimes.com/world/pakistan-to-deploy-troops-to-saudi-arabia-to-strengthen-defenses-as-houthi-attacks-escalate-6130636",
+      "publisher": "theepochtimes.com",
+      "date": "2026-11-30",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "dddcb687eee3639481df",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis claim strikes on Jeddah port , gas facilities and military targets across Saudi Arabia",
+      "fact": "Indexed headline: Houthis claim strikes on Jeddah port , gas facilities and military targets across Saudi Arabia",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.hindustantimes.com/world-news/houthis-claim-strikes-on-jeddah-port-gas-facilities-and-military-targets-across-saudi-arabia-101795982946486.html",
+      "publisher": "hindustantimes.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "460bb3093af1b9f6c534",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Arab News | Coalition says it struck Houthi targets in Yemen after attempted attacks on civilians",
+      "fact": "Indexed headline: Arab News | Coalition says it struck Houthi targets in Yemen after attempted attacks on civilians",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.arabnews.com/middle-east/coalition-says-it-struck-houthi-targets-in-yemen-after-attempted-attacks-on-civilians-3014523",
+      "publisher": "arabnews.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "dbb838829ac030a9d46e",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan to send troops to support Saudi Arabia",
+      "fact": "Indexed headline: Pakistan to send troops to support Saudi Arabia",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://morningstaronline.co.uk/article/pakistan-send-troops-support-saudi-arabia",
+      "publisher": "morningstaronline.co.uk",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "5c8541b1ae30b70ef573",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan will send troops to Saudi Arabia to defend against Houthi attacks",
+      "fact": "Indexed headline: Pakistan will send troops to Saudi Arabia to defend against Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.wsbradio.com/news/pakistan-will-send/BN4LQKC5445TLBOBSGBAWLYKUQ/",
+      "publisher": "wsbradio.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "eb295d4d826979d035f7",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Arab News | Coalition says it hit 19 Houthi targets in response to attempted attacks on civilians",
+      "fact": "Indexed headline: Arab News | Coalition says it hit 19 Houthi targets in response to attempted attacks on civilians",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.arabnews.com/middle-east/coalition-says-it-hit-19-houthi-targets-in-response-to-attempted-attacks-on-civilians-3014523",
+      "publisher": "arabnews.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "57139f90e964a7d3cff3",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
+      "fact": "Indexed headline: Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.middleeaststar.com/news/279473525/pakistan-deploys-troops-to-saudi-arabia-over-escalating-houthi-conflict",
+      "publisher": "middleeaststar.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "3e3635aa8f637579b5ce",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Middle East Conflict Escalates : Key Updates for UAE Residents on November 29 , 2026",
+      "fact": "Indexed headline: Middle East Conflict Escalates : Key Updates for UAE Residents on November 29 , 2026",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207",
+      "publisher": "gulfnews.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "5ca7151f4644dd1f9540",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Saudi - led coalition launches military operations against Houthis , says Aden remains  red line  | MorungExpress",
+      "fact": "Indexed headline: Saudi - led coalition launches military operations against Houthis , says Aden remains  red line  | MorungExpress",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.morungexpress.com/saudi-led-coalition-launches-military-operations-against-houthis-says-aden-remains-red-line",
+      "publisher": "morungexpress.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "b5d3edeed4378040b4d1",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+      "fact": "Indexed headline: Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.goskagit.com/news/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks/article_83a3df96-f233-5b26-a199-04dee45ca3be.html",
+      "publisher": "goskagit.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "d733cb91ed75b76cfb53",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "fact": "Indexed headline: Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.houstonpublicmedia.org/npr/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/",
+      "publisher": "houstonpublicmedia.org",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "a41f2171fcf9fdda302e",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis threaten Jeddah and all Saudi Red Sea ports",
+      "fact": "Indexed headline: Houthis threaten Jeddah and all Saudi Red Sea ports",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.inquisitr.com/houthis-threaten-jeddah-saudi-coalition-ras-isa/",
+      "publisher": "inquisitr.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "24cf37bbf7ba8ee524ed",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Air India continues flight suspension to Saudi Arabia till Dec 31 amid West Asia tensions",
+      "fact": "Indexed headline: Air India continues flight suspension to Saudi Arabia till Dec 31 amid West Asia tensions",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.russiaherald.com/news/279472868/air-india-continues-flight-suspension-to-saudi-arabia-till-dec-31-amid-west-asia-tensions",
+      "publisher": "russiaherald.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "d07e0f7c6df8d8556172",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "fact": "Indexed headline: Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.sitkasentinel.com/stories/pakistan-says-it-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks,189573",
+      "publisher": "sitkasentinel.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "4a3654ba891c23b19214",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Yemen war could end  tomorrow  if Houthis accept UN - backed roadmap , Saudi coalition says",
+      "fact": "Indexed headline: Yemen war could end  tomorrow  if Houthis accept UN - backed roadmap , Saudi coalition says",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.moneycontrol.com/world/yemen-war-could-end-tomorrow-if-houthis-accept-un-backed-roadmap-saudi-coalition-says-article-14091295.html",
+      "publisher": "moneycontrol.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "8fa2563514946b53f522",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen Ras Isa Port",
+      "fact": "Indexed headline: Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen Ras Isa Port",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.russiaherald.com/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port",
+      "publisher": "russiaherald.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "6e62956a6a7eadd139cd",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Ansarullah leader vows to resist Saudi aggression , back Palestine and Bahrain",
+      "fact": "Indexed headline: Ansarullah leader vows to resist Saudi aggression , back Palestine and Bahrain",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.presstv.co.uk/Detail/2026/11/29/781911/yemen-vows-to-resist-saudi-aggression-back-palestine-and-bahrain",
+      "publisher": "presstv.co.uk",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "595bd0c92f903ceef2ca",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
+      "fact": "Indexed headline: Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.israelnationalnews.com/news/437382",
+      "publisher": "israelnationalnews.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "e0d64b1c9b60020a16b4",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan deploys troops to Saudi Arabia to boost defence amid regional threats",
+      "fact": "Indexed headline: Pakistan deploys troops to Saudi Arabia to boost defence amid regional threats",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.southeastasiapost.com/news/279472557/pakistan-deploys-troops-to-saudi-arabia-to-boost-defence-amid-regional-threats",
+      "publisher": "southeastasiapost.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "e583b908afdaa45f0548",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan deploys troops to Saudi Arabia - Pakistan Today",
+      "fact": "Indexed headline: Pakistan deploys troops to Saudi Arabia - Pakistan Today",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.pakistantoday.com.pk/2026/11/29/pakistan-deploys-troops-to-saudi-arabia",
+      "publisher": "pakistantoday.com.pk",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "86504c7926bac96cd557",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Saudi - led coalition strikes Houthi targets amid threats to ports",
+      "fact": "Indexed headline: Saudi - led coalition strikes Houthi targets amid threats to ports",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+      "publisher": "cnbc.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
+    },
+    {
+      "id": "6cf9182518d3e8578d9b",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Yemen war can end  tomorrow  if Houthis come to table , Saudi",
+      "fact": "Indexed headline: Yemen war can end  tomorrow  if Houthis come to table , Saudi",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.pakistantoday.com.pk/2026/11/29/yemen-war-can-end-tomorrow-if-houthis-come-to-table-saudi-led-coalition-official-says",
+      "publisher": "pakistantoday.com.pk",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-01T22:42:08+00:00"
     }
   ],
   "weather": {
@@ -2756,7 +3191,7 @@
           "wind_gusts_10m_max": 31.0
         }
       ],
-      "checked_at": "2026-12-01T22:36:10+00:00",
+      "checked_at": "2026-12-01T22:40:39+00:00",
       "source": "https://open-meteo.com/",
       "note": "Model forecast at approximate venue coordinates; thresholds are screening rules, not official warnings."
     },
@@ -2923,63 +3358,63 @@
       "race_id": "hkir",
       "feed": "weather",
       "state": "Forecast screening",
-      "checked_at": "2026-12-01T22:36:10+00:00",
+      "checked_at": "2026-12-01T22:40:39+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:36:10+00:00",
+      "checked_at": "2026-12-01T22:40:39+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:36:10+00:00",
+      "checked_at": "2026-12-01T22:40:39+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:36:10+00:00",
+      "checked_at": "2026-12-01T22:40:39+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:36:10+00:00",
+      "checked_at": "2026-12-01T22:40:39+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:36:10+00:00",
+      "checked_at": "2026-12-01T22:40:39+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "news",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:37:43+00:00",
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "state": "OK \u00b7 0 headlines",
+      "checked_at": "2026-12-01T22:40:53+00:00",
+      "error": null
     },
     {
       "race_id": null,
       "feed": "regional",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:39:24+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "state": "OK \u00b7 64 headlines",
+      "checked_at": "2026-12-01T22:42:08+00:00",
+      "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-01T22:39:33+00:00",
+      "checked_at": "2026-12-01T22:42:29+00:00",
       "error": null
     }
   ],
