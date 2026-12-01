@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:34:21+00:00",
+  "generated_at": "2026-12-01T22:39:33+00:00",
   "mode": "Collection attempted",
   "snapshot_date": "2026-12-01",
   "races": [
@@ -1530,15 +1530,15 @@
           42.5
         ]
       },
-      "checked_at": "2026-12-01T22:34:21+00:00"
+      "checked_at": "2026-12-01T22:39:33+00:00"
     },
     "pegasus": {
       "current": {
         "time": "2026-12-01T17:30",
         "interval": 900,
-        "temperature_2m": 25.3,
+        "temperature_2m": 25.4,
         "weather_code": 3,
-        "wind_speed_10m": 6.6
+        "wind_speed_10m": 11.2
       },
       "daily": {
         "time": [
@@ -1598,7 +1598,7 @@
           15.7,
           23.0,
           23.6,
-          22.7,
+          22.8,
           24.1,
           26.1,
           26.2,
@@ -1638,7 +1638,7 @@
           26.6
         ]
       },
-      "checked_at": "2026-12-01T22:34:21+00:00"
+      "checked_at": "2026-12-01T22:39:33+00:00"
     },
     "saudi": {
       "current": {
@@ -1746,7 +1746,7 @@
           29.2
         ]
       },
-      "checked_at": "2026-12-01T22:34:21+00:00"
+      "checked_at": "2026-12-01T22:39:33+00:00"
     },
     "cheltenham": {
       "current": {
@@ -1854,7 +1854,7 @@
           19.4
         ]
       },
-      "checked_at": "2026-12-01T22:34:21+00:00"
+      "checked_at": "2026-12-01T22:39:33+00:00"
     },
     "dubai": {
       "current": {
@@ -1962,7 +1962,7 @@
           31.3
         ]
       },
-      "checked_at": "2026-12-01T22:34:21+00:00"
+      "checked_at": "2026-12-01T22:39:33+00:00"
     },
     "national": {
       "current": {
@@ -2070,7 +2070,7 @@
           26.3
         ]
       },
-      "checked_at": "2026-12-01T22:34:21+00:00"
+      "checked_at": "2026-12-01T22:39:33+00:00"
     }
   },
   "market_tz": {
@@ -2756,7 +2756,7 @@
           "wind_gusts_10m_max": 31.0
         }
       ],
-      "checked_at": "2026-12-01T22:32:13+00:00",
+      "checked_at": "2026-12-01T22:36:10+00:00",
       "source": "https://open-meteo.com/",
       "note": "Model forecast at approximate venue coordinates; thresholds are screening rules, not official warnings."
     },
@@ -2920,134 +2920,66 @@
   ],
   "feed_status": [
     {
-      "race_id": "national",
-      "feed": "news",
-      "state": "Outside monitoring horizon",
-      "checked_at": null
-    },
-    {
-      "race_id": "national",
-      "feed": "regional",
-      "state": "Outside monitoring horizon",
-      "checked_at": null
-    },
-    {
       "race_id": "hkir",
       "feed": "weather",
       "state": "Forecast screening",
-      "checked_at": "2026-12-01T22:32:13+00:00",
+      "checked_at": "2026-12-01T22:36:10+00:00",
       "error": null
-    },
-    {
-      "race_id": "hkir",
-      "feed": "news",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:32:30+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "race_id": "hkir",
-      "feed": "regional",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:32:45+00:00",
-      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:32:45+00:00",
+      "checked_at": "2026-12-01T22:36:10+00:00",
       "error": null
-    },
-    {
-      "race_id": "pegasus",
-      "feed": "news",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:32:58+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "race_id": "pegasus",
-      "feed": "regional",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:33:11+00:00",
-      "error": "ValueError: Unexpected GDELT response"
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:33:11+00:00",
+      "checked_at": "2026-12-01T22:36:10+00:00",
       "error": null
-    },
-    {
-      "race_id": "saudi",
-      "feed": "news",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:33:23+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "race_id": "saudi",
-      "feed": "regional",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:33:34+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:33:34+00:00",
+      "checked_at": "2026-12-01T22:36:10+00:00",
       "error": null
-    },
-    {
-      "race_id": "cheltenham",
-      "feed": "news",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:33:45+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "race_id": "cheltenham",
-      "feed": "regional",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:33:56+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:33:56+00:00",
+      "checked_at": "2026-12-01T22:36:10+00:00",
       "error": null
-    },
-    {
-      "race_id": "dubai",
-      "feed": "news",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:34:08+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "race_id": "dubai",
-      "feed": "regional",
-      "state": "Error",
-      "checked_at": "2026-12-01T22:34:21+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-01T22:34:21+00:00",
+      "checked_at": "2026-12-01T22:36:10+00:00",
       "error": null
+    },
+    {
+      "race_id": null,
+      "feed": "news",
+      "state": "Error",
+      "checked_at": "2026-12-01T22:37:43+00:00",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "race_id": null,
+      "feed": "regional",
+      "state": "Error",
+      "checked_at": "2026-12-01T22:39:24+00:00",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-01T22:34:21+00:00",
+      "checked_at": "2026-12-01T22:39:33+00:00",
       "error": null
     }
   ],
