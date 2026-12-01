@@ -5,7 +5,7 @@ Standard library only: no API keys, no paid services. Run `python3 monitor.py`
 to collect headlines and forecasts, or `python3 monitor.py --offline` to rebuild
 the site from the research files without network calls.
 """
-import argparse, datetime as dt, hashlib, json, math, pathlib, re, time, urllib.request, urllib.parse, concurrent.futures
+import urllib.error, argparse, datetime as dt, hashlib, json, math, pathlib, re, time, urllib.request, urllib.parse, concurrent.futures
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -142,8 +142,12 @@ def articles(race, regional=False):
     q = race['region_query' if regional else 'query']; cfg = read('config.json')
     result = fetch('https://api.gdeltproject.org/api/v2/doc/doc', dict(query=q, mode='ArtList', format='json', timespan=cfg['news_lookback'], maxrecords=cfg['max_news_per_query'], sort='DateDesc'))
     if not isinstance(result.get('articles'), list): raise ValueError('Unexpected GDELT response')
+    return parse_articles(race, result['articles'], regional)
+
+
+def parse_articles(race, items, regional=False):
     out = []
-    for a in result['articles']:
+    for a in items:
         title = str(a.get('title', '')).strip()[:350]; url = a.get('url', ''); seen = str(a.get('seendate', ''))
         if not title or not url_ok(url): continue
         try: stamp = dt.datetime.strptime(seen, '%Y%m%dT%H%M%SZ').date().isoformat()
@@ -152,6 +156,38 @@ def articles(race, regional=False):
         key = hashlib.sha256((race['id'] + '|' + re.sub(r'\W+', ' ', title.lower()).strip()).encode()).hexdigest()[:20]
         out.append(dict(id=key, race_id=race['id'], category=cat, priority=p, title=title, fact='Indexed headline: ' + title, implication=imp, source=url,
                         publisher=a.get('domain') or urllib.parse.urlsplit(url).netloc, date=stamp, evidence='GDELT index date; headline only, unverified', origin='GDELT', collected_at=iso()))
+    return out
+
+
+# Title patterns used to assign a combined search's results to a meeting.
+EVENT_MATCH = {'hkir': r'hong kong international|ka ying|sha tin|hkir', 'pegasus': r'pegasus world cup|gulfstream',
+               'saudi': r'saudi cup|king abdulaziz racecourse', 'cheltenham': r'cheltenham', 'dubai': r'dubai world cup|meydan',
+               'national': r'grand national|aintree'}
+REGION_MATCH = {'hkir': r'hong kong|sha tin', 'pegasus': r'gulfstream|hallandale|south florida', 'saudi': r'saudi|riyadh|houthi',
+                'cheltenham': r'cheltenham|gloucestershire', 'dubai': r'dubai|emirates|\buae\b', 'national': r'aintree|liverpool|merseyside'}
+
+
+def fetch_retry(base, params, tries=3, wait=20):
+    """GDELT allows about one request every five seconds and often answers shared
+    cloud runners with HTTP 429, so back off and retry a few times."""
+    for n in range(tries):
+        try: return fetch(base, params)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or n == tries - 1: raise
+            time.sleep(wait * (n + 1))
+
+
+def headlines(races, regional=False):
+    """One combined GDELT search for all meetings (or all venue regions), split back out by title."""
+    cfg = read('config.json'); key = 'region_query' if regional else 'query'; match = REGION_MATCH if regional else EVENT_MATCH
+    q = ' OR '.join('(' + r[key] + ')' for r in races)
+    result = fetch_retry('https://api.gdeltproject.org/api/v2/doc/doc', dict(query=q, mode='ArtList', format='json', timespan=cfg['news_lookback'], maxrecords=75, sort='DateDesc'))
+    if not isinstance(result.get('articles'), list): raise ValueError('Unexpected GDELT response')
+    out = []
+    for a in result['articles']:
+        title = str(a.get('title', '')).strip()[:350]
+        rid = next((r['id'] for r in races if re.search(match.get(r['id'], '$^'), title, re.I)), None)
+        if rid: out.extend(parse_articles(next(r for r in races if r['id'] == rid), [a], regional))
     return out
 
 
@@ -203,10 +239,6 @@ def run(offline=False):
     for r in races:
         if day(r['end']) < local_date(now, r): continue
         jobs.append((r, 'weather', None))
-        if days_until(now, r) <= cfg['news_horizon_days']:
-            jobs.extend([(r, 'news', False), (r, 'regional', True)])
-        else:
-            for kind in ('news', 'regional'): status.append(dict(race_id=r['id'], feed=kind, state='Outside monitoring horizon', checked_at=None))
 
     def execute(job):
         r, kind, arg = job
@@ -234,6 +266,16 @@ def run(offline=False):
         for row in w.get('days', []):
             if not row.get('flags'): continue
             alerts.append(dict(id='weather-' + rid + '-' + row['date'], race_id=rid, category='Weather', priority='Review', title='Forecast crosses a screening threshold', fact=f"Model forecast for {row['date']}: {', '.join(row['flags'])}. High {row['temperature_2m_max']} C, low {row['temperature_2m_min']} C, rain {row['precipitation_sum']} mm, gusts {row['wind_gusts_10m_max']} km/h.", implication='Check official warnings and organiser updates; review contingency plans. No disruption confirmed.', source='https://open-meteo.com/', publisher='Open-Meteo', date=now.date().isoformat(), evidence='Model forecast; screening thresholds', origin='Weather screening'))
+    watched = [r for r in races if day(r['end']) >= local_date(now, r) and days_until(now, r) <= cfg['news_horizon_days']]
+    for kind, regional in (('news', False), ('regional', True)):
+        if offline or not watched: status.append(dict(race_id=None, feed=kind, state='Not run (offline build)' if offline else 'Nothing in horizon', checked_at=None)); continue
+        try:
+            found = headlines(watched, regional)
+            for a in found: history[a['id']] = a
+            status.append(dict(race_id=None, feed=kind, state=f'OK · {len(found)} headlines', checked_at=iso(), error=None))
+        except Exception as e:
+            status.append(dict(race_id=None, feed=kind, state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:180]}'))
+        time.sleep(8)
     venue_outlook = previous.get('outlook', {})
     if not offline:
         try:

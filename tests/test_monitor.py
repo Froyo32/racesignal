@@ -84,6 +84,21 @@ class TestFeeds(unittest.TestCase):
         with patch.object(m, 'fetch', return_value=mock):
             o = m.outlook(races); self.assertEqual(o['pegasus']['current']['temperature_2m'], 25)
 
+    def test_combined_headlines_split_by_meeting(self):
+        races = m.read('races.json')
+        mock = {'articles': [{'title': 'Ka Ying Rising primed for Sprint', 'url': 'https://example.com/a', 'seendate': '20261201T080000Z'},
+                             {'title': 'Cheltenham Festival tickets on sale', 'url': 'https://example.com/b', 'seendate': '20261201T080000Z'},
+                             {'title': 'Unrelated football story', 'url': 'https://example.com/c', 'seendate': '20261201T080000Z'}]}
+        with patch.object(m, 'fetch', return_value=mock) as f:
+            out = m.headlines(races); self.assertEqual(f.call_count, 1)
+        self.assertEqual(sorted(a['race_id'] for a in out), ['cheltenham', 'hkir'])
+
+    def test_retry_on_rate_limit(self):
+        import urllib.error
+        err = urllib.error.HTTPError('u', 429, 'Too Many Requests', {}, None)
+        with patch.object(m, 'fetch', side_effect=[err, {'articles': []}]), patch.object(m.time, 'sleep'):
+            self.assertEqual(m.fetch_retry('u', {}), {'articles': []})
+
     def test_rumour_never_confirmation(self):
         self.assertEqual(m.classify('Saudi Cup cancellation rumours')[1], 'Review')
 
