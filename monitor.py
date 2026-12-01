@@ -1,0 +1,254 @@
+#!/usr/bin/env python3
+"""RaceSignal collector and site builder.
+
+Standard library only: no API keys, no paid services. Run `python3 monitor.py`
+to collect headlines and forecasts, or `python3 monitor.py --offline` to rebuild
+the site from the research files without network calls.
+"""
+import argparse, datetime as dt, hashlib, json, math, pathlib, re, time, urllib.request, urllib.parse, concurrent.futures
+from zoneinfo import ZoneInfo
+
+ROOT = pathlib.Path(__file__).resolve().parent
+UTC = dt.timezone.utc
+
+# Time zone used to show times and judge "same day" in each monitoring market.
+MARKET_TZ = {
+    'UK': 'Europe/London', 'Ireland': 'Europe/Dublin', 'US': 'America/New_York',
+    'Hong Kong': 'Asia/Hong_Kong', 'Japan': 'Asia/Tokyo', 'Saudi Arabia': 'Asia/Riyadh',
+    'UAE': 'Asia/Dubai', 'Australia': 'Australia/Sydney',
+}
+
+
+def read(name): return json.loads((ROOT / 'data' / name).read_text())
+def iso(): return dt.datetime.now(UTC).isoformat(timespec='seconds')
+def url_ok(url): return isinstance(url, str) and urllib.parse.urlsplit(url).scheme in ('https', 'http') and bool(urllib.parse.urlsplit(url).netloc)
+
+
+def fetch(base, params):
+    url = base + '?' + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={'User-Agent': 'RaceSignalPrototype/2.0', 'Accept': 'application/json'})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return json.loads(r.read(2_000_000))
+
+
+def day(value): return dt.date.fromisoformat(value)
+def local_date(now, race): return now.astimezone(ZoneInfo(race['timezone'])).date()
+def days_until(now, race): return (day(race['start']) - local_date(now, race)).days
+def parse(ts): return dt.datetime.fromisoformat(ts)
+
+
+# ---------------------------------------------------------------- scoring
+
+def factor_weight(f):
+    """Chance-weighted severity of one factor, 0 to 0.8.
+    Impact is squared so a likely-but-minor factor (4 x 2) weighs far less than
+    a possible-but-serious one (3 x 5)."""
+    l, i = int(f['likelihood']), int(f['impact'])
+    if not (1 <= l <= 5 and 1 <= i <= 5): raise ValueError('Likelihood and impact must be 1-5')
+    return 0.8 * (l / 5) * (i / 5) ** 2
+
+
+def combine(factors):
+    """Combine factors like independent events: 100 * (1 - product(1 - w)).
+    Several moderate factors add up, but the score can never pass 100."""
+    p = 1.0
+    for f in factors: p *= 1 - factor_weight(f)
+    return round(100 * (1 - p))
+
+
+def band(score, kind='risk'):
+    names = ('Severe', 'High', 'Moderate', 'Low') if kind == 'risk' else ('Strong', 'Good', 'Modest', 'Thin')
+    return names[0] if score >= 70 else names[1] if score >= 50 else names[2] if score >= 30 else names[3]
+
+
+def assess(entry):
+    risks = [f for f in entry['factors'] if f['type'] == 'risk']
+    opps = [f for f in entry['factors'] if f['type'] == 'opportunity']
+    r, o = combine(risks), combine(opps)
+    top = sorted(entry['factors'], key=factor_weight, reverse=True)
+    return dict(risk=r, opportunity=o, net=o - r, risk_band=band(r), opportunity_band=band(o, 'opportunity'),
+                top_risk=next((f['title'] for f in top if f['type'] == 'risk'), None),
+                top_opportunity=next((f['title'] for f in top if f['type'] == 'opportunity'), None))
+
+
+# ---------------------------------------------------------------- clashes
+
+def overlap(a, b, c, d):
+    vals = [parse(x) for x in (a, b, c, d)]
+    if any(v.tzinfo is None for v in vals) or vals[1] <= vals[0] or vals[3] <= vals[2]:
+        raise ValueError('Require valid timezone-aware windows')
+    return max(0, (min(vals[1], vals[3]) - max(vals[0], vals[2])).total_seconds() / 60)
+
+
+def clashes(races, fixtures):
+    """Compare each race's feature window with competing fixtures in shared markets.
+    Same-day checks use the market's own clock, not the venue's."""
+    out = []
+    for r in races:
+        w = r.get('window') or {}
+        if not (w.get('start') and w.get('end')): continue
+        rs, re_ = parse(w['start']), parse(w['end'])
+        race_days = {day(r['start']) + dt.timedelta(days=n) for n in range((day(r['end']) - day(r['start'])).days + 1)}
+        for f in fixtures:
+            shared = [m for m in f['markets'] if m in r['markets']]
+            if not shared: continue
+            fs, fe = parse(f['start']), parse(f['end'])
+            if f.get('kind') == 'cultural':
+                venue_tz = ZoneInfo(r['timezone'])
+                span = {fs.astimezone(venue_tz).date() + dt.timedelta(days=n) for n in range(max(1, (fe - fs).days))}
+                gap = min(abs((d - x).days) for d in race_days for x in span)
+                if gap > 3: continue
+                status = 'Cultural date' if gap == 0 else 'Cultural date nearby'
+                out.append(dict(race_id=r['id'], fixture_id=f['id'], markets=shared, overlap_minutes=None, status=status, gap_days=gap,
+                                estimated=f.get('timing') != 'confirmed' or not w.get('confirmed')))
+                continue
+            mins = overlap(w['start'], w['end'], f['start'], f['end'])
+            gaps = []
+            for m in shared:
+                tz = ZoneInfo(MARKET_TZ.get(m, 'UTC'))
+                gaps.append(abs((fs.astimezone(tz).date() - rs.astimezone(tz).date()).days))
+            gap = min(gaps)
+            if fs.astimezone(ZoneInfo(r['timezone'])).date() in race_days: gap = 0
+            if mins > 0: status = 'Overlap'
+            elif gap == 0: status = 'Same day'
+            elif gap == 1: status = 'Adjacent day'
+            else: continue
+            between = None
+            if mins == 0 and gap == 0 and fs.date() == rs.date():
+                between = round(min(abs((fs - re_).total_seconds()), abs((rs - fe).total_seconds())) / 60)
+            out.append(dict(race_id=r['id'], fixture_id=f['id'], markets=shared, overlap_minutes=round(mins), status=status, gap_days=gap,
+                            minutes_apart=between, estimated=f.get('timing') != 'confirmed' or not w.get('confirmed')))
+    return out
+
+
+# ---------------------------------------------------------------- news
+
+def classify(title, regional=False):
+    t = title.lower()
+    if regional or re.search(r'\b(drone|missile|houthi|attack|strike|airspace|evacuat\w*|travel advice)\b', t):
+        return 'Geopolitical', 'Review', 'Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.'
+    if re.search(r'\b(cancel(?:led|ed|lation)|postpon(?:ed|ement)|abandon(?:ed|ment)|suspend(?:ed|sion)|inspection|relocat\w*)\b', t):
+        return 'Race operations', 'Review', 'Possible operational change. Verify the meeting and date with the organiser before escalating.'
+    if re.search(r'\b(broadcast|broadcaster|television|streaming|media rights|coverage|viewers)\b', t):
+        return 'Broadcast', 'Review', 'Check for distribution or scheduling implications.'
+    if re.search(r'\b(weather|storm|flood|heat|frost|rain|typhoon|waterlogged)\b', t):
+        return 'Weather', 'Review', 'Check official warnings and racecourse updates; a headline cannot establish race risk.'
+    if re.search(r'\b(confirmed|entries|entry|runner|runners|jockey|retire\w*|tickets|perform|favourite|favorite)\b', t):
+        return 'Field', 'Info', 'Review for editorial or promotional use.'
+    return 'Race news', 'Info', 'Read the original to judge relevance; no impact inferred.'
+
+
+def articles(race, regional=False):
+    q = race['region_query' if regional else 'query']; cfg = read('config.json')
+    result = fetch('https://api.gdeltproject.org/api/v2/doc/doc', dict(query=q, mode='ArtList', format='json', timespan=cfg['news_lookback'], maxrecords=cfg['max_news_per_query'], sort='DateDesc'))
+    if not isinstance(result.get('articles'), list): raise ValueError('Unexpected GDELT response')
+    out = []
+    for a in result['articles']:
+        title = str(a.get('title', '')).strip()[:350]; url = a.get('url', ''); seen = str(a.get('seendate', ''))
+        if not title or not url_ok(url): continue
+        try: stamp = dt.datetime.strptime(seen, '%Y%m%dT%H%M%SZ').date().isoformat()
+        except ValueError: stamp = 'Unknown'
+        cat, p, imp = classify(title, regional)
+        key = hashlib.sha256((race['id'] + '|' + re.sub(r'\W+', ' ', title.lower()).strip()).encode()).hexdigest()[:20]
+        out.append(dict(id=key, race_id=race['id'], category=cat, priority=p, title=title, fact='Indexed headline: ' + title, implication=imp, source=url,
+                        publisher=a.get('domain') or urllib.parse.urlsplit(url).netloc, date=stamp, evidence='GDELT index date; headline only, unverified', origin='GDELT', collected_at=iso()))
+    return out
+
+
+# ---------------------------------------------------------------- weather
+
+def weather(race, now):
+    cfg = read('config.json'); delta = days_until(now, race)
+    if delta >= cfg['forecast_days'] or day(race['end']) < local_date(now, race): return dict(status='Outside forecast window', days=[])
+    data = fetch('https://api.open-meteo.com/v1/forecast', dict(latitude=race['lat'], longitude=race['lon'], daily='temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max', timezone=race['timezone'], forecast_days=cfg['forecast_days'], wind_speed_unit='kmh', precipitation_unit='mm'))
+    daily = data['daily']; rows = []; rules = cfg['weather_rules']
+    for i, d in enumerate(daily['time']):
+        if not race['start'] <= d <= race['end']: continue
+        row = {k: daily[k][i] for k in ('temperature_2m_max', 'temperature_2m_min', 'precipitation_sum', 'wind_gusts_10m_max')}; flags = []
+        for key, threshold, op, label in [('temperature_2m_max', rules['max_temp_c'], 'ge', 'Heat'), ('temperature_2m_min', rules['min_temp_c'], 'le', 'Frost'), ('precipitation_sum', rules['rain_mm'], 'ge', 'Heavy rain'), ('wind_gusts_10m_max', rules['wind_gust_kmh'], 'ge', 'Strong gusts')]:
+            v = row[key]
+            if v is not None and (v >= threshold if op == 'ge' else v <= threshold): flags.append(label)
+        rows.append(dict(date=d, flags=flags, **row))
+    return dict(status='Forecast screening' if rows else 'No event-day forecast returned', days=rows, checked_at=iso(), source='https://open-meteo.com/', note='Model forecast at approximate venue coordinates; thresholds are screening rules, not official warnings.')
+
+
+def outlook(races):
+    """Current conditions, last 7 days' rain and a 7-day outlook for every venue, in one request."""
+    data = fetch('https://api.open-meteo.com/v1/forecast', dict(
+        latitude=','.join(str(r['lat']) for r in races), longitude=','.join(str(r['lon']) for r in races),
+        current='temperature_2m,weather_code,wind_speed_10m', daily='weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max',
+        past_days=7, forecast_days=7, timezone='auto', wind_speed_unit='kmh'))
+    if isinstance(data, dict): data = [data]
+    return {r['id']: dict(current=d.get('current'), daily=d.get('daily'), checked_at=iso()) for r, d in zip(races, data)}
+
+
+# ---------------------------------------------------------------- build
+
+def build(snapshot):
+    (ROOT / 'site').mkdir(exist_ok=True)
+    safe = json.dumps(snapshot, ensure_ascii=True).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
+    html = (ROOT / 'template.html').read_text().replace('/*__DATA__*/null', safe)
+    (ROOT / 'site' / 'index.html').write_text(html)
+    (ROOT / 'site' / 'snapshot.json').write_text(json.dumps(snapshot, indent=2))
+
+
+def run(offline=False):
+    now = dt.datetime.now(UTC); races = read('races.json'); cfg = read('config.json'); fixtures = read('fixtures.json')
+    analysis = read('analysis.json'); themes = read('themes.json')
+    for rid, entry in analysis['races'].items(): entry['scores'] = assess(entry)
+    path = ROOT / 'site' / 'snapshot.json'; previous = json.loads(path.read_text()) if path.exists() else {}
+    history = {a['id']: a for a in previous.get('alerts', []) if a.get('origin') == 'GDELT'}
+    status = []; forecasts = {}; alerts = [dict(a, origin='Research snapshot') for a in read('seed.json')]; old_weather = previous.get('weather', {})
+    jobs = []
+    for r in races:
+        if day(r['end']) < local_date(now, r): continue
+        jobs.append((r, 'weather', None))
+        if days_until(now, r) <= cfg['news_horizon_days']:
+            jobs.extend([(r, 'news', False), (r, 'regional', True)])
+        else:
+            for kind in ('news', 'regional'): status.append(dict(race_id=r['id'], feed=kind, state='Outside monitoring horizon', checked_at=None))
+
+    def execute(job):
+        r, kind, arg = job
+        if kind == 'weather' and days_until(now, r) >= cfg['forecast_days']: return job, dict(status='Outside forecast window', days=[]), None
+        if offline: return job, None, 'Not run (offline build)'
+        try:
+            if kind == 'weather': return job, weather(r, now), None
+            return job, articles(r, arg), None
+        except Exception as e: return job, None, f'{type(e).__name__}: {str(e)[:180]}'
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        for job in jobs:
+            j, result, error = pool.submit(execute, job).result(); r, kind, arg = j
+            if kind == 'weather':
+                if error and not (result or {}).get('status') == 'Outside forecast window':
+                    prior = old_weather.get(r['id'], {}); forecasts[r['id']] = dict(prior, status='Stale / unavailable' if prior.get('days') else 'Unavailable', days=prior.get('days', []), error=error)
+                else: forecasts[r['id']] = result
+            elif not error:
+                for a in result: history[a['id']] = a
+            if kind == 'weather' and result and result.get('status') == 'Outside forecast window': error = None
+            status.append(dict(race_id=r['id'], feed=kind, state=('Not run' if offline else 'Error') if error else (result['status'] if kind == 'weather' else f'OK · {len(result)} headlines'), checked_at=iso() if not offline else None, error=error))
+            if not offline and kind != 'weather' and not error: time.sleep(6)
+    for rid, w in forecasts.items():
+        if w.get('status') != 'Forecast screening': continue
+        for row in w.get('days', []):
+            if not row.get('flags'): continue
+            alerts.append(dict(id='weather-' + rid + '-' + row['date'], race_id=rid, category='Weather', priority='Review', title='Forecast crosses a screening threshold', fact=f"Model forecast for {row['date']}: {', '.join(row['flags'])}. High {row['temperature_2m_max']} C, low {row['temperature_2m_min']} C, rain {row['precipitation_sum']} mm, gusts {row['wind_gusts_10m_max']} km/h.", implication='Check official warnings and organiser updates; review contingency plans. No disruption confirmed.', source='https://open-meteo.com/', publisher='Open-Meteo', date=now.date().isoformat(), evidence='Model forecast; screening thresholds', origin='Weather screening'))
+    venue_outlook = previous.get('outlook', {})
+    if not offline:
+        try:
+            venue_outlook = outlook(races); status.append(dict(race_id=None, feed='outlook', state='OK', checked_at=iso(), error=None))
+        except Exception as e:
+            status.append(dict(race_id=None, feed='outlook', state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:180]}'))
+    cutoff = (now.date() - dt.timedelta(days=30)).isoformat()
+    history = {k: a for k, a in history.items() if a.get('date', '') >= cutoff or a.get('date') == 'Unknown'}
+    alerts += sorted(history.values(), key=lambda a: a.get('collected_at', ''), reverse=True)[:500]
+    snapshot = dict(generated_at=iso(), mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
+                    fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'), outlook=venue_outlook, market_tz=MARKET_TZ, alerts=alerts, weather=forecasts, clashes=clashes(races, fixtures), feed_status=status, config=cfg)
+    build(snapshot)
+    print(f"Built {len(races)} races, {len(alerts)} evidence items, {len(snapshot['clashes'])} calendar comparisons; {sum(s['state'] == 'Error' for s in status)} feed errors.")
+    return snapshot
+
+
+if __name__ == '__main__':
+    p = argparse.ArgumentParser(); p.add_argument('--offline', action='store_true', help='Build without network calls'); args = p.parse_args(); run(args.offline)

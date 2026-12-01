@@ -1,0 +1,216 @@
+[
+ {
+  "id": "hkir",
+  "name": "Hong Kong International Races",
+  "short": "HKIR",
+  "country": "Hong Kong",
+  "venue": "Sha Tin Racecourse",
+  "timezone": "Asia/Hong_Kong",
+  "lat": 22.401,
+  "lon": 114.204,
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "prize": "HK$130m across four Group 1s",
+  "source": "https://campaigns.hkjc.com/racing-event-hub-hkir/en/hkvase-racing-info",
+  "organiser": "Hong Kong Jockey Club",
+  "hba_link": "HBA agreed a deal with HKJC in 2023 to distribute its international Group 1 days. Current term not verified here.",
+  "hba_source": "https://www.sportcal.com/media/hba-media-ties-up-deals-in-hong-kong-and-for-triple-crown",
+  "window": {
+   "start": "2026-12-13T14:00:00+08:00",
+   "end": "2026-12-13T17:30:00+08:00",
+   "basis": "Estimate. Prior editions ran the four Group 1s mid-afternoon (Cup at 16:40 local in 2024).",
+   "confirmed": false
+  },
+  "markets": [
+   "Hong Kong",
+   "Japan",
+   "UK",
+   "Ireland",
+   "Australia"
+  ],
+  "query": "\"Hong Kong International Races\" OR \"Ka Ying Rising\"",
+  "region_query": "(\"Hong Kong\" OR \"Sha Tin\") (typhoon OR \"rainstorm warning\" OR protest OR \"flight cancellations\")",
+  "climate": "December is Hong Kong's dry season: mild, mostly sunny afternoons around 17 to 22 °C.",
+  "silks": "hoops"
+ },
+ {
+  "id": "pegasus",
+  "name": "Pegasus World Cup",
+  "short": "Pegasus",
+  "country": "United States",
+  "venue": "Gulfstream Park, Florida",
+  "timezone": "America/New_York",
+  "lat": 25.981,
+  "lon": -80.139,
+  "start": "2027-01-30",
+  "end": "2027-01-30",
+  "prize": "US$2m feature, US$4.5m card",
+  "source": "https://www.pegasusworldcup.com/news/2027-pegasus-world-cup-announces-4-5-million",
+  "organiser": "1/ST Racing",
+  "hba_link": "HBA has distributed Pegasus World Cup rights internationally in previous editions.",
+  "hba_source": "https://www.sportcal.com/media/hba-media-ties-up-deals-in-hong-kong-and-for-triple-crown",
+  "window": {
+   "start": "2027-01-30T16:30:00-05:00",
+   "end": "2027-01-30T18:00:00-05:00",
+   "basis": "Confirmed NBC and Peacock window from the November 2026 announcement.",
+   "confirmed": true
+  },
+  "markets": [
+   "US",
+   "UK",
+   "Ireland",
+   "Japan"
+  ],
+  "query": "\"Pegasus World Cup\"",
+  "region_query": "(\"Gulfstream Park\" OR \"Hallandale Beach\") (closure OR sale OR decoupling OR hurricane OR flooding)",
+  "climate": "Late January is South Florida's dry season: warm days around 24 °C, rain unusual.",
+  "silks": "sash"
+ },
+ {
+  "id": "saudi",
+  "name": "Saudi Cup",
+  "short": "Saudi Cup",
+  "country": "Saudi Arabia",
+  "venue": "King Abdulaziz Racecourse, Riyadh",
+  "timezone": "Asia/Riyadh",
+  "lat": 24.96,
+  "lon": 46.78,
+  "start": "2027-02-05",
+  "end": "2027-02-06",
+  "prize": "US$20m feature, US$38m+ meeting",
+  "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/",
+  "organiser": "Jockey Club of Saudi Arabia",
+  "hba_link": "HBA managed all broadcast elements of the 2026 Saudi Cup, with coverage on 35 outlets in 200+ territories.",
+  "hba_source": "https://www.hbamedia.tv/global-interest-at-record-level-for-2026-saudi-cup-as-forever-young-retains-his-crown",
+  "window": {
+   "start": "2027-02-06T18:30:00+03:00",
+   "end": "2027-02-06T21:00:00+03:00",
+   "basis": "Estimate. The feature has been run under lights in the evening; 2027 race times are not yet published.",
+   "confirmed": false
+  },
+  "markets": [
+   "Saudi Arabia",
+   "UK",
+   "Ireland",
+   "US",
+   "Japan",
+   "Hong Kong"
+  ],
+  "query": "\"Saudi Cup\" (racing OR racehorse OR jockey OR postponed)",
+  "region_query": "(Riyadh OR \"Saudi Arabia\") (drone OR missile OR Houthi OR \"airspace\" OR \"flight cancellations\" OR \"travel advice\")",
+  "climate": "Riyadh in early February is dry and mild by day, cool after dark when the feature runs, often near 15 °C.",
+  "silks": "quartered",
+  "travel": {
+   "level": "FCDO advises against all but essential travel to Riyadh",
+   "tone": "risk",
+   "updated": "2026-11-18",
+   "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+  }
+ },
+ {
+  "id": "cheltenham",
+  "name": "Cheltenham Festival",
+  "short": "Cheltenham",
+  "country": "United Kingdom",
+  "venue": "Cheltenham Racecourse",
+  "timezone": "Europe/London",
+  "lat": 51.922,
+  "lon": -2.071,
+  "start": "2027-03-16",
+  "end": "2027-03-19",
+  "prize": "28 races over four days",
+  "source": "https://www.thejockeyclub.co.uk/cheltenham-festival/ever-evolving/experience/",
+  "organiser": "The Jockey Club",
+  "hba_link": "Distributed internationally by HBA through its Racecourse Media Group partnership, renewed for three years in December 2024.",
+  "hba_source": "https://sportcal.com/newsletters/hba-media-and-rmg-renew-global-distribution-deal",
+  "window": {
+   "start": "2027-03-17T13:20:00+00:00",
+   "end": "2027-03-17T17:20:00+00:00",
+   "basis": "Typical daily race times (first race 13:20, last 17:20). Shown for Wednesday, the St Patrick's Day card.",
+   "confirmed": false
+  },
+  "markets": [
+   "UK",
+   "Ireland",
+   "US",
+   "Australia"
+  ],
+  "query": "\"Cheltenham Festival\"",
+  "region_query": "Cheltenham (flooding OR frost OR \"waterlogged\" OR \"rail strike\" OR abandoned)",
+  "climate": "Mid-March in the Cotswolds is changeable: highs near 10 °C, frost possible overnight, rain and wind the usual threats to the ground.",
+  "silks": "chevrons"
+ },
+ {
+  "id": "dubai",
+  "name": "Dubai World Cup",
+  "short": "Dubai WC",
+  "country": "United Arab Emirates",
+  "venue": "Meydan Racecourse, Dubai",
+  "timezone": "Asia/Dubai",
+  "lat": 25.153,
+  "lon": 55.303,
+  "start": "2027-03-27",
+  "end": "2027-03-27",
+  "prize": "US$30.5m card, US$12m feature (2026 levels)",
+  "source": "https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-and-31st-edition-of-dubai-world-cup",
+  "organiser": "Dubai Racing Club",
+  "hba_link": "HBA's RMG partnership covers Dubai racing distribution.",
+  "hba_source": "https://sbcnews.co.uk/retail/2024/12/18/rmg-extends-hba-media-deal/",
+  "window": {
+   "start": "2027-03-27T17:30:00+04:00",
+   "end": "2027-03-27T21:30:00+04:00",
+   "basis": "Estimate. The nine-race card runs late afternoon into evening; 2027 race times not yet published.",
+   "confirmed": false
+  },
+  "markets": [
+   "UAE",
+   "UK",
+   "US",
+   "Japan",
+   "Hong Kong"
+  ],
+  "query": "\"Dubai World Cup\" (Meydan OR racing OR racehorse)",
+  "region_query": "(Dubai OR \"United Arab Emirates\") (drone OR missile OR \"airspace closure\" OR \"flight cancellations\" OR \"travel advice\")",
+  "climate": "Late March in Dubai is warm and dry, evenings near 25 °C. Spring storms are rare but flooded the city in 2024.",
+  "silks": "diamond",
+  "travel": {
+   "level": "FCDO does not advise against travel; warns of short-notice attacks and airspace closures",
+   "tone": "caution",
+   "updated": "2026-11-18",
+   "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
+  }
+ },
+ {
+  "id": "national",
+  "name": "Grand National Festival",
+  "short": "Grand National",
+  "country": "United Kingdom",
+  "venue": "Aintree Racecourse",
+  "timezone": "Europe/London",
+  "lat": 53.48,
+  "lon": -2.94,
+  "start": "2027-04-08",
+  "end": "2027-04-10",
+  "prize": "Three days, feature on Saturday 10 April",
+  "source": "https://www.thejockeyclub.co.uk/the-grand-national/about-the-event",
+  "organiser": "The Jockey Club",
+  "hba_link": "Distributed internationally by HBA through its Racecourse Media Group partnership.",
+  "hba_source": "https://advanced-television.com/2021/12/16/racecourse-media-group-hba-media-unite-to-market-british-irish-horseracing/",
+  "window": {
+   "start": "2027-04-10T13:15:00+01:00",
+   "end": "2027-04-10T17:00:00+01:00",
+   "basis": "ITV's afternoon programme usually starts 13:15; the National itself is set for 16:00 BST.",
+   "confirmed": false
+  },
+  "markets": [
+   "UK",
+   "Ireland",
+   "US",
+   "Australia"
+  ],
+  "query": "\"Grand National\" (Aintree OR racing OR horse)",
+  "region_query": "(Aintree OR Liverpool) (flooding OR \"extreme weather\" OR \"rail strike\" OR protest)",
+  "climate": "Early April on Merseyside is cool and showery, highs around 12 °C.",
+  "silks": "braces"
+ }
+]
