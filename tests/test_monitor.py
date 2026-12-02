@@ -153,6 +153,34 @@ class TestNewFeatures(unittest.TestCase):
             self.assertNotIn('hba', f.read_text().lower(), f.name)
 
 
+class TestMarket(unittest.TestCase):
+    def test_implied(self):
+        self.assertAlmostEqual(m.implied('9/4'), 4 / 13); self.assertAlmostEqual(m.implied('8-5'), 5 / 13)
+        self.assertAlmostEqual(m.implied('6.5'), 1 / 6.5); self.assertEqual(m.implied('Evs'), 0.5)
+        with self.assertRaises(ValueError): m.implied('0.9')
+
+    def test_market_view_moves(self):
+        data = {'markets': [{'race_id': 'national', 'race': 'Grand National', 'quotes': [
+            dict(date='2026-10-01', horse='A', price='12/1', publisher='P', source='https://x.example/1'),
+            dict(date='2026-11-20', horse='A', price='9/1', publisher='P', source='https://x.example/2'),
+            dict(date='2026-11-20', horse='B', price='16/1', publisher='P', source='https://x.example/2')]}]}
+        v = m.market_view(data, m.day('2026-12-02'))
+        rows = v['races'][0]['rows']
+        self.assertEqual(rows[0]['horse'], 'A'); self.assertEqual(rows[0]['change'], 2.3); self.assertIsNone(rows[1]['change'])
+        self.assertEqual([x['horse'] for x in v['movers']], ['A'])
+        self.assertEqual(m.market_view(data, m.day('2027-03-01'))['movers'], [])
+
+    def test_markets_file(self):
+        ids = {r['id'] for r in m.read('races.json')}; d = m.read('markets.json')
+        for mk in d['markets']:
+            self.assertIn(mk['race_id'], ids); self.assertTrue(mk['quotes'])
+            for q in mk['quotes']:
+                m.day(q['date']); self.assertTrue(m.url_ok(q['source'])); self.assertTrue(q['publisher'])
+                self.assertTrue(0 < m.implied(q['price']) < 1, q)
+        for u in d['unpriced']:
+            self.assertIn(u['race_id'], ids); m.day(u['checked'])
+
+
 class TestFeeds(unittest.TestCase):
     def test_outlook_parses_multi_venue(self):
         races = m.read('races.json')[:2]

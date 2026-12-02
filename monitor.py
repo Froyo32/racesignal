@@ -330,6 +330,42 @@ def check_watch(w, prev, today):
     return state, alerts
 
 
+# ---------------------------------------------------------------- market
+def implied(price):
+    """Implied chance (0-1) from a fractional (9/4), US (8-5), decimal (6.5) or evens price. Ignores the bookmaker's margin."""
+    t = str(price).strip().lower()
+    if t in ('evs', 'evens', 'even', 'ev'): return 0.5
+    m = re.fullmatch(r'(\d+(?:\.\d+)?)\s*[/-]\s*(\d+(?:\.\d+)?)', t)
+    if m:
+        a, b = float(m.group(1)), float(m.group(2))
+        return b / (a + b)
+    d = float(t)
+    if d <= 1: raise ValueError(f'Bad price: {price}')
+    return 1 / d
+
+
+def market_view(data, today=None, recent_days=45):
+    """Per race: each horse's price history, latest implied chance and the move since the previous report."""
+    today = today or dt.date.today(); out = []; movers = []
+    for mk in data.get('markets', []):
+        by = {}
+        for q in sorted(mk['quotes'], key=lambda q: q['date']):
+            by.setdefault(q['horse'], []).append(dict(q, pct=round(100 * implied(q['price']), 1)))
+        rows = []
+        for h, hist in by.items():
+            last = hist[-1]; prev = hist[-2] if len(hist) > 1 else None
+            ch = round(last['pct'] - prev['pct'], 1) if prev else None
+            rows.append(dict(horse=h, price=last['price'], pct=last['pct'], date=last['date'], source=last['source'], publisher=last['publisher'],
+                             bookmaker=last.get('bookmaker'), change=ch, prev_price=prev['price'] if prev else None, prev_date=prev['date'] if prev else None,
+                             history=[dict(date=x['date'], pct=x['pct'], price=x['price']) for x in hist]))
+            if ch is not None and (abs(ch) >= 2 or abs(ch) >= 0.3 * prev['pct']) and (today - day(last['date'])).days <= recent_days:
+                movers.append(dict(race_id=mk['race_id'], race=mk['race'], **rows[-1]))
+        rows.sort(key=lambda r: -r['pct'])
+        out.append(dict(race_id=mk['race_id'], race=mk['race'], latest=max(q['date'] for q in mk['quotes']), rows=rows))
+    movers.sort(key=lambda r: -abs(r['change']))
+    return dict(note=data.get('note', ''), races=out, movers=movers, unpriced=data.get('unpriced', []))
+
+
 # ---------------------------------------------------------------- racecards
 
 def apply_racecards(races, cards):
@@ -470,7 +506,7 @@ def run(offline=False):
     score_history[now.date().isoformat()] = {rid: dict(risk=e['scores']['risk'], opportunity=e['scores']['opportunity']) for rid, e in analysis['races'].items()}
     score_history = dict(sorted(score_history.items())[-180:])
     snapshot = dict(generated_at=iso(), score_history=score_history, changelog=read('changelog.json'), stories=stories, watch_state=watch_state, watch=read('watch.json'),
-                    lead=read('lead.json'), predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
+                    lead=read('lead.json'), predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), market=market_view(read('markets.json'), now.date()), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
                     fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'), outlook=venue_outlook, market_tz=MARKET_TZ, alerts=alerts, weather=forecasts, clashes=clashes(races, fixtures), feed_status=status, config=cfg)
     build(snapshot)
     print(f"Built {len(races)} races, {len(alerts)} evidence items, {len(snapshot['clashes'])} calendar comparisons; {sum(s['state'] == 'Error' for s in status)} feed errors.")

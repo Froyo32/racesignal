@@ -87,6 +87,18 @@ Local times are 24-hour venue time. The site then replaces the estimated broadca
 
 `data/base_rates.json` holds each meeting's history: editions run, disruptions, and the favourite's record in the feature race. Each entry's `gaps` list says what is missing. Fill at most one gap per run, from a source you opened, and remove that gap from the list. Then check that the ratings of any cancellation, postponement or field factor are consistent with the history: a meeting that has run every year for a decade needs specific evidence to rate postponement above 2.
 
+### Betting market
+
+`data/markets.json` records prices for each meeting's feature races as reported in the racing and betting press. It is how the site shows what the market thinks without a betting account or a data feed.
+
+- Search for new price reports for every meeting that has not run (for example "Gold Cup 2027 odds", "Hong Kong Mile odds", "Saudi Cup ante-post"). Prefer reports that name the bookmaker and the date the prices were correct.
+- Add a quote for each of the leading four to six horses: `{"date": "date the prices were correct", "horse": "...", "price": "9/4", "bookmaker": "bet365 or null", "publisher": "...", "source": "URL you opened"}`. Prices can be fractional (9/4), decimal (6.5), US (8-5) or "Evs".
+- Use the date the article gives for the prices, not today's date. If a page gives no clear date, do not use it.
+- Never estimate, average or invent a price, and never copy prices from a bookmaker's own betting page; use published reporting only.
+- If a quote is very different from other reports on the same date (for example 4/1 against 12/1), check a second report before adding it.
+- When a market that was unpriced gets its first report, move it from `unpriced` into `markets`. Update `checked` on the remaining `unpriced` entries.
+- A significant move (the site flags 2 percentage points, or 30% of the previous implied chance) should be explained in the change log if you can find the reason: a workout, an injury, a jockey booking, a change of plan.
+
 ### Source tiers
 
 If a source that appears often is unrated, add its domain to the right list in `data/sources.json`: `official` (governments, organisers, regulators, state news agencies), `racing` (specialist racing press) or `general` (mainstream media). Only add a domain you can identify with confidence.

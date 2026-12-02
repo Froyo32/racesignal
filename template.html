@@ -75,6 +75,23 @@ th{font-size:12.5px;font-weight:600;color:var(--ink-2);text-align:left;padding:0
 td{padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .scroll{overflow-x:auto}
 .empty{color:var(--ink-2);padding:12px 0}
+.mkt{display:grid;gap:22px}
+.mkt h3{font:500 19px/1.2 var(--serif);color:var(--royal-deep);margin:0 0 2px}
+.mkt .when{font-size:12.5px;color:var(--ink-2);margin-bottom:8px}
+.mkt table{width:100%;border-collapse:collapse;font-size:14px}
+.mkt td,.mkt th{padding:7px 8px 7px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.mkt th{font-size:12px;font-weight:600;color:var(--ink-2)}
+.mkt .pr{font:600 15px/1 var(--serif);white-space:nowrap}
+.bar{height:8px;border-radius:4px;background:var(--royal-tint);min-width:70px;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:4px;background:var(--royal)}
+.mv{font-size:12.5px;font-weight:600;white-space:nowrap}
+.mv.in{color:var(--royal)}.mv.out{color:var(--caution)}.mv.flat{color:var(--ink-2);font-weight:400}
+.movers{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.mover{border:1px solid var(--line);border-left:4px solid var(--royal);border-radius:6px;padding:12px 14px}
+.mover.out{border-left-color:var(--caution)}
+.mover .h{font:500 18px/1.2 var(--serif);color:var(--royal-deep)}
+.mover .r{font-size:12.5px;color:var(--ink-2);margin:2px 0 8px}
+
 .cloth{display:inline-grid;place-items:center;width:30px;height:34px;background:var(--royal);color:#fff;font:600 17px/1 var(--serif);border-radius:3px 3px 8px 8px;flex:none}
 .page-h{font:500 clamp(30px,3.6vw,44px)/1.08 var(--serif);letter-spacing:-.6px;color:var(--royal-deep)}
 .page-sub{color:var(--ink-2);margin-top:10px;max-width:72ch}
@@ -519,6 +536,8 @@ function today(){
     <div class="news">${stories.map(storyCard).join('')||'<p class="empty">No news in the last five days.</p>'}</div>
   </section>
 
+  <section class="sec"><div class="sec-head"><h2>Market moves</h2><p>Biggest price changes between the latest two reports for each horse. A shortening price means money or opinion is coming for the horse.</p></div>${moversHTML()}</section>
+
   <section class="sec"><div class="sec-head"><h2>Going and weather</h2><p>${esc(wxSource())}. Racecourses publish the official going; rainfall here is a guide to the ground.</p></div>
     <div class="venues">${up.map(venueCard).join('')}</div>
   </section>
@@ -594,6 +613,7 @@ function meetings(){
       <div><div class="big">${esc(a.confidence)}</div><div class="cap">Confidence in this read<br>${a.confidence==='Low'?'Moving fast; reviewed daily':a.confidence==='Medium'?'Key facts still open':'Few open questions'}</div></div>
     </div>
     <div class="reviewed"><span>Last reviewed <b>${esc(fmtDate(a.reviewed||A.as_of,{day:'numeric',month:'short',year:'numeric'}))}</b></span><span>Risk trend ${spark(r.id)}${trendText(r.id)}</span></div>
+    <section class="sec"><div class="sec-head"><h2>Betting market</h2><p>What the market thinks, from prices reported in the racing and betting press</p></div>${marketHTML(r.id)}</section>
     <section class="sec"><div class="sec-head"><h2>History</h2><p>Base rates from the last decade, so the ratings start from what usually happens</p></div>${baseRatesHTML(r.id)}</section>
     <section class="sec"><div class="sec-head"><h2>Storylines</h2></div><div class="stories">${a.storylines.map(x=>`<span>${esc(x)}</span>`).join('')}</div></section>
     <section class="sec"><div class="sec-head"><h2>What could change the meeting</h2><p>Each factor is rated 1 to 5 for likelihood and impact. Numbers in the grid match the list.</p></div>
@@ -723,6 +743,21 @@ function record(){
   ${P.slice().sort((a,b)=>byId(a.race_id).start.localeCompare(byId(b.race_id).start)).map(p=>{const r=byId(p.race_id);return `<section class="sec"><div class="sec-head"><h2>${raceSilks(r,28)} ${esc(r.name)}</h2><p>Logged ${esc(fmtDate(p.logged))} · race ${esc(fmtDate(r.start))}</p></div><p style="font:400 17px/1.55 var(--serif)"><b>Most likely outcome:</b> ${esc(p.call)}</p>
    <ul class="claims">${p.claims.map(c=>`<li><span class="mark ${c.outcome===true?'y':c.outcome===false?'n':'p'}">${c.outcome===true?'✓':c.outcome===false?'✗':'?'}</span><div><div>${esc(c.text)}</div><div class="small muted">${c.outcome===null||c.outcome===undefined?'Pending':c.outcome?'Right':'Wrong'}${c.note?' · '+esc(c.note):''} ${c.source?link(c.source,'Source'):''}</div></div></li>`).join('')}</ul></section>`}).join('')}`;
 }
+const MKT=D.market||{races:[],movers:[],unpriced:[]};
+function moveText(r){if(r.change==null)return '<span class="mv flat">First report</span>';if(Math.abs(r.change)<0.5)return `<span class="mv flat">Unchanged since ${esc(fmtDate(r.prev_date,{day:'numeric',month:'short'}))}</span>`;
+  const inn=r.change>0;return `<span class="mv ${inn?'in':'out'}" title="Was ${esc(r.prev_price)} on ${esc(fmtDate(r.prev_date,{day:'numeric',month:'short'}))}">${inn?'▲ Shortened':'▼ Drifted'} ${Math.abs(r.change).toFixed(1)} pts</span>`}
+function sparkPct(h){if(!h||h.length<2)return '';const w=70,ht=20,vals=h.map(x=>x.pct),mx=Math.max(...vals),mn=Math.min(...vals),rg=(mx-mn)||1;
+  const pts=vals.map((v,i)=>`${(i*(w-4)/(vals.length-1)+2).toFixed(1)},${(ht-2-(v-mn)/rg*(ht-4)).toFixed(1)}`).join(' ');
+  return `<svg width="${w}" height="${ht}" viewBox="0 0 ${w} ${ht}" aria-label="Implied chance over time"><polyline points="${pts}" fill="none" stroke="var(--royal)" stroke-width="1.6"/></svg>`}
+function marketHTML(id){const ms=MKT.races.filter(m=>m.race_id===id),un=MKT.unpriced.filter(u=>u.race_id===id);
+  if(!ms.length&&!un.length)return '<p class="empty">No market reports yet.</p>';
+  return `<div class="mkt">${ms.map(m=>`<div><h3>${esc(m.race)}</h3><div class="when">Latest report ${esc(fmtDate(m.latest,{day:'numeric',month:'short',year:'numeric'}))}</div>
+   <div class="scroll"><table><thead><tr><th>Horse</th><th>Price</th><th>Implied chance</th><th>Move</th><th>Trend</th><th>Reported by</th></tr></thead><tbody>${m.rows.map(r=>`<tr><td><b>${esc(r.horse)}</b></td><td class="pr">${esc(r.price)}</td><td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="width:90px"><i style="width:${Math.min(100,r.pct)}%"></i></div><span>${r.pct.toFixed(0)}%</span></div></td><td>${moveText(r)}</td><td>${sparkPct(r.history)}</td><td class="small">${link(r.source,r.publisher)}${r.bookmaker?`<div class="muted">${esc(r.bookmaker)}, ${esc(fmtDate(r.date,{day:'numeric',month:'short'}))}</div>`:`<div class="muted">${esc(fmtDate(r.date,{day:'numeric',month:'short'}))}</div>`}</td></tr>`).join('')}</tbody></table></div></div>`).join('')}
+   ${un.map(u=>`<p class="small"><b>${esc(u.race)}:</b> ${esc(u.note)} ${u.source?link(u.source,'Source'):''} <span class="muted">Checked ${esc(fmtDate(u.checked,{day:'numeric',month:'short'}))}.</span></p>`).join('')}
+   <p class="small muted">${esc(MKT.note)} Implied chance converts the price to a percentage and ignores the bookmaker's margin, so a field adds up to more than 100%. Moves compare the two most recent reports, which may come from different bookmakers.</p></div>`}
+function moversHTML(){const mv=MKT.movers.filter(m=>!isPast(byId(m.race_id))).slice(0,4);
+  if(!mv.length)return '<p class="empty">No significant price moves in recent market reports.</p>';
+  return `<div class="movers">${mv.map(m=>`<div class="mover ${m.change<0?'out':''}"><div class="h">${esc(m.horse)}</div><div class="r">${esc(m.race)}</div><div><span class="pr" style="font:600 20px/1 var(--serif)">${esc(m.prev_price)} → ${esc(m.price)}</span></div><div style="margin-top:6px">${moveText(m)}</div><div class="small muted" style="margin-top:4px">${esc(fmtDate(m.prev_date,{day:'numeric',month:'short'}))} to ${esc(fmtDate(m.date,{day:'numeric',month:'short'}))} · ${link(m.source,m.publisher)} · <a href="#" data-go="${esc(m.race_id)}">Open meeting</a></div></div>`).join('')}</div>`}
 function baseRatesHTML(id){const b=(D.base_rates||[]).find(x=>x.race_id===id);if(!b)return '<p class="empty">No history compiled yet.</p>';
   return `<div class="hist"><div><b>${b.ran} of ${b.editions}</b><span class="small muted">editions run, ${esc(b.period)}</span></div><div><b>${b.disrupted.length}</b><span class="small muted">disrupted or cancelled editions in that period</span></div><div><b>${b.favourite?`${b.favourite.won} of ${b.favourite.of}`:'–'}</b><span class="small muted">${b.favourite?`favourites won the ${esc(b.favourite.race)}, ${esc(b.favourite.period)}`:'favourite record not compiled yet'}</span></div></div>
   <ul class="ticks" style="margin-top:14px">${b.disrupted.map(x=>`<li><b>${x.year}:</b> ${esc(x.event)} ${link(x.source,'Source')}</li>`).join('')}${b.older?`<li class="muted">${esc(b.older)} ${b.older_source?link(b.older_source,'Source'):''}</li>`:''}${b.favourite?`<li class="muted">Favourite record ${link(b.favourite.source,'source')}.</li>`:''}${b.gaps.map(g=>`<li class="muted">Gap: ${esc(g)}</li>`).join('')}</ul>`}
