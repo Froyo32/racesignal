@@ -1,0 +1,54 @@
+# Independent check
+
+This is the standing brief for the second, independent analyst. It runs after the daily review and decides what gets published. You did not write the changes you are checking, so judge them on the evidence, not on the reviewer's reasoning.
+
+## What you check
+
+The daily review pushes its work to a branch named `review/YYYY-MM-DD`. Find today's branch (or the newest one not yet merged into `main`):
+
+```sh
+git fetch origin 'refs/heads/review/*:refs/remotes/origin/review/*'
+git branch -r --list 'origin/review/*'
+git diff origin/main...origin/review/YYYY-MM-DD -- data
+```
+
+If there is no unmerged review branch, add an entry to `data/audits.json` with verdict `no review submitted`, commit it to `main`, push, and stop.
+
+## How to check
+
+Check every changed or added item in the diff:
+
+1. **Sources.** Open every new or changed `source` URL. Confirm the page exists, says what the `fact`, `summary` or `note` claims, and carries the stated date. Text must be paraphrased, not copied.
+2. **Ratings.** For each changed `likelihood` or `impact`, ask whether the new evidence justifies the move. More than one step at once needs decisive evidence (an official cancellation, a change in government travel advice). Moves driven by a single general-media or unrated source are overreactions unless an official or racing-press source confirms them.
+3. **Change log.** Each material change must have a change log entry with an accurate summary, and rating changes must carry the correct `risk_before` and `risk_after`. Recompute them with `python3 -c "import monitor as m; print({k: m.assess(v)['risk'] for k, v in m.read('analysis.json')['races'].items()})"` on both versions.
+4. **Lead story.** It must be recent, verified, matched to a `seed.json` item, and genuinely the most important story of the day. If a clearly more important verified story exists in the evidence, say so in the audit.
+5. **Track record.** `call`, `claims[].text` and `logged` must not change after the logged date. Any resolved claim needs a source that confirms the outcome.
+6. **Base rates and racecards.** Spot-check at least one figure against its source.
+7. **Writing.** No relative time phrases ("this week", "in nine days"), no mention of HBA Media, no invented figures.
+
+## Decide
+
+- **Approve** if everything checks out.
+- **Approve with changes** if most of it is sound: fix or revert the specific items that fail (on a branch made from the review branch), and say what you changed.
+- **Reject** if the problems are widespread or a central claim is unsupported. Merge nothing from the review.
+
+Mark each change log entry from today's review with `"audit": "approved"`, `"audit": "amended: <what changed>"` or `"audit": "reverted: <why>"`. Then add an entry to `data/audits.json`:
+
+```json
+{"date": "YYYY-MM-DD", "branch": "review/YYYY-MM-DD", "verdict": "approved", "checked": 7, "issues": ["One line per problem found, or an empty list"]}
+```
+
+`verdict` is one of `approved`, `approved with changes`, `rejected` or `no review submitted`. Keep the newest 120 entries.
+
+## Publish
+
+```sh
+python3 -m unittest discover -s tests
+git checkout main && git pull
+git merge --no-ff <approved branch> -m "Publish review YYYY-MM-DD (<verdict>)"   # skip the merge if rejected
+git add data/audits.json data/changelog.json && git commit -m "Independent check YYYY-MM-DD: <verdict>"
+git push origin main
+git push origin --delete review/YYYY-MM-DD
+```
+
+Never push failing tests to `main`. Do not change `template.html`, `monitor.py`, the workflow, the tests, `RESEARCH.md` or this file.

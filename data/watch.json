@@ -1,0 +1,86 @@
+[
+ {
+  "id": "fcdo-saudi",
+  "race_id": "saudi",
+  "name": "FCDO travel advice: Saudi Arabia",
+  "kind": "govuk",
+  "url": "https://www.gov.uk/api/content/foreign-travel-advice/saudi-arabia",
+  "page": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+  "priority": "Critical"
+ },
+ {
+  "id": "fcdo-uae",
+  "race_id": "dubai",
+  "name": "FCDO travel advice: UAE",
+  "kind": "govuk",
+  "url": "https://www.gov.uk/api/content/foreign-travel-advice/united-arab-emirates",
+  "page": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+  "priority": "Critical"
+ },
+ {
+  "id": "fcdo-hk",
+  "race_id": "hkir",
+  "name": "FCDO travel advice: Hong Kong",
+  "kind": "govuk",
+  "url": "https://www.gov.uk/api/content/foreign-travel-advice/hong-kong",
+  "page": "https://www.gov.uk/foreign-travel-advice/hong-kong",
+  "priority": "Review"
+ },
+ {
+  "id": "fcdo-usa",
+  "race_id": "pegasus",
+  "name": "FCDO travel advice: USA",
+  "kind": "govuk",
+  "url": "https://www.gov.uk/api/content/foreign-travel-advice/usa",
+  "page": "https://www.gov.uk/foreign-travel-advice/usa",
+  "priority": "Review"
+ },
+ {
+  "id": "hkjc-news",
+  "race_id": "hkir",
+  "name": "Hong Kong Jockey Club racing news",
+  "kind": "links",
+  "url": "https://racingnews.hkjc.com/english/",
+  "priority": "Review"
+ },
+ {
+  "id": "jcsa-home",
+  "race_id": "saudi",
+  "name": "Jockey Club of Saudi Arabia",
+  "kind": "links",
+  "url": "https://jcsa.sa/en/",
+  "priority": "Review"
+ },
+ {
+  "id": "drc-press",
+  "race_id": "dubai",
+  "name": "Dubai Racing Club press releases",
+  "kind": "links",
+  "url": "https://dubairacingclub.com/press-releases/",
+  "priority": "Review"
+ },
+ {
+  "id": "pegasus-news",
+  "race_id": "pegasus",
+  "name": "Pegasus World Cup news",
+  "kind": "links",
+  "url": "https://www.pegasusworldcup.com/news",
+  "priority": "Review"
+ },
+ {
+  "id": "cheltenham-news",
+  "race_id": "cheltenham",
+  "name": "Cheltenham Racecourse news",
+  "kind": "links",
+  "url": "https://www.thejockeyclub.co.uk/cheltenham/",
+  "priority": "Review"
+ },
+ {
+  "id": "aintree-news",
+  "race_id": "national",
+  "name": "Aintree Racecourse news",
+  "kind": "links",
+  "url": "https://www.thejockeyclub.co.uk/aintree/",
+  "priority": "Review"
+ }
+]

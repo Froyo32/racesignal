@@ -86,6 +86,73 @@ class TestScoring(unittest.TestCase):
         for x in m.read('seed.json') + m.read('fixtures.json') + m.read('races.json') + m.read('key_dates.json') + m.read('horses.json'): self.assertTrue(m.url_ok(x['source']), x.get('id') or x.get('name') or x.get('title'))
 
 
+class TestNewFeatures(unittest.TestCase):
+    def test_tiers(self):
+        self.assertEqual(m.tier_of({'source': 'https://www.gov.uk/foreign-travel-advice/saudi-arabia'}), 1)
+        self.assertEqual(m.tier_of({'source': 'https://www.racingpost.com/news/x'}), 2)
+        self.assertEqual(m.tier_of({'source': 'https://www.bbc.co.uk/sport/x'}), 3)
+        self.assertEqual(m.tier_of({'source': 'https://unknown-blog.example/x'}), 4)
+        self.assertEqual(m.tier_of({'source': 'https://news.google.com/rss/x', 'source_domain': 'www.sportinglife.com'}), 2)
+
+    def test_story_grouping_best_source_first(self):
+        d = '2026-12-02'
+        items = [dict(id='a', race_id='hkir', title='Ka Ying Rising pleases trainer Hayes with impressive gallop', date=d, tier=4),
+                 dict(id='b', race_id='hkir', title='Ka Ying Rising pleases Hayes with impressive gallop', date=d, tier=2),
+                 dict(id='c', race_id='hkir', title='Benvenuto Cellini arrives in Hong Kong', date=d, tier=1),
+                 dict(id='d', race_id='saudi', title='Ka Ying Rising pleases trainer Hayes with impressive gallop', date=d, tier=3)]
+        st = m.group_stories(items, today=m.day(d))
+        grouped = next(s for s in st if 'a' in s['members'])
+        self.assertEqual(grouped['lead'], 'b'); self.assertEqual(sorted(grouped['members']), ['a', 'b'])
+        self.assertEqual(len(st), 3)
+
+    def test_page_links(self):
+        html = '<a href="/english/2026/12/02/story">Overseas contenders arrive for the big day</a><a href="/x">Home</a>'
+        self.assertEqual(m.page_links(html, 'https://racingnews.hkjc.com/english/'), {'Overseas contenders arrive for the big day': 'https://racingnews.hkjc.com/english/2026/12/02/story'})
+
+    def test_watch_baseline_then_change(self):
+        w = dict(id='t', race_id='hkir', name='Test page', kind='links', url='https://example.com/news', priority='Review')
+        with patch.object(m, 'fetch_text', return_value='<a href="/a">First headline on the news page</a>'):
+            st, al = m.check_watch(w, {}, '2026-12-02'); self.assertEqual(al, [])
+        with patch.object(m, 'fetch_text', return_value='<a href="/a">First headline on the news page</a><a href="/b">Second brand new headline appears today</a>'):
+            st2, al2 = m.check_watch(w, st, '2026-12-02')
+        self.assertEqual([a['title'] for a in al2], ['Second brand new headline appears today']); self.assertEqual(al2[0]['tier'], 1)
+
+    def test_govuk_change(self):
+        w = dict(id='f', race_id='saudi', name='FCDO travel advice: Saudi Arabia', kind='govuk', url='u', page='https://www.gov.uk/x', priority='Critical')
+        import json as j
+        with patch.object(m, 'fetch_text', return_value=j.dumps({'public_updated_at': '2026-12-05T10:00:00Z', 'details': {'change_description': 'Removed advice against travel to Riyadh.'}})):
+            st, al = m.check_watch(w, {'key': '2026-11-18T16:32:22Z'}, '2026-12-05')
+        self.assertEqual(al[0]['priority'], 'Critical'); self.assertIn('Riyadh', al[0]['fact'])
+
+    def test_racecard_confirms_window(self):
+        races = m.apply_racecards(m.read('races.json'), [{'race_id': 'hkir', 'races': [{'name': 'Vase', 'local_time': '14:30'}, {'name': 'Cup', 'local_time': '16:40'}]}])
+        w = next(r for r in races if r['id'] == 'hkir')['window']
+        self.assertTrue(w['confirmed']); self.assertEqual(w['start'], '2026-12-13T14:30:00+08:00'); self.assertEqual(w['end'], '2026-12-13T16:55:00+08:00')
+
+    def test_predictions_shape(self):
+        ids = {r['id'] for r in m.read('races.json')}
+        for p in m.read('predictions.json'):
+            self.assertIn(p['race_id'], ids); m.day(p['logged']); self.assertTrue(p['claims'])
+            for c in p['claims']:
+                self.assertIn(c['outcome'], (None, True, False))
+                if c['outcome'] is not None: self.assertTrue(m.url_ok(c['source']), c['id'])
+
+    def test_base_rates_shape(self):
+        for b in m.read('base_rates.json'):
+            self.assertLessEqual(b['ran'], b['editions'])
+            for x in b['disrupted']: self.assertTrue(m.url_ok(x['source']))
+            if b['favourite']: self.assertLessEqual(b['favourite']['won'], b['favourite']['of']); self.assertTrue(m.url_ok(b['favourite']['source']))
+
+    def test_lead_story(self):
+        for l in m.read('lead.json'):
+            m.day(l['date']); self.assertTrue(m.url_ok(l['source'])); self.assertTrue(l['why'])
+
+    def test_no_hba_mentions(self):
+        import pathlib as pl
+        for f in list((pl.Path(m.ROOT) / 'data').glob('*.json')) + [pl.Path(m.ROOT) / 'template.html']:
+            self.assertNotIn('hba', f.read_text().lower(), f.name)
+
+
 class TestFeeds(unittest.TestCase):
     def test_outlook_parses_multi_venue(self):
         races = m.read('races.json')[:2]

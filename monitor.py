@@ -230,15 +230,121 @@ def google_news(race, days=7):
     for item in root.iter('item'):
         title = (item.findtext('title') or '').strip(); link = (item.findtext('link') or '').strip()
         src = item.find('source'); publisher = (src.text if src is not None and src.text else '').strip()
+        src_url = src.get('url', '') if src is not None else ''
         if publisher and title.endswith(' - ' + publisher): title = title[: -len(publisher) - 3].strip()
         if not title or not url_ok(link) or not racing_headline(title): continue
         try: stamp = email.utils.parsedate_to_datetime(item.findtext('pubDate')).date().isoformat()
         except Exception: stamp = 'Unknown'
         cat, p, imp = classify(title)
         key = hashlib.sha256((race['id'] + '|' + re.sub(r'\W+', ' ', title.lower()).strip()).encode()).hexdigest()[:20]
-        out.append(dict(id=key, race_id=race['id'], category=cat, priority=p, title=title[:350], fact='', implication=imp, source=link, publisher=publisher or 'Google News',
+        out.append(dict(id=key, race_id=race['id'], category=cat, priority=p, title=title[:350], fact='', implication=imp, source=link, source_domain=urllib.parse.urlsplit(src_url).netloc, publisher=publisher or 'Google News',
                         date=stamp, evidence='Google News search result; headline only, unverified', origin='Google News', collected_at=iso()))
     return out[:15]
+
+
+# ---------------------------------------------------------------- source tiers and story grouping
+
+def host(url):
+    h = urllib.parse.urlsplit(url or '').netloc.lower().split(':')[0]
+    return h[4:] if h.startswith('www.') else h
+
+
+def tier_of(item, cfg=None):
+    """1 official, 2 specialist racing press, 3 general media, 4 unrated."""
+    cfg = cfg or read('sources.json')
+    for h in (item.get('source_domain') or '', host(item.get('source'))):
+        h = h.lower().removeprefix('www.')
+        if not h or h == 'news.google.com': continue
+        for n, key in ((1, 'official'), (2, 'racing'), (3, 'general')):
+            if any(h == d or h.endswith('.' + d) for d in cfg[key]): return n
+    return cfg['publishers'].get(item.get('publisher', ''), 4)
+
+
+STOP = set('the a an and or of to in on at for with by from as is are was be after before over into his her their its new says said will can could may than more up out ahead set his this that it'.split())
+
+
+def tokens(title):
+    return {w for w in re.findall(r"[a-z0-9']+", title.lower()) if len(w) > 2 and w not in STOP}
+
+
+def group_stories(items, days=5, today=None, threshold=0.45):
+    """Cluster near-duplicate headlines about the same meeting. Each story lists the best
+    source first (lowest tier, then earliest), so ten outlets on one trial show as one item."""
+    today = today or dt.date.today()
+    cut = (today - dt.timedelta(days=days)).isoformat()
+    pool = [a for a in items if a.get('date', '') >= cut and a.get('date') != 'Unknown' and 'checked date' not in (a.get('evidence') or '')]
+    stories = []
+    for a in sorted(pool, key=lambda x: (x.get('tier', 4), x.get('date', ''))):
+        t = tokens(a['title'])
+        for st in stories:
+            if st['race_id'] != a.get('race_id'): continue
+            u = st['_tok']
+            if t and len(t & u) / len(t | u) >= threshold:
+                st['members'].append(a['id']); st['_tok'] = u | t; st['latest'] = max(st['latest'], a.get('date', '')); break
+        else:
+            stories.append(dict(id='story-' + a['id'], race_id=a.get('race_id'), lead=a['id'], members=[a['id']], latest=a.get('date', ''), _tok=t))
+    for st in stories: st.pop('_tok')
+    return sorted(stories, key=lambda s: s['latest'], reverse=True)
+
+
+# ---------------------------------------------------------------- page watchers
+
+def fetch_text(url, limit=3_000_000):
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (RaceSignal page watcher)', 'Accept': 'text/html,application/json'})
+    with urllib.request.urlopen(req, timeout=25) as r: return r.read(limit).decode('utf-8', 'replace')
+
+
+def page_links(html, base):
+    """Visible link texts of five or more words: on news pages these are the headlines."""
+    out = {}
+    for href, inner in re.findall(r'<a\b[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', html, re.I | re.S):
+        text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', inner)).strip()
+        text = re.sub(r'&amp;', '&', text); text = re.sub(r'&#0?39;|&rsquo;|&lsquo;', "'", text); text = re.sub(r'&[a-z]+;', ' ', text).strip()
+        if len(text.split()) < 5 or len(text) > 200: continue
+        url = urllib.parse.urljoin(base, href)
+        if url_ok(url): out.setdefault(text, url)
+    return out
+
+
+def check_watch(w, prev, today):
+    """Return (new_state, alerts). The first successful check only records a baseline."""
+    alerts = []
+    if w['kind'] == 'govuk':
+        data = json.loads(fetch_text(w['url']))
+        stamp = data.get('public_updated_at') or data.get('updated_at')
+        note = (data.get('details') or {}).get('change_description') or data.get('change_note') or 'Page updated.'
+        state = dict(key=stamp, note=note.strip(), checked_at=iso(), ok=True)
+        if prev.get('key') and stamp and stamp != prev.get('key'):
+            alerts.append(dict(id=f"watch-{w['id']}-{stamp[:19]}", race_id=w['race_id'], category='Geopolitical', priority=w['priority'],
+                               title=f"{w['name']} changed", fact=f"Updated {stamp[:10]}: {note.strip()}", implication='Official advice changed. Read the full page and recheck the travel factor in the dossier.',
+                               source=w['page'], publisher='FCDO', date=stamp[:10], evidence='Official page change detected automatically', origin='Page watch', tier=1))
+        return state, alerts
+    links = page_links(fetch_text(w['url']), w['url'])
+    seen = set(prev.get('items', []))
+    state = dict(items=sorted(set(links) | seen)[-400:], checked_at=iso(), ok=True, count=len(links))
+    if prev.get('items'):
+        for text in [t for t in links if t not in seen][:6]:
+            alerts.append(dict(id='watch-' + hashlib.sha256((w['id'] + text).encode()).hexdigest()[:18], race_id=w['race_id'], category='Organiser', priority=w['priority'],
+                               title=text, fact=f"New on {w['name']}.", implication='New item on an official page. Open it to see whether it changes fields, times or the meeting itself.',
+                               source=links[text], publisher=w['name'], date=today, evidence='Official page change detected automatically', origin='Page watch', tier=1))
+    return state, alerts
+
+
+# ---------------------------------------------------------------- racecards
+
+def apply_racecards(races, cards):
+    """Once an organiser publishes race times, replace the estimated feature window with the real one."""
+    by = {c['race_id']: c for c in cards}
+    for r in races:
+        c = by.get(r['id'])
+        times = [x['local_time'] for x in (c or {}).get('races', []) if x.get('local_time')]
+        if not times: continue
+        d = c.get('date') or r['start']; tz = ZoneInfo(r['timezone'])
+        first = dt.datetime.fromisoformat(f"{d}T{min(times)}").replace(tzinfo=tz)
+        last = dt.datetime.fromisoformat(f"{d}T{max(times)}").replace(tzinfo=tz) + dt.timedelta(minutes=15)
+        r['window'] = dict(start=first.isoformat(), end=last.isoformat(), confirmed=True,
+                           basis=f"Official race times from the published racecard ({len(times)} races, first {min(times)}, last {max(times)} local).")
+    return races
 
 
 # ---------------------------------------------------------------- weather
@@ -279,11 +385,11 @@ def build(snapshot):
 
 
 def run(offline=False):
-    now = dt.datetime.now(UTC); races = read('races.json'); cfg = read('config.json'); fixtures = read('fixtures.json')
+    now = dt.datetime.now(UTC); races = apply_racecards(read('races.json'), read('racecards.json')); cfg = read('config.json'); fixtures = read('fixtures.json')
     analysis = read('analysis.json'); themes = read('themes.json')
     for rid, entry in analysis['races'].items(): entry['scores'] = assess(entry)
     path = ROOT / 'site' / 'snapshot.json'; previous = json.loads(path.read_text()) if path.exists() else {}
-    history = {a['id']: a for a in previous.get('alerts', []) if a.get('origin') in ('GDELT', 'Google News')}
+    history = {a['id']: a for a in previous.get('alerts', []) if a.get('origin') in ('GDELT', 'Google News', 'Page watch')}
     status = []; forecasts = {}; alerts = [dict(a, origin='Research snapshot') for a in read('seed.json')]; old_weather = previous.get('weather', {})
     jobs = []
     for r in races:
@@ -334,6 +440,18 @@ def run(offline=False):
         except Exception as e:
             status.append(dict(race_id=None, feed=kind, state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:180]}'))
         time.sleep(20)
+    watch_state = previous.get('watch_state', {})
+    for w in read('watch.json'):
+        if offline: break
+        prev = watch_state.get(w['id'], {})
+        try:
+            st, found = check_watch(w, prev, now.date().isoformat())
+            for x in found: history[x['id']] = x
+            watch_state[w['id']] = st
+            status.append(dict(race_id=w['race_id'], feed='watch:' + w['name'], state=f'OK · {len(found)} changes' if prev else 'Baseline recorded', checked_at=iso(), error=None))
+        except Exception as e:
+            watch_state[w['id']] = dict(prev, ok=False, error=f'{type(e).__name__}: {str(e)[:160]}', checked_at=iso())
+            status.append(dict(race_id=w['race_id'], feed='watch:' + w['name'], state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:160]}'))
     venue_outlook = previous.get('outlook', {})
     if not offline:
         try:
@@ -344,10 +462,15 @@ def run(offline=False):
     cutoff = (now.date() - dt.timedelta(days=30)).isoformat()
     history = {k: a for k, a in history.items() if a.get('date', '') >= cutoff or a.get('date') == 'Unknown'}
     alerts += sorted(history.values(), key=lambda a: a.get('collected_at', ''), reverse=True)[:500]
+    src_cfg = read('sources.json')
+    for a in alerts: a['tier'] = a.get('tier') or tier_of(a, src_cfg)
+    alerts.sort(key=lambda a: (a.get('date', ''), -a['tier']), reverse=True)
+    stories = group_stories(alerts, today=now.date())
     score_history = previous.get('score_history', {})
     score_history[now.date().isoformat()] = {rid: dict(risk=e['scores']['risk'], opportunity=e['scores']['opportunity']) for rid, e in analysis['races'].items()}
     score_history = dict(sorted(score_history.items())[-180:])
-    snapshot = dict(generated_at=iso(), score_history=score_history, changelog=read('changelog.json'), mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
+    snapshot = dict(generated_at=iso(), score_history=score_history, changelog=read('changelog.json'), stories=stories, watch_state=watch_state, watch=read('watch.json'),
+                    lead=read('lead.json'), predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
                     fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'), outlook=venue_outlook, market_tz=MARKET_TZ, alerts=alerts, weather=forecasts, clashes=clashes(races, fixtures), feed_status=status, config=cfg)
     build(snapshot)
     print(f"Built {len(races)} races, {len(alerts)} evidence items, {len(snapshot['clashes'])} calendar comparisons; {sum(s['state'] == 'Error' for s in status)} feed errors.")

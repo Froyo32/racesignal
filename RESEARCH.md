@@ -14,9 +14,11 @@ Keep every meeting's dossier, risk ratings, evidence and key dates current, so t
    - Organisers: Jockey Club of Saudi Arabia, Hong Kong Jockey Club, Dubai Racing Club, Gulfstream Park / Pegasus World Cup, The Jockey Club (Cheltenham, Aintree).
    - Racing press for each meeting within 120 days: fields, defections, targets of the horses in `horses.json`, race times, broadcast windows.
    - Anything in the automated headlines that looks material. Open the original before using it; a headline alone is never evidence.
+   - Official page changes: items in `site/snapshot.json` with origin `Page watch` (FCDO travel pages and organiser news pages, checked every two hours). Treat each as a lead to investigate first.
    - Regional security, aviation and weather news near the venues.
 3. For each meeting that has not yet run, decide whether any factor's likelihood or impact should move, whether a factor should be added or retired, and whether the verdict, summary, scenarios, storylines, things worth preparing or signals to watch are out of date.
-4. Make the edits, log them, run the tests, commit and push.
+4. Do the standing jobs below: lead story, racecards and results, track record, base-rate gaps, source tiers.
+5. Make the edits, log them, run the tests, and push to a review branch (see Finish). Nothing goes to `main` until the independent check has approved it.
 
 Meetings that are more than 120 days away need only a light check. A meeting that is under 21 days away or rated Severe gets the closest look.
 
@@ -51,23 +53,65 @@ For every material change, append an entry to `data/changelog.json`:
 - If nothing material changed for any meeting, add one entry with `race_id` null, `kind` `review` and the summary "Daily review: no material changes."
 - Keep the newest 200 entries.
 
+## Standing jobs
+
+### Lead story
+
+Pick the single most important verified story of the last 24 hours for someone working in international racing and add it to the top of `data/lead.json`:
+
+```json
+{"date": "YYYY-MM-DD", "race_id": "saudi", "title": "...", "summary": "Two sentences, paraphrased.", "why": "One or two sentences on what it changes for the meeting.", "source": "https://...", "publisher": "...", "evidence_id": "id of the matching item in seed.json"}
+```
+
+The source must be one you opened in this run, and it must also be added to `seed.json`. Prefer official sources. If nothing in the last 24 hours is worth leading on, do not add an entry; the site says so. Keep the newest 30 entries.
+
+### Racecards and results
+
+When an organiser publishes the racecard for a meeting, add it to `data/racecards.json`:
+
+```json
+{"race_id": "hkir", "date": "2026-12-13", "published": "YYYY-MM-DD", "source": "official racecard URL", "races": [{"name": "Hong Kong Vase", "local_time": "14:30", "distance": "2400m", "runners": [{"no": 1, "horse": "...", "draw": 5, "jockey": "...", "trainer": "..."}], "result": []}]}
+```
+
+Local times are 24-hour venue time. The site then replaces the estimated broadcast window with the real one. Add draws when they are published. After the meeting, fill `result` with finishing order (at least the first three) from the official results page.
+
+### Track record
+
+`data/predictions.json` holds each meeting's logged prediction: a one-line most likely outcome and two or three claims that can be checked. Rules:
+
+- A meeting with no entry that is more than 7 days away gets one, built from the dossier's Base scenario, with `logged` set to today.
+- Never change `call`, `claims[].text` or `logged` after the logged date. This is what makes the record trustworthy.
+- After the meeting, set each claim's `outcome` to `true` or `false`, with a `note` and an official or racing-press `source`. Leave it `null` if it cannot be resolved yet.
+
+### Base rates
+
+`data/base_rates.json` holds each meeting's history: editions run, disruptions, and the favourite's record in the feature race. Each entry's `gaps` list says what is missing. Fill at most one gap per run, from a source you opened, and remove that gap from the list. Then check that the ratings of any cancellation, postponement or field factor are consistent with the history: a meeting that has run every year for a decade needs specific evidence to rate postponement above 2.
+
+### Source tiers
+
+If a source that appears often is unrated, add its domain to the right list in `data/sources.json`: `official` (governments, organisers, regulators, state news agencies), `racing` (specialist racing press) or `general` (mainstream media). Only add a domain you can identify with confidence.
+
 ## Housekeeping
 
 - Add newly announced key dates to `data/key_dates.json` and remove ones more than 14 days in the past.
 - Update `data/horses.json` when a listed horse's target changes, or when a new horse becomes central to a meeting. Remove horses whose meeting has run.
 - When official race times or broadcast windows are published, update `window` in `data/races.json` and set `confirmed` to true.
 - When a meeting has run, change its verdict to a one-line result summary with a source and stop rating it.
-- Do not change `template.html`, `monitor.py`, the workflow or the tests.
+- Do not change `template.html`, `monitor.py`, the workflow, the tests, `RESEARCH.md` or `AUDIT.md`.
+- Do not edit `data/audits.json`, and do not set the `audit` field on change log entries. Those belong to the independent check.
 
 ## Finish
+
+Push to a branch named `review/YYYY-MM-DD`, not to `main`. A separate, independent check (see `AUDIT.md`) reads the branch an hour or so later, verifies it, and merges what it approves.
 
 ```sh
 python3 -m unittest discover -s tests
 python3 monitor.py --offline   # checks the data builds; do not commit site/ from this
 git checkout site/
-git add data RESEARCH.md
+git checkout -b review/YYYY-MM-DD
+git add data
 git commit -m "Daily review YYYY-MM-DD: <one-line summary>"
-git push
+git push -u origin review/YYYY-MM-DD
 ```
 
 If the tests fail, fix the data. Never push failing data. If you cannot fix it, push nothing and say why.
