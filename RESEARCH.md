@@ -99,6 +99,21 @@ Local times are 24-hour venue time. The site then replaces the estimated broadca
 - When a market that was unpriced gets its first report, move it from `unpriced` into `markets`. Update `checked` on the remaining `unpriced` entries.
 - A significant move (the site flags 2 percentage points, or 30% of the previous implied chance) should be explained in the change log if you can find the reason: a workout, an injury, a jockey booking, a change of plan.
 
+### History archive
+
+`data/history/` holds past editions of each meeting: `editions.json` (dates and results), `audiences.json`, `broadcasts.json`, `clashes.json`, `disruptions.json` and `indicators.json` (attendance, betting turnover). Weather and football fixtures are collected automatically into `weather.json` and `clashes_auto.json`; do not edit those two.
+
+- Fill at most two gaps per run. The site lists them per edition ("Still missing"), and `scripts/build_db.py` computes them. Prefer recent editions first.
+- Every record needs a source URL you opened, the publisher, the publication date and an evidence tier: 1 primary (organiser, broadcaster, rights distributor, measurement body), 2 credible secondary (trade and racing press), 3 unverified (social posts, low-quality sites). Tier 3 audience figures must have status `unverified` or `conflicting`.
+- Values are numbers. Never write an estimate, a range or a figure you worked out yourself. If a figure cannot be found, leave the gap.
+- Record exactly what was measured: peak, average, share, streams or views are different metrics. Note the platform (ITV1, ITVX, all devices) and market.
+- When a publisher revises a figure, add a new record with status `revised` and `revision_of` set to the original's position, and keep the original. Never overwrite.
+- When two sources disagree, keep both and mark the weaker one `conflicting` with a note.
+- To confirm an edition date, set `date_checked` to true and add `date_source`.
+- Broadcast announcements record distribution, not viewing. Never describe a broadcaster's past coverage as a commitment for the next edition.
+- HBA Media press releases may be cited as sources in the history archive. Do not mention HBA anywhere else.
+- Run `python3 scripts/build_db.py` before finishing; it refuses to build if any record breaks these rules.
+
 ### Source tiers
 
 If a source that appears often is unrated, add its domain to the right list in `data/sources.json`: `official` (governments, organisers, regulators, state news agencies), `racing` (specialist racing press) or `general` (mainstream media). Only add a domain you can identify with confidence.

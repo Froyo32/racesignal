@@ -330,6 +330,18 @@ def check_watch(w, prev, today):
     return state, alerts
 
 
+# ---------------------------------------------------------------- history
+def history_view():
+    """Everything the Archive tab needs, read from data/history. Validation lives in scripts/build_db.py."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('build_db', ROOT / 'scripts' / 'build_db.py'); bd = importlib.util.module_from_spec(spec); spec.loader.exec_module(bd)
+    eds = bd.load('editions.json'); au = bd.load('audiences.json'); bc = bd.load('broadcasts.json'); ind = bd.load('indicators.json')
+    wx = bd.load('weather.json', {}); fb = bd.load('clashes_auto.json', {})
+    return dict(editions=eds, audiences=au, broadcasts=bc, clashes=bd.load('clashes.json'), disruptions=bd.load('disruptions.json'), indicators=ind,
+                weather=wx, fixtures={k: v.get('matches', []) for k, v in fb.items()}, gaps=bd.gaps(eds, wx, bc, au, fb, ind),
+                problems=bd.validate(), collect=bd.load('collect_log.json', {}))
+
+
 # ---------------------------------------------------------------- market
 def implied(price):
     """Implied chance (0-1) from a fractional (9/4), US (8-5), decimal (6.5) or evens price. Ignores the bookmaker's margin."""
@@ -506,7 +518,7 @@ def run(offline=False):
     score_history[now.date().isoformat()] = {rid: dict(risk=e['scores']['risk'], opportunity=e['scores']['opportunity']) for rid, e in analysis['races'].items()}
     score_history = dict(sorted(score_history.items())[-180:])
     snapshot = dict(generated_at=iso(), score_history=score_history, changelog=read('changelog.json'), stories=stories, watch_state=watch_state, watch=read('watch.json'),
-                    lead=read('lead.json'), predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), market=market_view(read('markets.json'), now.date()), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
+                    lead=read('lead.json'), predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), market=market_view(read('markets.json'), now.date()), history=history_view(), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
                     fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'), outlook=venue_outlook, market_tz=MARKET_TZ, alerts=alerts, weather=forecasts, clashes=clashes(races, fixtures), feed_status=status, config=cfg)
     build(snapshot)
     print(f"Built {len(races)} races, {len(alerts)} evidence items, {len(snapshot['clashes'])} calendar comparisons; {sum(s['state'] == 'Error' for s in status)} feed errors.")

@@ -149,6 +149,7 @@ class TestNewFeatures(unittest.TestCase):
 
     def test_no_hba_mentions(self):
         import pathlib as pl
+        # The history archive may cite HBA Media press releases as sources (agreed with the owner); nothing else may mention HBA.
         for f in list((pl.Path(m.ROOT) / 'data').glob('*.json')) + [pl.Path(m.ROOT) / 'template.html']:
             self.assertNotIn('hba', f.read_text().lower(), f.name)
 
@@ -179,6 +180,36 @@ class TestMarket(unittest.TestCase):
                 self.assertTrue(0 < m.implied(q['price']) < 1, q)
         for u in d['unpriced']:
             self.assertIn(u['race_id'], ids); m.day(u['checked'])
+
+
+class TestHistory(unittest.TestCase):
+    def bd(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('build_db', pathlib.Path(m.ROOT) / 'scripts' / 'build_db.py'); mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod); return mod
+
+    def test_history_valid(self):
+        self.assertEqual(self.bd().validate(), [])
+
+    def test_editions_shape(self):
+        eds = self.bd().load('editions.json')
+        for e in eds:
+            if e.get('date'): m.day(e['date'])
+            self.assertEqual(e['year'], int(e['date'][:4]) if e.get('date') else e['year'])
+        self.assertTrue(any(e['status'] == 'cancelled' for e in eds))
+
+    def test_validator_rejects_bad_records(self):
+        bd = self.bd(); orig = bd.load
+        def fake(name, default=None):
+            if name == 'audiences.json':
+                return [dict(edition_id='national-2025', metric='Peak', value='about 5m', unit='viewers', source='https://x.example', tier=3, status='reported')]
+            return orig(name, default)
+        with patch.object(bd, 'load', side_effect=fake):
+            probs = bd.validate()
+        self.assertTrue(any('never an estimate' in p for p in probs)); self.assertTrue(any('unverified or conflicting' in p for p in probs))
+
+    def test_gaps_listed(self):
+        bd = self.bd(); g = bd.gaps([dict(id='x-2020', status='ran', date_checked=False)], {}, [], [], {}, [])
+        self.assertEqual({x['dataset'] for x in g}, {'weather', 'broadcast', 'audience', 'clashes', 'indicators', 'date'})
 
 
 class TestFeeds(unittest.TestCase):

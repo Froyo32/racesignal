@@ -75,6 +75,27 @@ th{font-size:12.5px;font-weight:600;color:var(--ink-2);text-align:left;padding:0
 td{padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .scroll{overflow-x:auto}
 .empty{color:var(--ink-2);padding:12px 0}
+.arch-pick{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.arch-pick button{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 14px 5px 6px;font:500 14px/1 var(--sans);color:var(--ink);cursor:pointer}
+.arch-pick button[aria-pressed="true"]{border-color:var(--royal);background:var(--royal-tint);color:var(--royal-deep)}
+.cov{border-collapse:collapse;font-size:13px;margin-top:6px}
+.cov th,.cov td{padding:5px 7px;text-align:center;border-bottom:1px solid var(--line)}
+.cov th:first-child,.cov td:first-child{text-align:left;color:var(--ink-2);font-weight:500;white-space:nowrap}
+.cov thead button{font:600 13px/1 var(--sans);border:0;background:none;color:var(--royal);cursor:pointer;padding:4px 6px;border-radius:4px}
+.cov thead button[aria-pressed="true"]{background:var(--royal);color:#fff}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--royal)}
+.dot.no{background:none;border:1.5px solid var(--royal-soft)}.dot.x{background:var(--risk)}.dot.w{background:var(--caution)}
+.ed{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:16px}
+.ed>div{border:1px solid var(--line);border-radius:8px;padding:14px 16px;min-width:0}
+.ed h3{font:500 18px/1.2 var(--serif);color:var(--royal-deep);margin:0 0 8px}
+.ed table{width:100%;border-collapse:collapse;font-size:13.5px}.ed td{padding:5px 6px 5px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.ev{display:inline-block;font-size:11px;font-weight:600;padding:2px 7px;border-radius:999px;background:var(--royal-tint);color:var(--royal);white-space:nowrap}
+.ev.t2{background:#eef0f4;color:var(--ink-2)}.ev.t3{background:var(--caution-tint);color:var(--caution)}
+.gap{color:var(--ink-2);font-style:italic}
+.partners{columns:2;column-gap:18px;font-size:13px;margin:8px 0 0;padding:0;list-style:none}.partners li{break-inside:avoid;padding:2px 0}
+.ed-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:26px}
+.ed-head h2{font:500 30px/1.1 var(--serif);color:var(--royal-deep);margin:0}
+
 .mkt{display:grid;gap:22px}
 .mkt h3{font:500 19px/1.2 var(--serif);color:var(--royal-deep);margin:0 0 2px}
 .mkt .when{font-size:12.5px;color:var(--ink-2);margin-bottom:8px}
@@ -446,8 +467,8 @@ function newsPool(){
   return [...live,...research].sort((a,b)=>String(b.date).localeCompare(String(a.date))||((a.priority==='Critical')?-1:1));
 }
 
-let state={tierf:0,evs:'All',view:'today',race:(upcoming()[0]||R[0]).id,q:'',cat:'All',evf:'All',pri:'All'};
-const tabs=[['today','Today'],['meetings','Meetings'],['racecard','Racecard'],['going','Going and weather'],['news','News and evidence'],['record','Track record'],['themes','Themes'],['about','About the data']];
+let state={arch:null,ed:null,tierf:0,evs:'All',view:'today',race:(upcoming()[0]||R[0]).id,q:'',cat:'All',evf:'All',pri:'All'};
+const tabs=[['today','Today'],['meetings','Meetings'],['racecard','Racecard'],['going','Going and weather'],['news','News and evidence'],['record','Track record'],['archive','Archive'],['themes','Themes'],['about','About the data']];
 
 /* ---------- masthead ---------- */
 function mast(){
@@ -758,6 +779,57 @@ function marketHTML(id){const ms=MKT.races.filter(m=>m.race_id===id),un=MKT.unpr
 function moversHTML(){const mv=MKT.movers.filter(m=>!isPast(byId(m.race_id))).slice(0,4);
   if(!mv.length)return '<p class="empty">No significant price moves in recent market reports.</p>';
   return `<div class="movers">${mv.map(m=>`<div class="mover ${m.change<0?'out':''}"><div class="h">${esc(m.horse)}</div><div class="r">${esc(m.race)}</div><div><span class="pr" style="font:600 20px/1 var(--serif)">${esc(m.prev_price)} → ${esc(m.price)}</span></div><div style="margin-top:6px">${moveText(m)}</div><div class="small muted" style="margin-top:4px">${esc(fmtDate(m.prev_date,{day:'numeric',month:'short'}))} to ${esc(fmtDate(m.date,{day:'numeric',month:'short'}))} · ${link(m.source,m.publisher)} · <a href="#" data-go="${esc(m.race_id)}">Open meeting</a></div></div>`).join('')}</div>`}
+const HX=D.history||{editions:[],audiences:[],broadcasts:[],clashes:[],disruptions:[],indicators:[],weather:{},fixtures:{},gaps:[]};
+const EVT={1:'Primary',2:'Secondary',3:'Unverified'};
+const evChip=t=>`<span class="ev t${t}" title="Evidence level ${t}">${EVT[t]||'Unrated'}</span>`;
+function fmtVal(v,u){if(u==='viewers'||u==='views'||u==='streams'||u==='people'||String(u).startsWith('people'))return v>=1e6?`${(v/1e6).toFixed(v%1e5?2:1).replace(/\.?0+$/,'')}m`:Number(v).toLocaleString('en-GB');if(u==='%')return v+'%';return `${Number(v).toLocaleString('en-GB')} ${u||''}`}
+function edOf(id){return HX.editions.filter(e=>e.race_id===id).sort((a,b)=>a.year-b.year)}
+function headline(e){const a=HX.audiences.filter(x=>x.edition_id===e.id&&x.tier<3&&x.unit==='viewers'&&/peak|audience/i.test(x.metric)&&!/average/i.test(x.metric));return a.length?Math.max(...a.map(x=>x.value)):null}
+function covRow(label,eds,fn){return `<tr><td>${label}</td>${eds.map(e=>`<td>${fn(e)}</td>`).join('')}</tr>`}
+function archive(){
+  const rid=state.arch||'national';const eds=edOf(rid);const r=byId(rid);
+  const sel=eds.find(e=>e.id===state.ed)||eds[eds.length-1];
+  const has=(arr,e)=>arr.some(x=>x.edition_id===e.id);
+  const dot=b=>`<span class="dot ${b?'':'no'}" aria-label="${b?'Recorded':'Missing'}"></span>`;
+  const aud=eds.map(e=>[e.year,headline(e)]).filter(x=>x[1]);const bcs=eds.map(e=>[e.year,Math.max(0,...HX.broadcasts.filter(b=>b.edition_id===e.id).map(b=>b.broadcasters||0))]).filter(x=>x[1]);
+  return `<h1 class="page-h">Archive</h1>
+  <p class="page-sub">Past editions of each meeting: results, broadcast coverage, audiences, clashes, disruptions and race-day weather, each with its source and evidence level. A hollow dot means we have not found the figure yet; nothing is estimated.</p>
+  <div class="arch-pick" role="group" aria-label="Meeting">${R.map(m=>`<button data-arch="${esc(m.id)}" aria-pressed="${m.id===rid}">${raceSilks(m,26)}${esc(m.short)}</button>`).join('')}</div>
+  <section class="sec"><div class="sec-head"><h2>What we hold for ${esc(r.name)}</h2><p>Select a year to open that edition.</p></div>
+   <div class="scroll"><table class="cov"><thead><tr><th></th>${eds.map(e=>`<th><button data-ed="${esc(e.id)}" aria-pressed="${e.id===sel?.id}">${e.year}</button></th>`).join('')}</tr></thead><tbody>
+   ${covRow('Result',eds,e=>e.status==='cancelled'?'<span class="dot x" title="Cancelled"></span>':dot(true))}
+   ${covRow('Date confirmed',eds,e=>dot(e.date_checked))}
+   ${covRow('Race-day weather',eds,e=>e.status==='cancelled'?'–':dot(HX.weather[e.id]))}
+   ${covRow('Broadcast coverage',eds,e=>dot(has(HX.broadcasts,e)))}
+   ${covRow('Audience figures',eds,e=>{const a=HX.audiences.filter(x=>x.edition_id===e.id);return a.some(x=>x.tier<3)?dot(true):a.length?'<span class="dot w" title="Unverified only"></span>':dot(false)})}
+   ${covRow('Sporting clashes',eds,e=>e.status==='cancelled'?'–':dot(has(HX.clashes,e)||(HX.fixtures[e.id]||[]).length||e.id in HX.fixtures))}
+   ${covRow('Disruptions logged',eds,e=>has(HX.disruptions,e)?'<span class="dot w"></span>':'<span class="muted">none</span>')}
+   ${covRow('Attendance and betting',eds,e=>dot(has(HX.indicators,e)))}
+   </tbody></table></div>
+   <p class="small muted" style="margin-top:8px"><span class="dot"></span> recorded &nbsp; <span class="dot no"></span> not found yet &nbsp; <span class="dot w"></span> unverified only, or a disruption logged &nbsp; <span class="dot x"></span> cancelled</p>
+   ${aud.length>1||bcs.length>1?`<div class="ed" style="margin-top:10px">${aud.length>1?`<div><h3>UK audience by year</h3>${barChart(aud,v=>fmtVal(v,'viewers'))}<p class="small muted">Highest verified peak or headline audience each year. Methods changed over time (streaming is counted from 2025), so compare with care.</p></div>`:''}${bcs.length>1?`<div><h3>Announced broadcasters by year</h3>${barChart(bcs,v=>v)}<p class="small muted">Broadcasters named in pre-race announcements. This records distribution, not viewing.</p></div>`:''}</div>`:''}
+  </section>
+  ${sel?editionHTML(sel):''}`;
+}
+function barChart(rows,lab){const mx=Math.max(...rows.map(x=>x[1]));const w=Math.max(260,rows.length*44),h=150;
+  return `<svg viewBox="0 0 ${w} ${h}" width="100%" style="max-width:${w}px" role="img" aria-label="Bar chart">${rows.map(([y,v],i)=>{const bh=Math.max(2,(h-38)*v/mx),x=i*44+8;return `<rect x="${x}" y="${h-20-bh}" width="30" height="${bh}" rx="3" fill="var(--royal)"/><text x="${x+15}" y="${h-24-bh}" font-size="10" text-anchor="middle" fill="var(--ink-2)">${esc(lab(v))}</text><text x="${x+15}" y="${h-6}" font-size="11" text-anchor="middle" fill="var(--ink)">${y}</text>`}).join('')}</svg>`}
+function editionHTML(e){
+  const w=HX.weather[e.id];const bcs=HX.broadcasts.filter(b=>b.edition_id===e.id);const au=HX.audiences.filter(a=>a.edition_id===e.id);
+  const cl=HX.clashes.filter(c=>c.edition_id===e.id);const fx=HX.fixtures[e.id];const di=HX.disruptions.filter(d=>d.edition_id===e.id);const ind=HX.indicators.filter(i=>i.edition_id===e.id);
+  const gaps=HX.gaps.filter(g=>g.edition_id===e.id);const src=(u,t)=>u?link(u,t||'Source'):'';
+  const missing=t=>`<p class="gap">${t}</p>`;
+  return `<div class="ed-head"><h2>${esc(e.feature)} ${e.year}</h2><span class="muted">${e.date?esc(fmtDate(e.date,{weekday:'long',day:'numeric',month:'long',year:'numeric'})):''}${e.date_checked?'':' · date not yet confirmed against a cited source'}</span></div>
+  <div class="ed">
+   <div><h3>Result</h3>${e.status==='cancelled'?`<p><b>Not run.</b> ${esc(e.note||'')}</p>`:`<table><tr><td>Winner</td><td><b>${esc(e.winner)}</b></td></tr><tr><td>Jockey</td><td>${esc(e.jockey||'–')}</td></tr><tr><td>Trainer</td><td>${esc(e.trainer||'–')}</td></tr>${e.sp?`<tr><td>Starting price</td><td>${esc(e.sp)}${e.favourite_won?' (favourite)':''}</td></tr>`:''}</table>${e.note?`<p class="small" style="margin-top:8px">${esc(e.note)}</p>`:''}`}<p class="src" style="margin-top:8px">${evChip(e.result_tier||2)} ${src(e.result_source,'Winners list')}${e.date_source?' · '+src(e.date_source,'Date source'):''}</p></div>
+   <div><h3>Race-day weather</h3>${w?`<table><tr><td>Conditions</td><td>${esc(wxText(w.weather_code))}</td></tr><tr><td>Temperature</td><td>${Math.round(w.temp_max)}° / ${Math.round(w.temp_min)}°</td></tr><tr><td>Rain on the day</td><td>${w.rain_mm} mm</td></tr><tr><td>Rain in the 7 days before</td><td>${w.rain_prior_7d_mm} mm</td></tr><tr><td>Strongest gust</td><td>${Math.round(w.gust_kmh)} km/h</td></tr></table><p class="src" style="margin-top:8px">${evChip(1)} ${src(w.source,'Open-Meteo archive')} · ${esc(w.method)}</p>`:missing(e.status==='cancelled'?'Not applicable.':'Not collected yet. The update job fetches historical weather automatically.')}</div>
+   <div><h3>Broadcast coverage</h3>${bcs.length?bcs.map(b=>`<p><b>${b.broadcasters?esc(b.broadcasters)+' broadcasters':'Broadcasters announced'}</b>${b.territories?`, ${esc(b.territories)} territories`:''}</p>${b.note?`<p class="small muted">${esc(b.note)}</p>`:''}${b.partners.length?`<details><summary class="small">${b.partners.length} partners named</summary><ul class="partners">${b.partners.map(p=>`<li><b>${esc(p.name)}</b> <span class="muted">${esc(p.market)}</span></li>`).join('')}</ul></details>`:''}<p class="src" style="margin-top:6px">${evChip(b.tier)} ${src(b.source,b.publisher)}${b.published?', '+esc(fmtDate(b.published,{day:'numeric',month:'short',year:'numeric'})):''}</p>`).join('<hr>'):missing('No broadcast announcement found yet.')}<p class="small muted">Announced distribution, not confirmed viewing.</p></div>
+   <div><h3>Audiences</h3>${au.length?`<table>${au.map(a=>`<tr><td>${esc(a.metric)}<div class="small muted">${esc(a.market||'')}${a.platform?', '+esc(a.platform):''}</div>${a.note?`<div class="small">${esc(a.note)}</div>`:''}</td><td style="white-space:nowrap"><b>${esc(fmtVal(a.value,a.unit))}</b><div>${evChip(a.tier)}</div>${a.status!=='reported'?`<div class="small" style="color:var(--caution)">${esc(a.status)}</div>`:''}<div class="small">${src(a.source,a.publisher)}</div></td></tr>`).join('')}</table>`:missing('No published audience figure found yet.')}</div>
+   <div><h3>Sporting clashes</h3>${cl.map(c=>`<p><b>${esc(c.event)}</b> <span class="muted">${esc(c.sport||'')}</span></p><p class="small">${esc(c.note||'')}</p><p class="src">${evChip(c.tier)} ${src(c.source)}</p>`).join('')}${fx?fx.length?`<details><summary class="small">${fx.length} top-flight football matches the same day</summary><ul class="partners">${fx.map(m=>`<li>${esc(m.home)} v ${esc(m.away)} <span class="muted">${esc(m.competition)}${m.time?' '+esc(m.time):''}</span></li>`).join('')}</ul></details><p class="src">${evChip(2)} ${link('https://github.com/openfootball/football.json','openfootball')} · kick-off times are local to each match</p>`:'<p class="small">No top-flight European football the same day.</p>':cl.length?'':missing(e.status==='cancelled'?'Not applicable.':'Fixtures not collected yet. The update job checks the five main European football leagues automatically.')}</div>
+   <div><h3>Disruptions</h3>${di.length?di.map(d=>`<p><b>${esc(d.type)}.</b> ${esc(d.summary)}</p><p class="src">${evChip(d.tier)} ${src(d.source)}</p>`).join(''):'<p class="small muted">None recorded.</p>'}</div>
+   <div><h3>Attendance and betting</h3>${ind.length?`<table>${ind.map(i=>`<tr><td>${esc(i.metric)}${i.note?`<div class="small">${esc(i.note)}</div>`:''}</td><td style="white-space:nowrap"><b>${esc(fmtVal(i.value,i.unit))}</b> <span class="small muted">${esc(String(i.unit).replace(/^people ?/,''))}</span><div>${evChip(i.tier)}</div><div class="small">${src(i.source,i.publisher)}</div></td></tr>`).join('')}</table>`:missing('No attendance or turnover figure found yet.')}</div>
+  </div>
+  ${gaps.length?`<p class="small muted" style="margin-top:12px">Still missing for this edition: ${gaps.map(g=>esc(g.dataset==='date'?'confirmed date':g.dataset)).join(', ')}. The daily review fills these from cited sources.</p>`:''}`;
+}
 function baseRatesHTML(id){const b=(D.base_rates||[]).find(x=>x.race_id===id);if(!b)return '<p class="empty">No history compiled yet.</p>';
   return `<div class="hist"><div><b>${b.ran} of ${b.editions}</b><span class="small muted">editions run, ${esc(b.period)}</span></div><div><b>${b.disrupted.length}</b><span class="small muted">disrupted or cancelled editions in that period</span></div><div><b>${b.favourite?`${b.favourite.won} of ${b.favourite.of}`:'–'}</b><span class="small muted">${b.favourite?`favourites won the ${esc(b.favourite.race)}, ${esc(b.favourite.period)}`:'favourite record not compiled yet'}</span></div></div>
   <ul class="ticks" style="margin-top:14px">${b.disrupted.map(x=>`<li><b>${x.year}:</b> ${esc(x.event)} ${link(x.source,'Source')}</li>`).join('')}${b.older?`<li class="muted">${esc(b.older)} ${b.older_source?link(b.older_source,'Source'):''}</li>`:''}${b.favourite?`<li class="muted">Favourite record ${link(b.favourite.source,'source')}.</li>`:''}${b.gaps.map(g=>`<li class="muted">Gap: ${esc(g)}</li>`).join('')}</ul>`}
@@ -794,7 +866,7 @@ function briefText(){
 /* ---------- router: no history API, so it works inside previews and sandboxes ---------- */
 function render(){
   $('tabs').innerHTML=tabs.map(([k,l])=>`<button class="tab" data-tab="${k}" ${state.view===k?'aria-current="page"':''}>${l}</button>`).join('');
-  const views={today,meetings,racecard,going,news,record,themes,about};
+  const views={today,meetings,racecard,going,news,record,archive,themes,about};
   try{$('view').innerHTML=views[state.view]()}catch(e){console.error(e);$('view').innerHTML=`<p class="empty">This view failed to load (${esc(e.message)}). <a href="#" data-tab="today">Back to Today</a></p>`}
   $('view').insertAdjacentHTML('beforeend',`<footer>${silks('hoops',26)}<span>RaceSignal is an independent project built from public sources. Not affiliated with any racecourse, broadcaster or betting operator.</span></footer>`);
   bind();
@@ -804,6 +876,8 @@ function bind(){
   document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=e=>{e.preventDefault();go(b.dataset.tab)});
   document.querySelectorAll('[data-go]').forEach(b=>{b.onclick=e=>{e.preventDefault();go('meetings',b.dataset.go)};b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go('meetings',b.dataset.go)}}});
   document.querySelectorAll('[data-race]').forEach(b=>b.onclick=()=>go('meetings',b.dataset.race));
+  document.querySelectorAll('[data-arch]').forEach(b=>b.onclick=()=>{state.arch=b.dataset.arch;state.ed=null;render()});
+  document.querySelectorAll('[data-ed]').forEach(b=>b.onclick=()=>{state.ed=b.dataset.ed;render();try{document.querySelector('.ed-head').scrollIntoView({behavior:'smooth'})}catch{}});
   if($('storylist')){filterStories();$('tierf').onchange=e=>{state.tierf=+e.target.value;filterStories()};$('evs').onchange=e=>{state.evs=e.target.value;filterStories()}}
   if($('results')){filterEvidence();$('q').oninput=e=>{state.q=e.target.value;filterEvidence()};['cat','pri','evf'].forEach(k=>$(k).onchange=e=>{state[k]=e.target.value;filterEvidence()})}
   if($('calc'))$('calc').onclick=()=>{const t=[0,1,2,3].map(i=>Date.parse($('t'+i).value+'Z'));$('calcresult').textContent=t.some(x=>!Number.isFinite(x))||t[1]<=t[0]||t[3]<=t[2]?'Enter a start before each end.':`${Math.max(0,(Math.min(t[1],t[3])-Math.max(t[0],t[2]))/6e4)} minutes overlap`};

@@ -24,7 +24,8 @@ Check every changed or added item in the diff:
 4. **Lead story.** It must be recent, verified, matched to a `seed.json` item, and genuinely the most important story of the day. If a clearly more important verified story exists in the evidence, say so in the audit.
 5. **Track record.** `call`, `claims[].text` and `logged` must not change after the logged date. Any resolved claim needs a source that confirms the outcome.
 6. **Base rates, racecards and market prices.** Spot-check at least one figure against its source. For every new market quote, open the source and confirm the horse, the price and the date the prices were correct. Reject quotes with no clear date or taken from a bookmaker's own betting page.
-7. **Writing.** No relative time phrases ("this week", "in nine days"), no mention of HBA Media, no invented figures.
+7. **History archive.** For every new or changed record in `data/history/`, open the source and confirm the value, the metric definition (peak, average, share), the platform and the date. Reject estimates, ranges and figures the reviewer derived. Check that revisions keep the original record. `python3 scripts/build_db.py` must succeed.
+8. **Writing.** No relative time phrases ("this week", "in nine days"), no mention of HBA Media outside source citations in `data/history/`, no invented figures.
 
 ## Decide
 
