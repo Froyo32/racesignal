@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:08:29+00:00",
+  "generated_at": "2026-12-03T00:06:37+00:00",
   "score_history": {
     "2026-12-01": {
       "hkir": {
@@ -28,6 +28,32 @@
       }
     },
     "2026-12-02": {
+      "hkir": {
+        "risk": 24,
+        "opportunity": 70
+      },
+      "pegasus": {
+        "risk": 30,
+        "opportunity": 47
+      },
+      "saudi": {
+        "risk": 96,
+        "opportunity": 23
+      },
+      "cheltenham": {
+        "risk": 39,
+        "opportunity": 43
+      },
+      "dubai": {
+        "risk": 53,
+        "opportunity": 44
+      },
+      "national": {
+        "risk": 39,
+        "opportunity": 47
+      }
+    },
+    "2026-12-03": {
       "hkir": {
         "risk": 24,
         "opportunity": 70
@@ -98,18 +124,6 @@
       "latest": "2026-12-02"
     },
     {
-      "id": "story-f279ccdfd0ddf1f54745",
-      "race_id": "hkir",
-      "lead": "f279ccdfd0ddf1f54745",
-      "members": [
-        "f279ccdfd0ddf1f54745",
-        "4e5527885acfdc4a2de9",
-        "b9a3e8d3c4f40e49f2c6",
-        "c06089ed76f1724ca115"
-      ],
-      "latest": "2026-12-02"
-    },
-    {
       "id": "story-a69a5c57d3fc2ed003b8",
       "race_id": "hkir",
       "lead": "a69a5c57d3fc2ed003b8",
@@ -167,15 +181,6 @@
       "latest": "2026-12-02"
     },
     {
-      "id": "story-c9a97fd6d4118ff0cd47",
-      "race_id": "dubai",
-      "lead": "c9a97fd6d4118ff0cd47",
-      "members": [
-        "c9a97fd6d4118ff0cd47"
-      ],
-      "latest": "2026-12-02"
-    },
-    {
       "id": "story-126dbe30fc6c4ca0083d",
       "race_id": "cheltenham",
       "lead": "126dbe30fc6c4ca0083d",
@@ -204,20 +209,41 @@
       "latest": "2026-12-02"
     },
     {
-      "id": "story-ce0a63ffdaf7eb96a360",
-      "race_id": "cheltenham",
-      "lead": "ce0a63ffdaf7eb96a360",
-      "members": [
-        "ce0a63ffdaf7eb96a360"
-      ],
-      "latest": "2026-12-02"
-    },
-    {
       "id": "story-90557e5516440e65e0c6",
       "race_id": "pegasus",
       "lead": "90557e5516440e65e0c6",
       "members": [
         "90557e5516440e65e0c6"
+      ],
+      "latest": "2026-12-02"
+    },
+    {
+      "id": "story-0c031038e381ec3c6bf6",
+      "race_id": "pegasus",
+      "lead": "0c031038e381ec3c6bf6",
+      "members": [
+        "0c031038e381ec3c6bf6"
+      ],
+      "latest": "2026-12-02"
+    },
+    {
+      "id": "story-520f713d3ef1967fdad4",
+      "race_id": "pegasus",
+      "lead": "520f713d3ef1967fdad4",
+      "members": [
+        "520f713d3ef1967fdad4"
+      ],
+      "latest": "2026-12-02"
+    },
+    {
+      "id": "story-f279ccdfd0ddf1f54745",
+      "race_id": "hkir",
+      "lead": "f279ccdfd0ddf1f54745",
+      "members": [
+        "f279ccdfd0ddf1f54745",
+        "4e5527885acfdc4a2de9",
+        "b9a3e8d3c4f40e49f2c6",
+        "c06089ed76f1724ca115"
       ],
       "latest": "2026-12-02"
     },
@@ -236,15 +262,6 @@
       "lead": "517d707b636f68d86b3c",
       "members": [
         "517d707b636f68d86b3c"
-      ],
-      "latest": "2026-12-02"
-    },
-    {
-      "id": "story-c8e8dfb4c00602ed74b6",
-      "race_id": "hkir",
-      "lead": "c8e8dfb4c00602ed74b6",
-      "members": [
-        "c8e8dfb4c00602ed74b6"
       ],
       "latest": "2026-12-02"
     },
@@ -268,11 +285,29 @@
       "latest": "2026-12-02"
     },
     {
-      "id": "story-0c031038e381ec3c6bf6",
-      "race_id": "pegasus",
-      "lead": "0c031038e381ec3c6bf6",
+      "id": "story-c9a97fd6d4118ff0cd47",
+      "race_id": "dubai",
+      "lead": "c9a97fd6d4118ff0cd47",
       "members": [
-        "0c031038e381ec3c6bf6"
+        "c9a97fd6d4118ff0cd47"
+      ],
+      "latest": "2026-12-02"
+    },
+    {
+      "id": "story-ce0a63ffdaf7eb96a360",
+      "race_id": "cheltenham",
+      "lead": "ce0a63ffdaf7eb96a360",
+      "members": [
+        "ce0a63ffdaf7eb96a360"
+      ],
+      "latest": "2026-12-02"
+    },
+    {
+      "id": "story-c8e8dfb4c00602ed74b6",
+      "race_id": "hkir",
+      "lead": "c8e8dfb4c00602ed74b6",
+      "members": [
+        "c8e8dfb4c00602ed74b6"
       ],
       "latest": "2026-12-02"
     },
@@ -296,20 +331,20 @@
       "latest": "2026-12-02"
     },
     {
-      "id": "story-94e8c98b989c1f1659fd",
-      "race_id": "dubai",
-      "lead": "94e8c98b989c1f1659fd",
-      "members": [
-        "94e8c98b989c1f1659fd"
-      ],
-      "latest": "2026-12-02"
-    },
-    {
       "id": "story-5e488f9bbe2bdd76e465",
       "race_id": "cheltenham",
       "lead": "5e488f9bbe2bdd76e465",
       "members": [
         "5e488f9bbe2bdd76e465"
+      ],
+      "latest": "2026-12-02"
+    },
+    {
+      "id": "story-94e8c98b989c1f1659fd",
+      "race_id": "dubai",
+      "lead": "94e8c98b989c1f1659fd",
+      "members": [
+        "94e8c98b989c1f1659fd"
       ],
       "latest": "2026-12-02"
     },
@@ -378,15 +413,6 @@
       "latest": "2026-12-01"
     },
     {
-      "id": "story-833a2aac0db410135933",
-      "race_id": "hkir",
-      "lead": "833a2aac0db410135933",
-      "members": [
-        "833a2aac0db410135933"
-      ],
-      "latest": "2026-12-01"
-    },
-    {
       "id": "story-b6603dd100f914bd3f02",
       "race_id": "pegasus",
       "lead": "b6603dd100f914bd3f02",
@@ -396,20 +422,20 @@
       "latest": "2026-12-01"
     },
     {
+      "id": "story-833a2aac0db410135933",
+      "race_id": "hkir",
+      "lead": "833a2aac0db410135933",
+      "members": [
+        "833a2aac0db410135933"
+      ],
+      "latest": "2026-12-01"
+    },
+    {
       "id": "story-522750ee2ef6c4773246",
       "race_id": "cheltenham",
       "lead": "522750ee2ef6c4773246",
       "members": [
         "522750ee2ef6c4773246"
-      ],
-      "latest": "2026-12-01"
-    },
-    {
-      "id": "story-8b74021d1fa9192d4cfd",
-      "race_id": "dubai",
-      "lead": "8b74021d1fa9192d4cfd",
-      "members": [
-        "8b74021d1fa9192d4cfd"
       ],
       "latest": "2026-12-01"
     },
@@ -428,29 +454,11 @@
       "latest": "2026-12-01"
     },
     {
-      "id": "story-8890a77fab55335ab667",
+      "id": "story-8b74021d1fa9192d4cfd",
       "race_id": "dubai",
-      "lead": "8890a77fab55335ab667",
+      "lead": "8b74021d1fa9192d4cfd",
       "members": [
-        "8890a77fab55335ab667"
-      ],
-      "latest": "2026-12-01"
-    },
-    {
-      "id": "story-e19a522a86682bb2d056",
-      "race_id": "saudi",
-      "lead": "e19a522a86682bb2d056",
-      "members": [
-        "e19a522a86682bb2d056"
-      ],
-      "latest": "2026-12-01"
-    },
-    {
-      "id": "story-9880d671ee5b401c4e05",
-      "race_id": "hkir",
-      "lead": "9880d671ee5b401c4e05",
-      "members": [
-        "9880d671ee5b401c4e05"
+        "8b74021d1fa9192d4cfd"
       ],
       "latest": "2026-12-01"
     },
@@ -469,6 +477,33 @@
       "lead": "19a33f0d4c42ed4cac33",
       "members": [
         "19a33f0d4c42ed4cac33"
+      ],
+      "latest": "2026-12-01"
+    },
+    {
+      "id": "story-e19a522a86682bb2d056",
+      "race_id": "saudi",
+      "lead": "e19a522a86682bb2d056",
+      "members": [
+        "e19a522a86682bb2d056"
+      ],
+      "latest": "2026-12-01"
+    },
+    {
+      "id": "story-8890a77fab55335ab667",
+      "race_id": "dubai",
+      "lead": "8890a77fab55335ab667",
+      "members": [
+        "8890a77fab55335ab667"
+      ],
+      "latest": "2026-12-01"
+    },
+    {
+      "id": "story-9880d671ee5b401c4e05",
+      "race_id": "hkir",
+      "lead": "9880d671ee5b401c4e05",
+      "members": [
+        "9880d671ee5b401c4e05"
       ],
       "latest": "2026-12-01"
     },
@@ -509,15 +544,6 @@
       "latest": "2026-11-30"
     },
     {
-      "id": "story-9530991adf6a539e524e",
-      "race_id": "hkir",
-      "lead": "9530991adf6a539e524e",
-      "members": [
-        "9530991adf6a539e524e"
-      ],
-      "latest": "2026-11-30"
-    },
-    {
       "id": "story-aaaee47e499446b76658",
       "race_id": "saudi",
       "lead": "aaaee47e499446b76658",
@@ -527,29 +553,29 @@
       "latest": "2026-11-30"
     },
     {
-      "id": "story-9610d16e00ed43dfa385",
-      "race_id": "cheltenham",
-      "lead": "9610d16e00ed43dfa385",
-      "members": [
-        "9610d16e00ed43dfa385"
-      ],
-      "latest": "2026-11-30"
-    },
-    {
-      "id": "story-f51ea8c64a73469c77ca",
+      "id": "story-ad419eb5575dfeec4497",
       "race_id": "hkir",
-      "lead": "f51ea8c64a73469c77ca",
+      "lead": "ad419eb5575dfeec4497",
       "members": [
-        "f51ea8c64a73469c77ca"
+        "ad419eb5575dfeec4497"
       ],
       "latest": "2026-11-30"
     },
     {
-      "id": "story-f1407b7815a088a8a4e9",
-      "race_id": "cheltenham",
-      "lead": "f1407b7815a088a8a4e9",
+      "id": "story-375d0881f4ed6d42eea3",
+      "race_id": "hkir",
+      "lead": "375d0881f4ed6d42eea3",
       "members": [
-        "f1407b7815a088a8a4e9"
+        "375d0881f4ed6d42eea3"
+      ],
+      "latest": "2026-11-30"
+    },
+    {
+      "id": "story-9530991adf6a539e524e",
+      "race_id": "hkir",
+      "lead": "9530991adf6a539e524e",
+      "members": [
+        "9530991adf6a539e524e"
       ],
       "latest": "2026-11-30"
     },
@@ -577,6 +603,42 @@
       "lead": "6dca83f1c91d01d2eff6",
       "members": [
         "6dca83f1c91d01d2eff6"
+      ],
+      "latest": "2026-11-30"
+    },
+    {
+      "id": "story-9610d16e00ed43dfa385",
+      "race_id": "cheltenham",
+      "lead": "9610d16e00ed43dfa385",
+      "members": [
+        "9610d16e00ed43dfa385"
+      ],
+      "latest": "2026-11-30"
+    },
+    {
+      "id": "story-61c4b2e29f441c22341f",
+      "race_id": "cheltenham",
+      "lead": "61c4b2e29f441c22341f",
+      "members": [
+        "61c4b2e29f441c22341f"
+      ],
+      "latest": "2026-11-30"
+    },
+    {
+      "id": "story-f51ea8c64a73469c77ca",
+      "race_id": "hkir",
+      "lead": "f51ea8c64a73469c77ca",
+      "members": [
+        "f51ea8c64a73469c77ca"
+      ],
+      "latest": "2026-11-30"
+    },
+    {
+      "id": "story-f1407b7815a088a8a4e9",
+      "race_id": "cheltenham",
+      "lead": "f1407b7815a088a8a4e9",
+      "members": [
+        "f1407b7815a088a8a4e9"
       ],
       "latest": "2026-11-30"
     },
@@ -623,33 +685,6 @@
       "lead": "3e3635aa8f637579b5ce",
       "members": [
         "3e3635aa8f637579b5ce"
-      ],
-      "latest": "2026-11-29"
-    },
-    {
-      "id": "story-2ec21b8d2201dd6967e5",
-      "race_id": "cheltenham",
-      "lead": "2ec21b8d2201dd6967e5",
-      "members": [
-        "2ec21b8d2201dd6967e5"
-      ],
-      "latest": "2026-11-29"
-    },
-    {
-      "id": "story-9c2594b9b4ba41bd692d",
-      "race_id": "cheltenham",
-      "lead": "9c2594b9b4ba41bd692d",
-      "members": [
-        "9c2594b9b4ba41bd692d"
-      ],
-      "latest": "2026-11-29"
-    },
-    {
-      "id": "story-d97618ec847bc2dfbd44",
-      "race_id": "saudi",
-      "lead": "d97618ec847bc2dfbd44",
-      "members": [
-        "d97618ec847bc2dfbd44"
       ],
       "latest": "2026-11-29"
     },
@@ -755,6 +790,33 @@
       "latest": "2026-11-29"
     },
     {
+      "id": "story-9c2594b9b4ba41bd692d",
+      "race_id": "cheltenham",
+      "lead": "9c2594b9b4ba41bd692d",
+      "members": [
+        "9c2594b9b4ba41bd692d"
+      ],
+      "latest": "2026-11-29"
+    },
+    {
+      "id": "story-2ec21b8d2201dd6967e5",
+      "race_id": "cheltenham",
+      "lead": "2ec21b8d2201dd6967e5",
+      "members": [
+        "2ec21b8d2201dd6967e5"
+      ],
+      "latest": "2026-11-29"
+    },
+    {
+      "id": "story-d97618ec847bc2dfbd44",
+      "race_id": "saudi",
+      "lead": "d97618ec847bc2dfbd44",
+      "members": [
+        "d97618ec847bc2dfbd44"
+      ],
+      "latest": "2026-11-29"
+    },
+    {
       "id": "story-86504c7926bac96cd557",
       "race_id": "saudi",
       "lead": "86504c7926bac96cd557",
@@ -852,157 +914,31 @@
         "00b9a286e341650cca3b"
       ],
       "latest": "2026-11-28"
-    },
-    {
-      "id": "story-9c8b997adaf9f1604879",
-      "race_id": "hkir",
-      "lead": "9c8b997adaf9f1604879",
-      "members": [
-        "9c8b997adaf9f1604879"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-hk-fields",
-      "race_id": "hkir",
-      "lead": "hk-fields",
-      "members": [
-        "hk-fields"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-9d37f2f6c1b48a5ba4d6",
-      "race_id": "pegasus",
-      "lead": "9d37f2f6c1b48a5ba4d6",
-      "members": [
-        "9d37f2f6c1b48a5ba4d6"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-e8e1308051cb7f7734be",
-      "race_id": "cheltenham",
-      "lead": "e8e1308051cb7f7734be",
-      "members": [
-        "e8e1308051cb7f7734be"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-2fc1257d1207d3821884",
-      "race_id": "pegasus",
-      "lead": "2fc1257d1207d3821884",
-      "members": [
-        "2fc1257d1207d3821884"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-7f93a6477b975f75a100",
-      "race_id": "hkir",
-      "lead": "7f93a6477b975f75a100",
-      "members": [
-        "7f93a6477b975f75a100"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-76b54ba9192136a63331",
-      "race_id": "cheltenham",
-      "lead": "76b54ba9192136a63331",
-      "members": [
-        "76b54ba9192136a63331"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-sa-riyadh-strike",
-      "race_id": "saudi",
-      "lead": "sa-riyadh-strike",
-      "members": [
-        "sa-riyadh-strike"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-du-flights",
-      "race_id": "dubai",
-      "lead": "du-flights",
-      "members": [
-        "du-flights"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-1c67db86a5ac548d3e4a",
-      "race_id": "saudi",
-      "lead": "1c67db86a5ac548d3e4a",
-      "members": [
-        "1c67db86a5ac548d3e4a"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-65548ecef39553c2a0aa",
-      "race_id": "cheltenham",
-      "lead": "65548ecef39553c2a0aa",
-      "members": [
-        "65548ecef39553c2a0aa"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-b3184fa6b2e56b86c407",
-      "race_id": "cheltenham",
-      "lead": "b3184fa6b2e56b86c407",
-      "members": [
-        "b3184fa6b2e56b86c407"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-0486fd4454dfd24c9bcf",
-      "race_id": "pegasus",
-      "lead": "0486fd4454dfd24c9bcf",
-      "members": [
-        "0486fd4454dfd24c9bcf"
-      ],
-      "latest": "2026-11-27"
-    },
-    {
-      "id": "story-83c44ae1c2b805149e1a",
-      "race_id": "cheltenham",
-      "lead": "83c44ae1c2b805149e1a",
-      "members": [
-        "83c44ae1c2b805149e1a"
-      ],
-      "latest": "2026-11-27"
     }
   ],
   "watch_state": {
     "fcdo-saudi": {
       "key": "2026-11-18T16:32:22+00:00",
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
-      "checked_at": "2026-12-02T22:08:19+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "ok": true
     },
     "fcdo-uae": {
       "key": "2026-11-18T16:33:03+00:00",
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
-      "checked_at": "2026-12-02T22:08:20+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "ok": true
     },
     "fcdo-hk": {
       "key": "2026-04-01T16:59:28+01:00",
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
-      "checked_at": "2026-12-02T22:08:21+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "ok": true
     },
     "fcdo-usa": {
       "key": "2026-11-20T19:57:12+00:00",
       "note": "Removal of information about air traffic disruptions across the US",
-      "checked_at": "2026-12-02T22:08:22+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -1025,7 +961,7 @@
         "Track Work \u2013 2026 LONGINES Hong Kong International Races",
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising"
       ],
-      "checked_at": "2026-12-02T22:08:22+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "ok": true,
       "count": 16
     },
@@ -1044,7 +980,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2026-12-02T22:08:26+00:00",
+      "checked_at": "2026-12-03T00:06:34+00:00",
       "ok": true,
       "count": 12
     },
@@ -1073,7 +1009,7 @@
         "World Cup Performers Return for Competitive Dubai Creek Mile",
         "World Cup Performers Return for Competitive Dubai Creek Mile Read More \u00bb"
       ],
-      "checked_at": "2026-12-02T22:08:28+00:00",
+      "checked_at": "2026-12-03T00:06:36+00:00",
       "ok": true,
       "count": 20
     },
@@ -1087,7 +1023,7 @@
         "January 26, 2026 Mark Wahlberg, Kevin O\u2019Leary, Braxton Berrios and More Attend the 10th Anniversary Pegasus World Cup Read more \u2192",
         "November 20, 2026 Press release 2027 Pegasus World Cup Announces $4.5 Million on the Line for South Florida\u2019s Premier Winter Showcase Read more \u2192"
       ],
-      "checked_at": "2026-12-02T22:08:28+00:00",
+      "checked_at": "2026-12-03T00:06:37+00:00",
       "ok": true,
       "count": 6
     },
@@ -1106,7 +1042,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2026-12-02T22:08:28+00:00",
+      "checked_at": "2026-12-03T00:06:37+00:00",
       "ok": true,
       "count": 12
     },
@@ -1128,7 +1064,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2026-12-02T22:08:29+00:00",
+      "checked_at": "2026-12-03T00:06:37+00:00",
       "ok": true,
       "count": 15
     }
@@ -12323,7 +12259,7 @@
     ],
     "problems": [],
     "collect": {
-      "run": "2026-12-02T22:05:37+00:00",
+      "run": "2026-12-03T00:03:46+00:00",
       "weather": 58,
       "football": 58,
       "errors": []
@@ -13757,11 +13693,11 @@
   "outlook": {
     "hkir": {
       "current": {
-        "time": "2026-12-03T06:00",
+        "time": "2026-12-03T08:00",
         "interval": 900,
-        "temperature_2m": 18.9,
+        "temperature_2m": 21.1,
         "weather_code": 0,
-        "wind_speed_10m": 4.0
+        "wind_speed_10m": 4.7
       },
       "daily": {
         "time": [
@@ -13861,15 +13797,15 @@
           25.6
         ]
       },
-      "checked_at": "2026-12-02T22:08:29+00:00"
+      "checked_at": "2026-12-03T00:06:37+00:00"
     },
     "pegasus": {
       "current": {
-        "time": "2026-12-02T17:00",
+        "time": "2026-12-02T19:00",
         "interval": 900,
-        "temperature_2m": 25.0,
+        "temperature_2m": 24.7,
         "weather_code": 3,
-        "wind_speed_10m": 13.7
+        "wind_speed_10m": 13.0
       },
       "daily": {
         "time": [
@@ -13897,12 +13833,12 @@
           3,
           3,
           53,
-          3,
+          82,
           51,
           51,
           51,
           51,
-          51
+          1
         ],
         "temperature_2m_max": [
           23.5,
@@ -13913,12 +13849,12 @@
           28.1,
           28.2,
           27.2,
-          27.1,
-          27.8,
-          27.5,
+          27.0,
+          27.9,
+          28.0,
           27.7,
-          27.7,
-          27.2
+          27.0,
+          27.1
         ],
         "temperature_2m_min": [
           21.2,
@@ -13931,10 +13867,10 @@
           23.2,
           24.0,
           24.6,
-          26.2,
+          26.1,
+          25.9,
           25.6,
-          25.8,
-          25.1
+          24.9
         ],
         "precipitation_sum": [
           83.2,
@@ -13945,12 +13881,12 @@
           0.0,
           0.0,
           0.9,
-          0.0,
-          0.4,
+          9.83,
+          0.3,
+          0.3,
+          0.3,
           0.1,
-          0.4,
-          0.2,
-          0.1
+          0.0
         ],
         "wind_gusts_10m_max": [
           49.7,
@@ -13969,15 +13905,15 @@
           19.4
         ]
       },
-      "checked_at": "2026-12-02T22:08:29+00:00"
+      "checked_at": "2026-12-03T00:06:37+00:00"
     },
     "saudi": {
       "current": {
-        "time": "2026-12-03T01:00",
+        "time": "2026-12-03T03:00",
         "interval": 900,
         "temperature_2m": 22.8,
         "weather_code": 0,
-        "wind_speed_10m": 13.2
+        "wind_speed_10m": 5.4
       },
       "daily": {
         "time": [
@@ -14020,11 +13956,11 @@
           24.6,
           26.9,
           28.2,
-          23.7,
-          23.2,
-          25.1,
-          27.6,
-          21.8,
+          23.8,
+          23.3,
+          25.2,
+          28.0,
+          22.3,
           21.5,
           17.5
         ],
@@ -14036,10 +13972,10 @@
           15.8,
           17.7,
           20.0,
-          15.0,
-          12.1,
-          14.1,
-          16.7,
+          15.8,
+          12.5,
+          14.2,
+          16.1,
           17.0,
           16.3,
           10.6
@@ -14056,7 +13992,7 @@
           0.0,
           0.0,
           0.0,
-          2.4,
+          0.3,
           0.0,
           0.0
         ],
@@ -14068,28 +14004,27 @@
           37.8,
           42.1,
           45.7,
-          42.5,
-          18.0,
-          35.3,
-          24.8,
-          24.7,
+          41.4,
+          15.8,
+          36.0,
+          24.5,
+          26.6,
           32.8,
           36.4
         ]
       },
-      "checked_at": "2026-12-02T22:08:29+00:00"
+      "checked_at": "2026-12-03T00:06:37+00:00"
     },
     "cheltenham": {
       "current": {
-        "time": "2026-12-02T22:00",
+        "time": "2026-12-03T00:00",
         "interval": 900,
-        "temperature_2m": 6.9,
-        "weather_code": 2,
-        "wind_speed_10m": 6.5
+        "temperature_2m": 5.9,
+        "weather_code": 1,
+        "wind_speed_10m": 7.6
       },
       "daily": {
         "time": [
-          "2026-11-25",
           "2026-11-26",
           "2026-11-27",
           "2026-11-28",
@@ -14102,11 +14037,11 @@
           "2026-12-05",
           "2026-12-06",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "weather_code": [
           3,
-          3,
           51,
           63,
           3,
@@ -14114,14 +14049,14 @@
           51,
           63,
           51,
+          3,
           51,
           51,
-          51,
+          3,
           3,
           3
         ],
         "temperature_2m_max": [
-          6.0,
           5.0,
           6.3,
           11.9,
@@ -14129,31 +14064,31 @@
           13.0,
           15.0,
           14.1,
-          7.9,
-          10.6,
+          8.5,
+          11.0,
           11.1,
           9.8,
           7.8,
-          9.5
+          9.5,
+          9.2
         ],
         "temperature_2m_min": [
-          2.9,
           2.4,
           2.4,
           6.2,
           4.2,
           8.2,
           12.5,
-          6.1,
-          3.3,
-          6.3,
+          5.9,
+          4.3,
+          7.9,
           7.5,
           7.2,
           6.1,
-          6.2
+          6.2,
+          1.9
         ],
         "precipitation_sum": [
-          0.0,
           0.0,
           1.5,
           9.1,
@@ -14162,14 +14097,14 @@
           0.7,
           14.5,
           0.2,
-          0.4,
+          0.0,
           0.5,
           0.4,
+          0.0,
           0.0,
           0.0
         ],
         "wind_gusts_10m_max": [
-          36.4,
           42.1,
           54.7,
           58.0,
@@ -14177,23 +14112,24 @@
           54.4,
           51.8,
           46.4,
-          21.2,
-          15.5,
+          22.7,
+          17.6,
           19.1,
           25.6,
           23.0,
-          36.0
+          36.0,
+          31.1
         ]
       },
-      "checked_at": "2026-12-02T22:08:29+00:00"
+      "checked_at": "2026-12-03T00:06:37+00:00"
     },
     "dubai": {
       "current": {
-        "time": "2026-12-03T02:00",
+        "time": "2026-12-03T04:00",
         "interval": 900,
-        "temperature_2m": 23.4,
+        "temperature_2m": 23.3,
         "weather_code": 0,
-        "wind_speed_10m": 7.6
+        "wind_speed_10m": 7.7
       },
       "daily": {
         "time": [
@@ -14236,8 +14172,8 @@
           30.9,
           31.4,
           30.8,
-          31.0,
-          27.4,
+          31.1,
+          27.3,
           27.3,
           28.6,
           28.9,
@@ -14252,11 +14188,11 @@
           22.3,
           22.3,
           21.8,
-          22.6,
-          24.1,
-          20.8,
-          18.5,
-          20.9,
+          22.8,
+          23.9,
+          21.1,
+          18.9,
+          20.3,
           22.7,
           22.1
         ],
@@ -14269,7 +14205,7 @@
           0.0,
           0.0,
           0.0,
-          1.0,
+          1.5,
           0.0,
           0.0,
           0.0,
@@ -14284,28 +14220,27 @@
           27.4,
           22.7,
           23.4,
-          29.5,
-          41.8,
-          32.8,
+          29.2,
+          41.4,
+          33.5,
           24.1,
-          31.6,
+          29.5,
           28.8,
           32.4
         ]
       },
-      "checked_at": "2026-12-02T22:08:29+00:00"
+      "checked_at": "2026-12-03T00:06:37+00:00"
     },
     "national": {
       "current": {
-        "time": "2026-12-02T22:00",
+        "time": "2026-12-03T00:00",
         "interval": 900,
-        "temperature_2m": 5.1,
+        "temperature_2m": 3.5,
         "weather_code": 0,
-        "wind_speed_10m": 5.4
+        "wind_speed_10m": 2.9
       },
       "daily": {
         "time": [
-          "2026-11-25",
           "2026-11-26",
           "2026-11-27",
           "2026-11-28",
@@ -14318,26 +14253,26 @@
           "2026-12-05",
           "2026-12-06",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "weather_code": [
           3,
-          3,
           63,
           63,
           51,
           51,
           51,
           53,
-          2,
           3,
+          51,
           53,
           3,
           3,
+          51,
           51
         ],
         "temperature_2m_max": [
-          7.3,
           4.5,
           4.4,
           9.8,
@@ -14345,31 +14280,31 @@
           13.0,
           15.8,
           9.9,
-          6.8,
-          9.2,
+          6.9,
+          9.6,
           9.6,
           8.2,
           7.4,
-          10.8
+          10.8,
+          8.6
         ],
         "temperature_2m_min": [
-          1.2,
           0.9,
           2.7,
           4.3,
           4.1,
           7.6,
           9.9,
-          3.9,
-          1.7,
-          4.5,
+          3.5,
+          1.3,
+          6.4,
           7.6,
           6.5,
           6.5,
-          6.9
+          6.9,
+          2.9
         ],
         "precipitation_sum": [
-          0.0,
           0.0,
           14.2,
           8.4,
@@ -14378,14 +14313,14 @@
           0.8,
           2.1,
           0.0,
-          0.0,
+          0.1,
           2.1,
           0.0,
           0.0,
-          2.4
+          2.4,
+          1.65
         ],
         "wind_gusts_10m_max": [
-          33.5,
           46.4,
           50.8,
           53.3,
@@ -14393,15 +14328,16 @@
           43.9,
           44.3,
           39.6,
-          13.7,
-          24.5,
+          15.5,
+          28.4,
           24.8,
           25.6,
           29.9,
-          36.7
+          36.7,
+          48.6
         ]
       },
-      "checked_at": "2026-12-02T22:08:29+00:00"
+      "checked_at": "2026-12-03T00:06:37+00:00"
     }
   },
   "market_tz": {
@@ -14429,24 +14365,7 @@
       "date": "2026-12-02",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
-      "tier": 1
-    },
-    {
-      "id": "f279ccdfd0ddf1f54745",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Ka Ying Rising pleases David Hayes with impressive gallop ahead of LONGINES Hong Kong International Races",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRVhUZnRxTDEyLWNyY1hUZFpycE83WG1iLWpfSldsTVBxbjRMcnc3S3lwaVRBQVE5Q0oxc2FIMVlWT1pIdGZXSnphUFFjeERmSmdBZ1VzVldRQ1UtXzAtWHFVNG9PVU84VmFaSDUyVVBucTJuTjJJM2RuS1VMak5Ob2FwcE5fN0t3QURzZ0FrTWhEUW1iMGMzSzdRRjhnSG1XclgtWC1zanpEUlhBb1U1a1lJSmhVTk5LVFkzbVBhckd2TFV0d3J1NjlFV2dLcl9zYy1CdlloMWV2c0xpNk1IM2FKdGdFSnNB?oc=5",
-      "source_domain": "racingnews.hkjc.com",
-      "publisher": "\u9999\u6e2f\u8cfd\u99ac\u6703",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
+      "collected_at": "2026-12-03T00:03:47+00:00",
       "tier": 1
     },
     {
@@ -14574,23 +14493,6 @@
       "tier": 1
     },
     {
-      "id": "c9a97fd6d4118ff0cd47",
-      "race_id": "dubai",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Tim Carroll's Dubai Racing Carnival preview",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXppWW1BcDhKNkNPbmhTQzFhVTdGSWUwbWloM1FvYjBud0ZzSnRoc0Y0YmhGSHZiZjJfM1BPWWVhMHpaS1hVZGlDSnc2VjI0NjdIR3NXVWMxY2VZREZ1N0FjT19XUVR5czlla0NTbmJRVU5vSDJDcVFyVy1fUW1DU2UtTFhGYURQWndNdkZQMFJXX2doWDlj?oc=5",
-      "source_domain": "www.attheraces.com",
-      "publisher": "At The Races",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:47+00:00",
-      "tier": 2
-    },
-    {
       "id": "126dbe30fc6c4ca0083d",
       "race_id": "cheltenham",
       "category": "Field",
@@ -14604,7 +14506,7 @@
       "date": "2026-12-02",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 2
     },
     {
@@ -14621,7 +14523,7 @@
       "date": "2026-12-02",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 2
     },
     {
@@ -14638,7 +14540,194 @@
       "date": "2026-12-02",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
+      "tier": 2
+    },
+    {
+      "id": "cc6b99ece295d42bb744",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Sky Bet extend Supreme Novices' Hurdle sponsorship at Cheltenham Festival for further two years",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFk4SFlpV255TnFjZTNfcjRMZm14aVlVbmQyS0RCRnVSU1VyOVZuQVdTSGlDVXM0b3d4SVZlNnRORmpSdDBTSEU4TGpMR2xJSEdGWFRGZnZGQktkeUpEcjBhVUtnTjdEalhjRDA4bVBHckFuRE5DTEIzM1pIVElpVEx1QTFMRER6X2V2RnlyMkQ1eHoyNkw4UTNtY2RxYVVwS1M0QVh0MGl5RTlKQmVZSmU4dDBVRFdpZF9EMHZyZTY4bjdYTV8zQnh5ZUVPX1ZjcUZ3cHZXTGxzZw?oc=5",
+      "source_domain": "www.sportinglife.com",
+      "publisher": "Sporting Life",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:54+00:00",
+      "tier": 2
+    },
+    {
+      "id": "90557e5516440e65e0c6",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Nitrogen Will Prepare For Pegasus World Cup Bid At Palm Meadows",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUh4ZlBaTEkyazNySGFoUl9EOWdleHVLaU56RmRKRGhkYTlfaG00VWYyYW52ZXNVN2w3bExPeEJWRFUyaEhIQk9Db3hBZGpCenRTOXczQ190elcydVppMVFrN3Y0YW5lSVVOc29NQ2RwRXg2TkQ0czVKZG5KNzRyaF9XLUV0R3FncU5ESFI5TXVSb3R3aEJUcjVLRXI4VlQ2M3BEWF9oQmdTTGFmMnlPTWhyWGY?oc=5",
+      "source_domain": "paulickreport.com",
+      "publisher": "Paulick Report",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:49+00:00",
+      "tier": 2
+    },
+    {
+      "id": "0c031038e381ec3c6bf6",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "2027 Kentucky Oaks Prep Races: Demoiselle and the Road to the Oaks",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SemZzYmRaNkhackJuV3FUV0Z3UWJpM1B1VTlUWVJ6YkFfZ1hDUmpZZ1oybmhiMC1nS29KRnhxTXVrUWtkdjhOZU5xZ0JEMzBnZlQ0TWZCdXo3QkN5SEFWX1psLWEzYnpSZEpZVjh0aWtWMHJ5?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "US Racing",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:49+00:00",
+      "tier": 2
+    },
+    {
+      "id": "520f713d3ef1967fdad4",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "2027 Kentucky Derby Contenders: December Whereabouts and Workouts",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFLXJZcnI1cjI0MkI4LTIyeFJhd1JLZUQ3cWlQYU43ZTlkWUhITnVqOXNzMVZVeGw2SXU0OTdlNUZjMWxzRC10YjVvd21UdEkzNkdpUi1rTGNUYmpNYnZEa2MtV2dHQldOZVZNbFpGU3pkQnc?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "usracing.com",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:49+00:00",
+      "tier": 2
+    },
+    {
+      "id": "f279ccdfd0ddf1f54745",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Ka Ying Rising Pleases David Hayes With Impressive Gallop Ahead Of Longines Hong Kong International Races",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRzdlX202dWJFNmRsVEU0am1HU29rdk9SNjktbnBmVmZrYUdhTnFHY2M2MERwX0UyVmp0MVNTN1hRb2JZTDRuRmRKcDBiRTJrMmhsWFJxc3J1eGtscXRlMGhRdVFRYzA1WWdyZEdpaWdVSUx0N2pxUG9zMURSc2QxUTNvR18yN2Z2d1VZaFJtR2NrWmFYY29RZGp0cmpOVkpnZFpiOWJCdGQ3YmQ1RWV3Vl9JWncwVmk2bWlDMElwaF9YLWFOa1Y0NmVyb2RXQUtIVjJIbUNMUTBaMW5jU0RqX2N3UUFqejJVQnN5ekw0ODE3aktSMkFOcWtmZUpRWGU2eWpSSXE0Z1pKNVFIc3paYnRXVl9XUQ?oc=5",
+      "source_domain": "www.racingandsports.com.au",
+      "publisher": "Racing and Sports",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:47+00:00",
+      "tier": 2
+    },
+    {
+      "id": "125175e97adc041dc2d5",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Ka Ying Rising\u2019s Mile Plans \u2018Off The Table\u2019 As Hayes Targets Third Speed Series Sweep",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZzNTNi1NMHBVTHJmQXFuZmVBWHdxRkk3XzJfSjhjNlFQS0N6U0c1OHlGSTgwMzc4WEhfSWdleUdVdzBGYS0wZndGLXNhM1kydGFjVzZBLTJVX1R1SkRnLWxNbGR6U1VicXM5NDYwbmxBYWg5R0Yya0xjT28wSzVieHB5RmhzRTI1TWVQbTRhSngzcktfa19FNnY4ZGFlWjI5cDFiUVduTHR5bjlpN1lLSUpSaHRRSWswQjhLZHRpX3JmeXRZVXM1UFZ3YnlVdw?oc=5",
+      "source_domain": "idolhorse.com",
+      "publisher": "Idol Horse",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:47+00:00",
+      "tier": 2
+    },
+    {
+      "id": "4e5527885acfdc4a2de9",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Ka Ying Rising pleases trainer Hayes with impressive gallop",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcW9FeUFkaS16UkV0NlRQSFNIQWthVnFldzBpV3l0Z2tzX01abmVFc3hKT041WkNkNnZQZmJiNmEzUFIzMnBjNWNHSVFobFZOSHFvQmxPTFRzVlhLU2N4U3ZZOGkxOXFMbDRvdWhFeFJzZ3dWNEhpLUpGTFp4Y3lsaVZYZVluMWM?oc=5",
+      "source_domain": "www.racingtv.com",
+      "publisher": "Racing TV",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:47+00:00",
+      "tier": 2
+    },
+    {
+      "id": "517d707b636f68d86b3c",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Meet the syndicate horse who has improved by 48lb in the last two seasons - and is now taking on Ka Ying Rising in Hong Kong",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYjJVVWlzRzVLaUluZC14eVpwcEpOenpZRXJJWTBCVUstbmRXZjU1ZUJKTUhyTTEwTDQyTWJsS1RFaEh3eUFZbHhuN1FwWnJSSkRleE0zRHZ3dkgzRkh0YnpMZjN6Ynh0MzdZYTlNdHhsMmZRRkR1TTVsYVBOclRhclYxaEpFVGhxcGpONnZrNENLSjBHYkVOTWROOFRiLTMtRTlKWF9mWGk5QkNHQ0c1ZWdiQmRjVkhUZ004ZU5ZTnhSX2hQZ0ZaRkRObVZEZ25SV3hBQzI4em5qSGJ1Z3g4RmJxZkhzSDRrNVc5b3NXWklTcV92YU9xVWpoTkR2MGVqbnd4N09YUDRuTDdfYWQzY0hzUmxxTWtrUEpOWg?oc=5",
+      "source_domain": "www.racingpost.com",
+      "publisher": "Racing Post",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:47+00:00",
+      "tier": 2
+    },
+    {
+      "id": "7c3140e2ea9ae270a533",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Ka Ying Rising Ready For Hong Kong Sprint",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVFEWlhPMzY2LW5EWU1QZHZiaGpVNWhUUEtxQkNJaXhvUE9hTmpiVUpyMmtlLVBSRllmZEN6ZVIzVXYwQklGa1hFeUxMQzJMMkoyVzdWQVZxeGNiMndTbS1ncktRYWFmS2VLbThTWV82ZDF3b2RmXzFJSGJadEQ4LTQxQndwVkQyR2tuUmlZSklzMGRWM2FzcVZ0Tnh0OWdTd2tqbVhVRUVRWTB6UHhOeThSeWVIM0U5VG5TU0ZqRW5TSVlYYmFiR09zTQ?oc=5",
+      "source_domain": "www.racingandsports.com.au",
+      "publisher": "Racing and Sports",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:47+00:00",
+      "tier": 2
+    },
+    {
+      "id": "8b4d23004d71de461f23",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Ka Ying Rising Turns In Key Gallop Ahead Of Longines HKIR",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRW1MR3pFSmJ6ODNzX2FMMjFOVEdtMWJlaDUzaGZPYjVISmxVSzJyZHRiMzl2SzllTmVKMTVtMnBBUG1ZNjlsVXVSVjd0SEpzYm5PekRtNEktMmNBLWxxbndjVXA5cmdsNDA1QXlkT2U2Nlk1SVhjb2xwSEtPNTF5UlJYNElqTkFCVlVxMW1DbVpTUFhITmxrYlJ4eDc?oc=5",
+      "source_domain": "www.thoroughbreddailynews.com",
+      "publisher": "Thoroughbred Daily News",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:47+00:00",
+      "tier": 2
+    },
+    {
+      "id": "c9a97fd6d4118ff0cd47",
+      "race_id": "dubai",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Tim Carroll's Dubai Racing Carnival preview",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXppWW1BcDhKNkNPbmhTQzFhVTdGSWUwbWloM1FvYjBud0ZzSnRoc0Y0YmhGSHZiZjJfM1BPWWVhMHpaS1hVZGlDSnc2VjI0NjdIR3NXVWMxY2VZREZ1N0FjT19XUVR5czlla0NTbmJRVU5vSDJDcVFyVy1fUW1DU2UtTFhGYURQWndNdkZQMFJXX2doWDlj?oc=5",
+      "source_domain": "www.attheraces.com",
+      "publisher": "At The Races",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-02T22:05:47+00:00",
       "tier": 2
     },
     {
@@ -14659,74 +14748,6 @@
       "tier": 2
     },
     {
-      "id": "90557e5516440e65e0c6",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Nitrogen Will Prepare For Pegasus World Cup Bid At Palm Meadows",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUh4ZlBaTEkyazNySGFoUl9EOWdleHVLaU56RmRKRGhkYTlfaG00VWYyYW52ZXNVN2w3bExPeEJWRFUyaEhIQk9Db3hBZGpCenRTOXczQ190elcydVppMVFrN3Y0YW5lSVVOc29NQ2RwRXg2TkQ0czVKZG5KNzRyaF9XLUV0R3FncU5ESFI5TXVSb3R3aEJUcjVLRXI4VlQ2M3BEWF9oQmdTTGFmMnlPTWhyWGY?oc=5",
-      "source_domain": "paulickreport.com",
-      "publisher": "Paulick Report",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:40+00:00",
-      "tier": 2
-    },
-    {
-      "id": "125175e97adc041dc2d5",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Ka Ying Rising\u2019s Mile Plans \u2018Off The Table\u2019 As Hayes Targets Third Speed Series Sweep",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZzNTNi1NMHBVTHJmQXFuZmVBWHdxRkk3XzJfSjhjNlFQS0N6U0c1OHlGSTgwMzc4WEhfSWdleUdVdzBGYS0wZndGLXNhM1kydGFjVzZBLTJVX1R1SkRnLWxNbGR6U1VicXM5NDYwbmxBYWg5R0Yya0xjT28wSzVieHB5RmhzRTI1TWVQbTRhSngzcktfa19FNnY4ZGFlWjI5cDFiUVduTHR5bjlpN1lLSUpSaHRRSWswQjhLZHRpX3JmeXRZVXM1UFZ3YnlVdw?oc=5",
-      "source_domain": "idolhorse.com",
-      "publisher": "Idol Horse",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
-      "tier": 2
-    },
-    {
-      "id": "4e5527885acfdc4a2de9",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Ka Ying Rising pleases trainer Hayes with impressive gallop",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcW9FeUFkaS16UkV0NlRQSFNIQWthVnFldzBpV3l0Z2tzX01abmVFc3hKT041WkNkNnZQZmJiNmEzUFIzMnBjNWNHSVFobFZOSHFvQmxPTFRzVlhLU2N4U3ZZOGkxOXFMbDRvdWhFeFJzZ3dWNEhpLUpGTFp4Y3lsaVZYZVluMWM?oc=5",
-      "source_domain": "www.racingtv.com",
-      "publisher": "Racing TV",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
-      "tier": 2
-    },
-    {
-      "id": "517d707b636f68d86b3c",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Meet the syndicate horse who has improved by 48lb in the last two seasons - and is now taking on Ka Ying Rising in Hong Kong",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYjJVVWlzRzVLaUluZC14eVpwcEpOenpZRXJJWTBCVUstbmRXZjU1ZUJKTUhyTTEwTDQyTWJsS1RFaEh3eUFZbHhuN1FwWnJSSkRleE0zRHZ3dkgzRkh0YnpMZjN6Ynh0MzdZYTlNdHhsMmZRRkR1TTVsYVBOclRhclYxaEpFVGhxcGpONnZrNENLSjBHYkVOTWROOFRiLTMtRTlKWF9mWGk5QkNHQ0c1ZWdiQmRjVkhUZ004ZU5ZTnhSX2hQZ0ZaRkRObVZEZ25SV3hBQzI4em5qSGJ1Z3g4RmJxZkhzSDRrNVc5b3NXWklTcV92YU9xVWpoTkR2MGVqbnd4N09YUDRuTDdfYWQzY0hzUmxxTWtrUEpOWg?oc=5",
-      "source_domain": "www.racingpost.com",
-      "publisher": "Racing Post",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
-      "tier": 2
-    },
-    {
       "id": "c8e8dfb4c00602ed74b6",
       "race_id": "hkir",
       "category": "Race news",
@@ -14741,74 +14762,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-02T22:05:38+00:00",
-      "tier": 2
-    },
-    {
-      "id": "7c3140e2ea9ae270a533",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Ka Ying Rising Ready For Hong Kong Sprint",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVFEWlhPMzY2LW5EWU1QZHZiaGpVNWhUUEtxQkNJaXhvUE9hTmpiVUpyMmtlLVBSRllmZEN6ZVIzVXYwQklGa1hFeUxMQzJMMkoyVzdWQVZxeGNiMndTbS1ncktRYWFmS2VLbThTWV82ZDF3b2RmXzFJSGJadEQ4LTQxQndwVkQyR2tuUmlZSklzMGRWM2FzcVZ0Tnh0OWdTd2tqbVhVRUVRWTB6UHhOeThSeWVIM0U5VG5TU0ZqRW5TSVlYYmFiR09zTQ?oc=5",
-      "source_domain": "www.racingandsports.com.au",
-      "publisher": "Racing and Sports",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
-      "tier": 2
-    },
-    {
-      "id": "8b4d23004d71de461f23",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Ka Ying Rising Turns In Key Gallop Ahead Of Longines HKIR",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRW1MR3pFSmJ6ODNzX2FMMjFOVEdtMWJlaDUzaGZPYjVISmxVSzJyZHRiMzl2SzllTmVKMTVtMnBBUG1ZNjlsVXVSVjd0SEpzYm5PekRtNEktMmNBLWxxbndjVXA5cmdsNDA1QXlkT2U2Nlk1SVhjb2xwSEtPNTF5UlJYNElqTkFCVlVxMW1DbVpTUFhITmxrYlJ4eDc?oc=5",
-      "source_domain": "www.thoroughbreddailynews.com",
-      "publisher": "Thoroughbred Daily News",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
-      "tier": 2
-    },
-    {
-      "id": "0c031038e381ec3c6bf6",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "2027 Kentucky Oaks Prep Races: Demoiselle and the Road to the Oaks",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SemZzYmRaNkhackJuV3FUV0Z3UWJpM1B1VTlUWVJ6YkFfZ1hDUmpZZ1oybmhiMC1nS29KRnhxTXVrUWtkdjhOZU5xZ0JEMzBnZlQ0TWZCdXo3QkN5SEFWX1psLWEzYnpSZEpZVjh0aWtWMHJ5?oc=5",
-      "source_domain": "usracing.com",
-      "publisher": "US Racing",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T20:03:18+00:00",
-      "tier": 2
-    },
-    {
-      "id": "cc6b99ece295d42bb744",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Sky Bet extend Supreme Novices' Hurdle sponsorship at Cheltenham Festival for further two years",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFk4SFlpV255TnFjZTNfcjRMZm14aVlVbmQyS0RCRnVSU1VyOVZuQVdTSGlDVXM0b3d4SVZlNnRORmpSdDBTSEU4TGpMR2xJSEdGWFRGZnZGQktkeUpEcjBhVUtnTjdEalhjRDA4bVBHckFuRE5DTEIzM1pIVElpVEx1QTFMRER6X2V2RnlyMkQ1eHoyNkw4UTNtY2RxYVVwS1M0QVh0MGl5RTlKQmVZSmU4dDBVRFdpZF9EMHZyZTY4bjdYTV8zQnh5ZUVPX1ZjcUZ3cHZXTGxzZw?oc=5",
-      "source_domain": "www.sportinglife.com",
-      "publisher": "Sporting Life",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T17:19:38+00:00",
       "tier": 2
     },
     {
@@ -14873,7 +14826,7 @@
       "date": "2026-12-02",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
+      "collected_at": "2026-12-03T00:06:10+00:00",
       "tier": 3
     },
     {
@@ -14889,7 +14842,7 @@
       "date": "2026-12-02",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
+      "collected_at": "2026-12-03T00:06:10+00:00",
       "tier": 3
     },
     {
@@ -14905,7 +14858,7 @@
       "date": "2026-12-02",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
+      "collected_at": "2026-12-03T00:06:10+00:00",
       "tier": 3
     },
     {
@@ -14921,25 +14874,8 @@
       "date": "2026-12-02",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
+      "collected_at": "2026-12-03T00:06:10+00:00",
       "tier": 3
-    },
-    {
-      "id": "94e8c98b989c1f1659fd",
-      "race_id": "dubai",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Tuz Leads Garhoud Sprint Field as Meydan Veterans and Rising Stars Prepare to Clash",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pQWxXLUNGLTBGQVRWaGI0TU5Yc2xNZG9OUHctWVlHWERWY2VGeUxPa2d4cTZNYmEtbk10M1pqSXVJZ0NodnE0MUZGb3otQ1VlSnlMZy1JTUo5WXl4YmNHNA?oc=5",
-      "source_domain": "www.sahracing.com",
-      "publisher": "SAHorseracing.COM",
-      "date": "2026-12-02",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:47+00:00",
-      "tier": 4
     },
     {
       "id": "5e488f9bbe2bdd76e465",
@@ -14955,7 +14891,7 @@
       "date": "2026-12-02",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 4
     },
     {
@@ -14972,7 +14908,24 @@
       "date": "2026-12-02",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
+      "collected_at": "2026-12-03T00:03:47+00:00",
+      "tier": 4
+    },
+    {
+      "id": "94e8c98b989c1f1659fd",
+      "race_id": "dubai",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Tuz Leads Garhoud Sprint Field as Meydan Veterans and Rising Stars Prepare to Clash",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pQWxXLUNGLTBGQVRWaGI0TU5Yc2xNZG9OUHctWVlHWERWY2VGeUxPa2d4cTZNYmEtbk10M1pqSXVJZ0NodnE0MUZGb3otQ1VlSnlMZy1JTUo5WXl4YmNHNA?oc=5",
+      "source_domain": "www.sahracing.com",
+      "publisher": "SAHorseracing.COM",
+      "date": "2026-12-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-02T22:05:47+00:00",
       "tier": 4
     },
     {
@@ -15142,7 +15095,7 @@
       "date": "2026-12-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 2
     },
     {
@@ -15159,7 +15112,7 @@
       "date": "2026-12-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 2
     },
     {
@@ -15176,7 +15129,7 @@
       "date": "2026-12-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 2
     },
     {
@@ -15193,7 +15146,7 @@
       "date": "2026-12-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:40+00:00",
+      "collected_at": "2026-12-03T00:03:49+00:00",
       "tier": 2
     },
     {
@@ -15210,24 +15163,7 @@
       "date": "2026-12-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:40+00:00",
-      "tier": 2
-    },
-    {
-      "id": "833a2aac0db410135933",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Aidan O\u2019Brien seeks record-breaking success at LONGINES Hong Kong International Races",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTdjNlJGWV9NYjJUN3JlTDVBdWR4Slh5N0d3TWpvUGFnQ0lwa3VvWVc0WW5PdFVGcm5MOEo5NGY2S3cwa0hGTVRzM290dGcwaDVoQW9oNjM3Yk1SLUJnNmhVcFJJRGpOcWtRUjZNYnhJLV96cnkwNkUySUFmTnRqVzQwTG9Qb3dRdFVnY2g0X3VCZEhfemJKSFBlNFVlZmlyVUVmZEpKd1A?oc=5",
-      "source_domain": "www.drf.com",
-      "publisher": "Daily Racing Form",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
+      "collected_at": "2026-12-03T00:03:49+00:00",
       "tier": 2
     },
     {
@@ -15244,7 +15180,24 @@
       "date": "2026-12-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T20:03:18+00:00",
+      "collected_at": "2026-12-03T00:03:49+00:00",
+      "tier": 2
+    },
+    {
+      "id": "833a2aac0db410135933",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Aidan O\u2019Brien seeks record-breaking success at LONGINES Hong Kong International Races",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTdjNlJGWV9NYjJUN3JlTDVBdWR4Slh5N0d3TWpvUGFnQ0lwa3VvWVc0WW5PdFVGcm5MOEo5NGY2S3cwa0hGTVRzM290dGcwaDVoQW9oNjM3Yk1SLUJnNmhVcFJJRGpOcWtRUjZNYnhJLV96cnkwNkUySUFmTnRqVzQwTG9Qb3dRdFVnY2g0X3VCZEhfemJKSFBlNFVlZmlyVUVmZEpKd1A?oc=5",
+      "source_domain": "www.drf.com",
+      "publisher": "Daily Racing Form",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:47+00:00",
       "tier": 2
     },
     {
@@ -15296,6 +15249,22 @@
       "tier": 3
     },
     {
+      "id": "da55847ee935bf9ec224",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan sends troops to Saudi Arabia to defend against Houthi attacks",
+      "fact": "Indexed headline: Pakistan sends troops to Saudi Arabia to defend against Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.foxnews.com/world/iran-backed-attacks-saudi-arabia-nuclear-armed-nation-sends-troops",
+      "publisher": "foxnews.com",
+      "date": "2026-12-01",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 3
+    },
+    {
       "id": "8b74021d1fa9192d4cfd",
       "race_id": "dubai",
       "category": "Race news",
@@ -15310,22 +15279,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-02T22:05:47+00:00",
-      "tier": 3
-    },
-    {
-      "id": "da55847ee935bf9ec224",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan sends troops to Saudi Arabia to defend against Houthi attacks",
-      "fact": "Indexed headline: Pakistan sends troops to Saudi Arabia to defend against Houthi attacks",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.foxnews.com/world/iran-backed-attacks-saudi-arabia-nuclear-armed-nation-sends-troops",
-      "publisher": "foxnews.com",
-      "date": "2026-12-01",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
       "tier": 3
     },
     {
@@ -15359,6 +15312,55 @@
       "tier": 4
     },
     {
+      "id": "edd4625d41099ac895be",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Saudi coalition says it downed Houthi missiles fired toward Riyadh",
+      "fact": "Indexed headline: Saudi coalition says it downed Houthi missiles fired toward Riyadh",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "publisher": "cnbc.com",
+      "date": "2026-12-01",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "19a33f0d4c42ed4cac33",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Saudi - led coalition says Yemen Houthis attacked gas facility",
+      "fact": "Indexed headline: Saudi - led coalition says Yemen Houthis attacked gas facility",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.freemalaysiatoday.com/category/world/2026/12/01/saudi-led-coalition-says-yemen-s-houthis-attacked-gas-facility",
+      "publisher": "freemalaysiatoday.com",
+      "date": "2026-12-01",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "e19a522a86682bb2d056",
+      "race_id": "saudi",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "How Horse Racing Connects Australia and the Arab World Through Sport and Tradition",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEdZeEtQOHQ3UENzV2VyLThabHNDU3VDVnpZZTNvQWhRaFJGek1OX0hidGEwaWpLdERRRllMclNJemMxVE80YVBjY2lLU1NuZG9iMDZmVnBlandLaVJGbXkwUVRDMzB3OUFVN2JGdVlJaDBDWVdaNlNhVUVnS1dBbTR0eTFKUEFzakFEMFpmSUY4VDNINEpqdGxOMTBWbWlBY0VvdFg4UQ?oc=5",
+      "source_domain": "ozarab.media",
+      "publisher": "Oz Arab Media",
+      "date": "2026-12-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:51+00:00",
+      "tier": 4
+    },
+    {
       "id": "8890a77fab55335ab667",
       "race_id": "dubai",
       "category": "Race news",
@@ -15376,23 +15378,6 @@
       "tier": 4
     },
     {
-      "id": "e19a522a86682bb2d056",
-      "race_id": "saudi",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "How Horse Racing Connects Australia and the Arab World Through Sport and Tradition",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEdZeEtQOHQ3UENzV2VyLThabHNDU3VDVnpZZTNvQWhRaFJGek1OX0hidGEwaWpLdERRRllMclNJemMxVE80YVBjY2lLU1NuZG9iMDZmVnBlandLaVJGbXkwUVRDMzB3OUFVN2JGdVlJaDBDWVdaNlNhVUVnS1dBbTR0eTFKUEFzakFEMFpmSUY4VDNINEpqdGxOMTBWbWlBY0VvdFg4UQ?oc=5",
-      "source_domain": "ozarab.media",
-      "publisher": "Oz Arab Media",
-      "date": "2026-12-01",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:42+00:00",
-      "tier": 4
-    },
-    {
       "id": "9880d671ee5b401c4e05",
       "race_id": "hkir",
       "category": "Race news",
@@ -15407,38 +15392,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-02T22:05:38+00:00",
-      "tier": 4
-    },
-    {
-      "id": "edd4625d41099ac895be",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Saudi coalition says it downed Houthi missiles fired toward Riyadh",
-      "fact": "Indexed headline: Saudi coalition says it downed Houthi missiles fired toward Riyadh",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
-      "publisher": "cnbc.com",
-      "date": "2026-12-01",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "19a33f0d4c42ed4cac33",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Saudi - led coalition says Yemen Houthis attacked gas facility",
-      "fact": "Indexed headline: Saudi - led coalition says Yemen Houthis attacked gas facility",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.freemalaysiatoday.com/category/world/2026/12/01/saudi-led-coalition-says-yemen-s-houthis-attacked-gas-facility",
-      "publisher": "freemalaysiatoday.com",
-      "date": "2026-12-01",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
       "tier": 4
     },
     {
@@ -15508,6 +15461,56 @@
       "tier": 2
     },
     {
+      "id": "aaaee47e499446b76658",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthi drone attack attempt sparks fire at Saudi gas facility",
+      "fact": "Indexed headline: Houthi drone attack attempt sparks fire at Saudi gas facility",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.arabtimesonline.com/news/houthi-drone-attack-attempt-sparks-fire-at-saudi-gas-facility/",
+      "publisher": "arabtimesonline.com",
+      "date": "2026-11-30",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 3
+    },
+    {
+      "id": "ad419eb5575dfeec4497",
+      "race_id": "hkir",
+      "category": "Weather",
+      "priority": "Review",
+      "title": "Barrier 11 no concern for Ka Ying but wet weather starts to worry Hayes",
+      "fact": "",
+      "implication": "Check official warnings and racecourse updates; a headline cannot establish race risk.",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbV9HVl90Q1RCZExsTU51TEFOWF9mVW9pTDhpczFsWXZ5LXBqWF9tSmNXdnZfT0E4WnowSGxpemNSbm1HTE5YNDhNY2FpWHBGUkllQkFLSV8tcHlsQlB4bWpyR2tnUzZ2ZGhvWnRGNXZGXzBTaWc2Yy0tUFJkZXB1LVl2VlVaVUxzV1F6cGd2THZUaUkwT2lQckRnYzIwQm9SRnpvOVVWblIzendhRUtHalI0cmpZUEpVTGdLVzljMDVyVmE3SGtvb0dETHbSAcwBQVVfeXFMT2tTNTFSLVBidlNYc0hnT0xEOTRjTkp0eFdWY3dVbmpRalhTSmJoNjU3My1tTlpxX3VZcHQtbF84T3lSTnRORmIzdTlLWC1RTTZ3cEVuQy1FcDlWN1pDNndURUtKcXFhRXF6aFN1WGtPTXE4NW9yT21LZHZKc1c2dnhHSjUwMjU4bG5leXY4VzdXY0MtelZCNGJtSUdRNUFMbGxLLXF0NTBLbnhldHN5eVJNXzFKLWJFb2Vxa1A0a2l1ZldFU1dDc3lybEN3?oc=5",
+      "source_domain": "www.scmp.com",
+      "publisher": "South China Morning Post",
+      "date": "2026-11-30",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:47+00:00",
+      "tier": 3
+    },
+    {
+      "id": "375d0881f4ed6d42eea3",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Schofield optimistic Tempted can dethrone Ka Ying Rising in The Everest",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeXYwR0xFaVRHdkN1WWtscklqLWlvUmtsZVVUTC1kbWFiWi1rVDlYdzB6MGlmNENxSzBFZWlTVnZuUko4N0w4Q1U1c0p2MjFqMzJaZ3V1Z0szVm9mZ2h0VjlXS3NubGNHQjl4MlZMd0ViNXVwdFZuYU14WDBlUVNxTmJkWFEtV1RRQTNzNFBjR2VjSUxZWjBqWEdKY19wRWdCOG9vdlVmYllzUDFfUEZkS3Fmb3pqMFVMeHM3MEg3TnpHbElLZ0Njb29FLS0tZ9IBzgFBVV95cUxQc1lRVm9XbTdjZFBJSHYtbS02SktyUXQtSTV4UWxwVkhrQ0toaTRRaTBVc3Fab2lycmNYQ0wzUmpsNDdER0QweHNNOHRYWHhxY2JlMHk1M0hidnV6MGk3bktRdS1ma09maGtFWFpNMUVqNklQREVvbE1mc3lPWEIzeXIwaTRBSlNpN3VSNUdFMkZ4M05tT3dkQ3c3cDNqWmJ1aXpYYnU1b0dVRXBUenNLcjJlQkQ2TVFqQUtETFlKTWtFbURmLXhCNnA5T0c1Zw?oc=5",
+      "source_domain": "www.scmp.com",
+      "publisher": "South China Morning Post",
+      "date": "2026-11-30",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:47+00:00",
+      "tier": 3
+    },
+    {
       "id": "9530991adf6a539e524e",
       "race_id": "hkir",
       "category": "Race news",
@@ -15525,20 +15528,68 @@
       "tier": 3
     },
     {
-      "id": "aaaee47e499446b76658",
+      "id": "692e33c322e17b719033",
       "race_id": "saudi",
       "category": "Geopolitical",
       "priority": "Review",
-      "title": "Houthi drone attack attempt sparks fire at Saudi gas facility",
-      "fact": "Indexed headline: Houthi drone attack attempt sparks fire at Saudi gas facility",
+      "title": "Pakistan confirms Saudi Arabia troop deployment under defence pact",
+      "fact": "Indexed headline: Pakistan confirms Saudi Arabia troop deployment under defence pact",
       "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.arabtimesonline.com/news/houthi-drone-attack-attempt-sparks-fire-at-saudi-gas-facility/",
-      "publisher": "arabtimesonline.com",
+      "source": "https://timesofoman.com/article/179759-pakistan-confirms-saudi-arabia-troop-deployment-under-defence-pact",
+      "publisher": "timesofoman.com",
       "date": "2026-11-30",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 3
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "b32b37f23c2d31b0fe2a",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis set conditions for ending hostilities with Saudi Arabia",
+      "fact": "Indexed headline: Houthis set conditions for ending hostilities with Saudi Arabia",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.israelnationalnews.com/news/437421",
+      "publisher": "israelnationalnews.com",
+      "date": "2026-11-30",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "6dca83f1c91d01d2eff6",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis , Saudi - led coalition trade cross - border attacks as Yemen government forces acknowledge setbacks",
+      "fact": "Indexed headline: Houthis , Saudi - led coalition trade cross - border attacks as Yemen government forces acknowledge setbacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.calcuttanews.net/news/279473813/houthis-saudi-led-coalition-trade-cross-border-attacks-as-yemen-government-forces-acknowledge-setbacks",
+      "publisher": "calcuttanews.net",
+      "date": "2026-11-30",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "9629f20a49bc72a8681a",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan to Deploy Troops to Saudi Arabia to Strengthen Defenses as Houthi Attacks Escalate",
+      "fact": "Indexed headline: Pakistan to Deploy Troops to Saudi Arabia to Strengthen Defenses as Houthi Attacks Escalate",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.theepochtimes.com/world/pakistan-to-deploy-troops-to-saudi-arabia-to-strengthen-defenses-as-houthi-attacks-escalate-6130636",
+      "publisher": "theepochtimes.com",
+      "date": "2026-11-30",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
     },
     {
       "id": "9610d16e00ed43dfa385",
@@ -15554,7 +15605,24 @@
       "date": "2026-11-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
+      "tier": 4
+    },
+    {
+      "id": "61c4b2e29f441c22341f",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Book your Cheltenham Festival trip now with our exclusive early-bird deals",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnc5X2lBUEd1Z1JvVEU2UkFSYk9kSjIzcGdGdWNHU3BFSU9WeGpiaWNxTFM4UDFqNURDeWJ2eUtTNW1BQVFUNHN5aVZUc2xmNXdnRHlDWEs0T3RYSFUtUk5YMEUzU2RSdnlNQk5SWTFWak82dUNjMU0yd1hycUk2QW92dF9MWmk1QUNTLVJqV29EX08tLVZBYVo1N3FFV011?oc=5",
+      "source_domain": "www.thesun.co.uk",
+      "publisher": "The Sun",
+      "date": "2026-11-30",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 4
     },
     {
@@ -15571,7 +15639,7 @@
       "date": "2026-11-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
+      "collected_at": "2026-12-03T00:03:47+00:00",
       "tier": 4
     },
     {
@@ -15592,70 +15660,6 @@
       "tier": 4
     },
     {
-      "id": "692e33c322e17b719033",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan confirms Saudi Arabia troop deployment under defence pact",
-      "fact": "Indexed headline: Pakistan confirms Saudi Arabia troop deployment under defence pact",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://timesofoman.com/article/179759-pakistan-confirms-saudi-arabia-troop-deployment-under-defence-pact",
-      "publisher": "timesofoman.com",
-      "date": "2026-11-30",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "b32b37f23c2d31b0fe2a",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Houthis set conditions for ending hostilities with Saudi Arabia",
-      "fact": "Indexed headline: Houthis set conditions for ending hostilities with Saudi Arabia",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.israelnationalnews.com/news/437421",
-      "publisher": "israelnationalnews.com",
-      "date": "2026-11-30",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "6dca83f1c91d01d2eff6",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Houthis , Saudi - led coalition trade cross - border attacks as Yemen government forces acknowledge setbacks",
-      "fact": "Indexed headline: Houthis , Saudi - led coalition trade cross - border attacks as Yemen government forces acknowledge setbacks",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "http://www.calcuttanews.net/news/279473813/houthis-saudi-led-coalition-trade-cross-border-attacks-as-yemen-government-forces-acknowledge-setbacks",
-      "publisher": "calcuttanews.net",
-      "date": "2026-11-30",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "9629f20a49bc72a8681a",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan to Deploy Troops to Saudi Arabia to Strengthen Defenses as Houthi Attacks Escalate",
-      "fact": "Indexed headline: Pakistan to Deploy Troops to Saudi Arabia to Strengthen Defenses as Houthi Attacks Escalate",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.theepochtimes.com/world/pakistan-to-deploy-troops-to-saudi-arabia-to-strengthen-defenses-as-houthi-attacks-escalate-6130636",
-      "publisher": "theepochtimes.com",
-      "date": "2026-11-30",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
       "id": "6a9a5266d2a580c5658a",
       "race_id": "cheltenham",
       "category": "Race news",
@@ -15669,7 +15673,7 @@
       "date": "2026-11-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 2
     },
     {
@@ -15686,7 +15690,7 @@
       "date": "2026-11-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
+      "collected_at": "2026-12-03T00:03:47+00:00",
       "tier": 2
     },
     {
@@ -15717,7 +15721,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
+      "collected_at": "2026-12-03T00:06:10+00:00",
       "tier": 3
     },
     {
@@ -15733,7 +15737,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
+      "collected_at": "2026-12-03T00:06:10+00:00",
       "tier": 3
     },
     {
@@ -15749,24 +15753,263 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
+      "collected_at": "2026-12-03T00:06:10+00:00",
       "tier": 3
     },
     {
-      "id": "2ec21b8d2201dd6967e5",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Wodhooh Stayers' Hurdle odds at Cheltenham following Fairyhouse win",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVFMaVNlWmhoQ0pPUkE4UjF3cHAwcjFSM1RndEhDZmJGS21PNTdrbFBNN25POEo2eXFsUDdZNk1zT3N6cVpuRmREQ3VtOGozbGFueDVXMkhwQXpJNF85UUprdkFyeFpNa3lOSWtOeWlYcnFJZ0laSVdwdTVJdm14b21XZjRmZlRDYWlyMmg0cHduZXJLVkg4TTdOb1hpcF9Ya2gxUkZqLW9BcXNFdHMxZjFjNnRBSkxrbEZ3MTQ0enBRQQ?oc=5",
-      "source_domain": "news.bet365.com",
-      "publisher": "Sports & Betting News - bet365",
+      "id": "dddcb687eee3639481df",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis claim strikes on Jeddah port , gas facilities and military targets across Saudi Arabia",
+      "fact": "Indexed headline: Houthis claim strikes on Jeddah port , gas facilities and military targets across Saudi Arabia",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.hindustantimes.com/world-news/houthis-claim-strikes-on-jeddah-port-gas-facilities-and-military-targets-across-saudi-arabia-101795982946486.html",
+      "publisher": "hindustantimes.com",
       "date": "2026-11-29",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "dbb838829ac030a9d46e",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan to send troops to support Saudi Arabia",
+      "fact": "Indexed headline: Pakistan to send troops to support Saudi Arabia",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://morningstaronline.co.uk/article/pakistan-send-troops-support-saudi-arabia",
+      "publisher": "morningstaronline.co.uk",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "5c8541b1ae30b70ef573",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan will send troops to Saudi Arabia to defend against Houthi attacks",
+      "fact": "Indexed headline: Pakistan will send troops to Saudi Arabia to defend against Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.wsbradio.com/news/pakistan-will-send/BN4LQKC5445TLBOBSGBAWLYKUQ/",
+      "publisher": "wsbradio.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "57139f90e964a7d3cff3",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
+      "fact": "Indexed headline: Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.middleeaststar.com/news/279473525/pakistan-deploys-troops-to-saudi-arabia-over-escalating-houthi-conflict",
+      "publisher": "middleeaststar.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "5ca7151f4644dd1f9540",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Saudi - led coalition launches military operations against Houthis , says Aden remains  red line  | MorungExpress",
+      "fact": "Indexed headline: Saudi - led coalition launches military operations against Houthis , says Aden remains  red line  | MorungExpress",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.morungexpress.com/saudi-led-coalition-launches-military-operations-against-houthis-says-aden-remains-red-line",
+      "publisher": "morungexpress.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "b5d3edeed4378040b4d1",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+      "fact": "Indexed headline: Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.goskagit.com/news/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks/article_83a3df96-f233-5b26-a199-04dee45ca3be.html",
+      "publisher": "goskagit.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "d733cb91ed75b76cfb53",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "fact": "Indexed headline: Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.iowapublicradio.org/news-from-npr/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "publisher": "iowapublicradio.org",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "a41f2171fcf9fdda302e",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis threaten Jeddah and all Saudi Red Sea ports",
+      "fact": "Indexed headline: Houthis threaten Jeddah and all Saudi Red Sea ports",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.inquisitr.com/houthis-threaten-jeddah-saudi-coalition-ras-isa/",
+      "publisher": "inquisitr.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "24cf37bbf7ba8ee524ed",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Air India continues flight suspension to Saudi Arabia till Dec 31 amid West Asia tensions",
+      "fact": "Indexed headline: Air India continues flight suspension to Saudi Arabia till Dec 31 amid West Asia tensions",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.russiaherald.com/news/279472868/air-india-continues-flight-suspension-to-saudi-arabia-till-dec-31-amid-west-asia-tensions",
+      "publisher": "russiaherald.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "d07e0f7c6df8d8556172",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "fact": "Indexed headline: Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.sitkasentinel.com/stories/pakistan-says-it-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks,189573",
+      "publisher": "sitkasentinel.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "4a3654ba891c23b19214",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Yemen war could end  tomorrow  if Houthis accept UN - backed roadmap , Saudi coalition says",
+      "fact": "Indexed headline: Yemen war could end  tomorrow  if Houthis accept UN - backed roadmap , Saudi coalition says",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.moneycontrol.com/world/yemen-war-could-end-tomorrow-if-houthis-accept-un-backed-roadmap-saudi-coalition-says-article-14091295.html",
+      "publisher": "moneycontrol.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "8fa2563514946b53f522",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen Ras Isa Port",
+      "fact": "Indexed headline: Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen Ras Isa Port",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.laosnews.net/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port",
+      "publisher": "laosnews.net",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "6e62956a6a7eadd139cd",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Ansarullah leader vows to resist Saudi aggression , back Palestine and Bahrain",
+      "fact": "Indexed headline: Ansarullah leader vows to resist Saudi aggression , back Palestine and Bahrain",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.presstv.co.uk/Detail/2026/11/29/781911/yemen-vows-to-resist-saudi-aggression-back-palestine-and-bahrain",
+      "publisher": "presstv.co.uk",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "595bd0c92f903ceef2ca",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
+      "fact": "Indexed headline: Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.israelnationalnews.com/news/437382",
+      "publisher": "israelnationalnews.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "e0d64b1c9b60020a16b4",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan deploys troops to Saudi Arabia to boost defence amid regional threats",
+      "fact": "Indexed headline: Pakistan deploys troops to Saudi Arabia to boost defence amid regional threats",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "http://www.southeastasiapost.com/news/279472557/pakistan-deploys-troops-to-saudi-arabia-to-boost-defence-amid-regional-threats",
+      "publisher": "southeastasiapost.com",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
+      "tier": 4
+    },
+    {
+      "id": "e583b908afdaa45f0548",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Pakistan deploys troops to Saudi Arabia - Pakistan Today",
+      "fact": "Indexed headline: Pakistan deploys troops to Saudi Arabia - Pakistan Today",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://www.pakistantoday.com.pk/2026/11/29/pakistan-deploys-troops-to-saudi-arabia",
+      "publisher": "pakistantoday.com.pk",
+      "date": "2026-11-29",
+      "evidence": "GDELT index date; headline only, unverified",
+      "origin": "GDELT",
+      "collected_at": "2026-12-03T00:06:10+00:00",
       "tier": 4
     },
     {
@@ -15780,6 +16023,23 @@
       "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMTY3VUV3aUtCX3Z4bDNHMURBUXQ3Z0JiQ0JCSjVkNlZmbVlBbGl0T04tMkU0X3N6M09DNlJhNFVDVzVUWHM2RjhnTjVKN21peThpV2xOZE1GN3JDRUQwam8wM19JT0VmQkFqdFFyZ0prcGgzUEVMWEdaQ3RhcTRBdDRaNHcxMU1QaHRFQjlxT1MwUFV4aXJyeVhFQmMxNE0zRzZCcW5sbkJyT3lKczBfYkVBTnpJS2FGVDVHRHJ4NTdSd1RMaEkxOU9YUnlFSmItNGZFNWhUQl83VFZNNUNjaw?oc=5",
       "source_domain": "www.monmouthshirebeacon.co.uk",
       "publisher": "Monmouthshire Beacon",
+      "date": "2026-11-29",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:54+00:00",
+      "tier": 4
+    },
+    {
+      "id": "2ec21b8d2201dd6967e5",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Wodhooh Stayers' Hurdle odds at Cheltenham following Fairyhouse win",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVFMaVNlWmhoQ0pPUkE4UjF3cHAwcjFSM1RndEhDZmJGS21PNTdrbFBNN25POEo2eXFsUDdZNk1zT3N6cVpuRmREQ3VtOGozbGFueDVXMkhwQXpJNF85UUprdkFyeFpNa3lOSWtOeWlYcnFJZ0laSVdwdTVJdm14b21XZjRmZlRDYWlyMmg0cHduZXJLVkg4TTdOb1hpcF9Ya2gxUkZqLW9BcXNFdHMxZjFjNnRBSkxrbEZ3MTQ0enBRQQ?oc=5",
+      "source_domain": "news.bet365.com",
+      "publisher": "Sports & Betting News - bet365",
       "date": "2026-11-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
@@ -15818,262 +16078,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-02T16:15:11+00:00",
-      "tier": 4
-    },
-    {
-      "id": "dddcb687eee3639481df",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Houthis claim strikes on Jeddah port , gas facilities and military targets across Saudi Arabia",
-      "fact": "Indexed headline: Houthis claim strikes on Jeddah port , gas facilities and military targets across Saudi Arabia",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.hindustantimes.com/world-news/houthis-claim-strikes-on-jeddah-port-gas-facilities-and-military-targets-across-saudi-arabia-101795982946486.html",
-      "publisher": "hindustantimes.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "dbb838829ac030a9d46e",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan to send troops to support Saudi Arabia",
-      "fact": "Indexed headline: Pakistan to send troops to support Saudi Arabia",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://morningstaronline.co.uk/article/pakistan-send-troops-support-saudi-arabia",
-      "publisher": "morningstaronline.co.uk",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "5c8541b1ae30b70ef573",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan will send troops to Saudi Arabia to defend against Houthi attacks",
-      "fact": "Indexed headline: Pakistan will send troops to Saudi Arabia to defend against Houthi attacks",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.wsbradio.com/news/pakistan-will-send/BN4LQKC5445TLBOBSGBAWLYKUQ/",
-      "publisher": "wsbradio.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "57139f90e964a7d3cff3",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
-      "fact": "Indexed headline: Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "http://www.middleeaststar.com/news/279473525/pakistan-deploys-troops-to-saudi-arabia-over-escalating-houthi-conflict",
-      "publisher": "middleeaststar.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "5ca7151f4644dd1f9540",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Saudi - led coalition launches military operations against Houthis , says Aden remains  red line  | MorungExpress",
-      "fact": "Indexed headline: Saudi - led coalition launches military operations against Houthis , says Aden remains  red line  | MorungExpress",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.morungexpress.com/saudi-led-coalition-launches-military-operations-against-houthis-says-aden-remains-red-line",
-      "publisher": "morungexpress.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "b5d3edeed4378040b4d1",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
-      "fact": "Indexed headline: Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "http://www.goskagit.com/news/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks/article_83a3df96-f233-5b26-a199-04dee45ca3be.html",
-      "publisher": "goskagit.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "d733cb91ed75b76cfb53",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "fact": "Indexed headline: Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.iowapublicradio.org/news-from-npr/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-      "publisher": "iowapublicradio.org",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "a41f2171fcf9fdda302e",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Houthis threaten Jeddah and all Saudi Red Sea ports",
-      "fact": "Indexed headline: Houthis threaten Jeddah and all Saudi Red Sea ports",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.inquisitr.com/houthis-threaten-jeddah-saudi-coalition-ras-isa/",
-      "publisher": "inquisitr.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "24cf37bbf7ba8ee524ed",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Air India continues flight suspension to Saudi Arabia till Dec 31 amid West Asia tensions",
-      "fact": "Indexed headline: Air India continues flight suspension to Saudi Arabia till Dec 31 amid West Asia tensions",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "http://www.russiaherald.com/news/279472868/air-india-continues-flight-suspension-to-saudi-arabia-till-dec-31-amid-west-asia-tensions",
-      "publisher": "russiaherald.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "d07e0f7c6df8d8556172",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "fact": "Indexed headline: Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "http://www.sitkasentinel.com/stories/pakistan-says-it-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks,189573",
-      "publisher": "sitkasentinel.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "4a3654ba891c23b19214",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Yemen war could end  tomorrow  if Houthis accept UN - backed roadmap , Saudi coalition says",
-      "fact": "Indexed headline: Yemen war could end  tomorrow  if Houthis accept UN - backed roadmap , Saudi coalition says",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.moneycontrol.com/world/yemen-war-could-end-tomorrow-if-houthis-accept-un-backed-roadmap-saudi-coalition-says-article-14091295.html",
-      "publisher": "moneycontrol.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "8fa2563514946b53f522",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen Ras Isa Port",
-      "fact": "Indexed headline: Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen Ras Isa Port",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "http://www.laosnews.net/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port",
-      "publisher": "laosnews.net",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "6e62956a6a7eadd139cd",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Ansarullah leader vows to resist Saudi aggression , back Palestine and Bahrain",
-      "fact": "Indexed headline: Ansarullah leader vows to resist Saudi aggression , back Palestine and Bahrain",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.presstv.co.uk/Detail/2026/11/29/781911/yemen-vows-to-resist-saudi-aggression-back-palestine-and-bahrain",
-      "publisher": "presstv.co.uk",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "595bd0c92f903ceef2ca",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
-      "fact": "Indexed headline: Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.israelnationalnews.com/news/437382",
-      "publisher": "israelnationalnews.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "e0d64b1c9b60020a16b4",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan deploys troops to Saudi Arabia to boost defence amid regional threats",
-      "fact": "Indexed headline: Pakistan deploys troops to Saudi Arabia to boost defence amid regional threats",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "http://www.southeastasiapost.com/news/279472557/pakistan-deploys-troops-to-saudi-arabia-to-boost-defence-amid-regional-threats",
-      "publisher": "southeastasiapost.com",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
-      "tier": 4
-    },
-    {
-      "id": "e583b908afdaa45f0548",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Pakistan deploys troops to Saudi Arabia - Pakistan Today",
-      "fact": "Indexed headline: Pakistan deploys troops to Saudi Arabia - Pakistan Today",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.pakistantoday.com.pk/2026/11/29/pakistan-deploys-troops-to-saudi-arabia",
-      "publisher": "pakistantoday.com.pk",
-      "date": "2026-11-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-02T12:46:16+00:00",
       "tier": 4
     },
     {
@@ -16122,7 +16126,7 @@
       "date": "2026-11-28",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T20:03:18+00:00",
+      "collected_at": "2026-12-03T00:03:49+00:00",
       "tier": 2
     },
     {
@@ -16222,7 +16226,7 @@
       "date": "2026-11-28",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 4
     },
     {
@@ -16239,7 +16243,7 @@
       "date": "2026-11-28",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:38+00:00",
+      "collected_at": "2026-12-03T00:03:47+00:00",
       "tier": 4
     },
     {
@@ -16321,7 +16325,24 @@
       "date": "2026-11-27",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:40+00:00",
+      "collected_at": "2026-12-03T00:03:49+00:00",
+      "tier": 2
+    },
+    {
+      "id": "2fc1257d1207d3821884",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Gulfstream's Inside Information is now a Breeders' Cup qualifier",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRW1ZRG1VaHJRMlU5TXdaTy0yTjNzcXVHcDMtb2U5Wm9rUTNoZlBIemUyNEhFZzYtUndweG41U08zVXlYcmhBNnVWak5MM3FKT1k1cG1ZSnB3aW44NDJTWlA5d19XMFFHSEJrZnJKLVhZaHBZenY5bFpuR0VBTEQ3QWpHMEhCcmhrZDdGMld5UEVqb0pfOVpNeFE0Nmt0aFFURWZWSUZ0REVzd9IBqgFBVV95cUxOWF9BX1ltb3JGNnB2cnpWc2pvQ25RVWtQQTRLcjMtTE41VDJmbmRoMlVUTkVVYzlxekUteF8tUkZYYkJic0lYWXFaRG9GbUZqUkYzVjNaVjRtNEFvVlRFdFNld25tbzNZMHdhdWtqTVE4ajRsU2NJcHppOHg3NWRhUHllTDlkWUZzNC1rQnQxeHBaREVmc3EyOW1uSW1mT2tKTElQS0Q4WnNLUQ?oc=5",
+      "source_domain": "www.horseracingnation.com",
+      "publisher": "Horse Racing Nation",
+      "date": "2026-11-27",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-03T00:03:49+00:00",
       "tier": 2
     },
     {
@@ -16339,23 +16360,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-02T20:03:22+00:00",
-      "tier": 2
-    },
-    {
-      "id": "2fc1257d1207d3821884",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Gulfstream's Inside Information is now a Breeders' Cup qualifier",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRW1ZRG1VaHJRMlU5TXdaTy0yTjNzcXVHcDMtb2U5Wm9rUTNoZlBIemUyNEhFZzYtUndweG41U08zVXlYcmhBNnVWak5MM3FKT1k1cG1ZSnB3aW44NDJTWlA5d19XMFFHSEJrZnJKLVhZaHBZenY5bFpuR0VBTEQ3QWpHMEhCcmhrZDdGMld5UEVqb0pfOVpNeFE0Nmt0aFFURWZWSUZ0REVzd9IBqgFBVV95cUxOWF9BX1ltb3JGNnB2cnpWc2pvQ25RVWtQQTRLcjMtTE41VDJmbmRoMlVUTkVVYzlxekUteF8tUkZYYkJic0lYWXFaRG9GbUZqUkYzVjNaVjRtNEFvVlRFdFNld25tbzNZMHdhdWtqTVE4ajRsU2NJcHppOHg3NWRhUHllTDlkWUZzNC1rQnQxeHBaREVmc3EyOW1uSW1mT2tKTElQS0Q4WnNLUQ?oc=5",
-      "source_domain": "www.horseracingnation.com",
-      "publisher": "Horse Racing Nation",
-      "date": "2026-11-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T20:03:18+00:00",
       "tier": 2
     },
     {
@@ -16434,7 +16438,7 @@
       "date": "2026-11-27",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:42+00:00",
+      "collected_at": "2026-12-03T00:03:51+00:00",
       "tier": 3
     },
     {
@@ -16451,7 +16455,7 @@
       "date": "2026-11-27",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 4
     },
     {
@@ -16504,23 +16508,6 @@
       "tier": 4
     },
     {
-      "id": "9d6712827673afab3372",
-      "race_id": "dubai",
-      "category": "Field",
-      "priority": "Info",
-      "title": "Dubai World Cup 2027 | Secure Your Early Bird Tickets",
-      "fact": "",
-      "implication": "Review for editorial or promotional use.",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakhKa0U4ek4tSVFsTVFqZ295ZVVpeEhDV0Rfb3VyMnBuNjZPcEtUclZXd3RQaEoyaEFhXzRob3BaenQ3U1hnX0hvTlhvUy1ZeEx0NnlmdkFyYXlWUDdaTmoweUhYWWVNZl9GREg2TU5qVVFtdXJkZkdWQzNJZS03RHlqMmVSWFAzRDRMSkkyaXZ3NzFWdFhXQ3VJcE9Rb1dlNzNYWUFKaE02OXNMU2w4YXhnZTlfUQ?oc=5",
-      "source_domain": "www.racingandsports.com.au",
-      "publisher": "Racing and Sports",
-      "date": "2026-11-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:47+00:00",
-      "tier": 2
-    },
-    {
       "id": "f5461e8e591a6fb23384",
       "race_id": "cheltenham",
       "category": "Race news",
@@ -16534,7 +16521,7 @@
       "date": "2026-11-26",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:45+00:00",
+      "collected_at": "2026-12-03T00:03:54+00:00",
       "tier": 2
     },
     {
@@ -16551,7 +16538,24 @@
       "date": "2026-11-26",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-02T22:05:40+00:00",
+      "collected_at": "2026-12-03T00:03:49+00:00",
+      "tier": 2
+    },
+    {
+      "id": "9d6712827673afab3372",
+      "race_id": "dubai",
+      "category": "Field",
+      "priority": "Info",
+      "title": "Dubai World Cup 2027 | Secure Your Early Bird Tickets",
+      "fact": "",
+      "implication": "Review for editorial or promotional use.",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakhKa0U4ek4tSVFsTVFqZ295ZVVpeEhDV0Rfb3VyMnBuNjZPcEtUclZXd3RQaEoyaEFhXzRob3BaenQ3U1hnX0hvTlhvUy1ZeEx0NnlmdkFyYXlWUDdaTmoweUhYWWVNZl9GREg2TU5qVVFtdXJkZkdWQzNJZS03RHlqMmVSWFAzRDRMSkkyaXZ3NzFWdFhXQ3VJcE9Rb1dlNzNYWUFKaE02OXNMU2w4YXhnZTlfUQ?oc=5",
+      "source_domain": "www.racingandsports.com.au",
+      "publisher": "Racing and Sports",
+      "date": "2026-11-26",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-02T22:05:47+00:00",
       "tier": 2
     },
     {
@@ -17260,7 +17264,7 @@
           "wind_gusts_10m_max": 43.9
         }
       ],
-      "checked_at": "2026-12-02T22:05:37+00:00",
+      "checked_at": "2026-12-03T00:03:46+00:00",
       "source": "https://open-meteo.com/",
       "note": "Model forecast at approximate venue coordinates; thresholds are screening rules, not official warnings."
     },
@@ -17427,161 +17431,161 @@
       "race_id": "hkir",
       "feed": "weather",
       "state": "Forecast screening",
-      "checked_at": "2026-12-02T22:05:37+00:00",
+      "checked_at": "2026-12-03T00:03:46+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-02T22:05:37+00:00",
+      "checked_at": "2026-12-03T00:03:46+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-02T22:05:37+00:00",
+      "checked_at": "2026-12-03T00:03:46+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-02T22:05:37+00:00",
+      "checked_at": "2026-12-03T00:03:46+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-02T22:05:37+00:00",
+      "checked_at": "2026-12-03T00:03:46+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-02T22:05:37+00:00",
+      "checked_at": "2026-12-03T00:03:46+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-02T22:05:38+00:00",
+      "checked_at": "2026-12-03T00:03:47+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
-      "state": "OK \u00b7 5 headlines",
-      "checked_at": "2026-12-02T22:05:40+00:00",
+      "state": "OK \u00b7 10 headlines",
+      "checked_at": "2026-12-03T00:03:49+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
-      "state": "OK \u00b7 3 headlines",
-      "checked_at": "2026-12-02T22:05:42+00:00",
+      "state": "OK \u00b7 2 headlines",
+      "checked_at": "2026-12-03T00:03:51+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-02T22:05:45+00:00",
+      "checked_at": "2026-12-03T00:03:54+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "news",
-      "state": "OK \u00b7 6 headlines",
-      "checked_at": "2026-12-02T22:05:47+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-03T00:03:56+00:00",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": null,
       "feed": "regional",
-      "state": "Error",
-      "checked_at": "2026-12-02T22:07:58+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "state": "OK \u00b7 62 headlines",
+      "checked_at": "2026-12-03T00:06:10+00:00",
+      "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:19+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:20+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:21+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:22+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:22+00:00",
+      "checked_at": "2026-12-03T00:06:30+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:26+00:00",
+      "checked_at": "2026-12-03T00:06:34+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:Dubai Racing Club press releases",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:28+00:00",
+      "checked_at": "2026-12-03T00:06:36+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:28+00:00",
+      "checked_at": "2026-12-03T00:06:37+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:28+00:00",
+      "checked_at": "2026-12-03T00:06:37+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-02T22:08:29+00:00",
+      "checked_at": "2026-12-03T00:06:37+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-02T22:08:29+00:00",
+      "checked_at": "2026-12-03T00:06:37+00:00",
       "error": null
     }
   ],
