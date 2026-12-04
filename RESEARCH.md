@@ -33,7 +33,7 @@ Your session may not be able to open web pages directly. If a page will not open
    ```
    `check` lists the names, figures and dates you need to confirm. The fetcher saves the page title, its publication date and the sentences that contain each term.
 3. Wait about three minutes, then `git pull`. Poll `https://api.github.com/repos/Froyo32/racesignal/actions/runs?branch=<your branch>&per_page=1` if you need to know when it has finished.
-4. Read the results with `python3 scripts/read_source.py <url>`. A term marked "not found on the page" is not confirmed. A page that is blocked (HTTP 403 or 429) or has very little text cannot be used as confirmation: find another source.
+4. Read the results with `python3 scripts/read_source.py <url>`. A term marked "not found on the page" is not confirmed. A page that is blocked (HTTP 403 or 429) or has very little text cannot be used as confirmation: find another source. The Hong Kong Jockey Club's news site blocks the fetcher; its race-week articles are republished by DRF (drf.com/news) and reported by the South China Morning Post and The Standard, which can be fetched.
 
 The fetcher stores short extracts only, never whole articles. Paraphrase in your own words; never paste an extract into the site's text.
 

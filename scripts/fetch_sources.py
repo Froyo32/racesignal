@@ -102,8 +102,8 @@ def extracts(sents, terms):
         if not t: continue
         rx = re.compile(re.escape(t), re.I); n = 0
         for s in sents:
-            if rx.search(s) and s not in seen:
-                out.append(dict(term=t, text=clip(s))); seen.add(s); n += 1
+            if rx.search(s):
+                out.append(dict(term=t, text=clip(s) if s not in seen else '(same sentence as an earlier extract) ' + clip(s)[:120])); seen.add(s); n += 1
                 if n >= MAX_PER_TERM or len(out) >= MAX_EXTRACTS: break
         if not n: out.append(dict(term=t, text=None))
         if len(out) >= MAX_EXTRACTS: break
