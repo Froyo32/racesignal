@@ -432,5 +432,19 @@
   "tier": 2,
   "status": "reported",
   "note": "Overnight metered-market rating, not a viewer count."
+ },
+ {
+  "edition_id": "pegasus-2023",
+  "market": "United States",
+  "metric": "Average audience",
+  "value": 1099000,
+  "unit": "viewers",
+  "platform": "NBC",
+  "publisher": "USTVDB",
+  "published": null,
+  "source": "https://ustvdb.com/networks/nbc/shows/pegasus-world-cup-invitational-horse-race/",
+  "tier": 3,
+  "status": "unverified",
+  "note": "From a ratings aggregator (0.35 rating); not yet confirmed by NBC or Nielsen reporting."
  }
 ]
