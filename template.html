@@ -75,6 +75,18 @@ th{font-size:12.5px;font-weight:600;color:var(--ink-2);text-align:left;padding:0
 td{padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .scroll{overflow-x:auto}
 .empty{color:var(--ink-2);padding:12px 0}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}.tbl th,.tbl td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}.tbl th{font-size:12px;color:var(--ink-2);font-weight:600}
+.rw{border:2px solid var(--royal);border-radius:10px;padding:18px 20px;margin:18px 0;background:linear-gradient(180deg,var(--royal-tint),#fff 120px)}
+.rw-h{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.rw-h h2{font:500 26px/1.1 var(--serif);color:var(--royal-deep);margin:0}
+.rw-h .big{font:600 34px/1 var(--serif);color:var(--royal)}
+.rw-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:14px}
+.rw-g>div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0}
+.rw-g h3{font:600 13px/1.2 var(--sans);color:var(--ink-2);margin:0 0 8px}
+.ms{list-style:none;margin:0;padding:0;font-size:13.5px}.ms li{display:flex;gap:8px;padding:4px 0;border-bottom:1px solid var(--line)}
+.ms .tick{width:16px;color:var(--royal);font-weight:700}.ms .past{color:var(--ink-2)}
+.due{border-left:4px solid var(--caution);background:var(--caution-tint);padding:12px 16px;border-radius:6px;margin:16px 0}
+
 .arch-pick{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
 .arch-pick button{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 14px 5px 6px;font:500 14px/1 var(--sans);color:var(--ink);cursor:pointer}
 .arch-pick button[aria-pressed="true"]{border-color:var(--royal);background:var(--royal-tint);color:var(--royal-deep)}
@@ -431,7 +443,7 @@ async function loadLive(force=false){
   const cached=store.get('rs-live');
   if(!force&&cached&&Date.now()-cached.at<30*60e3){Object.assign(LIVE,cached.data);LIVE.loading=false;refreshLive();return}
   const u=new URL('https://api.open-meteo.com/v1/forecast');
-  u.search=new URLSearchParams({latitude:R.map(r=>r.lat).join(','),longitude:R.map(r=>r.lon).join(','),current:'temperature_2m,weather_code,wind_speed_10m',daily:'weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max',past_days:7,forecast_days:16,timezone:'auto',wind_speed_unit:'kmh'});
+  u.search=new URLSearchParams({latitude:R.map(r=>r.lat).join(','),longitude:R.map(r=>r.lon).join(','),current:'temperature_2m,weather_code,wind_speed_10m',daily:'weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max,precipitation_probability_max',past_days:7,forecast_days:16,timezone:'auto',wind_speed_unit:'kmh'});
   const q='("Hong Kong International Races" OR "Ka Ying Rising" OR "Saudi Cup" OR "Pegasus World Cup" OR "Cheltenham Festival" OR "Dubai World Cup" OR "Grand National" OR Meydan) sourcelang:english';
   const g=new URL('https://api.gdeltproject.org/api/v2/doc/doc');
   g.search=new URLSearchParams({query:q,mode:'ArtList',format:'json',maxrecords:60,timespan:'3d',sort:'DateDesc'});
@@ -540,6 +552,7 @@ function today(){
     <p class="today-sub">${greet}. ${next?`Next off: <b>${esc(next.name)}</b> ${daysTo(next)<=0?'is racing today':`in ${daysTo(next)} days`}, ${esc(fmtDate(next.start,{weekday:'long',day:'numeric',month:'long'}))} at ${esc(next.venue)}.`:'No meetings left in this portfolio.'} ${up.filter(r=>sc(r.id).risk_band==='Severe').map(r=>`${esc(r.short)} remains the one to watch.`).join(' ')}</p></div>
     <div class="livebox"><div><b>Weather:</b> ${esc(wxSource())}</div>${lastAudit?`<div><b>Last check:</b> independent review ${esc(fmtDate(lastAudit.date,{day:'numeric',month:'short'}))}, ${esc(lastAudit.verdict)}</div>`:''}<div><b>Headlines:</b> ${autoCount()?`${autoCount()} collected, last update ${esc(new Date(D.generated_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}`:'research items only'}</div>${LIVE.weatherErr&&!LIVE.loading?'<div class="small">Live weather could not be reached from here; showing the last scheduled update.</div>':''}</div>
   </div>
+  ${resultsDueHTML()}${up.filter(raceWeekOn).map(raceWeekHTML).join('')}
   ${L?`<section class="lead"><div>${raceSilks(byId(L.race_id)||R[0],52)}</div><div><div class="tag">Lead story · verified ${esc(fmtDate(L.date,{day:'numeric',month:'short'}))} · ${esc(byId(L.race_id)?.name||'All meetings')}</div><h2>${link(L.source,L.title)}</h2><p>${esc(L.summary)}</p><p class="why"><b>Why it matters:</b> ${esc(L.why)}</p><div class="src" style="margin-top:8px">${esc(L.publisher)} ${tierChip({tier:L.tier||(AL[L.evidence_id]?.tier)||1})}</div></div></section>`:`<section class="lead none"><div></div><div><div class="tag">Lead story</div><p class="muted">No verified lead story yet today. The morning review picks one after checking the original source.</p></div></section>`}
   <div class="field-wrap"><div class="field-head"><b>The road to each meeting</b><span>Furlong poles mark weeks. Select a jacket to open the meeting.</span></div><div class="field-scroll">${field()}</div></div>
 
@@ -627,6 +640,7 @@ function meetings(){
       <div class="countdown">${isPast(r)?'<b>Run</b>':d<=0?'<b>Live</b>':`<b>${d}</b><span>days to go</span>`}</div>
     </div>
     ${r.travel?`<div class="travel ${esc(r.travel.tone)}"><b>Travel advice:</b> ${esc(r.travel.level)}. Updated ${esc(fmtDate(r.travel.updated))}. ${link(r.travel.source,'Check the live FCDO page')}</div>`:''}
+    ${raceWeekOn(r)?raceWeekHTML(r):''}
     <div class="verdict"><h2>${esc(a.verdict)}</h2><p>${esc(a.summary)}</p></div>
     <div class="scorebar">
       <div><div class="big" style="color:${riskColor(S.risk)}">${S.risk}</div><div class="cap">Risk exposure · ${esc(S.risk_band)}<br>Biggest: ${esc(S.top_risk||'none')}</div></div>
@@ -761,6 +775,7 @@ function record(){
   const P=D.predictions||[];const claims=P.flatMap(p=>p.claims.map(c=>({...c,race_id:p.race_id})));const done=claims.filter(c=>c.outcome!==null&&c.outcome!==undefined);const right=done.filter(c=>c.outcome===true).length;
   return `<h1 class="page-h">Track record</h1><p class="page-sub">Before each meeting we log the most likely outcome as specific claims that can be checked. They are locked on the date shown and marked right or wrong after the race, with a source. Nothing is edited after the event.</p>
   <div class="record"><div><b>${claims.length}</b><span class="small muted">claims logged across ${P.length} meetings</span></div><div><b>${done.length?Math.round(100*right/done.length)+'%':'–'}</b><span class="small muted">${done.length?`${right} of ${done.length} resolved claims correct`:'No meeting has run yet'}</span></div><div><b>${claims.length-done.length}</b><span class="small muted">claims still pending</span></div></div>
+  ${calibrationHTML()}
   ${P.slice().sort((a,b)=>byId(a.race_id).start.localeCompare(byId(b.race_id).start)).map(p=>{const r=byId(p.race_id);return `<section class="sec"><div class="sec-head"><h2>${raceSilks(r,28)} ${esc(r.name)}</h2><p>Logged ${esc(fmtDate(p.logged))} · race ${esc(fmtDate(r.start))}</p></div><p style="font:400 17px/1.55 var(--serif)"><b>Most likely outcome:</b> ${esc(p.call)}</p>
    <ul class="claims">${p.claims.map(c=>`<li><span class="mark ${c.outcome===true?'y':c.outcome===false?'n':'p'}">${c.outcome===true?'✓':c.outcome===false?'✗':'?'}</span><div><div>${esc(c.text)}</div><div class="small muted">${c.outcome===null||c.outcome===undefined?'Pending':c.outcome?'Right':'Wrong'}${c.note?' · '+esc(c.note):''} ${c.source?link(c.source,'Source'):''}</div></div></li>`).join('')}</ul></section>`}).join('')}`;
 }
@@ -829,6 +844,43 @@ function editionHTML(e){
    <div><h3>Attendance and betting</h3>${ind.length?`<table>${ind.map(i=>`<tr><td>${esc(i.metric)}${i.note?`<div class="small">${esc(i.note)}</div>`:''}</td><td style="white-space:nowrap"><b>${esc(fmtVal(i.value,i.unit))}</b> <span class="small muted">${esc(String(i.unit).replace(/^people ?/,''))}</span><div>${evChip(i.tier)}</div><div class="small">${src(i.source,i.publisher)}</div></td></tr>`).join('')}</table>`:missing('No attendance or turnover figure found yet.')}</div>
   </div>
   ${gaps.length?`<p class="small muted" style="margin-top:12px">Still missing for this edition: ${gaps.map(g=>esc(g.dataset==='date'?'confirmed date':g.dataset)).join(', ')}. The daily review fills these from cited sources.</p>`:''}`;
+}
+function raceWeekOn(r){const d=daysTo(r);return !isPast(r)&&d<=10}
+function raceWeekHTML(r){
+  const d=daysTo(r),t=todayStr(),from=new Date(Date.parse(r.start)-14*864e5).toISOString().slice(0,10);
+  const ms=D.key_dates.filter(k=>k.race_id===r.id&&k.date>=from&&k.date<=r.end.slice(0,10)).sort((a,b)=>a.date.localeCompare(b.date));
+  ms.push({date:r.start.slice(0,10),title:'Race day',source:r.source});
+  const cards=(D.racecards||[]).filter(c=>c.race_id===r.id);const mk=MKT.races.filter(m=>m.race_id===r.id);
+  const o=wxFor(r.id);let wx='<p class="small muted">The forecast reaches race day about 14 days out.</p>';
+  if(o&&o.daily){const i=o.daily.time.indexOf(r.start.slice(0,10));if(i>=0){const dl=o.daily;wx=`<p><b>${esc(wxText(dl.weather_code[i]))}</b></p><p class="small">${dl.temperature_2m_max?Math.round(dl.temperature_2m_max[i])+'° / '+Math.round(dl.temperature_2m_min[i])+'°':''}${dl.precipitation_sum?' · rain '+dl.precipitation_sum[i]+' mm':''}${dl.precipitation_probability_max?' ('+dl.precipitation_probability_max[i]+'% chance)':''}</p><p class="small muted">Forecast for ${esc(r.venue)}. Updated every two hours.</p>`}}
+  const decl=ms.find(k=>/declaration|draw|field/i.test(k.title)&&k.date>=t);
+  return `<section class="rw" aria-label="Race week">
+   <div class="rw-h">${raceSilks(r,44)}<div><div class="small muted">Race week</div><h2>${esc(r.name)}</h2></div><div style="margin-left:auto;text-align:right"><div class="big">${d<=0?'Today':d===1?'Tomorrow':d+' days'}</div><div class="small muted">${esc(fmtDate(r.start,{weekday:'long',day:'numeric',month:'long'}))}, ${esc(r.venue)}</div></div></div>
+   <div class="rw-g">
+    <div><h3>Milestones</h3><ul class="ms">${ms.map(k=>{const p=k.date<t;return `<li class="${p?'past':''}"><span class="tick">${p?'✓':'·'}</span><span><b>${esc(fmtDate(k.date,{weekday:'short',day:'numeric',month:'short'}))}</b> ${k.source?link(k.source,k.title):esc(k.title)}</span></li>`}).join('')}</ul></div>
+    <div><h3>Fields and draws</h3>${cards.length?cards.map(c=>c.races.map(x=>`<p><b>${esc(x.local_time||'')} ${esc(x.name)}</b> <span class="muted small">${(x.runners||[]).length} runners</span></p>${(x.runners||[]).length?`<p class="small">${x.runners.slice().sort((a,b)=>(a.draw||99)-(b.draw||99)).slice(0,6).map(u=>`${esc(u.horse)}${u.draw?' ('+u.draw+')':''}`).join(', ')}${x.runners.length>6?' …':''}</p>`:''}`).join('')+`<p class="small">${link(c.source,'Official racecard')}</p>`).join(''):`<p class="small">Not confirmed yet.${decl?` Final fields are due ${esc(fmtDate(decl.date,{weekday:'long',day:'numeric',month:'long'}))}, and the site switches to confirmed times and draws once the racecard is filed.`:''}</p>`}</div>
+    <div><h3>Market leaders</h3>${mk.length?mk.map(m=>`<p class="small"><b>${esc(m.race)}:</b> ${m.rows.slice(0,3).map(x=>`${esc(x.horse)} ${esc(x.price)}`).join(', ')}</p>`).join('')+`<p class="small muted">Latest reported prices. ${MKT.movers.some(m=>m.race_id===r.id)?'See Market moves for recent changes.':''}</p>`:'<p class="small muted">No price reports yet.</p>'}</div>
+    <div><h3>Race-day weather</h3>${wx}</div>
+   </div></section>`;
+}
+function resultsDueHTML(){
+  const t=todayStr();const due=(D.predictions||[]).map(p=>({p,r:byId(p.race_id)})).filter(({p,r})=>r&&isPast(r)&&diffDays(t,r.end.slice(0,10))<=21&&p.claims.some(c=>c.outcome==null));
+  return due.map(({p,r})=>`<div class="due"><b>Results due: ${esc(r.name)}.</b> ${p.claims.filter(c=>c.outcome==null).length} logged claims are waiting to be marked right or wrong. The daily review marks them from official results. <a href="#" data-tab="record">Track record</a></div>`).join('');
+}
+const OUTC=D.outcomes||[];
+const bandOf=s=>s>=70?'Severe':s>=50?'High':s>=30?'Moderate':'Low';
+function ratingBefore(rid,date,days){const target=new Date(Date.parse(date)-days*864e5).toISOString().slice(0,10);let v=null;for(const [d,m] of HIST){if(d<=target&&m[rid])v={date:d,risk:m[rid].risk}}return v}
+function calibrationHTML(){
+  const rows=OUTC.map(o=>{const r=byId(o.race_id);const at=[30,7,1].map(n=>ratingBefore(o.race_id,o.date,n));const last=at[2]||at[1]||at[0];
+    const hi=last&&last.risk>=50,bad=o.disruption>=2;const verdict=!last?'No rating logged in time':hi===bad?'Rating matched the outcome':hi?'Rating too high: the meeting ran more smoothly than rated':'Rating too low: disruption was worse than rated';
+    return {o,r,at,last,verdict,match:last&&hi===bad}});
+  const scored=rows.filter(x=>x.last);const bands=['Low','Moderate','High','Severe'].map(b=>{const s=scored.filter(x=>bandOf(x.last.risk)===b);return [b,s.length,s.filter(x=>x.o.disruption>=2).length]});
+  const LEVEL=['None','Minor','Significant','Severe'];
+  return `<section class="sec"><div class="sec-head"><h2>How the risk ratings held up</h2><p>Each meeting's rating 30, 7 and 1 days before, against what happened</p></div>
+  ${rows.length?`<div class="scroll"><table class="tbl"><thead><tr><th>Meeting</th><th>30 days out</th><th>7 days out</th><th>Day before</th><th>What happened</th><th>Verdict</th></tr></thead><tbody>${rows.map(x=>`<tr><td><b>${esc(x.r?.name||x.o.race_id)}</b><div class="small muted">${esc(fmtDate(x.o.date,{day:'numeric',month:'short',year:'numeric'}))}</div></td>${x.at.map(a=>`<td>${a?`<b>${a.risk}</b> <span class="small muted">${esc(STATUS[bandOf(a.risk)][0])}</span>`:'<span class="muted">–</span>'}</td>`).join('')}<td>${esc(x.o.outcome)}<div class="small">Disruption: ${esc(LEVEL[x.o.disruption]||'')}</div>${x.o.notes?`<div class="small muted">${esc(x.o.notes)}</div>`:''}<div class="small">${link(x.o.source,'Source')}</div></td><td>${x.match?'✓ ':''}${esc(x.verdict)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="scroll" style="margin-top:14px"><table class="tbl"><thead><tr><th>Rating the day before</th><th>Meetings</th><th>Significant disruption</th></tr></thead><tbody>${bands.map(([b,n,d])=>`<tr><td>${esc(STATUS[b][0])}</td><td>${n}</td><td>${n?`${d} of ${n}`:'–'}</td></tr>`).join('')}</tbody></table></div>
+  <p class="small muted">A rating counts as matched when "Concerns" or "Major concerns" (50 or more) preceded significant disruption, or a lower rating preceded a meeting that ran without it. After a handful of meetings this shows whether the bands mean what they say.</p>`
+  :`<p class="empty">No meeting has run since ratings began on ${esc(fmtDate((HIST[0]||[todayStr()])[0],{day:'numeric',month:'long',year:'numeric'}))}. The first test is the ${esc((upcoming()[0]||{}).name||'next meeting')}: its rating is logged every day, and the result is scored here after the race.</p>`}</section>`;
 }
 function baseRatesHTML(id){const b=(D.base_rates||[]).find(x=>x.race_id===id);if(!b)return '<p class="empty">No history compiled yet.</p>';
   return `<div class="hist"><div><b>${b.ran} of ${b.editions}</b><span class="small muted">editions run, ${esc(b.period)}</span></div><div><b>${b.disrupted.length}</b><span class="small muted">disrupted or cancelled editions in that period</span></div><div><b>${b.favourite?`${b.favourite.won} of ${b.favourite.of}`:'–'}</b><span class="small muted">${b.favourite?`favourites won the ${esc(b.favourite.race)}, ${esc(b.favourite.period)}`:'favourite record not compiled yet'}</span></div></div>

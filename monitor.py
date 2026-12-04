@@ -413,11 +413,11 @@ def weather(race, now):
 
 
 def outlook(races):
-    """Current conditions, last 7 days' rain and a 7-day outlook for every venue, in one request."""
+    """Current conditions, last 7 days' rain and a 16-day outlook for every venue, in one request."""
     data = fetch('https://api.open-meteo.com/v1/forecast', dict(
         latitude=','.join(str(r['lat']) for r in races), longitude=','.join(str(r['lon']) for r in races),
-        current='temperature_2m,weather_code,wind_speed_10m', daily='weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max',
-        past_days=7, forecast_days=7, timezone='auto', wind_speed_unit='kmh'))
+        current='temperature_2m,weather_code,wind_speed_10m', daily='weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max,precipitation_probability_max',
+        past_days=7, forecast_days=16, timezone='auto', wind_speed_unit='kmh'))
     if isinstance(data, dict): data = [data]
     return {r['id']: dict(current=d.get('current'), daily=d.get('daily'), checked_at=iso()) for r, d in zip(races, data)}
 
@@ -514,11 +514,15 @@ def run(offline=False):
     for a in alerts: a['tier'] = a.get('tier') or tier_of(a, src_cfg)
     alerts.sort(key=lambda a: (a.get('date', ''), -a['tier']), reverse=True)
     stories = group_stories(alerts, today=now.date())
-    score_history = previous.get('score_history', {})
+    # Rating history is kept for good in data/rating_history.json so ratings can be scored against outcomes.
+    hp = ROOT / 'data' / 'rating_history.json'
+    score_history = json.loads(hp.read_text()) if hp.exists() else {}
+    for k, v in previous.get('score_history', {}).items(): score_history.setdefault(k, v)
     score_history[now.date().isoformat()] = {rid: dict(risk=e['scores']['risk'], opportunity=e['scores']['opportunity']) for rid, e in analysis['races'].items()}
-    score_history = dict(sorted(score_history.items())[-180:])
+    score_history = dict(sorted(score_history.items()))
+    if not offline: hp.write_text(json.dumps(score_history, indent=1) + '\n')
     snapshot = dict(generated_at=iso(), score_history=score_history, changelog=read('changelog.json'), stories=stories, watch_state=watch_state, watch=read('watch.json'),
-                    lead=read('lead.json'), predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), market=market_view(read('markets.json'), now.date()), history=history_view(), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
+                    lead=read('lead.json'), predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), outcomes=read('outcomes.json'), market=market_view(read('markets.json'), now.date()), history=history_view(), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
                     fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'), outlook=venue_outlook, market_tz=MARKET_TZ, alerts=alerts, weather=forecasts, clashes=clashes(races, fixtures), feed_status=status, config=cfg)
     build(snapshot)
     print(f"Built {len(races)} races, {len(alerts)} evidence items, {len(snapshot['clashes'])} calendar comparisons; {sum(s['state'] == 'Error' for s in status)} feed errors.")

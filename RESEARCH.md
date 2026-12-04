@@ -22,6 +22,21 @@ Keep every meeting's dossier, risk ratings, evidence and key dates current, so t
 
 Meetings that are more than 120 days away need only a light check. A meeting that is under 21 days away or rated Severe gets the closest look.
 
+## Reading sources
+
+Your session may not be able to open web pages directly. If a page will not open, do not fall back to headlines: use the source fetcher, which runs on GitHub's servers.
+
+1. Check whether a page is already saved: `python3 scripts/read_source.py <url>`. Every URL cited in `data/` is fetched automatically within a day.
+2. To fetch new pages, create your review branch early, add entries to `data/source_queue.json`, then commit and push:
+   ```json
+   {"url": "https://...", "check": ["Ka Ying Rising", "nine rivals", "13 December"], "by": "review", "requested": "YYYY-MM-DD"}
+   ```
+   `check` lists the names, figures and dates you need to confirm. The fetcher saves the page title, its publication date and the sentences that contain each term.
+3. Wait about three minutes, then `git pull`. Poll `https://api.github.com/repos/Froyo32/racesignal/actions/runs?branch=<your branch>&per_page=1` if you need to know when it has finished.
+4. Read the results with `python3 scripts/read_source.py <url>`. A term marked "not found on the page" is not confirmed. A page that is blocked (HTTP 403 or 429) or has very little text cannot be used as confirmation: find another source.
+
+The fetcher stores short extracts only, never whole articles. Paraphrase in your own words; never paste an extract into the site's text.
+
 ## Evidence rules
 
 - Every new or changed fact needs a source you opened in this run. Add it to `data/seed.json` with a unique `id`, the `race_id` (or `global`), `category`, `priority` (`Critical`, `Review` or `Info`), `title`, `fact`, `implication`, `source`, `publisher`, `date` (the publication date; if none is shown, use today's date and add "publication date not shown, checked date used" to `evidence`) and `evidence` (what kind of source it is).
@@ -83,6 +98,23 @@ Local times are 24-hour venue time. The site then replaces the estimated broadca
 - Never change `call`, `claims[].text` or `logged` after the logged date. This is what makes the record trustworthy.
 - After the meeting, set each claim's `outcome` to `true` or `false`, with a `note` and an official or racing-press `source`. Leave it `null` if it cannot be resolved yet.
 
+### After a meeting
+
+Within two days of a meeting finishing:
+
+1. Mark its claims in `data/predictions.json` (see Track record above).
+2. Add the outcome to `data/outcomes.json`. This is what the site scores its risk ratings against, so judge it on what happened, not on what was feared:
+   ```json
+   {"race_id": "hkir", "date": "2026-12-13", "outcome": "Ran as planned", "disruption": 0, "notes": "One sentence on anything that went wrong, or null.", "source": "official results or report URL"}
+   ```
+   `disruption`: 0 none; 1 minor (a non-runner, a short delay, a late jockey change); 2 significant (a feature race moved or rerouted, notable foreign runners withdrawn for safety or travel reasons, crowds restricted, schedule changed by more than an hour); 3 severe (postponed, abandoned or cancelled). `outcome` is a short phrase: "Ran as planned", "Ran with disruption", "Postponed", "Abandoned part-way" or "Cancelled".
+3. Add the edition to the archive: a new record in `data/history/editions.json` with the date, feature race winner, jockey, trainer and starting price, plus any audience, broadcast, attendance or betting figures published afterwards.
+4. Set the meeting's next edition date in `data/races.json` only when the organiser has announced it.
+
+### Race week
+
+From ten days before a meeting, the site shows a race-week panel. During that period check the organiser's site every run: final fields, barrier draws, confirmed race times, jockey bookings and withdrawals. File the racecard as soon as it is published (see Racecards and results), and add any new milestone (declarations, draw ceremony, track inspections) to `data/key_dates.json`.
+
 ### Base rates
 
 `data/base_rates.json` holds each meeting's history: editions run, disruptions, and the favourite's record in the feature race. Each entry's `gaps` list says what is missing. Fill at most one gap per run, from a source you opened, and remove that gap from the list. Then check that the ratings of any cancellation, postponement or field factor are consistent with the history: a meeting that has run every year for a decade needs specific evidence to rate postponement above 2.
@@ -135,8 +167,8 @@ Push to a branch named `review/YYYY-MM-DD`, not to `main`. A separate, independe
 python3 -m unittest discover -s tests
 python3 monitor.py --offline   # checks the data builds; do not commit site/ from this
 git checkout site/
-git checkout -b review/YYYY-MM-DD
-git add data
+git checkout -B review/YYYY-MM-DD   # -B keeps the branch if you created it earlier for the fetcher
+git add data sources
 git commit -m "Daily review YYYY-MM-DD: <one-line summary>"
 git push -u origin review/YYYY-MM-DD
 ```

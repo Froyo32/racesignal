@@ -212,6 +212,43 @@ class TestHistory(unittest.TestCase):
         self.assertEqual({x['dataset'] for x in g}, {'weather', 'broadcast', 'audience', 'clashes', 'indicators', 'date'})
 
 
+class TestSourcesAndOutcomes(unittest.TestCase):
+    def fs(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('fs', pathlib.Path(m.ROOT) / 'scripts' / 'fetch_sources.py'); mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod); return mod
+
+    def test_extracts_are_short_and_marked_when_missing(self):
+        fs = self.fs(); p = fs.Page()
+        p.feed('<html><head><meta property="article:published_time" content="2026-12-03"></head><body><nav>Skip me please, navigation text</nav><p>' + 'word ' * 80 + 'Ka Ying Rising will face nine rivals.</p><p>Second paragraph mentions Puro Magic from Australia today.</p></body></html>')
+        sents = fs.sentences(''.join(p.parts)); ex = fs.extracts(sents, ['nine rivals', 'Puro Magic', 'Satono Reve'])
+        self.assertEqual(fs.published(p), '2026-12-03')
+        self.assertTrue(all(e['text'] is None or len(e['text'].split()) <= fs.MAX_WORDS + 1 for e in ex))
+        self.assertIsNone([e for e in ex if e['term'] == 'Satono Reve'][0]['text'])
+        self.assertFalse(any('navigation' in (e['text'] or '') for e in ex))
+
+    def test_fetch_handles_blocked_page(self):
+        fs = self.fs()
+        import urllib.error
+        with patch.object(fs, 'download', side_effect=urllib.error.HTTPError('u', 403, 'Forbidden', {}, None)):
+            r = fs.fetch('https://blocked.example/x', ['a'])
+        self.assertFalse(r['ok']); self.assertEqual(r['http_status'], 403); self.assertIn('Blocked', r['note'])
+
+    def test_queue_shape(self):
+        for q in m.read('source_queue.json'):
+            self.assertTrue(q['url'].startswith('http')); self.assertIsInstance(q.get('check', []), list)
+
+    def test_outcomes_shape(self):
+        ids = {r['id'] for r in m.read('races.json')}
+        for o in m.read('outcomes.json'):
+            self.assertIn(o['race_id'], ids); m.day(o['date']); self.assertIn(o['disruption'], (0, 1, 2, 3)); self.assertTrue(m.url_ok(o['source']))
+
+    def test_rating_history_shape(self):
+        h = m.read('rating_history.json')
+        for d, v in h.items():
+            m.day(d)
+            for rid, x in v.items(): self.assertTrue(0 <= x['risk'] <= 100)
+
+
 class TestFeeds(unittest.TestCase):
     def test_outlook_parses_multi_venue(self):
         races = m.read('races.json')[:2]

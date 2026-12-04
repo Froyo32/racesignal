@@ -16,7 +16,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,6 +26,9 @@ jobs:
       - name: Collect historical weather and fixtures
         run: python scripts/collect_history.py
         continue-on-error: true
+      - name: Fetch cited and queued sources
+        run: python scripts/fetch_sources.py
+        continue-on-error: true
       - name: Build history database
         run: python scripts/build_db.py
       - run: python monitor.py
@@ -33,7 +36,7 @@ jobs:
         run: |
           git config user.name 'RaceSignal monitor'
           git config user.email 'actions@users.noreply.github.com'
-          git add -A site data/history database
+          git add -A site data/history data/rating_history.json data/source_queue.json database sources
           git diff --cached --quiet || (git commit -m 'Update intelligence snapshot' && git push)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

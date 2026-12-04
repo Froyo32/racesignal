@@ -1,0 +1,30 @@
+name: Fetch sources for review
+# Lets the daily review and the independent check read pages they cannot open themselves.
+# Push a change to data/source_queue.json on a review/* or fetch/* branch; this job fetches the
+# queued pages, saves short verification extracts in sources/, and commits them back to that branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['review/**', 'fetch/**']
+    paths: ['data/source_queue.json']
+permissions:
+  contents: write
+concurrency:
+  group: fetch-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/fetch_sources.py --queue
+      - name: Commit fetched sources to this branch
+        run: |
+          git config user.name 'RaceSignal fetcher'
+          git config user.email 'actions@users.noreply.github.com'
+          git add -A sources data/source_queue.json
+          git diff --cached --quiet || (git commit -m 'Fetched sources' && git push)

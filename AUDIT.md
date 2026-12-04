@@ -14,6 +14,10 @@ git diff origin/main...origin/review/YYYY-MM-DD -- data
 
 If there is no unmerged review branch, add an entry to `data/audits.json` with verdict `no review submitted`, commit it to `main`, push, and stop.
 
+## Reading sources
+
+If you cannot open a page directly, use the source fetcher rather than relying on headlines. Saved copies from the review are already on the review branch: `python3 scripts/read_source.py <url>`. To fetch more, push a branch named `fetch/YYYY-MM-DD` that adds entries to `data/source_queue.json` (`{"url": "...", "check": ["terms to confirm"], "by": "audit", "requested": "YYYY-MM-DD"}`), wait about three minutes, pull it, and read the results. The `check` terms decide which sentences are saved, so list the exact names, figures and dates you need to confirm. A term marked "not found on the page", a blocked page or a page with very little text does not confirm a claim. Delete your fetch branch when you finish.
+
 ## How to check
 
 Check every changed or added item in the diff:
@@ -23,9 +27,10 @@ Check every changed or added item in the diff:
 3. **Change log.** Each material change must have a change log entry with an accurate summary, and rating changes must carry the correct `risk_before` and `risk_after`. Recompute them with `python3 -c "import monitor as m; print({k: m.assess(v)['risk'] for k, v in m.read('analysis.json')['races'].items()})"` on both versions.
 4. **Lead story.** It must be recent, verified, matched to a `seed.json` item, and genuinely the most important story of the day. If a clearly more important verified story exists in the evidence, say so in the audit.
 5. **Track record.** `call`, `claims[].text` and `logged` must not change after the logged date. Any resolved claim needs a source that confirms the outcome.
-6. **Base rates, racecards and market prices.** Spot-check at least one figure against its source. For every new market quote, open the source and confirm the horse, the price and the date the prices were correct. Reject quotes with no clear date or taken from a bookmaker's own betting page.
-7. **History archive.** For every new or changed record in `data/history/`, open the source and confirm the value, the metric definition (peak, average, share), the platform and the date. Reject estimates, ranges and figures the reviewer derived. Check that revisions keep the original record. `python3 scripts/build_db.py` must succeed.
-8. **Writing.** No relative time phrases ("this week", "in nine days"), no mention of HBA Media outside source citations in `data/history/`, no invented figures.
+6. **Outcomes.** A new entry in `data/outcomes.json` must match the official result or report, and the disruption level must follow the scale in `RESEARCH.md`. Do not let the outcome be shaded to flatter the site's earlier rating.
+7. **Base rates, racecards and market prices.** Spot-check at least one figure against its source. For every new market quote, open the source and confirm the horse, the price and the date the prices were correct. Reject quotes with no clear date or taken from a bookmaker's own betting page.
+8. **History archive.** For every new or changed record in `data/history/`, open the source and confirm the value, the metric definition (peak, average, share), the platform and the date. Reject estimates, ranges and figures the reviewer derived. Check that revisions keep the original record. `python3 scripts/build_db.py` must succeed.
+9. **Writing.** No relative time phrases ("this week", "in nine days"), no mention of HBA Media outside source citations in `data/history/`, no invented figures.
 
 ## Decide
 
@@ -47,6 +52,7 @@ Mark each change log entry from today's review with `"audit": "approved"`, `"aud
 python3 -m unittest discover -s tests
 git checkout main && git pull
 git merge --no-ff <approved branch> -m "Publish review YYYY-MM-DD (<verdict>)"   # skip the merge if rejected
+# If the merge conflicts only inside sources/, either copy is fine: git checkout --theirs sources/ && git add sources
 git add data/audits.json data/changelog.json && git commit -m "Independent check YYYY-MM-DD: <verdict>"
 git push origin main
 git push origin --delete review/YYYY-MM-DD
