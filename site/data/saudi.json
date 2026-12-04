@@ -1,0 +1,323 @@
+{
+ "generated_at": "2026-12-04T21:45:12+00:00",
+ "meeting": {
+  "id": "saudi",
+  "name": "Saudi Cup",
+  "short": "Saudi Cup",
+  "country": "Saudi Arabia",
+  "venue": "King Abdulaziz Racecourse, Riyadh",
+  "timezone": "Asia/Riyadh",
+  "lat": 24.96,
+  "lon": 46.78,
+  "start": "2027-02-05",
+  "end": "2027-02-06",
+  "prize": "US$20m feature, US$38m+ meeting",
+  "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/",
+  "organiser": "Jockey Club of Saudi Arabia",
+  "window": {
+   "start": "2027-02-06T18:30:00+03:00",
+   "end": "2027-02-06T21:00:00+03:00",
+   "basis": "Estimate. The feature has been run under lights in the evening; 2027 race times are not yet published.",
+   "confirmed": false
+  },
+  "markets": [
+   "Saudi Arabia",
+   "UK",
+   "Ireland",
+   "US",
+   "Japan",
+   "Hong Kong"
+  ],
+  "query": "\"Saudi Cup\" (racing OR racehorse OR jockey OR postponed)",
+  "region_query": "(Riyadh OR \"Saudi Arabia\") (drone OR missile OR Houthi OR \"airspace\" OR \"flight cancellations\" OR \"travel advice\")",
+  "climate": "Riyadh in early February is dry and mild by day, cool after dark when the feature runs, often near 15 °C.",
+  "silks": "quartered",
+  "travel": {
+   "level": "FCDO advises against all but essential travel to Riyadh",
+   "tone": "risk",
+   "updated": "2026-11-18",
+   "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+  }
+ },
+ "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
+ "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, airlines have suspended Riyadh routes, and comparable international events have moved or postponed. Saudi Civil Defense said debris from an intercepted Houthi missile injured four people at a Riyadh office tower on 3 December. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+ "scores": {
+  "risk": 96,
+  "opportunity": 23,
+  "net": -73,
+  "risk_band": "Severe",
+  "opportunity_band": "Thin",
+  "top_risk": "Active threat to Riyadh and its airport",
+  "top_opportunity": "Asian Cup moved out of the way"
+ },
+ "forecasts": [
+  {
+   "id": "saudi-c1",
+   "race_id": "saudi",
+   "question": "The Saudi Cup runs on 6 February 2027 at King Abdulaziz Racecourse.",
+   "criteria": "Resolves yes if the Saudi Cup itself is run on 6 February 2027 at King Abdulaziz Racecourse, Riyadh.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-02-09",
+   "base": {
+    "p": 95,
+    "note": "Run all seven years since it began in 2020.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Missiles aimed at the Riyadh region intercepted on 1 December, the latest of several attacks",
+     "effect": -12,
+     "evidence_id": "sa-riyadh-missiles-1201"
+    },
+    {
+     "label": "UK advises against all but essential travel to Riyadh",
+     "effect": -6,
+     "evidence_id": null
+    },
+    {
+     "label": "Jockey Club of Saudi Arabia still racing every weekend and listing 5 and 6 February",
+     "effect": 3,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [
+    {
+     "watch": "fcdo-saudi",
+     "condition": "UK travel advice extended to Jeddah or all of Saudi Arabia",
+     "effect": -10
+    },
+    {
+     "watch": "usdos-saudi",
+     "condition": "US raises Saudi Arabia to Level 4 (do not travel)",
+     "effect": -8
+    },
+    {
+     "watch": null,
+     "condition": "Organisers confirm international invitations are going out as normal",
+     "effect": 5
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 80,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 80,
+   "first": 80,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "saudi-c2",
+   "race_id": "saudi",
+   "question": "Fewer than half of the Saudi Cup runners are trained outside the Middle East.",
+   "criteria": "Resolves yes if fewer than half of the starters are trained outside the Gulf states and the wider Middle East.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-02-09",
+   "base": {
+    "p": 30,
+    "note": "International runners have usually made up most of the field.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Security situation and airline suspensions deter overseas stables",
+     "effect": 25,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 55,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 55,
+   "first": 55,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "saudi-c3",
+   "race_id": "saudi",
+   "question": "No Japanese-trained horse runs in the Saudi Cup.",
+   "criteria": "Resolves yes if no starter in the Saudi Cup is trained in Japan.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-02-09",
+   "base": {
+    "p": 10,
+    "note": "Japan has had runners in recent editions and won in 2025 and 2026 with Forever Young.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Japanese stables tend to follow their government travel advice when it hardens",
+     "effect": 30,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 40,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 40,
+   "first": 40,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  }
+ ],
+ "field": [],
+ "markets": [
+  {
+   "market": "Saudi Arabia",
+   "local_start": "2027-02-06T18:30:00+03:00",
+   "local_end": "2027-02-06T21:00:00+03:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Saudi TV",
+     "Shahid",
+     "MBC"
+    ],
+    "source": "https://www.hbamedia.tv/global-interest-at-record-level-for-2026-saudi-cup-as-forever-young-retains-his-crown"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "UK",
+   "local_start": "2027-02-06T15:30:00+00:00",
+   "local_end": "2027-02-06T18:00:00+00:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Racing TV",
+     "Sky Sports Racing"
+    ],
+    "source": "https://www.hbamedia.tv/global-interest-at-record-level-for-2026-saudi-cup-as-forever-young-retains-his-crown"
+   },
+   "audience": null,
+   "clashes": [
+    {
+     "name": "Six Nations: France v Wales",
+     "sport": "Rugby union",
+     "source": "https://www.irishrugby.ie/2026/03/09/guinness-mens-six-nations-fixtures-confirmed-for-2027"
+    }
+   ]
+  },
+  {
+   "market": "Ireland",
+   "local_start": "2027-02-06T15:30:00+00:00",
+   "local_end": "2027-02-06T18:00:00+00:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Racing TV",
+     "Sky Sports Racing",
+     "Virgin Media"
+    ],
+    "source": "https://www.hbamedia.tv/global-interest-at-record-level-for-2026-saudi-cup-as-forever-young-retains-his-crown"
+   },
+   "audience": null,
+   "clashes": [
+    {
+     "name": "Six Nations: France v Wales",
+     "sport": "Rugby union",
+     "source": "https://www.irishrugby.ie/2026/03/09/guinness-mens-six-nations-fixtures-confirmed-for-2027"
+    }
+   ]
+  },
+  {
+   "market": "US",
+   "local_start": "2027-02-06T10:30:00-05:00",
+   "local_end": "2027-02-06T13:00:00-05:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "FOX Sports",
+     "FanDuel"
+    ],
+    "source": "https://www.hbamedia.tv/global-interest-at-record-level-for-2026-saudi-cup-as-forever-young-retains-his-crown"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "Japan",
+   "local_start": "2027-02-07T00:30:00+09:00",
+   "local_end": "2027-02-07T03:00:00+09:00",
+   "slot": "Overnight",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Abema TV",
+     "Netkeiba",
+     "Green Channel"
+    ],
+    "source": "https://www.hbamedia.tv/global-interest-at-record-level-for-2026-saudi-cup-as-forever-young-retains-his-crown"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "Hong Kong",
+   "local_start": "2027-02-06T23:30:00+08:00",
+   "local_end": "2027-02-07T02:00:00+08:00",
+   "slot": "Overnight",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "HKJC"
+    ],
+    "source": "https://www.hbamedia.tv/global-interest-at-record-level-for-2026-saudi-cup-as-forever-young-retains-his-crown"
+   },
+   "audience": null,
+   "clashes": [
+    {
+     "name": "Lunar New Year's Day",
+     "sport": "Public holiday",
+     "source": "https://www.officeholidays.com/holidays/hong-kong/chinese-new-year"
+    }
+   ]
+  }
+ ]
+}

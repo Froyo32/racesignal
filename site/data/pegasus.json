@@ -1,0 +1,192 @@
+{
+ "generated_at": "2026-12-04T21:45:12+00:00",
+ "meeting": {
+  "id": "pegasus",
+  "name": "Pegasus World Cup",
+  "short": "Pegasus",
+  "country": "United States",
+  "venue": "Gulfstream Park, Florida",
+  "timezone": "America/New_York",
+  "lat": 25.981,
+  "lon": -80.139,
+  "start": "2027-01-30",
+  "end": "2027-01-30",
+  "prize": "US$2m feature, US$4.5m card",
+  "source": "https://www.pegasusworldcup.com/news/2027-pegasus-world-cup-announces-4-5-million",
+  "organiser": "1/ST Racing",
+  "window": {
+   "start": "2027-01-30T16:30:00-05:00",
+   "end": "2027-01-30T18:00:00-05:00",
+   "basis": "Confirmed NBC and Peacock window from the November 2026 announcement.",
+   "confirmed": true
+  },
+  "markets": [
+   "US",
+   "UK",
+   "Ireland",
+   "Japan"
+  ],
+  "query": "\"Pegasus World Cup\"",
+  "region_query": "(\"Gulfstream Park\" OR \"Hallandale Beach\") (closure OR sale OR decoupling OR hurricane OR flooding)",
+  "climate": "Late January is South Florida's dry season: warm days around 24 °C, rain unusual.",
+  "silks": "sash"
+ },
+ "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
+ "summary": "The 2027 Pegasus is worth US$2m, down from US$3m, which weakens its international pull. Its broadcast position is strong: a confirmed NBC window on a Saturday with no NFL playoff game. Gulfstream's future is uncertain beyond 2028 but the 2027 meeting is not in doubt. A weak Saudi Cup could push more top American dirt horses toward Florida.",
+ "scores": {
+  "risk": 30,
+  "opportunity": 47,
+  "net": 17,
+  "risk_band": "Moderate",
+  "opportunity_band": "Modest",
+  "top_risk": "Gulfstream's long-term future",
+  "top_opportunity": "Clean network window"
+ },
+ "forecasts": [
+  {
+   "id": "pegasus-c1",
+   "race_id": "pegasus",
+   "question": "The Pegasus World Cup runs at Gulfstream Park on 30 January 2027 as scheduled.",
+   "criteria": "Resolves yes if the Pegasus World Cup Invitational runs on 30 January 2027 at Gulfstream Park.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-02-02",
+   "base": {
+    "p": 97,
+    "note": "Ten runnings since 2017, none lost.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Questions over the venue concern future years, not 2027",
+     "effect": 0,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 97,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 97,
+   "first": 97,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "pegasus-c2",
+   "race_id": "pegasus",
+   "question": "No European- or Japanese-trained horse runs in the Pegasus World Cup.",
+   "criteria": "Resolves yes if no starter in the Pegasus World Cup Invitational is trained in Europe or Japan.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-02-02",
+   "base": {
+    "p": 70,
+    "note": "Few horses have shipped from Europe or Japan for the dirt feature in recent runnings.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Smaller purse than at its peak reduces the reason to travel",
+     "effect": 5,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 75,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 75,
+   "first": 75,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  }
+ ],
+ "field": [],
+ "markets": [
+  {
+   "market": "US",
+   "local_start": "2027-01-30T16:30:00-05:00",
+   "local_end": "2027-01-30T18:00:00-05:00",
+   "slot": "Prime",
+   "confirmed": true,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "NBC"
+    ],
+    "source": "https://www.hbamedia.tv/pegasus-world-cup-celebrates-10-years-of-redefining-global-horse-racing"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "UK",
+   "local_start": "2027-01-30T21:30:00+00:00",
+   "local_end": "2027-01-30T23:00:00+00:00",
+   "slot": "Prime",
+   "confirmed": true,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Virgin Media"
+    ],
+    "source": "https://www.hbamedia.tv/pegasus-world-cup-celebrates-10-years-of-redefining-global-horse-racing"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "Ireland",
+   "local_start": "2027-01-30T21:30:00+00:00",
+   "local_end": "2027-01-30T23:00:00+00:00",
+   "slot": "Prime",
+   "confirmed": true,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Virgin Media"
+    ],
+    "source": "https://www.hbamedia.tv/pegasus-world-cup-celebrates-10-years-of-redefining-global-horse-racing"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "Japan",
+   "local_start": "2027-01-31T06:30:00+09:00",
+   "local_end": "2027-01-31T08:00:00+09:00",
+   "slot": "Early morning",
+   "confirmed": true,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Netkeiba"
+    ],
+    "source": "https://www.hbamedia.tv/pegasus-world-cup-celebrates-10-years-of-redefining-global-horse-racing"
+   },
+   "audience": null,
+   "clashes": []
+  }
+ ]
+}

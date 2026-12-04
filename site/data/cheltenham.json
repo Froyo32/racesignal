@@ -1,0 +1,222 @@
+{
+ "generated_at": "2026-12-04T21:45:12+00:00",
+ "meeting": {
+  "id": "cheltenham",
+  "name": "Cheltenham Festival",
+  "short": "Cheltenham",
+  "country": "United Kingdom",
+  "venue": "Cheltenham Racecourse",
+  "timezone": "Europe/London",
+  "lat": 51.922,
+  "lon": -2.071,
+  "start": "2027-03-16",
+  "end": "2027-03-19",
+  "prize": "28 races over four days",
+  "source": "https://www.thejockeyclub.co.uk/cheltenham-festival/ever-evolving/experience/",
+  "organiser": "The Jockey Club",
+  "window": {
+   "start": "2027-03-17T13:20:00+00:00",
+   "end": "2027-03-17T17:20:00+00:00",
+   "basis": "Typical daily race times (first race 13:20, last 17:20). Shown for Wednesday, the St Patrick's Day card.",
+   "confirmed": false
+  },
+  "markets": [
+   "UK",
+   "Ireland",
+   "US",
+   "Australia"
+  ],
+  "query": "\"Cheltenham Festival\"",
+  "region_query": "Cheltenham (flooding OR frost OR \"waterlogged\" OR \"rail strike\" OR abandoned)",
+  "climate": "Mid-March in the Cotswolds is changeable: highs near 10 °C, frost possible overnight, rain and wind the usual threats to the ground.",
+  "silks": "chevrons"
+ },
+ "verdict": "Recovering, with a calendar gift on Wednesday.",
+ "summary": "Crowds rose 3.7% in 2026 to 226,223, the first increase after four years of decline. In 2027 Ladies Day lands on St Patrick's Day, which is a strong hook for Irish and US-Irish audiences. Competing sport is light: the Six Nations finishes the Saturday before, and Champions League second legs kick off after the last race.",
+ "scores": {
+  "risk": 39,
+  "opportunity": 43,
+  "net": 4,
+  "risk_band": "Moderate",
+  "opportunity_band": "Modest",
+  "top_risk": "Frost, waterlogging or high wind",
+  "top_opportunity": "St Patrick's Day on day two"
+ },
+ "forecasts": [
+  {
+   "id": "cheltenham-c1",
+   "race_id": "cheltenham",
+   "question": "All four days of the Festival run on 16 to 19 March 2027 as scheduled.",
+   "criteria": "Resolves yes if all four days race on their scheduled dates. A single abandoned race still counts as the day running.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-03-22",
+   "base": {
+    "p": 92,
+    "note": "Every Festival in the last decade has run all four days; frost or waterlogging remains a small risk each March.",
+    "source": null
+   },
+   "drivers": [],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 92,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 92,
+   "first": 92,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "cheltenham-c2",
+   "race_id": "cheltenham",
+   "question": "Gaelic Warrior starts favourite for the Gold Cup.",
+   "criteria": "Resolves yes if Gaelic Warrior starts outright or joint favourite (starting price).",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-03-22",
+   "base": {
+    "p": 50,
+    "note": "Ante-post favourites three months out often fail to start favourite, through injury or a rival improving.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Clear market leader at around 9/4 in every report from August to November",
+     "effect": 5,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 55,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 55,
+   "first": 55,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "cheltenham-c3",
+   "race_id": "cheltenham",
+   "question": "Total attendance is at least 220,000.",
+   "criteria": "Resolves yes if the official four-day attendance is 220,000 or more.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-03-22",
+   "base": {
+    "p": 60,
+    "note": "226,223 attended in 2026, the first rise after four years of decline.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Wednesday falls on St Patrick's Day, which usually lifts Irish travel",
+     "effect": 5,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 65,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 65,
+   "first": 65,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  }
+ ],
+ "field": [],
+ "markets": [
+  {
+   "market": "UK",
+   "local_start": "2027-03-17T13:20:00+00:00",
+   "local_end": "2027-03-17T17:20:00+00:00",
+   "slot": "Working hours",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": null,
+   "audience": {
+    "edition": 2026,
+    "value": 1473000,
+    "metric": "Gold Cup peak audience",
+    "source": "https://www.sportcal.com/media/cheltenham-draws-increased-attendance-itv-coverage-suffers-dip/"
+   },
+   "clashes": [
+    {
+     "name": "St Patrick's Day",
+     "sport": "Public holiday",
+     "source": "https://www.thejockeyclub.co.uk/cheltenham-festival/ever-evolving/experience/"
+    }
+   ]
+  },
+  {
+   "market": "Ireland",
+   "local_start": "2027-03-17T13:20:00+00:00",
+   "local_end": "2027-03-17T17:20:00+00:00",
+   "slot": "Working hours",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": null,
+   "audience": null,
+   "clashes": [
+    {
+     "name": "St Patrick's Day",
+     "sport": "Public holiday",
+     "source": "https://www.thejockeyclub.co.uk/cheltenham-festival/ever-evolving/experience/"
+    }
+   ]
+  },
+  {
+   "market": "US",
+   "local_start": "2027-03-17T09:20:00-04:00",
+   "local_end": "2027-03-17T13:20:00-04:00",
+   "slot": "Working hours",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": null,
+   "audience": null,
+   "clashes": [
+    {
+     "name": "St Patrick's Day",
+     "sport": "Public holiday",
+     "source": "https://www.thejockeyclub.co.uk/cheltenham-festival/ever-evolving/experience/"
+    }
+   ]
+  },
+  {
+   "market": "Australia",
+   "local_start": "2027-03-18T00:20:00+11:00",
+   "local_end": "2027-03-18T04:20:00+11:00",
+   "slot": "Overnight",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": null,
+   "audience": null,
+   "clashes": []
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "generated_at": "2026-12-04T21:45:12+00:00",
+ "meeting": {
+  "id": "national",
+  "name": "Grand National Festival",
+  "short": "Grand National",
+  "country": "United Kingdom",
+  "venue": "Aintree Racecourse",
+  "timezone": "Europe/London",
+  "lat": 53.48,
+  "lon": -2.94,
+  "start": "2027-04-08",
+  "end": "2027-04-10",
+  "prize": "Three days, feature on Saturday 10 April",
+  "source": "https://www.thejockeyclub.co.uk/the-grand-national/about-the-event",
+  "organiser": "The Jockey Club",
+  "window": {
+   "start": "2027-04-10T13:15:00+01:00",
+   "end": "2027-04-10T17:00:00+01:00",
+   "basis": "ITV's afternoon programme usually starts 13:15; the National itself is set for 16:00 BST.",
+   "confirmed": false
+  },
+  "markets": [
+   "UK",
+   "Ireland",
+   "US",
+   "Australia"
+  ],
+  "query": "\"Grand National\" (Aintree OR racing OR horse)",
+  "region_query": "(Aintree OR Liverpool) (flooding OR \"extreme weather\" OR \"rail strike\" OR protest)",
+  "climate": "Early April on Merseyside is cool and showery, highs around 12 °C.",
+  "silks": "braces"
+ },
+ "verdict": "The largest audience on the slate, up against the Masters.",
+ "summary": "ITV's 2026 National drew about 5 million viewers, though its share fell from 38.8% to 34.9%. 2027 brings two new conditions: the Masters third round is on the same Saturday, and the race will be the first major UK fixture after online betting duty on other sports jumps to 25% while racing stays at 15%.",
+ "scores": {
+  "risk": 39,
+  "opportunity": 47,
+  "net": 8,
+  "risk_band": "Moderate",
+  "opportunity_band": "Modest",
+  "top_risk": "Falling audience share",
+  "top_opportunity": "Treble attempt by I Am Maximus"
+ },
+ "forecasts": [
+  {
+   "id": "national-c1",
+   "race_id": "national",
+   "question": "The Grand National runs at Aintree on 10 April 2027 as scheduled.",
+   "criteria": "Resolves yes if the Grand National runs on 10 April 2027 at Aintree.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-04-13",
+   "base": {
+    "p": 90,
+    "note": "Ran 9 of the last 10 years; the exception was the 2020 pandemic.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "The one loss was a national lockdown, not a racing risk",
+     "effect": 5,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 95,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 95,
+   "first": 95,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "national-c2",
+   "race_id": "national",
+   "question": "ITV reports an audience of at least 4.5 million for the race.",
+   "criteria": "Resolves yes if ITV or the racecourse reports a peak or race audience of 4.5 million or more for the 2027 Grand National.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-04-13",
+   "base": {
+    "p": 85,
+    "note": "5.2m in 2025; 5.018m on TV and ITVX (5.2m on all devices) in 2026.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Saturday clash with the Masters' third round",
+     "effect": -5,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 80,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 80,
+   "first": 80,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "national-c3",
+   "race_id": "national",
+   "question": "I Am Maximus runs in the Grand National.",
+   "criteria": "Resolves yes if I Am Maximus is among the starters.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-04-13",
+   "base": {
+    "p": 55,
+    "note": "Ante-post favourite and 2026 winner, but older horses carrying top weight often miss the race.",
+    "source": null
+   },
+   "drivers": [],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 55,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 55,
+   "first": 55,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  }
+ ],
+ "field": [],
+ "markets": [
+  {
+   "market": "UK",
+   "local_start": "2027-04-10T13:15:00+01:00",
+   "local_end": "2027-04-10T17:00:00+01:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "ITV",
+     "Racing TV",
+     "BFBS"
+    ],
+    "source": "https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/04/randox-grand-national-to-be-broadcast-in-more-than-130-countries-as-30-global-partners-sign-on/"
+   },
+   "audience": {
+    "edition": 2026,
+    "value": 5200000,
+    "metric": "Audience, all devices",
+    "source": "https://www.racingpost.com/news/festivals/grand-national-festival/itv-reveal-viewing-figures-for-2026-grand-national-with-peak-of-5.2-million-tuning-in-aqAIz3S9omBE/"
+   },
+   "clashes": [
+    {
+     "name": "The Masters, third round",
+     "sport": "Golf",
+     "source": "https://www.pgatour.com/tournaments/2027/masters-tournament/R2027014/overview"
+    }
+   ]
+  },
+  {
+   "market": "Ireland",
+   "local_start": "2027-04-10T13:15:00+01:00",
+   "local_end": "2027-04-10T17:00:00+01:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Racing TV"
+    ],
+    "source": "https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/04/randox-grand-national-to-be-broadcast-in-more-than-130-countries-as-30-global-partners-sign-on/"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "US",
+   "local_start": "2027-04-10T08:15:00-04:00",
+   "local_end": "2027-04-10T12:00:00-04:00",
+   "slot": "Early morning",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": null,
+   "audience": null,
+   "clashes": [
+    {
+     "name": "The Masters, third round",
+     "sport": "Golf",
+     "source": "https://www.pgatour.com/tournaments/2027/masters-tournament/R2027014/overview"
+    }
+   ]
+  },
+  {
+   "market": "Australia",
+   "local_start": "2027-04-10T22:15:00+10:00",
+   "local_end": "2027-04-11T02:00:00+10:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": null,
+   "audience": null,
+   "clashes": []
+  }
+ ]
+}

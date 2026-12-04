@@ -1,0 +1,410 @@
+{
+ "generated_at": "2026-12-04T21:45:12+00:00",
+ "meeting": {
+  "id": "hkir",
+  "name": "Hong Kong International Races",
+  "short": "HKIR",
+  "country": "Hong Kong",
+  "venue": "Sha Tin Racecourse",
+  "timezone": "Asia/Hong_Kong",
+  "lat": 22.401,
+  "lon": 114.204,
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "prize": "HK$130m across four Group 1s",
+  "source": "https://campaigns.hkjc.com/racing-event-hub-hkir/en/hkvase-racing-info",
+  "organiser": "Hong Kong Jockey Club",
+  "window": {
+   "start": "2026-12-13T14:00:00+08:00",
+   "end": "2026-12-13T17:30:00+08:00",
+   "basis": "Estimate. Prior editions ran the four Group 1s mid-afternoon (Cup at 16:40 local in 2024).",
+   "confirmed": false
+  },
+  "markets": [
+   "Hong Kong",
+   "Japan",
+   "UK",
+   "Ireland",
+   "Australia"
+  ],
+  "query": "\"Hong Kong International Races\" OR \"Ka Ying Rising\"",
+  "region_query": "(\"Hong Kong\" OR \"Sha Tin\") (typhoon OR \"rainstorm warning\" OR protest OR \"flight cancellations\")",
+  "climate": "December is Hong Kong's dry season: mild, mostly sunny afternoons around 17 to 22 °C.",
+  "silks": "hoops"
+ },
+ "verdict": "On track. The Sprint is now the headline act.",
+ "summary": "Nothing points to disruption. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook moves to Ka Ying Rising's bid for a record third Sprint and to a Vase stacked with European Group 1 winners.",
+ "scores": {
+  "risk": 24,
+  "opportunity": 70,
+  "net": 46,
+  "risk_band": "Low",
+  "opportunity_band": "Strong",
+  "top_risk": "Cup lacks a marquee runner",
+  "top_opportunity": "World's top-rated horse chasing a record"
+ },
+ "forecasts": [
+  {
+   "id": "hkir-c1",
+   "race_id": "hkir",
+   "question": "All four Group 1s run at Sha Tin on 13 December 2026 as scheduled.",
+   "criteria": "Resolves yes if the Sprint, Mile, Cup and Vase all run on 13 December 2026 at Sha Tin. A delay of a few hours on the day still counts.",
+   "logged": "2026-12-02",
+   "resolves_by": "2026-12-16",
+   "base": {
+    "p": 97,
+    "note": "The meeting has run every year in the last decade, and December is outside typhoon season.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Race-day forecast shows drizzle, no severe weather signal",
+     "effect": 1,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 98,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 98,
+   "first": 98,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "hkir-c2",
+   "race_id": "hkir",
+   "question": "Ka Ying Rising starts favourite for the Hong Kong Sprint.",
+   "criteria": "Resolves yes if Ka Ying Rising starts the race as outright or joint favourite on the Hong Kong Jockey Club tote.",
+   "logged": "2026-12-02",
+   "resolves_by": "2026-12-16",
+   "base": {
+    "p": 99,
+    "note": "A horse priced at 1.06 almost always starts favourite if he runs.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Allowance for a late setback or withdrawal",
+     "effect": -3,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 96,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 96,
+   "first": 96,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "hkir-f3",
+   "race_id": "hkir",
+   "question": "Ka Ying Rising wins the Hong Kong Sprint.",
+   "criteria": "Resolves yes if Ka Ying Rising is the official winner of the 2026 Hong Kong Sprint.",
+   "logged": "2026-12-04",
+   "resolves_by": "2026-12-16",
+   "base": {
+    "p": 78,
+    "note": "Market view: priced at 1.06 on 23 November; about 78% once the bookmaker margin across the field is removed.",
+    "source": null
+   },
+   "drivers": [],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 78,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 78,
+   "first": 78,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "hkir-f4",
+   "race_id": "hkir",
+   "question": "At least 25 overseas-trained horses start across the four Group 1s.",
+   "criteria": "Resolves yes if the official results show 25 or more starters trained outside Hong Kong across the Sprint, Mile, Cup and Vase.",
+   "logged": "2026-12-04",
+   "resolves_by": "2026-12-16",
+   "base": {
+    "p": 72,
+    "note": "31 international runners were selected by late November; final fields usually lose a few to injury, travel decisions and switches.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Minnie Hauk's race and travel were under review after the Japan Cup",
+     "effect": -4,
+     "evidence_id": null
+    },
+    {
+     "label": "Aidan O'Brien yet to confirm which of his trio travels",
+     "effect": -3,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 65,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 65,
+   "first": 65,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  }
+ ],
+ "field": [
+  {
+   "race_id": "hkir",
+   "edition": 2026,
+   "stages": [
+    {
+     "stage": "Nominations",
+     "date": null,
+     "days_before": 39,
+     "total": 142,
+     "overseas": null,
+     "by_country": {},
+     "note": "142 nominations across the four races. For the Cup alone, 53 of 73 entries were international, led by Europe and Japan with 23 each.",
+     "source": "https://www.thoroughbreddailynews.com/ka-ying-rising-benvenuto-cellini-among-142-nominations-to-longines-hong-kong-international-races/",
+     "publisher": "Thoroughbred Daily News"
+    },
+    {
+     "stage": "Selected runners",
+     "date": "2026-11-27",
+     "days_before": 16,
+     "total": null,
+     "overseas": 31,
+     "by_country": {},
+     "note": "31 international runners selected across the four Group 1s, including three from Australia.",
+     "source": "https://www.thestandard.com.hk/hong-kong-racing/article/349590/Hong-Kong-International-Races-fields-are-out-heres-what-you-need-to-know",
+     "publisher": "The Standard"
+    }
+   ]
+  },
+  {
+   "race_id": "hkir",
+   "edition": 2025,
+   "stages": [
+    {
+     "stage": "Nominations",
+     "date": "2025-10-30",
+     "days_before": 45,
+     "total": null,
+     "overseas": null,
+     "by_country": {
+      "Japan": 50
+     },
+     "note": "50 Japanese entries.",
+     "source": "https://www.scmp.com/sport/racing/article/3330937/hong-kong-international-races-entries-packed-big-name-internationals",
+     "publisher": "South China Morning Post"
+    },
+    {
+     "stage": "Selected runners",
+     "date": "2025-11-27",
+     "days_before": 17,
+     "total": null,
+     "overseas": 22,
+     "by_country": {},
+     "note": "22 overseas runners locked in, slightly down on the year before.",
+     "source": "https://www.thestandard.com.hk/hong-kong-racing/article/317865/Calandagan-v-Romantic-Warrior-HKIR-fields-announced-but-marquee-matchup-depends-on-Sundays-G1-Japan-Cup",
+     "publisher": "The Standard"
+    }
+   ]
+  },
+  {
+   "race_id": "hkir",
+   "edition": 2024,
+   "stages": [
+    {
+     "stage": "Selected runners",
+     "date": null,
+     "days_before": 10,
+     "total": null,
+     "overseas": 26,
+     "by_country": {},
+     "note": "Figure reported in November 2025 as the previous year's total at the same stage.",
+     "source": "https://www.thestandard.com.hk/hong-kong-racing/article/317865/Calandagan-v-Romantic-Warrior-HKIR-fields-announced-but-marquee-matchup-depends-on-Sundays-G1-Japan-Cup",
+     "publisher": "The Standard"
+    },
+    {
+     "stage": "Runners",
+     "date": "2024-12-07",
+     "days_before": 1,
+     "total": null,
+     "overseas": null,
+     "by_country": {
+      "Japan": 9
+     },
+     "note": "Japan ran in all four races.",
+     "source": "https://japanracing.jp/_news2024/241207.html",
+     "publisher": "Japan Racing Association"
+    }
+   ]
+  },
+  {
+   "race_id": "hkir",
+   "edition": 2023,
+   "stages": [
+    {
+     "stage": "Runners",
+     "date": "2023-12-09",
+     "days_before": 1,
+     "total": null,
+     "overseas": null,
+     "by_country": {
+      "Japan": 13
+     },
+     "note": null,
+     "source": "https://japanracing.jp/_news2023/231209.html",
+     "publisher": "Japan Racing Association"
+    }
+   ]
+  },
+  {
+   "race_id": "hkir",
+   "edition": 2022,
+   "stages": [
+    {
+     "stage": "Runners",
+     "date": null,
+     "days_before": 2,
+     "total": null,
+     "overseas": 24,
+     "by_country": {},
+     "note": "Up to 24 overseas horses from six countries, the most since 2018.",
+     "source": "https://www.thestandard.com.hk/news/article/58391/Record-racehorse-turnout-amplifies-heat-for-turf-championships",
+     "publisher": "The Standard"
+    }
+   ]
+  }
+ ],
+ "markets": [
+  {
+   "market": "Hong Kong",
+   "local_start": "2026-12-13T14:00:00+08:00",
+   "local_end": "2026-12-13T17:30:00+08:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": null,
+   "audience": null,
+   "clashes": [
+    {
+     "name": "HKFC v Wofoo Kowloon City",
+     "sport": "Football · Hong Kong Premier League",
+     "source": "https://hkfcsoccer.hk/fixtures-results/"
+    }
+   ]
+  },
+  {
+   "market": "Japan",
+   "local_start": "2026-12-13T15:00:00+09:00",
+   "local_end": "2026-12-13T18:30:00+09:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": null,
+   "audience": null,
+   "clashes": [
+    {
+     "name": "Hanshin Juvenile Fillies",
+     "sport": "Racing · JRA Group 1",
+     "source": "https://en.netkeiba.com/race/special.html?id=0128"
+    }
+   ]
+  },
+  {
+   "market": "UK",
+   "local_start": "2026-12-13T06:00:00+00:00",
+   "local_end": "2026-12-13T09:30:00+00:00",
+   "slot": "Early morning",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2024,
+    "names": [
+     "Sky Sports Racing",
+     "Racing TV"
+    ],
+    "source": "https://www.hbamedia.tv/us-giants-fox-sports-to-showcase-the-hong-kong-international-raceday"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "Ireland",
+   "local_start": "2026-12-13T06:00:00+00:00",
+   "local_end": "2026-12-13T09:30:00+00:00",
+   "slot": "Early morning",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2024,
+    "names": [
+     "Virgin Media"
+    ],
+    "source": "https://www.hbamedia.tv/us-giants-fox-sports-to-showcase-the-hong-kong-international-raceday"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "Australia",
+   "local_start": "2026-12-13T17:00:00+11:00",
+   "local_end": "2026-12-13T20:30:00+11:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2024,
+    "names": [
+     "Racing.com",
+     "Sky Thoroughbred"
+    ],
+    "source": "https://www.hbamedia.tv/us-giants-fox-sports-to-showcase-the-hong-kong-international-raceday"
+   },
+   "audience": null,
+   "clashes": []
+  }
+ ]
+}

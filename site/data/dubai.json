@@ -1,0 +1,249 @@
+{
+ "generated_at": "2026-12-04T21:45:12+00:00",
+ "meeting": {
+  "id": "dubai",
+  "name": "Dubai World Cup",
+  "short": "Dubai WC",
+  "country": "United Arab Emirates",
+  "venue": "Meydan Racecourse, Dubai",
+  "timezone": "Asia/Dubai",
+  "lat": 25.153,
+  "lon": 55.303,
+  "start": "2027-03-27",
+  "end": "2027-03-27",
+  "prize": "US$30.5m card, US$12m feature (2026 levels)",
+  "source": "https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-and-31st-edition-of-dubai-world-cup",
+  "organiser": "Dubai Racing Club",
+  "window": {
+   "start": "2027-03-27T17:30:00+04:00",
+   "end": "2027-03-27T21:30:00+04:00",
+   "basis": "Estimate. The nine-race card runs late afternoon into evening; 2027 race times not yet published.",
+   "confirmed": false
+  },
+  "markets": [
+   "UAE",
+   "UK",
+   "US",
+   "Japan",
+   "Hong Kong"
+  ],
+  "query": "\"Dubai World Cup\" (Meydan OR racing OR racehorse)",
+  "region_query": "(Dubai OR \"United Arab Emirates\") (drone OR missile OR \"airspace closure\" OR \"flight cancellations\" OR \"travel advice\")",
+  "climate": "Late March in Dubai is warm and dry, evenings near 25 °C. Spring storms are rare but flooded the city in 2024.",
+  "silks": "diamond",
+  "travel": {
+   "level": "FCDO does not advise against travel; warns of short-notice attacks and airspace closures",
+   "tone": "caution",
+   "updated": "2026-11-18",
+   "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
+  }
+ },
+ "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
+ "summary": "Dubai ran its 2026 World Cup four weeks into the Iran war, with a large crowd and about 100 horses, though some US and Japanese runners withdrew. FCDO no longer advises against travel to the UAE, though it warns of short-notice attacks and airspace closures. If the Saudi Cup weakens, Meydan is where displaced dirt horses go.",
+ "scores": {
+  "risk": 53,
+  "opportunity": 44,
+  "net": -9,
+  "risk_band": "High",
+  "opportunity_band": "Modest",
+  "top_risk": "Regional escalation",
+  "top_opportunity": "Beneficiary of Saudi disruption"
+ },
+ "forecasts": [
+  {
+   "id": "dubai-c1",
+   "race_id": "dubai",
+   "question": "The Dubai World Cup runs at Meydan on 27 March 2027 as scheduled.",
+   "criteria": "Resolves yes if the Dubai World Cup runs on 27 March 2027 at Meydan.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-03-30",
+   "base": {
+    "p": 91,
+    "note": "Ran 10 of the last 11 years; only 2020 was lost (pandemic).",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Regional conflict and the threat to Gulf events",
+     "effect": -6,
+     "evidence_id": null
+    },
+    {
+     "label": "Went ahead in 2026 despite the war",
+     "effect": 3,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [
+    {
+     "watch": "fcdo-uae",
+     "condition": "UK advises against travel to Dubai",
+     "effect": -20
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 88,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 88,
+   "first": 88,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "dubai-c2",
+   "race_id": "dubai",
+   "question": "Horses trained in at least three countries other than the UAE run in the Dubai World Cup.",
+   "criteria": "Resolves yes if starters come from three or more training countries besides the UAE.",
+   "logged": "2026-12-02",
+   "resolves_by": "2027-03-30",
+   "base": {
+    "p": 85,
+    "note": "The feature has drawn runners from the US, Japan and elsewhere in most years.",
+    "source": null
+   },
+   "drivers": [
+    {
+     "label": "Travel friction across the Gulf",
+     "effect": -5,
+     "evidence_id": null
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "p": 80,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 80,
+   "first": 80,
+   "change_7d": null,
+   "brier": null,
+   "base_brier": null
+  }
+ ],
+ "field": [],
+ "markets": [
+  {
+   "market": "UAE",
+   "local_start": "2027-03-27T17:30:00+04:00",
+   "local_end": "2027-03-27T21:30:00+04:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Dubai Racing Channel",
+     "Yas TV"
+    ],
+    "source": "https://www.hbamedia.tv/the-world-is-watching-dubai-world-cup-to-be-televised-live-by-a-record-40-broadcasters"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "UK",
+   "local_start": "2027-03-27T13:30:00+00:00",
+   "local_end": "2027-03-27T17:30:00+00:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "ITV",
+     "Sky Sports Racing",
+     "Racing TV"
+    ],
+    "source": "https://www.hbamedia.tv/the-world-is-watching-dubai-world-cup-to-be-televised-live-by-a-record-40-broadcasters"
+   },
+   "audience": null,
+   "clashes": [
+    {
+     "name": "Easter weekend",
+     "sport": "Public holiday",
+     "source": "https://www.officeholidays.com/holidays/easter-sunday"
+    }
+   ]
+  },
+  {
+   "market": "US",
+   "local_start": "2027-03-27T09:30:00-04:00",
+   "local_end": "2027-03-27T13:30:00-04:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Fox Sports",
+     "FanDuel",
+     "NYRA"
+    ],
+    "source": "https://www.hbamedia.tv/the-world-is-watching-dubai-world-cup-to-be-televised-live-by-a-record-40-broadcasters"
+   },
+   "audience": null,
+   "clashes": [
+    {
+     "name": "Easter weekend",
+     "sport": "Public holiday",
+     "source": "https://www.officeholidays.com/holidays/easter-sunday"
+    }
+   ]
+  },
+  {
+   "market": "Japan",
+   "local_start": "2027-03-27T22:30:00+09:00",
+   "local_end": "2027-03-28T02:30:00+09:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "Green Channel",
+     "Abema",
+     "Netkeiba"
+    ],
+    "source": "https://www.hbamedia.tv/the-world-is-watching-dubai-world-cup-to-be-televised-live-by-a-record-40-broadcasters"
+   },
+   "audience": null,
+   "clashes": []
+  },
+  {
+   "market": "Hong Kong",
+   "local_start": "2027-03-27T21:30:00+08:00",
+   "local_end": "2027-03-28T01:30:00+08:00",
+   "slot": "Prime",
+   "confirmed": false,
+   "home_runners": null,
+   "broadcaster": {
+    "edition": 2026,
+    "names": [
+     "TVB",
+     "Cable TV",
+     "Now TV",
+     "HKJC TV"
+    ],
+    "source": "https://www.hbamedia.tv/the-world-is-watching-dubai-world-cup-to-be-televised-live-by-a-record-40-broadcasters"
+   },
+   "audience": null,
+   "clashes": []
+  }
+ ]
+}
