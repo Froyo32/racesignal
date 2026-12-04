@@ -491,6 +491,45 @@ body[data-view="today"]{background:linear-gradient(var(--night) 0 140px,var(--bg
 select,input[type=search],input[type=text]{border-radius:12px!important;border:var(--edge)!important;background:var(--surface);box-shadow:var(--e1)}
 .btn{border-radius:999px}
 
+
+/* forecasts */
+.fcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.fc{background:var(--surface);border:var(--edge);border-radius:var(--rad);box-shadow:var(--e2);padding:16px 18px;scroll-margin-top:90px}
+.fc:target{box-shadow:0 0 0 3px var(--royal),var(--e3)}
+.fc-top{display:flex;gap:14px;justify-content:space-between;align-items:flex-start}
+.fc-q{font:500 17px/1.35 var(--serif);color:var(--ink)}
+.fc-p{text-align:right;flex:none}.fc-p b{display:block;font:600 34px/1 var(--serif);color:var(--royal-deep)}.fc-p span{font-size:11.5px;color:var(--ink-2)}
+.fc-bar{height:6px;border-radius:3px;background:var(--royal-tint);margin:12px 0 8px;overflow:hidden}.fc-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--royal),#4f72ea);border-radius:3px}
+.fc.yes .fc-bar i{background:#1f8a5a}.fc.no .fc-bar i{background:var(--risk)}
+.fc-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.fc details{margin-top:8px}.fc summary{cursor:pointer;color:var(--royal);font-weight:600}
+.wf{list-style:none;margin:10px 0 0;padding:0;font-size:13.5px}
+.wf li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed rgba(15,36,112,.12)}
+.wf-v{font-weight:700;white-space:nowrap}.wf-v.up{color:#1f8a5a}.wf-v.dn{color:var(--risk)}.wf-t{border-bottom:0!important}.wf-t .wf-l{font-weight:700}.wf-t .wf-v{color:var(--royal-deep);font-size:16px}
+.trig{margin-top:10px}.trig ul{list-style:none;margin:6px 0 0;padding:0;font-size:13.5px}.trig li{display:flex;gap:10px;justify-content:space-between;padding:4px 0}
+.trig .dn{color:var(--risk)}.trig .up{color:#1f8a5a}
+.runboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.rb{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;padding:14px 16px;border-radius:var(--rad);background:var(--surface);border:var(--edge);box-shadow:inset 0 3px 0 var(--silk),var(--e1);text-decoration:none;color:var(--ink);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.rb:hover{transform:translateY(-3px);box-shadow:inset 0 3px 0 var(--silk),var(--e3)}
+.rb svg{grid-row:span 2}.rb-n{font-weight:600;font-size:14px}.rb-p b{font:600 28px/1 var(--serif);color:var(--royal-deep)}
+.rb .mv{grid-column:1/-1;font-size:11.5px}
+/* field */
+.fcmp{background:var(--surface);border:var(--edge);border-radius:var(--rad);box-shadow:var(--e1);padding:14px 16px;margin-bottom:12px}
+.fcmp h3{font:600 13px var(--sans);color:var(--ink-2);margin:0 0 10px}
+.fcmp-r{display:grid;grid-template-columns:48px minmax(0,1fr) 36px minmax(0,200px);gap:10px;align-items:center;padding:4px 0}
+.fcmp-r .bar{height:12px}.fcmp-r.cur b,.fcmp-r.cur>span:first-child{color:var(--royal-deep);font-weight:700}.fcmp-r:not(.cur) .bar i{background:#9db0ea}
+/* value map */
+.slot{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;margin-top:3px}
+.s-prime{background:#e3f4ea;color:#1b6b45}.s-working-hours{background:#fdf0dc;color:var(--caution)}.s-early-morning,.s-overnight{background:#fbe5e7;color:var(--risk)}
+.vm td{min-width:110px}
+/* analyst note */
+.anote{border-left:4px solid var(--royal);background:var(--surface);box-shadow:var(--e2);border-radius:0 var(--rad) var(--rad) 0;padding:16px 20px;margin:18px 0}
+.anote p{font:italic 400 18px/1.55 var(--serif);margin:6px 0}
+/* look back */
+.lb-days{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}.lb-days button{border:var(--edge);background:var(--surface);border-radius:999px;padding:6px 12px;font:600 13px var(--sans);color:var(--ink-2);cursor:pointer}
+.lb-days button[aria-pressed="true"]{background:var(--royal);color:#fff;border-color:var(--royal)}
+@media (max-width:560px){.fcmp-r{grid-template-columns:40px minmax(0,1fr) 30px}.fcmp-r>span.small{display:none}.fcs{grid-template-columns:1fr}}
+
 /* page transitions: the new view comes towards you */
 ::view-transition-old(view){animation:vt-out .28s var(--ease) both}
 ::view-transition-new(view){animation:vt-in .5s var(--ease) both}
@@ -582,6 +621,73 @@ const SILK_COL={hkir:['#6f45d6','#ffffff'],pegasus:['#f0b429','#0f2470'],saudi:[
 const silkCol=id=>(SILK_COL[id]||['#1f3fae','#ffffff']);
 const raceSilks=(r,size)=>silks(r.silks,size,...silkCol(r.id));
 
+
+
+/* ---------- forecasts: probabilities with reasons, scored after the race ---------- */
+const FC=(D.forecasts||{items:[],score:{}});
+const fcFor=id=>FC.items.filter(f=>f.race_id===id);
+const pctTxt=p=>Math.round(p)+'%';
+function fcMove(f){if(f.change_7d==null||Math.abs(f.change_7d)<1)return f.history.length>1&&f.p!==f.first?`<span class="mv ${f.p>f.first?'in':'out'}">${f.p>f.first?'▲':'▼'} ${Math.abs(f.p-f.first)} since logged</span>`:'<span class="mv flat">No change since logged</span>';return `<span class="mv ${f.change_7d>0?'in':'out'}">${f.change_7d>0?'▲':'▼'} ${Math.abs(f.change_7d)} in 7 days</span>`}
+function waterfall(f){let run=f.base.p;const steps=[{label:'Starting point: '+f.base.note,v:f.base.p,base:true}].concat(f.drivers.map(d=>{run+=d.effect;return {label:d.label,effect:d.effect,v:run,ev:d.evidence_id}}));
+  return `<ol class="wf">${steps.map(s=>`<li><span class="wf-l">${esc(s.label)}${s.ev&&AL[s.ev]?` ${link(AL[s.ev].source,'evidence')}`:''}</span><span class="wf-v ${s.base?'':s.effect>0?'up':s.effect<0?'dn':''}">${s.base?pctTxt(s.v):(s.effect>0?'+':'')+s.effect}</span></li>`).join('')}<li class="wf-t"><span class="wf-l">Current forecast</span><span class="wf-v">${pctTxt(f.p)}</span></li></ol>`}
+function fcCard(f,big){const res=f.outcome!=null;return `<article class="fc ${res?(f.outcome?'yes':'no'):''}" id="f-${esc(f.id)}">
+  <div class="fc-top"><div class="fc-q">${esc(f.question)}</div><div class="fc-p"><b>${pctTxt(f.p)}</b><span>${res?(f.outcome?'Happened':'Did not happen'):'chance'}</span></div></div>
+  <div class="fc-bar"><i style="width:${f.p}%"></i></div>
+  <div class="fc-meta">${fcMove(f)}<span class="small muted">Logged ${esc(fmtDate(f.logged,{day:'numeric',month:'short'}))} · resolves by ${esc(fmtDate(f.resolves_by,{day:'numeric',month:'short',year:'numeric'}))}</span><a class="small" href="#meetings/${esc(f.race_id)}/f-${esc(f.id)}" data-copy="f-${esc(f.id)}">Link</a></div>
+  <details${big?'':''}><summary class="small">Why ${pctTxt(f.p)}</summary>${waterfall(f)}
+   ${f.triggers&&f.triggers.length?`<div class="trig"><b class="small">What would move it</b><ul>${f.triggers.map(t=>`<li><span>${esc(t.condition)}</span><b class="${t.effect<0?'dn':'up'}">${t.effect>0?'+':''}${t.effect}</b>${t.watch?(()=>{const hit=(D.alerts||[]).filter(a=>a.origin==='Page watch'&&(a.watch_id===t.watch||String(a.id).startsWith('watch-'+t.watch+'-'))&&diffDays(todayStr(),a.date)<=7);return hit.length?` <span class="chip new">Page changed ${esc(fmtDate(hit[0].date,{day:'numeric',month:'short'}))}</span>`:' <span class="small muted">watched automatically</span>'})():''}</li>`).join('')}</ul></div>`:''}
+   <p class="small muted" style="margin-top:8px"><b>How it resolves:</b> ${esc(f.criteria)}</p>${res?`<p class="small"><b>Result:</b> ${esc(f.resolution_note||'')} ${link(f.resolution_source,'Source')} · score ${f.brier}</p>`:''}</details></article>`}
+function forecastsHTML(r){const fs=fcFor(r.id);if(!fs.length)return '';
+  return `<section class="sec" id="forecasts"><div class="sec-head"><h2>Will it deliver?</h2><p>Probabilities, each built from history and adjusted by named evidence. Every one is scored after the race.</p></div><div class="fcs">${fs.map(f=>fcCard(f,true)).join('')}</div></section>`}
+function runBoardHTML(up){const fs=up.map(r=>[r,fcFor(r.id).find(f=>/-c1$/.test(f.id))]).filter(x=>x[1]);if(!fs.length)return '';
+  return `<section class="sec"><div class="sec-head"><h2>Will they run as planned?</h2><p>Chance each meeting runs on its scheduled date. Select one for the reasoning.</p></div>
+   <div class="runboard">${fs.map(([r,f])=>`<a href="#meetings/${esc(r.id)}/f-${esc(f.id)}" data-go="${esc(r.id)}" data-anchor="f-${esc(f.id)}" class="rb" style="--silk:${silkCol(r.id)[0]}">${raceSilks(r,30)}<span class="rb-n">${esc(r.short)}</span><span class="rb-p" style="--p:${f.p}"><b>${pctTxt(f.p)}</b></span>${fcMove(f)}</a>`).join('')}</div></section>`}
+
+/* ---------- the international field, against previous years at the same stage ---------- */
+function fieldHTML(r){const eds=(D.fields||[]).filter(e=>e.race_id===r.id).sort((a,b)=>b.edition-a.edition);
+  if(!eds.length)return `<section class="sec"><div class="sec-head"><h2>International field</h2><p>Who is coming, stage by stage, against previous years</p></div><p class="empty">Not tracked yet. Nominations, invitations and acceptances are added as the organiser publishes them, with the same stage from earlier years for comparison.</p></section>`;
+  const cur=eds[0];const stages=[...new Set(eds.flatMap(e=>e.stages.map(s=>s.stage)))];
+  const cmp=stages.map(st=>({st,rows:eds.map(e=>({ed:e.edition,s:e.stages.find(s=>s.stage===st)})).filter(x=>x.s&&x.s.overseas!=null)})).filter(x=>x.rows.length>1);
+  const jp=eds.map(e=>({ed:e.edition,s:e.stages.find(s=>(s.by_country||{}).Japan!=null)})).filter(x=>x.s);
+  return `<section class="sec"><div class="sec-head"><h2>International field</h2><p>Who is coming, stage by stage, against previous years at the same point</p></div>
+  ${cmp.map(c=>{const mx=Math.max(...c.rows.map(x=>x.s.overseas));return `<div class="fcmp"><h3>Overseas runners at the "${esc(c.st)}" stage</h3>${c.rows.map(x=>`<div class="fcmp-r ${x.ed===cur.edition?'cur':''}"><span>${x.ed}</span><div class="bar"><i style="width:${100*x.s.overseas/mx}%"></i></div><b>${x.s.overseas}</b><span class="small">${link(x.s.source,x.s.publisher||'Source')}</span></div>`).join('')}
+   ${(()=>{const a=c.rows.find(x=>x.ed===cur.edition),b=c.rows.find(x=>x.ed===cur.edition-1);if(!a||!b)return '';const d=a.s.overseas-b.s.overseas;return `<p class="small" style="margin-top:6px"><b>${d>0?'Up':d<0?'Down':'Level'} ${Math.abs(d)}</b> on last year at the same stage (${Math.round(100*d/b.s.overseas)}%).</p>`})()}</div>`}).join('')}
+  ${jp.length?`<p class="small" style="margin-top:10px"><b>Japanese runners or entries:</b> ${jp.map(x=>`${x.ed}: ${x.s.by_country.Japan} (${esc(x.s.stage.toLowerCase())}, ${link(x.s.source,x.s.publisher||'source')})`).join(' · ')}</p>`:''}
+  <details style="margin-top:10px"><summary class="small">Every stage recorded for ${cur.edition}</summary><table class="tbl">${cur.stages.map(s=>`<tr><td><b>${esc(s.stage)}</b><div class="small muted">${s.date?esc(fmtDate(s.date,{day:'numeric',month:'short',year:'numeric'})):'date not given'}</div></td><td>${s.total!=null?s.total+' total':''}${s.overseas!=null?`${s.total!=null?', ':''}${s.overseas} overseas`:''}<div class="small">${esc(s.note||'')}</div></td><td class="small">${link(s.source,s.publisher||'Source')}</td></tr>`).join('')}</table></details></section>`}
+
+/* ---------- where it plays: each market, facts side by side ---------- */
+function valueMapHTML(r){const rows=(D.valuemap||{})[r.id]||[];if(!rows.length)return '';const tz=x=>new Date(x);
+  const fmt=(a,b)=>{const s=a.slice(11,16),e=b.slice(11,16);const d=new Date(a.slice(0,10)+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'short',timeZone:'UTC'});const nd=a.slice(0,10)!==r.window.start.slice(0,10);return `${d} ${s} to ${e}`};
+  return `<section class="sec"><div class="sec-head"><h2>Where it plays</h2><p>Each market's local time, home runners, broadcaster, last audience and what it is up against</p></div>
+  <div class="scroll"><table class="tbl vm"><thead><tr><th>Market</th><th>Local time${r.window.confirmed?'':' (estimated)'}</th><th>Home runners</th><th>Broadcaster last time</th><th>Last audience</th><th>Same-window clashes</th></tr></thead><tbody>
+  ${rows.map(m=>`<tr><td><b>${esc(m.market)}</b></td><td>${m.local_start?`${esc(fmt(m.local_start,m.local_end))}<div><span class="slot s-${esc((m.slot||'').replace(/\s/g,'-').toLowerCase())}">${esc(m.slot)}</span></div>`:'–'}</td>
+   <td>${m.home_runners!=null?`<b>${m.home_runners}</b>`:'<span class="muted small">Not counted yet</span>'}</td>
+   <td>${m.broadcaster?`${esc(m.broadcaster.names.slice(0,3).join(', '))}<div class="small muted">${m.broadcaster.edition} · ${link(m.broadcaster.source,'source')}</div>`:'<span class="muted small">Not found</span>'}</td>
+   <td>${m.audience?`<b>${esc(fmtVal(m.audience.value,'viewers'))}</b><div class="small muted">${m.audience.edition}, ${esc(m.audience.metric.toLowerCase())}</div>`:'<span class="muted small">Not published</span>'}</td>
+   <td>${m.clashes.length?m.clashes.map(c=>`<div class="small">${link(c.source,c.name)}<span class="muted"> · ${esc(c.sport||'')}</span></div>`).join(''):'<span class="muted small">None found</span>'}</td></tr>`).join('')}</tbody></table></div>
+  <p class="small muted">Prime means a weekend daytime or evening slot, or a weekday evening. Home runners count horses trained in that country once the field is recorded. Broadcaster and audience come from the Archive.</p></section>`}
+
+/* ---------- analyst's note ---------- */
+function notesHTML(rid){const ns=(D.notes||[]).filter(n=>rid?n.race_id===rid:true).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,1);
+  return ns.map(n=>`<aside class="anote"><div class="small muted">Analyst's note · ${esc(fmtDate(n.date,{day:'numeric',month:'long'}))}</div><p>${esc(n.text)}</p><div class="small"><b>${esc(n.author||'')}</b></div></aside>`).join('')}
+
+/* ---------- source record ---------- */
+function sourceRecordHTML(){const rs=(D.source_record||[]).filter(r=>r.resolved>0);
+  return `<section class="sec"><div class="sec-head"><h2>Source record</h2><p>How often each publisher's claims held up once checked</p></div>
+  ${rs.length?`<div class="scroll"><table class="tbl"><thead><tr><th>Publisher</th><th>Confirmed</th><th>Contradicted</th><th>Overreactions reverted</th><th>Held up</th></tr></thead><tbody>${rs.map(r=>`<tr><td><b>${esc(r.publisher)}</b></td><td>${r.confirmed}</td><td>${r.contradicted}</td><td>${r.overreach}</td><td>${r.resolved>=3?Math.round(100*r.confirmed/r.resolved)+'%':'<span class="muted small">needs 3+ checks</span>'}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">No claims have been checked against what happened yet. As meetings run and the independent check reverts or confirms items, each publisher builds a record here, and the most reliable ones are trusted first.</p>'}</section>`}
+
+/* ---------- look back: what the site said on any day ---------- */
+const DAYS=D.snapshot_days||[];
+function lookBackHTML(){if(!DAYS.length)return '';const sel=state.lb||DAYS[0];
+  return `<section class="sec" id="lookback"><div class="sec-head"><h2>Look back</h2><p>What RaceSignal said on any day since it started, against today. Saved daily and never edited.</p></div>
+  <div class="lb-days" role="group" aria-label="Day">${DAYS.map(d=>`<button data-lb="${d}" aria-pressed="${d===sel}">${esc(fmtDate(d,{day:'numeric',month:'short'}))}</button>`).join('')}</div><div id="lbOut" class="small muted">Loading…</div></section>`}
+async function loadLookBack(){const out=$('lbOut');if(!out)return;const d=state.lb||DAYS[0];
+  try{const res=await fetch('snapshots/'+d+'.json',{cache:'no-cache'});if(!res.ok)throw new Error(res.status);const s=await res.json();
+   const now=D.analysis.races;out.classList.remove('small','muted');
+   out.innerHTML=`<div class="scroll"><table class="tbl"><thead><tr><th>Meeting</th><th>Risk then</th><th>Risk now</th><th>Verdict then</th></tr></thead><tbody>${R.map(r=>{const t=s.races[r.id]||{},n=(now[r.id]||{}).scores||{};const d2=(n.risk??0)-(t.risk??0);return `<tr><td>${raceSilks(r,22)} <b>${esc(r.short)}</b></td><td>${t.risk??'–'}</td><td>${n.risk??'–'} ${t.risk!=null&&d2?`<span class="mv ${d2<0?'in':'out'}">${d2>0?'+':''}${d2}</span>`:''}</td><td>${esc(t.verdict||'')}</td></tr>`}).join('')}</tbody></table></div>
+   ${Object.keys(s.forecasts||{}).length?`<p class="small" style="margin-top:8px">Forecasts that day: ${FC.items.filter(f=>s.forecasts[f.id]!=null).map(f=>`${esc(f.id)} ${s.forecasts[f.id]}%${f.p!==s.forecasts[f.id]?` → now ${f.p}%`:''}`).join(' · ')}</p>`:'<p class="small muted" style="margin-top:8px">Forecasts began on 4 December 2026.</p>'}
+   ${s.lead?`<p class="small" style="margin-top:6px"><b>Lead story that day:</b> ${link(s.lead.source,s.lead.title)}</p>`:''}${s.backfilled_from?'<p class="small muted">Rebuilt from the published site as it stood that day.</p>':''}`}
+  catch(e){out.textContent='This view needs the published site: open RaceSignal from its web address to look back.'}}
 
 /* ---------- the arrival: a 3D course with each meeting standing on it ---------- */
 function stadiumPoint(u){ // u in [0,1) along the course, 0 = winning post on the home straight, running right-handed away from the viewer
@@ -776,7 +882,7 @@ function today(){
    </div>
    ${track3d()}
   </section>
-  ${resultsDueHTML()}${up.filter(raceWeekOn).map(raceWeekHTML).join('')}
+  ${resultsDueHTML()}${notesHTML(null)}${up.filter(raceWeekOn).map(raceWeekHTML).join('')}${runBoardHTML(up)}
   ${L?`<section class="lead"><div>${raceSilks(byId(L.race_id)||R[0],52)}</div><div><div class="tag">Lead story · verified ${esc(fmtDate(L.date,{day:'numeric',month:'short'}))} · ${esc(byId(L.race_id)?.name||'All meetings')}</div><h2>${link(L.source,L.title)}</h2><p>${esc(L.summary)}</p><p class="why"><b>Why it matters:</b> ${esc(L.why)}</p><div class="src" style="margin-top:8px">${esc(L.publisher)} ${tierChip({tier:L.tier||(AL[L.evidence_id]?.tier)||1})}</div></div></section>`:`<section class="lead none"><div></div><div><div class="tag">Lead story</div><p class="muted">No verified lead story yet today. The morning review picks one after checking the original source.</p></div></section>`}
 
   <div class="grid-main">
@@ -863,6 +969,7 @@ function meetings(){
       <div class="countdown">${isPast(r)?'<b>Run</b>':d<=0?'<b>Live</b>':`<b>${d}</b><span>days to go</span>`}</div>
     </div>
     ${r.travel?`<div class="travel ${esc(r.travel.tone)}"><b>Travel advice:</b> ${esc(r.travel.level)}. Updated ${esc(fmtDate(r.travel.updated))}. ${link(r.travel.source,'Check the live FCDO page')}</div>`:''}
+    ${notesHTML(r.id)}${forecastsHTML(r)}
     ${raceWeekOn(r)?raceWeekHTML(r):''}
     <div class="verdict"><h2>${esc(a.verdict)}</h2><p>${esc(a.summary)}</p></div>
     <div class="scorebar">
@@ -871,7 +978,7 @@ function meetings(){
       <div><div class="big">${esc(a.confidence)}</div><div class="cap">Confidence in this read<br>${a.confidence==='Low'?'Moving fast; reviewed daily':a.confidence==='Medium'?'Key facts still open':'Few open questions'}</div></div>
     </div>
     <div class="reviewed"><span>Last reviewed <b>${esc(fmtDate(a.reviewed||A.as_of,{day:'numeric',month:'short',year:'numeric'}))}</b></span><span>Risk trend ${spark(r.id)}${trendText(r.id)}</span></div>
-    <section class="sec"><div class="sec-head"><h2>Betting market</h2><p>What the market thinks, from prices reported in the racing and betting press</p></div>${marketHTML(r.id)}</section>
+    ${fieldHTML(r)}${valueMapHTML(r)}<section class="sec"><div class="sec-head"><h2>Betting market</h2><p>What the market thinks, from prices reported in the racing and betting press</p></div>${marketHTML(r.id)}</section>
     <section class="sec"><div class="sec-head"><h2>History</h2><p>Base rates from the last decade, so the ratings start from what usually happens</p></div>${baseRatesHTML(r.id)}</section>
     <section class="sec"><div class="sec-head"><h2>Storylines</h2></div><div class="stories">${a.storylines.map(x=>`<span>${esc(x)}</span>`).join('')}</div></section>
     <section class="sec"><div class="sec-head"><h2>What could change the meeting</h2><p>Each factor is rated 1 to 5 for likelihood and impact. Numbers in the grid match the list.</p></div>
@@ -983,7 +1090,7 @@ function news(){
   <select id="evf" aria-label="Meeting"><option value="All">All meetings</option><option value="global" ${state.evf==='global'?'selected':''}>Cross-portfolio</option>${R.map(r=>`<option value="${esc(r.id)}" ${state.evf===r.id?'selected':''}>${esc(r.name)}</option>`).join('')}</select>
   <select id="cat" aria-label="Category">${cats.map(c=>`<option ${state.cat===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
   <select id="pri" aria-label="Priority">${['All','Critical','Review','Info'].map(c=>`<option ${state.pri===c?'selected':''}>${c}</option>`).join('')}</select></div>
-  <div id="results"></div></section>`;
+  <div id="results"></div></section>${sourceRecordHTML()}`;
 }
 function watchTable(){const W=D.watch||[];if(!W.length)return '<p class="empty">No pages watched.</p>';
   return `<div class="scroll"><table><thead><tr><th>Page</th><th>Meeting</th><th>Status</th><th>Last change seen</th></tr></thead><tbody>${W.map(w=>{const s=watchFor(w.id)||{};const changes=D.alerts.filter(a=>isWatch(a)&&a.id.startsWith('watch-'+w.id)||isWatch(a)&&a.publisher===w.name).sort((a,b)=>b.date.localeCompare(a.date));return `<tr><td>${link(w.page||w.url,w.name)}</td><td>${esc(byId(w.race_id)?.short||'')}</td><td><span class="chip ${s.ok===false?'caution':''}">${s.ok===false?'Could not reach':s.checked_at?'Watching':'Not checked yet'}</span>${s.error?`<div class="small muted">${esc(s.error)}</div>`:''}${s.checked_at?`<div class="small muted">Checked ${esc(new Date(s.checked_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</div>`:''}</td><td class="small">${w.kind==='govuk'&&s.key?`${esc(fmtDate(s.key))}: ${esc(s.note||'')}`:changes[0]?`${esc(fmtDate(changes[0].date))}: ${link(changes[0].source,changes[0].title)}`:'None since watching began'}</td></tr>`}).join('')}</tbody></table></div>`}
@@ -995,12 +1102,17 @@ function filterEvidence(){
 }
 
 function record(){
-  const P=D.predictions||[];const claims=P.flatMap(p=>p.claims.map(c=>({...c,race_id:p.race_id})));const done=claims.filter(c=>c.outcome!==null&&c.outcome!==undefined);const right=done.filter(c=>c.outcome===true).length;
-  return `<h1 class="page-h">Track record</h1><p class="page-sub">Before each meeting we log the most likely outcome as specific claims that can be checked. They are locked on the date shown and marked right or wrong after the race, with a source. Nothing is edited after the event.</p>
-  <div class="record"><div><b>${claims.length}</b><span class="small muted">claims logged across ${P.length} meetings</span></div><div><b>${done.length?Math.round(100*right/done.length)+'%':'–'}</b><span class="small muted">${done.length?`${right} of ${done.length} resolved claims correct`:'No meeting has run yet'}</span></div><div><b>${claims.length-done.length}</b><span class="small muted">claims still pending</span></div></div>
+  const P=D.predictions||[];const items=FC.items;const done=items.filter(f=>f.outcome!=null);const sc=FC.score||{};
+  const skill=sc.brier!=null&&sc.base_brier?Math.round(100*(1-sc.brier/sc.base_brier)):null;
+  return `<h1 class="page-h">Track record</h1><p class="page-sub">Every forecast is a probability with a clear test, locked when it is logged and scored after the race. The score compares RaceSignal with what history alone would have said, so you can see whether the research adds anything.</p>
+  <div class="record"><div><b>${items.length}</b><span class="small muted">forecasts across ${new Set(items.map(f=>f.race_id)).size} meetings</span></div>
+   <div><b>${sc.brier!=null?sc.brier.toFixed(3):'–'}</b><span class="small muted">${sc.brier!=null?`Brier score on ${done.length} resolved (0 is perfect, 0.25 is a coin flip)`:'Brier score appears once the first meeting resolves'}</span></div>
+   <div><b>${skill!=null?(skill>0?'+':'')+skill+'%':'–'}</b><span class="small muted">${skill!=null?'better than history alone':'Skill against history alone, after the first results'}</span></div></div>
+  ${sc.resolved>=10?`<section class="sec"><div class="sec-head"><h2>Calibration</h2><p>When RaceSignal says 80%, it should happen about 80% of the time</p></div><div class="scroll"><table class="tbl"><thead><tr><th>Forecast band</th><th>Forecasts</th><th>Happened</th></tr></thead><tbody>${sc.bins.map(b=>`<tr><td>${b.lo} to ${b.hi}%</td><td>${b.n}</td><td>${b.n?Math.round(100*b.hit/b.n)+'%':'–'}</td></tr>`).join('')}</tbody></table></div></section>`:''}
   ${calibrationHTML()}
+  ${lookBackHTML()}
   ${P.slice().sort((a,b)=>byId(a.race_id).start.localeCompare(byId(b.race_id).start)).map(p=>{const r=byId(p.race_id);return `<section class="sec"><div class="sec-head"><h2>${raceSilks(r,28)} ${esc(r.name)}</h2><p>Logged ${esc(fmtDate(p.logged))} · race ${esc(fmtDate(r.start))}</p></div><p style="font:400 17px/1.55 var(--serif)"><b>Most likely outcome:</b> ${esc(p.call)}</p>
-   <ul class="claims">${p.claims.map(c=>`<li><span class="mark ${c.outcome===true?'y':c.outcome===false?'n':'p'}">${c.outcome===true?'✓':c.outcome===false?'✗':'?'}</span><div><div>${esc(c.text)}</div><div class="small muted">${c.outcome===null||c.outcome===undefined?'Pending':c.outcome?'Right':'Wrong'}${c.note?' · '+esc(c.note):''} ${c.source?link(c.source,'Source'):''}</div></div></li>`).join('')}</ul></section>`}).join('')}`;
+   <div class="fcs">${fcFor(r.id).map(f=>fcCard(f)).join('')}</div></section>`}).join('')}`;
 }
 const MKT=D.market||{races:[],movers:[],unpriced:[]};
 function moveText(r){if(r.change==null)return '<span class="mv flat">First report</span>';if(Math.abs(r.change)<0.5)return `<span class="mv flat">Unchanged since ${esc(fmtDate(r.prev_date,{day:'numeric',month:'short'}))}</span>`;
@@ -1128,7 +1240,12 @@ function about(){
   <p class="small muted" style="margin-top:12px">${link('https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/','GDELT documentation')} · ${link('https://open-meteo.com/en/terms','Open-Meteo terms')}</p></section>
   <section class="sec"><div class="sec-head"><h2>Limits</h2></div>
   <p>Independent project built from public sources. Monitoring markets are the main broadcast and betting markets for each meeting, chosen by the analyst. Not a safety or travel advice service. Racing silks shown are decorative designs, not owners' registered colours.</p></section>
-  <section class="sec"><div class="sec-head"><h2>Export</h2></div><p><button class="btn primary" id="export">Download today's brief</button> <button class="btn" id="print">Print this page</button></p></section></div>`;
+  <section class="sec"><div class="sec-head"><h2>Export</h2></div><p><button class="btn primary" id="export">Download today's brief</button> <button class="btn" id="print">Print this page</button></p></section></div><section class="sec"><div class="sec-head"><h2>Use the data elsewhere</h2><p>Everything on the site is available to take away</p></div>
+  <ul class="small" style="line-height:2">
+   <li><a href="racesignal.ics">Calendar feed of meetings and key dates</a>. Subscribe to it in Google Calendar, Outlook or Apple Calendar by adding this address as a calendar from a link.</li>
+   <li>One data file per meeting: ${R.map(r=>`<a href="data/${esc(r.id)}.json">${esc(r.short)}</a>`).join(', ')}. Each includes the verdict, scores, forecasts, field and market view.</li>
+   <li><a href="snapshot.json">The full snapshot</a> behind this page, refreshed every two hours.</li>
+   <li>Every forecast has its own link (use "Link" on any forecast card), so you can point someone straight to it.</li></ul></section>`;
 }
 
 function briefText(){
@@ -1146,13 +1263,17 @@ function render(){
   try{$('view').innerHTML=views[state.view]()}catch(e){console.error(e);$('view').innerHTML=`<p class="empty">This view failed to load (${esc(e.message)}). <a href="#" data-tab="today">Back to Today</a></p>`}
   $('view').insertAdjacentHTML('beforeend',`<footer>${silks('hoops',26)}<span>RaceSignal is an independent project built from public sources. Not affiliated with any racecourse, broadcaster or betting operator.</span></footer>`);
   bind();initStadium();initTilt();placeTabInd();
+  document.querySelectorAll('[data-lb]').forEach(b=>b.onclick=()=>{state.lb=b.dataset.lb;document.querySelectorAll('[data-lb]').forEach(x=>x.setAttribute('aria-pressed',x===b));loadLookBack()});
+  document.querySelectorAll('[data-copy]').forEach(a=>a.onclick=e=>{e.preventDefault();const u=location.href.split('#')[0]+a.getAttribute('href');try{navigator.clipboard.writeText(u);a.textContent='Copied'}catch{a.textContent=u}});
+  if(state.view==='record')loadLookBack();
+  if(state.anchor){const el=document.getElementById(state.anchor);state.anchor=null;if(el)setTimeout(()=>{el.scrollIntoView({behavior:REDUCED()?'auto':'smooth',block:'center'});try{history.replaceState(null,'','#meetings/'+state.race+'/'+el.id)}catch{}},350)}
 }
 function go(view,race){state.view=view;if(race&&byId(race))state.race=race;try{history.replaceState(null,'','#'+view+(view==='meetings'?'/'+state.race:''))}catch{}
   const swap=()=>{render();try{window.scrollTo({top:0})}catch{}};
   if(document.startViewTransition&&!REDUCED()){try{document.startViewTransition(swap);return}catch{}}swap()}
 function bind(){
   document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=e=>{e.preventDefault();go(b.dataset.tab)});
-  document.querySelectorAll('[data-go]').forEach(b=>{b.onclick=e=>{e.preventDefault();go('meetings',b.dataset.go)};b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go('meetings',b.dataset.go)}}});
+  document.querySelectorAll('[data-go]').forEach(b=>{b.onclick=e=>{e.preventDefault();if(b.dataset.anchor)state.anchor=b.dataset.anchor;go('meetings',b.dataset.go)};b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go('meetings',b.dataset.go)}}});
   document.querySelectorAll('[data-race]').forEach(b=>b.onclick=()=>go('meetings',b.dataset.race));
   document.querySelectorAll('[data-arch]').forEach(b=>b.onclick=()=>{state.arch=b.dataset.arch;state.ed=null;render()});
   document.querySelectorAll('[data-ed]').forEach(b=>b.onclick=()=>{state.ed=b.dataset.ed;render();try{document.querySelector('.ed-head').scrollIntoView({behavior:'smooth'})}catch{}});
@@ -1164,7 +1285,7 @@ function bind(){
   const cur=document.querySelector('.evlist [aria-current="true"]');if(cur&&cur.parentElement.scrollWidth>cur.parentElement.clientWidth)cur.parentElement.scrollLeft=cur.offsetLeft-16;
 }
 (function init(){
-  try{const [v,r]=(location.hash||'').slice(1).split('/');if(tabs.some(t=>t[0]===v)){state.view=v;if(r&&byId(r))state.race=r}}catch{}
+  try{const [v,r,a]=(location.hash||'').slice(1).split('/');if(tabs.some(t=>t[0]===v)){state.view=v;if(r&&byId(r))state.race=r;if(a)state.anchor=a}}catch{}
   mast();render();loadLive();
 })();
 </script>

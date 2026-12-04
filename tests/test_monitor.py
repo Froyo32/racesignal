@@ -1,3 +1,4 @@
+import json
 import unittest, datetime as dt, sys, pathlib, json
 from unittest.mock import patch
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
@@ -247,6 +248,59 @@ class TestSourcesAndOutcomes(unittest.TestCase):
         for d, v in h.items():
             m.day(d)
             for rid, x in v.items(): self.assertTrue(0 <= x['risk'] <= 100)
+
+
+class TestForecastsAndExports(unittest.TestCase):
+    def test_forecasts_valid(self):
+        ids = {r['id'] for r in m.read('races.json')}; seen = set(); seed = {s['id'] for s in m.read('seed.json')}
+        for f in m.read('forecasts.json'):
+            self.assertNotIn(f['id'], seen); seen.add(f['id']); self.assertIn(f['race_id'], ids)
+            m.day(f['logged']); m.day(f['resolves_by']); self.assertTrue(f['criteria'] and f['question'])
+            h = sorted(f['history'], key=lambda x: x['date']); self.assertTrue(h)
+            for x in h: m.day(x['date']); self.assertTrue(1 <= x['p'] <= 99, f['id'])
+            # the reasoning must add up to the published probability
+            self.assertLessEqual(abs(f['base']['p'] + sum(d['effect'] for d in f['drivers']) - h[-1]['p']), 1, f['id'])
+            for d in f['drivers']:
+                if d.get('evidence_id'): self.assertIn(d['evidence_id'], seed)
+            if f['outcome'] is not None:
+                self.assertIn(f['outcome'], (True, False)); self.assertTrue(m.url_ok(f['resolution_source'])); m.day(f['resolved_on'])
+
+    def test_forecast_scoring(self):
+        f = dict(id='x', race_id='hkir', question='q', criteria='c', logged='2026-12-01', resolves_by='2026-12-20', base=dict(p=50, note=''), drivers=[dict(label='a', effect=30)], triggers=[],
+                 history=[dict(date='2026-12-01', p=70), dict(date='2026-12-10', p=80)], outcome=True, resolved_on='2026-12-14', resolution_source='https://x.example')
+        v = m.forecast_view([f], m.day('2026-12-14'))
+        self.assertEqual(v['items'][0]['p'], 80); self.assertAlmostEqual(v['items'][0]['brier'], 0.04); self.assertAlmostEqual(v['score']['base_brier'], 0.25)
+        self.assertEqual(v['items'][0]['change_7d'], 10)
+
+    def test_fields_and_notes(self):
+        ids = {r['id'] for r in m.read('races.json')}
+        for e in m.read('fields.json'):
+            self.assertIn(e['race_id'], ids); self.assertIsInstance(e['edition'], int)
+            for s in e['stages']:
+                if s.get('date'): m.day(s['date'])
+                self.assertTrue(m.url_ok(s['source'])); self.assertIsInstance(s.get('by_country', {}), dict)
+        for n in m.read('notes.json'):
+            m.day(n['date']); self.assertTrue(n['text'] and n['author'])
+
+    def test_value_map_and_exports(self):
+        races = m.read('races.json'); import importlib.util
+        spec = importlib.util.spec_from_file_location('build_db', pathlib.Path(m.ROOT) / 'scripts' / 'build_db.py'); bd = importlib.util.module_from_spec(spec); spec.loader.exec_module(bd)
+        hist = dict(editions=bd.load('editions.json'), broadcasts=bd.load('broadcasts.json'), audiences=bd.load('audiences.json'))
+        vm = m.value_map(races, m.read('fields.json'), hist, m.read('fixtures.json'))
+        uk = next(x for x in vm['national'] if x['market'] == 'UK'); self.assertEqual(uk['slot'], 'Prime'); self.assertTrue(uk['audience'])
+        cal = m.ics(races, m.read('key_dates.json')); self.assertTrue(cal.startswith('BEGIN:VCALENDAR')); self.assertEqual(cal.count('BEGIN:VEVENT'), cal.count('END:VEVENT'))
+        snap = dict(generated_at='2026-12-04T10:00:00Z', analysis=dict(races=dict(hkir=dict(verdict='v', scores=dict(risk=20, opportunity=60)))), forecasts=dict(items=[dict(id='a', p=60)]), lead=[], changelog=[])
+        c = m.compact(snap); self.assertEqual(c['races']['hkir']['risk'], 20); self.assertEqual(c['forecasts'], {'a': 60})
+
+    def test_source_record(self):
+        seed = [dict(publisher='A', check=dict(result='confirmed')), dict(publisher='A', check=dict(result='contradicted')), dict(publisher='B')]
+        r = m.source_record(seed, [dict(audit='reverted: weak', publisher='B')])
+        a = next(x for x in r if x['publisher'] == 'A'); self.assertEqual((a['confirmed'], a['contradicted'], a['resolved']), (1, 1, 2))
+        self.assertEqual(next(x for x in r if x['publisher'] == 'B')['overreach'], 1)
+
+    def test_snapshots_immutable_shape(self):
+        for f in (pathlib.Path(m.ROOT) / 'data' / 'snapshots').glob('*.json'):
+            d = json.loads(f.read_text()); self.assertEqual(d['date'], f.stem); self.assertIn('races', d)
 
 
 class TestFeeds(unittest.TestCase):

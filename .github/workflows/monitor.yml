@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name 'RaceSignal monitor'
           git config user.email 'actions@users.noreply.github.com'
-          git add -A site data/history data/rating_history.json data/source_queue.json database sources
+          git add -A site data/history data/rating_history.json data/source_queue.json data/snapshots database sources
           git diff --cached --quiet || (git commit -m 'Update intelligence snapshot' && git push)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

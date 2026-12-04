@@ -315,7 +315,7 @@ def check_watch(w, prev, today):
         note = (data.get('details') or {}).get('change_description') or data.get('change_note') or 'Page updated.'
         state = dict(key=stamp, note=note.strip(), checked_at=iso(), ok=True)
         if prev.get('key') and stamp and stamp != prev.get('key'):
-            alerts.append(dict(id=f"watch-{w['id']}-{stamp[:19]}", race_id=w['race_id'], category='Geopolitical', priority=w['priority'],
+            alerts.append(dict(id=f"watch-{w['id']}-{stamp[:19]}", watch_id=w['id'], race_id=w['race_id'], category='Geopolitical', priority=w['priority'],
                                title=f"{w['name']} changed", fact=f"Updated {stamp[:10]}: {note.strip()}", implication='Official advice changed. Read the full page and recheck the travel factor in the dossier.',
                                source=w['page'], publisher='FCDO', date=stamp[:10], evidence='Official page change detected automatically', origin='Page watch', tier=1))
         return state, alerts
@@ -324,7 +324,7 @@ def check_watch(w, prev, today):
     state = dict(items=sorted(set(links) | seen)[-400:], checked_at=iso(), ok=True, count=len(links))
     if prev.get('items'):
         for text in [t for t in links if t not in seen][:6]:
-            alerts.append(dict(id='watch-' + hashlib.sha256((w['id'] + text).encode()).hexdigest()[:18], race_id=w['race_id'], category='Organiser', priority=w['priority'],
+            alerts.append(dict(id='watch-' + hashlib.sha256((w['id'] + text).encode()).hexdigest()[:18], watch_id=w['id'], race_id=w['race_id'], category='Organiser', priority=w['priority'],
                                title=text, fact=f"New on {w['name']}.", implication='New item on an official page. Open it to see whether it changes fields, times or the meeting itself.',
                                source=links[text], publisher=w['name'], date=today, evidence='Official page change detected automatically', origin='Page watch', tier=1))
     return state, alerts
@@ -340,6 +340,116 @@ def history_view():
     return dict(editions=eds, audiences=au, broadcasts=bc, clashes=bd.load('clashes.json'), disruptions=bd.load('disruptions.json'), indicators=ind,
                 weather=wx, fixtures={k: v.get('matches', []) for k, v in fb.items()}, gaps=bd.gaps(eds, wx, bc, au, fb, ind),
                 problems=bd.validate(), collect=bd.load('collect_log.json', {}))
+
+
+# ---------------------------------------------------------------- forecasts, fields, value map, exports
+def forecast_view(fcs, today=None):
+    """Current probability, movement and score for every forecast."""
+    today = today or dt.date.today(); out = []
+    for f in fcs:
+        h = sorted(f['history'], key=lambda x: x['date']); cur = h[-1]['p']
+        week = [x for x in h if (today - day(x['date'])).days >= 7]
+        brier = base_brier = None
+        if f.get('outcome') is not None:
+            o = 1 if f['outcome'] else 0
+            brier = round((cur / 100 - o) ** 2, 4); base_brier = round((f['base']['p'] / 100 - o) ** 2, 4)
+        out.append(dict(f, p=cur, first=h[0]['p'], change_7d=(cur - week[-1]['p']) if week else None, brier=brier, base_brier=base_brier))
+    res = [x for x in out if x['brier'] is not None]
+    score = dict(resolved=len(res), brier=round(sum(x['brier'] for x in res) / len(res), 4) if res else None,
+                 base_brier=round(sum(x['base_brier'] for x in res) / len(res), 4) if res else None,
+                 bins=[dict(lo=lo, hi=lo + 20, n=len(b), hit=sum(1 for x in b if x['outcome'])) for lo in range(0, 100, 20)
+                       for b in [[x for x in res if lo <= x['p'] < lo + 20 or (lo == 80 and x['p'] == 100)]]])
+    return dict(items=out, score=score)
+
+
+MARKET_NAMES = {'UK': ('united kingdom', 'uk ', 'uk and', 'britain'), 'Ireland': ('ireland',), 'US': ('united states',), 'Japan': ('japan',), 'Hong Kong': ('hong kong',),
+                'Australia': ('australia',), 'France': ('france',), 'Saudi Arabia': ('saudi',), 'UAE': ('mena', 'uae', 'united arab emirates')}
+
+
+def slot(local):
+    h = local.hour; wk = local.weekday() >= 5
+    if 5 <= h < 9: return 'Early morning'
+    if h >= 23 or h < 5: return 'Overnight'
+    if wk or h >= 18: return 'Prime'
+    return 'Working hours'
+
+
+def value_map(races, fields, hist, fixtures):
+    """Per meeting and market: local time, home runners, last broadcaster, last audience, same-window clashes. Facts only, no invented score."""
+    from zoneinfo import ZoneInfo
+    out = {}
+    eds = {e['id']: e for e in hist['editions']}
+    for r in races:
+        st = dt.datetime.fromisoformat(r['window']['start']); en = dt.datetime.fromisoformat(r['window']['end'])
+        latest_field = next((e for e in sorted(fields, key=lambda e: -e['edition']) if e['race_id'] == r['id']), None)
+        by = {}
+        if latest_field:
+            for s in latest_field['stages']:
+                by.update(s.get('by_country') or {})
+        past = sorted([e for e in hist['editions'] if e['race_id'] == r['id']], key=lambda e: -e['year'])
+        rows = []
+        for m in r.get('markets', []):
+            tz = MARKET_TZ.get(m)
+            loc = st.astimezone(ZoneInfo(tz)) if tz else None; loc_end = en.astimezone(ZoneInfo(tz)) if tz else None
+            keys = MARKET_NAMES.get(m, (m.lower(),))
+            bc = None
+            for e in past:
+                for b in hist['broadcasts']:
+                    if b['edition_id'] != e['id']: continue
+                    names = [p['name'] for p in b.get('partners', []) if any(k in (p.get('market') or '').lower() for k in keys)]
+                    if names: bc = dict(edition=e['year'], names=names, source=b['source']); break
+                if bc: break
+            au = None
+            for e in past:
+                xs = [a for a in hist['audiences'] if a['edition_id'] == e['id'] and a['tier'] < 3 and any(k in (a.get('market') or '').lower() for k in keys) and a['unit'] == 'viewers']
+                if xs:
+                    a = max(xs, key=lambda a: a['value']); au = dict(edition=e['year'], value=a['value'], metric=a['metric'], source=a['source']); break
+            clashes = [dict(name=f['name'], sport=f.get('sport'), source=f.get('source')) for f in fixtures
+                       if m in f.get('markets', []) and dt.datetime.fromisoformat(f['start']) < en and dt.datetime.fromisoformat(f['end']) > st]
+            rows.append(dict(market=m, local_start=loc.isoformat() if loc else None, local_end=loc_end.isoformat() if loc_end else None,
+                             slot=slot(loc) if loc else None, confirmed=r['window'].get('confirmed', False), home_runners=by.get(m),
+                             broadcaster=bc, audience=au, clashes=clashes))
+        out[r['id']] = rows
+    return out
+
+
+def compact(snap):
+    """What the site said on a given day: enough to compare later, small enough to keep for years."""
+    an = snap.get('analysis', {}).get('races', {})
+    fc = (snap.get('forecasts') or {}).get('items', [])
+    return dict(date=snap['generated_at'][:10],
+                races={rid: dict(verdict=a.get('verdict'), risk=(a.get('scores') or {}).get('risk'), opportunity=(a.get('scores') or {}).get('opportunity')) for rid, a in an.items()},
+                forecasts={f['id']: f['p'] for f in fc}, lead=(snap.get('lead') or [None])[0],
+                changes=[c for c in snap.get('changelog', []) if c.get('date') == snap['generated_at'][:10]])
+
+
+def ics(races, key_dates):
+    def esc(t): return str(t).replace('\\', '\\\\').replace(',', '\\,').replace(';', '\\;').replace('\n', '\\n')
+    now = dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ'); ev = []
+    for r in races:
+        end = (day(r['end']) + dt.timedelta(days=1)).strftime('%Y%m%d')
+        ev.append(('race-' + r['id'], day(r['start']).strftime('%Y%m%d'), end, r['name'], f"{r['venue']}. {r.get('prize', '')}", r.get('source')))
+    for k in key_dates:
+        d = day(k['date']); ev.append(('kd-' + hashlib.sha1((k['date'] + k['title']).encode()).hexdigest()[:10], d.strftime('%Y%m%d'), (d + dt.timedelta(days=1)).strftime('%Y%m%d'), k['title'], k.get('note') or '', k.get('source')))
+    lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//RaceSignal//Key dates//EN', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:RaceSignal key dates']
+    for uid, a, b, title, desc, url in ev:
+        lines += ['BEGIN:VEVENT', f'UID:{uid}@racesignal', f'DTSTAMP:{now}', f'DTSTART;VALUE=DATE:{a}', f'DTEND;VALUE=DATE:{b}', 'SUMMARY:' + esc(title), 'DESCRIPTION:' + esc(desc)] + ([f'URL:{url}'] if url else []) + ['END:VEVENT']
+    return '\r\n'.join(lines + ['END:VCALENDAR']) + '\r\n'
+
+
+def source_record(seed, changelog):
+    """How often each publisher's claims held up, from checks recorded on evidence items and audit verdicts."""
+    rec = {}
+    def add(pub, kind):
+        if not pub: return
+        r = rec.setdefault(pub, dict(publisher=pub, confirmed=0, contradicted=0, overreach=0)); r[kind] += 1
+    for s in seed:
+        c = (s.get('check') or {}).get('result')
+        if c in ('confirmed', 'contradicted'): add(s.get('publisher'), c)
+    for c in changelog:
+        if str(c.get('audit', '')).startswith('reverted') and c.get('publisher'): add(c['publisher'], 'overreach')
+    out = [dict(r, resolved=r['confirmed'] + r['contradicted'] + r['overreach']) for r in rec.values()]
+    return sorted(out, key=lambda r: (-r['resolved'], r['publisher']))
 
 
 # ---------------------------------------------------------------- market
@@ -524,7 +634,21 @@ def run(offline=False):
     snapshot = dict(generated_at=iso(), score_history=score_history, changelog=read('changelog.json'), stories=stories, watch_state=watch_state, watch=read('watch.json'),
                     lead=read('lead.json'), predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), outcomes=read('outcomes.json'), market=market_view(read('markets.json'), now.date()), history=history_view(), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
                     fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'), outlook=venue_outlook, market_tz=MARKET_TZ, alerts=alerts, weather=forecasts, clashes=clashes(races, fixtures), feed_status=status, config=cfg)
+    fc_items = read('forecasts.json'); flds = read('fields.json')
+    snapshot.update(forecasts=forecast_view(fc_items, now.date()), fields=flds, valuemap=value_map(races, flds, snapshot['history'], fixtures),
+                    notes=read('notes.json'), source_record=source_record(read('seed.json'), snapshot['changelog']))
+    # Daily record of what the site said, kept for good so anyone can look back.
+    snapdir = ROOT / 'data' / 'snapshots'; snapdir.mkdir(exist_ok=True)
+    if not offline: (snapdir / f"{now.date().isoformat()}.json").write_text(json.dumps(compact(snapshot), ensure_ascii=False) + '\n')
+    snapshot['snapshot_days'] = sorted(f.stem for f in snapdir.glob('*.json'))
     build(snapshot)
+    out = ROOT / 'site'; (out / 'snapshots').mkdir(exist_ok=True); (out / 'data').mkdir(exist_ok=True)
+    for f in snapdir.glob('*.json'): (out / 'snapshots' / f.name).write_text(f.read_text())
+    (out / 'racesignal.ics').write_text(ics(races, snapshot['key_dates']))
+    for r in races:
+        a = analysis['races'].get(r['id'], {})
+        (out / 'data' / f"{r['id']}.json").write_text(json.dumps(dict(generated_at=snapshot['generated_at'], meeting=r, verdict=a.get('verdict'), summary=a.get('summary'), scores=a.get('scores'),
+            forecasts=[f for f in snapshot['forecasts']['items'] if f['race_id'] == r['id']], field=[e for e in flds if e['race_id'] == r['id']], markets=snapshot['valuemap'].get(r['id'])), indent=1, ensure_ascii=False))
     print(f"Built {len(races)} races, {len(alerts)} evidence items, {len(snapshot['clashes'])} calendar comparisons; {sum(s['state'] == 'Error' for s in status)} feed errors.")
     return snapshot
 

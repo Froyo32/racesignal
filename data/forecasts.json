@@ -1,0 +1,570 @@
+[
+ {
+  "id": "hkir-c1",
+  "race_id": "hkir",
+  "question": "All four Group 1s run at Sha Tin on 13 December 2026 as scheduled.",
+  "criteria": "Resolves yes if the Sprint, Mile, Cup and Vase all run on 13 December 2026 at Sha Tin. A delay of a few hours on the day still counts.",
+  "logged": "2026-12-02",
+  "resolves_by": "2026-12-16",
+  "base": {
+   "p": 97,
+   "note": "The meeting has run every year in the last decade, and December is outside typhoon season.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Race-day forecast shows drizzle, no severe weather signal",
+    "effect": 1,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 98,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "hkir-c2",
+  "race_id": "hkir",
+  "question": "Ka Ying Rising starts favourite for the Hong Kong Sprint.",
+  "criteria": "Resolves yes if Ka Ying Rising starts the race as outright or joint favourite on the Hong Kong Jockey Club tote.",
+  "logged": "2026-12-02",
+  "resolves_by": "2026-12-16",
+  "base": {
+   "p": 99,
+   "note": "A horse priced at 1.06 almost always starts favourite if he runs.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Allowance for a late setback or withdrawal",
+    "effect": -3,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 96,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "hkir-f3",
+  "race_id": "hkir",
+  "question": "Ka Ying Rising wins the Hong Kong Sprint.",
+  "criteria": "Resolves yes if Ka Ying Rising is the official winner of the 2026 Hong Kong Sprint.",
+  "logged": "2026-12-04",
+  "resolves_by": "2026-12-16",
+  "base": {
+   "p": 78,
+   "note": "Market view: priced at 1.06 on 23 November; about 78% once the bookmaker margin across the field is removed.",
+   "source": null
+  },
+  "drivers": [],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 78,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "hkir-f4",
+  "race_id": "hkir",
+  "question": "At least 25 overseas-trained horses start across the four Group 1s.",
+  "criteria": "Resolves yes if the official results show 25 or more starters trained outside Hong Kong across the Sprint, Mile, Cup and Vase.",
+  "logged": "2026-12-04",
+  "resolves_by": "2026-12-16",
+  "base": {
+   "p": 72,
+   "note": "31 international runners were selected by late November; final fields usually lose a few to injury, travel decisions and switches.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Minnie Hauk's race and travel were under review after the Japan Cup",
+    "effect": -4,
+    "evidence_id": null
+   },
+   {
+    "label": "Aidan O'Brien yet to confirm which of his trio travels",
+    "effect": -3,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 65,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "pegasus-c1",
+  "race_id": "pegasus",
+  "question": "The Pegasus World Cup runs at Gulfstream Park on 30 January 2027 as scheduled.",
+  "criteria": "Resolves yes if the Pegasus World Cup Invitational runs on 30 January 2027 at Gulfstream Park.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-02-02",
+  "base": {
+   "p": 97,
+   "note": "Ten runnings since 2017, none lost.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Questions over the venue concern future years, not 2027",
+    "effect": 0,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 97,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "pegasus-c2",
+  "race_id": "pegasus",
+  "question": "No European- or Japanese-trained horse runs in the Pegasus World Cup.",
+  "criteria": "Resolves yes if no starter in the Pegasus World Cup Invitational is trained in Europe or Japan.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-02-02",
+  "base": {
+   "p": 70,
+   "note": "Few horses have shipped from Europe or Japan for the dirt feature in recent runnings.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Smaller purse than at its peak reduces the reason to travel",
+    "effect": 5,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 75,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "saudi-c1",
+  "race_id": "saudi",
+  "question": "The Saudi Cup runs on 6 February 2027 at King Abdulaziz Racecourse.",
+  "criteria": "Resolves yes if the Saudi Cup itself is run on 6 February 2027 at King Abdulaziz Racecourse, Riyadh.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-02-09",
+  "base": {
+   "p": 95,
+   "note": "Run all seven years since it began in 2020.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Missiles aimed at the Riyadh region intercepted on 1 December, the latest of several attacks",
+    "effect": -12,
+    "evidence_id": "sa-riyadh-missiles-1201"
+   },
+   {
+    "label": "UK advises against all but essential travel to Riyadh",
+    "effect": -6,
+    "evidence_id": null
+   },
+   {
+    "label": "Jockey Club of Saudi Arabia still racing every weekend and listing 5 and 6 February",
+    "effect": 3,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [
+   {
+    "watch": "fcdo-saudi",
+    "condition": "UK travel advice extended to Jeddah or all of Saudi Arabia",
+    "effect": -10
+   },
+   {
+    "watch": "usdos-saudi",
+    "condition": "US raises Saudi Arabia to Level 4 (do not travel)",
+    "effect": -8
+   },
+   {
+    "watch": null,
+    "condition": "Organisers confirm international invitations are going out as normal",
+    "effect": 5
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 80,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "saudi-c2",
+  "race_id": "saudi",
+  "question": "Fewer than half of the Saudi Cup runners are trained outside the Middle East.",
+  "criteria": "Resolves yes if fewer than half of the starters are trained outside the Gulf states and the wider Middle East.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-02-09",
+  "base": {
+   "p": 30,
+   "note": "International runners have usually made up most of the field.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Security situation and airline suspensions deter overseas stables",
+    "effect": 25,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 55,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "saudi-c3",
+  "race_id": "saudi",
+  "question": "No Japanese-trained horse runs in the Saudi Cup.",
+  "criteria": "Resolves yes if no starter in the Saudi Cup is trained in Japan.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-02-09",
+  "base": {
+   "p": 10,
+   "note": "Japan has had runners in recent editions and won in 2025 and 2026 with Forever Young.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Japanese stables tend to follow their government travel advice when it hardens",
+    "effect": 30,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 40,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "cheltenham-c1",
+  "race_id": "cheltenham",
+  "question": "All four days of the Festival run on 16 to 19 March 2027 as scheduled.",
+  "criteria": "Resolves yes if all four days race on their scheduled dates. A single abandoned race still counts as the day running.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-03-22",
+  "base": {
+   "p": 92,
+   "note": "Every Festival in the last decade has run all four days; frost or waterlogging remains a small risk each March.",
+   "source": null
+  },
+  "drivers": [],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 92,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "cheltenham-c2",
+  "race_id": "cheltenham",
+  "question": "Gaelic Warrior starts favourite for the Gold Cup.",
+  "criteria": "Resolves yes if Gaelic Warrior starts outright or joint favourite (starting price).",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-03-22",
+  "base": {
+   "p": 50,
+   "note": "Ante-post favourites three months out often fail to start favourite, through injury or a rival improving.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Clear market leader at around 9/4 in every report from August to November",
+    "effect": 5,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 55,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "cheltenham-c3",
+  "race_id": "cheltenham",
+  "question": "Total attendance is at least 220,000.",
+  "criteria": "Resolves yes if the official four-day attendance is 220,000 or more.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-03-22",
+  "base": {
+   "p": 60,
+   "note": "226,223 attended in 2026, the first rise after four years of decline.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Wednesday falls on St Patrick's Day, which usually lifts Irish travel",
+    "effect": 5,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 65,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "dubai-c1",
+  "race_id": "dubai",
+  "question": "The Dubai World Cup runs at Meydan on 27 March 2027 as scheduled.",
+  "criteria": "Resolves yes if the Dubai World Cup runs on 27 March 2027 at Meydan.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-03-30",
+  "base": {
+   "p": 91,
+   "note": "Ran 10 of the last 11 years; only 2020 was lost (pandemic).",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Regional conflict and the threat to Gulf events",
+    "effect": -6,
+    "evidence_id": null
+   },
+   {
+    "label": "Went ahead in 2026 despite the war",
+    "effect": 3,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [
+   {
+    "watch": "fcdo-uae",
+    "condition": "UK advises against travel to Dubai",
+    "effect": -20
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 88,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "dubai-c2",
+  "race_id": "dubai",
+  "question": "Horses trained in at least three countries other than the UAE run in the Dubai World Cup.",
+  "criteria": "Resolves yes if starters come from three or more training countries besides the UAE.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-03-30",
+  "base": {
+   "p": 85,
+   "note": "The feature has drawn runners from the US, Japan and elsewhere in most years.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Travel friction across the Gulf",
+    "effect": -5,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 80,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "national-c1",
+  "race_id": "national",
+  "question": "The Grand National runs at Aintree on 10 April 2027 as scheduled.",
+  "criteria": "Resolves yes if the Grand National runs on 10 April 2027 at Aintree.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-04-13",
+  "base": {
+   "p": 90,
+   "note": "Ran 9 of the last 10 years; the exception was the 2020 pandemic.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "The one loss was a national lockdown, not a racing risk",
+    "effect": 5,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 95,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "national-c2",
+  "race_id": "national",
+  "question": "ITV reports an audience of at least 4.5 million for the race.",
+  "criteria": "Resolves yes if ITV or the racecourse reports a peak or race audience of 4.5 million or more for the 2027 Grand National.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-04-13",
+  "base": {
+   "p": 85,
+   "note": "5.2m in 2025; 5.018m on TV and ITVX (5.2m on all devices) in 2026.",
+   "source": null
+  },
+  "drivers": [
+   {
+    "label": "Saturday clash with the Masters' third round",
+    "effect": -5,
+    "evidence_id": null
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 80,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
+  "id": "national-c3",
+  "race_id": "national",
+  "question": "I Am Maximus runs in the Grand National.",
+  "criteria": "Resolves yes if I Am Maximus is among the starters.",
+  "logged": "2026-12-02",
+  "resolves_by": "2027-04-13",
+  "base": {
+   "p": 55,
+   "note": "Ante-post favourite and 2026 winner, but older horses carrying top weight often miss the race.",
+   "source": null
+  },
+  "drivers": [],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-04",
+    "p": 55,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ }
+]

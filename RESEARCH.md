@@ -90,13 +90,30 @@ When an organiser publishes the racecard for a meeting, add it to `data/racecard
 
 Local times are 24-hour venue time. The site then replaces the estimated broadcast window with the real one. Add draws when they are published. After the meeting, fill `result` with finishing order (at least the first three) from the official results page.
 
-### Track record
+### Forecasts
 
-`data/predictions.json` holds each meeting's logged prediction: a one-line most likely outcome and two or three claims that can be checked. Rules:
+`data/forecasts.json` holds RaceSignal's forecasts: specific questions with a probability, a clear test and a resolve-by date. They are the core of the site and they are scored, so treat them with care.
 
-- A meeting with no entry that is more than 7 days away gets one, built from the dossier's Base scenario, with `logged` set to today.
-- Never change `call`, `claims[].text` or `logged` after the logged date. This is what makes the record trustworthy.
-- After the meeting, set each claim's `outcome` to `true` or `false`, with a `note` and an official or racing-press `source`. Leave it `null` if it cannot be resolved yet.
+- Each forecast starts from a base rate (`base.p`, what history alone says) and moves only through named `drivers`, each with an `effect` in percentage points and, where possible, an `evidence_id` from `seed.json`. The base plus the drivers must equal the latest probability in `history` (the tests check this).
+- To change a forecast: add, change or remove a driver, then append `{"date": "YYYY-MM-DD", "p": <new>, "note": "one line on why"}` to `history`. Never rewrite earlier history entries.
+- Move a forecast by at most 10 points in one run, unless the evidence is decisive and official (a cancellation, postponement, change of venue or a government travel-advice change). Prefer several small moves as evidence builds over one big jump.
+- Probabilities stay between 1 and 99. Never write 0 or 100 before resolution.
+- When a `trigger` condition is met (the site flags "Page changed" on triggers linked to watched pages), check the change, and if the condition holds, apply its effect as a new driver.
+- Never change `question`, `criteria`, `logged` or `base` after the logged date.
+- Every meeting more than 7 days away should have at least two open forecasts, including `<race_id>-c1` on whether it runs as scheduled. Add new ones with `logged` set to today, a base rate from the Archive or `base_rates.json`, and plain, testable criteria.
+- After a meeting, resolve each forecast: set `outcome` to true or false, `resolved_on`, `resolution_source` (official results or report) and a one-line `resolution_note`. `data/predictions.json` keeps each meeting's one-line `call`; its older claims are now forecasts, so resolve the forecasts, not the claims.
+
+### International field
+
+`data/fields.json` tracks who is coming to each meeting, stage by stage: nominations, invitations, acceptances, selected runners, declarations, runners. For each stage record the date it was published, `total`, `overseas` and `by_country` counts (use market names: Japan, UK, Ireland, US, France, Australia, Hong Kong) with a source. Add the same stage for earlier years when you can find it (one per run), because the comparison with the same point last year is the insight. Use only counts the source states or that you count yourself from an official list; note which.
+
+### Source record
+
+When later events confirm or contradict an evidence item in `seed.json`, add `"check": {"result": "confirmed" or "contradicted", "date": "YYYY-MM-DD", "note": "...", "source": "URL"}` to that item. This builds each publisher's public record.
+
+### Things you must not edit
+
+`data/snapshots/` (the daily record of what the site said), `data/notes.json` (the owner's signed notes), and earlier entries in any forecast's `history`.
 
 ### After a meeting
 
