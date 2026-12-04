@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:10:09+00:00",
+  "generated_at": "2026-12-04T13:28:02+00:00",
   "score_history": {
     "2026-12-01": {
       "hkir": {
@@ -133,6 +133,45 @@
       "kind": "review",
       "summary": "Daily review limited: no source pages could be opened in this run, so no facts, ratings or dates were changed. Unconfirmed leads on the Saudi Cup security picture and the Hong Kong International Races fields are held for the next run.",
       "audit": "amended: removed an unverified report of a missile debris strike on a Riyadh tower dated 3 December and two other unchecked leads; the independent check found reports of Riyadh strikes on 27 October and 19 November but no confirmation of one on 3 December"
+    },
+    {
+      "date": "2026-12-04",
+      "race_id": "saudi",
+      "summary": "Added the Saudi Civil Defense report that debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower. It supports the existing threat rating, which is unchanged.",
+      "kind": "evidence",
+      "source": "https://english.aawsat.com/gulf/5348466-saudi-civil-defense-four-injured-riyadh-office-tower-debris-intercepted-houthi-missile",
+      "audit": "amended: proposed likelihood rise from 4 to 5 reverted as an overreaction (debris casualties in Riyadh already occurred in November when the rating was set at 4, and travel advice is unchanged); 3 December report kept with details trimmed to what could be confirmed; 4 December interception item removed because its source could not be opened"
+    },
+    {
+      "date": "2026-12-04",
+      "race_id": "hkir",
+      "summary": "Added the nine selected Hong Kong Sprint runners (Ka Ying Attack withdrawn), the 10 December declarations and barrier draw, and the Australian runners in the Cup and Vase; ratings unchanged.",
+      "kind": "evidence",
+      "source": "https://www.horseracing.net/news/hong-kong-sprint-2026-runners-entries",
+      "audit": "reverted: Sprint field, 10 December draw date and Australian runners could not be confirmed because the source pages could not be opened; a South China Morning Post headline gives the Sprint field as Ka Ying Rising and nine rivals, which conflicts with nine selected"
+    },
+    {
+      "date": "2026-12-04",
+      "race_id": "pegasus",
+      "summary": "Added Nitrogen and Forged Steel as Pegasus targets and the Harlan's Holiday prep on 26 December; ratings unchanged.",
+      "kind": "field",
+      "source": "https://www.thoroughbreddailynews.com/forged-steel-on-pegasus-trajectory/",
+      "audit": "reverted: source pages could not be opened, so Nitrogen's Distaff win and plans and Forged Steel's trainer and race dates could not be confirmed"
+    },
+    {
+      "date": "2026-12-04",
+      "race_id": "cheltenham",
+      "summary": "Recorded that Jango Baie and Jingko Blue are out for the season, removing a leading Gold Cup rival to Gaelic Warrior; ratings unchanged.",
+      "kind": "field",
+      "source": "https://www.racingpost.com/news/people/trainers/blow-for-nicky-henderson-with-gold-cup-runner-up-and-cheltenham-festival-winner-both-ruled-out-for-the-season-a2VYV0d5B9sI/",
+      "audit": "amended: kept the Racing Post report that both horses are out for the season; removed the Coral Cup and hind-leg fracture details, which could not be confirmed"
+    },
+    {
+      "date": "2026-12-04",
+      "race_id": null,
+      "summary": "Daily review: Dubai World Cup and Grand National checked with no material change. FCDO pages could not be opened directly; the automated page watch shows no FCDO update since 18 November.",
+      "kind": "review",
+      "audit": "approved"
     }
   ],
   "stories": [
@@ -227,6 +266,15 @@
       "lead": "watch-b08cc5940ebd4c4501",
       "members": [
         "watch-b08cc5940ebd4c4501"
+      ],
+      "latest": "2026-12-04"
+    },
+    {
+      "id": "story-ch-henderson-out",
+      "race_id": "cheltenham",
+      "lead": "ch-henderson-out",
+      "members": [
+        "ch-henderson-out"
       ],
       "latest": "2026-12-04"
     },
@@ -607,6 +655,15 @@
       "lead": "0c031038e381ec3c6bf6",
       "members": [
         "0c031038e381ec3c6bf6"
+      ],
+      "latest": "2026-12-03"
+    },
+    {
+      "id": "story-sa-riyadh-debris-1203",
+      "race_id": "saudi",
+      "lead": "sa-riyadh-debris-1203",
+      "members": [
+        "sa-riyadh-debris-1203"
       ],
       "latest": "2026-12-03"
     },
@@ -1450,25 +1507,25 @@
     "fcdo-saudi": {
       "key": "2026-11-18T16:32:22+00:00",
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
-      "checked_at": "2026-12-04T11:10:00+00:00",
+      "checked_at": "2026-12-04T13:27:55+00:00",
       "ok": true
     },
     "fcdo-uae": {
       "key": "2026-11-18T16:33:03+00:00",
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
-      "checked_at": "2026-12-04T11:10:00+00:00",
+      "checked_at": "2026-12-04T13:27:55+00:00",
       "ok": true
     },
     "fcdo-hk": {
       "key": "2026-04-01T16:59:28+01:00",
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
-      "checked_at": "2026-12-04T11:10:01+00:00",
+      "checked_at": "2026-12-04T13:27:55+00:00",
       "ok": true
     },
     "fcdo-usa": {
       "key": "2026-11-20T19:57:12+00:00",
       "note": "Removal of information about air traffic disruptions across the US",
-      "checked_at": "2026-12-04T11:10:01+00:00",
+      "checked_at": "2026-12-04T13:27:55+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -1515,7 +1572,7 @@
         "Trackwork saddle cloths for 2026 LONGINES Hong Kong International Races",
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising"
       ],
-      "checked_at": "2026-12-04T11:10:01+00:00",
+      "checked_at": "2026-12-04T13:27:56+00:00",
       "ok": true,
       "count": 15
     },
@@ -1535,7 +1592,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2026-12-04T11:10:05+00:00",
+      "checked_at": "2026-12-04T13:27:59+00:00",
       "ok": true,
       "count": 12
     },
@@ -1566,7 +1623,7 @@
         "World Cup Performers Return for Competitive Dubai Creek Mile",
         "World Cup Performers Return for Competitive Dubai Creek Mile Read More \u00bb"
       ],
-      "checked_at": "2026-12-04T11:10:07+00:00",
+      "checked_at": "2026-12-04T13:28:01+00:00",
       "ok": true,
       "count": 20
     },
@@ -1734,7 +1791,7 @@
         "November 4, 2021 Florida Attracts More Buyers in Search of Better Deals Read more \u2192",
         "October 14, 2021 Hold Your Horses, The Pegasus World Cup Invitational Tickets Go On Sale Soon Read more \u2192"
       ],
-      "checked_at": "2026-12-04T11:10:08+00:00",
+      "checked_at": "2026-12-04T13:28:01+00:00",
       "ok": true,
       "count": 161
     },
@@ -1753,7 +1810,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2026-12-04T11:10:08+00:00",
+      "checked_at": "2026-12-04T13:28:01+00:00",
       "ok": true,
       "count": 12
     },
@@ -1776,7 +1833,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2026-12-04T11:10:09+00:00",
+      "checked_at": "2026-12-04T13:28:02+00:00",
       "ok": true,
       "count": 16
     }
@@ -1868,6 +1925,16 @@
     }
   ],
   "lead": [
+    {
+      "date": "2026-12-04",
+      "race_id": "saudi",
+      "title": "Missile debris injures four at a Riyadh office tower",
+      "summary": "Saudi Civil Defense said debris from a Houthi missile intercepted over Riyadh on 3 December fell on an office tower and injured four people.",
+      "why": "Missile attacks on the Saudi Cup's host city are continuing and have again caused casualties. The meeting's security threat stays at its existing high rating, and the report makes it harder for overseas stables and crews to commit.",
+      "source": "https://english.aawsat.com/gulf/5348466-saudi-civil-defense-four-injured-riyadh-office-tower-debris-intercepted-houthi-missile",
+      "publisher": "Asharq Al-Awsat",
+      "evidence_id": "sa-riyadh-debris-1203"
+    },
     {
       "date": "2026-12-02",
       "race_id": "saudi",
@@ -12971,7 +13038,7 @@
     ],
     "problems": [],
     "collect": {
-      "run": "2026-12-04T11:09:09+00:00",
+      "run": "2026-12-04T13:25:56+00:00",
       "weather": 58,
       "football": 58,
       "errors": []
@@ -12986,6 +13053,23 @@
       "issues": [
         "Change log review entry named a missile debris strike on a Riyadh tower on 3 December as a lead; no source confirming a 3 December strike was found (Gulf News reports debris damage on 27 October, Dawn reports the PIF Tower strike on 19 November), so the unverified details were removed from the public summary.",
         "No data changes submitted: the reviewer could not open any sources, so no facts, ratings or racecards were updated today."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "branch": "review/2026-12-04",
+      "verdict": "approved with changes",
+      "checked": 14,
+      "issues": [
+        "Source pages could not be opened in this check (every fetch was refused); claims were checked against search results that show each page's headline only, and details beyond those headlines were removed.",
+        "Saudi threat likelihood raised from 4 to 5 on the 3 December debris report: overreaction, reverted. Debris casualties in Riyadh were already reported in November when the rating was set at 4, and FCDO advice has not changed since 18 November. Risk score stays at 96 (the proposed 98 was computed correctly).",
+        "3 December Riyadh debris report (english.aawsat.com/gulf/5348466) confirmed by matching headlines from Asharq Al-Awsat, Al Arabiya (dated 2026/12/03) and Gulf Business; nationalities, cruise-missile type and coalition confirmation could not be checked and were removed.",
+        "4 December interception source (tribune.com.pk/story/2643862) did not appear in search and could not be opened; item removed from evidence, the threat factor and the lead story.",
+        "Lead story text said the 3 December attack raised the meeting's threat rating and counted attacks since 24 November; rewritten to match the kept evidence. It remains the most important verified story.",
+        "Hong Kong Sprint field (horseracing.net) could not be confirmed, and a South China Morning Post headline says Ka Ying Rising faces nine rivals, which conflicts with nine selected; field, 10 December draw date and new trigger reverted.",
+        "Australian runners and the 25-year drought (idolhorse.com) could not be confirmed beyond Sir Delius heading for the Hong Kong Cup; storyline reverted.",
+        "Nitrogen (thoroughbreddailynews.com Pegasus kick-off article) and Forged Steel's Harlan's Holiday plan (thoroughbreddailynews.com/forged-steel-on-pegasus-trajectory) could not be confirmed beyond the headline; horse, key date and storyline changes reverted.",
+        "Jango Baie and Jingko Blue out for the season confirmed by the Racing Post headline; Coral Cup and hind-leg fracture details removed as unconfirmed."
       ]
     }
   ],
@@ -13202,7 +13286,7 @@
     }
   ],
   "analysis": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-04",
     "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
     "races": {
       "hkir": {
@@ -13332,7 +13416,7 @@
           "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
           "Clear G.E.M. performance rights before cutting any music content"
         ],
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-04",
         "scores": {
           "risk": 24,
           "opportunity": 70,
@@ -13455,7 +13539,7 @@
           "Watch invitations in early January for horses that would normally go to Riyadh",
           "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
         ],
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-04",
         "scores": {
           "risk": 30,
           "opportunity": 47,
@@ -13468,7 +13552,7 @@
       },
       "saudi": {
         "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-        "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, airlines have suspended Riyadh routes, and comparable international events have moved or postponed. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+        "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, airlines have suspended Riyadh routes, and comparable international events have moved or postponed. Saudi Civil Defense said debris from an intercepted Houthi missile injured four people at a Riyadh office tower on 3 December. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
         "confidence": "Low",
         "storylines": [
           "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
@@ -13481,14 +13565,15 @@
             "type": "risk",
             "category": "Security",
             "title": "Active threat to Riyadh and its airport",
-            "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November.",
+            "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower.",
             "likelihood": 4,
             "impact": 5,
             "trend": "rising",
             "evidence": [
               "sa-fcdo",
               "sa-riyadh-strike",
-              "sa-riyadh-missiles-1201"
+              "sa-riyadh-missiles-1201",
+              "sa-riyadh-debris-1203"
             ]
           },
           {
@@ -13623,7 +13708,7 @@
           "Set go and no-go checkpoints at 8 January and 22 January",
           "Prepare a schedule-swap offer for partners in case the meeting moves"
         ],
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-04",
         "scores": {
           "risk": 96,
           "opportunity": 23,
@@ -13639,7 +13724,7 @@
         "summary": "Crowds rose 3.7% in 2026 to 226,223, the first increase after four years of decline. In 2027 Ladies Day lands on St Patrick's Day, which is a strong hook for Irish and US-Irish audiences. Competing sport is light: the Six Nations finishes the Saturday before, and Champions League second legs kick off after the last race.",
         "confidence": "High",
         "storylines": [
-          "Gaelic Warrior defends the Gold Cup as a short-priced favourite",
+          "Gaelic Warrior defends the Gold Cup as a short-priced favourite; Henderson's Jango Baie, runner-up in the Gold Cup, is out for the season",
           "Ladies Day on St Patrick's Day",
           "Irish trainers' continued dominance",
           "Whether the crowd recovery holds after 2026"
@@ -13744,7 +13829,7 @@
           "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
           "Begin weather screening on 1 March"
         ],
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-04",
         "scores": {
           "risk": 39,
           "opportunity": 43,
@@ -13866,7 +13951,7 @@
           "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
           "Track overseas entries after Super Saturday on 27 February"
         ],
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-04",
         "scores": {
           "risk": 53,
           "opportunity": 44,
@@ -13973,7 +14058,7 @@
           "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
           "Build an I Am Maximus treble trailer once he is entered"
         ],
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-04",
         "scores": {
           "risk": 39,
           "opportunity": 47,
@@ -14416,11 +14501,11 @@
   "outlook": {
     "hkir": {
       "current": {
-        "time": "2026-12-04T19:00",
+        "time": "2026-12-04T21:15",
         "interval": 900,
-        "temperature_2m": 21.9,
-        "weather_code": 3,
-        "wind_speed_10m": 15.3
+        "temperature_2m": 22.1,
+        "weather_code": 51,
+        "wind_speed_10m": 14.5
       },
       "daily": {
         "time": [
@@ -14449,11 +14534,11 @@
           51,
           51,
           53,
-          51,
-          51,
-          96,
           55,
-          95
+          53,
+          55,
+          95,
+          80
         ],
         "temperature_2m_max": [
           27.0,
@@ -14463,13 +14548,13 @@
           25.0,
           28.1,
           28.9,
-          24.9,
-          26.7,
+          25.2,
+          26.8,
           28.3,
-          27.9,
-          26.5,
           27.4,
-          19.8
+          26.7,
+          25.3,
+          20.9
         ],
         "temperature_2m_min": [
           14.7,
@@ -14480,12 +14565,12 @@
           17.6,
           18.5,
           20.7,
-          22.1,
+          22.4,
           22.9,
-          23.2,
-          23.3,
-          19.0,
-          16.0
+          22.5,
+          23.6,
+          18.9,
+          15.8
         ],
         "precipitation_sum": [
           0.0,
@@ -14495,13 +14580,13 @@
           0.0,
           0.0,
           0.3,
-          0.5,
-          6.0,
-          0.7,
-          0.6,
-          17.7,
-          15.3,
-          31.5
+          0.3,
+          5.3,
+          3.8,
+          3.2,
+          9.1,
+          24.0,
+          13.2
         ],
         "wind_gusts_10m_max": [
           25.2,
@@ -14511,24 +14596,24 @@
           32.0,
           24.8,
           27.7,
-          47.2,
-          34.2,
-          38.5,
-          32.4,
-          36.0,
-          25.2,
+          45.4,
+          34.6,
+          43.9,
+          37.4,
+          36.7,
+          22.3,
           28.4
         ]
       },
-      "checked_at": "2026-12-04T11:10:09+00:00"
+      "checked_at": "2026-12-04T13:28:02+00:00"
     },
     "pegasus": {
       "current": {
-        "time": "2026-12-04T06:00",
+        "time": "2026-12-04T08:15",
         "interval": 900,
-        "temperature_2m": 24.7,
+        "temperature_2m": 25.9,
         "weather_code": 0,
-        "wind_speed_10m": 18.0
+        "wind_speed_10m": 16.1
       },
       "daily": {
         "time": [
@@ -14556,12 +14641,12 @@
           53,
           51,
           3,
-          3,
+          51,
+          51,
           51,
           51,
           0,
-          2,
-          53
+          51
         ],
         "temperature_2m_max": [
           21.8,
@@ -14571,13 +14656,13 @@
           28.2,
           27.2,
           28.2,
-          27.3,
+          27.6,
           27.2,
-          27.7,
-          28.0,
-          27.3,
+          27.6,
+          27.5,
           27.1,
-          27.3
+          27.2,
+          28.4
         ],
         "temperature_2m_min": [
           15.6,
@@ -14590,10 +14675,10 @@
           24.6,
           23.8,
           25.4,
-          25.9,
+          25.6,
           25.4,
-          25.1,
-          24.8
+          24.7,
+          25.0
         ],
         "precipitation_sum": [
           0.0,
@@ -14604,12 +14689,12 @@
           0.9,
           0.2,
           0.0,
-          0.05,
-          0.38,
+          0.23,
+          0.28,
           0.4,
+          0.3,
           0.0,
-          0.0,
-          4.2
+          0.3
         ],
         "wind_gusts_10m_max": [
           18.0,
@@ -14620,23 +14705,23 @@
           31.0,
           33.8,
           40.7,
-          29.5,
+          29.7,
           23.4,
-          24.1,
-          20.9,
+          23.0,
+          18.7,
           18.0,
-          22.3
+          25.6
         ]
       },
-      "checked_at": "2026-12-04T11:10:09+00:00"
+      "checked_at": "2026-12-04T13:28:02+00:00"
     },
     "saudi": {
       "current": {
-        "time": "2026-12-04T14:00",
+        "time": "2026-12-04T16:15",
         "interval": 900,
-        "temperature_2m": 22.7,
+        "temperature_2m": 22.5,
         "weather_code": 0,
-        "wind_speed_10m": 13.5
+        "wind_speed_10m": 9.7
       },
       "daily": {
         "time": [
@@ -14679,8 +14764,8 @@
           26.9,
           28.2,
           23.8,
-          22.8,
-          25.0,
+          23.1,
+          25.1,
           29.3,
           22.5,
           20.2,
@@ -14728,7 +14813,7 @@
           45.7,
           39.2,
           22.3,
-          35.3,
+          36.0,
           28.1,
           24.8,
           25.6,
@@ -14736,15 +14821,15 @@
           22.7
         ]
       },
-      "checked_at": "2026-12-04T11:10:09+00:00"
+      "checked_at": "2026-12-04T13:28:02+00:00"
     },
     "cheltenham": {
       "current": {
-        "time": "2026-12-04T11:00",
+        "time": "2026-12-04T13:15",
         "interval": 900,
-        "temperature_2m": 8.4,
-        "weather_code": 45,
-        "wind_speed_10m": 3.2
+        "temperature_2m": 12.0,
+        "weather_code": 3,
+        "wind_speed_10m": 7.2
       },
       "daily": {
         "time": [
@@ -14773,7 +14858,7 @@
           51,
           45,
           3,
-          3,
+          51,
           3,
           3,
           3,
@@ -14787,9 +14872,9 @@
           15.0,
           14.1,
           8.9,
-          11.8,
+          12.0,
           11.6,
-          9.8,
+          9.3,
           8.1,
           7.9,
           8.6,
@@ -14803,7 +14888,7 @@
           12.5,
           5.0,
           3.9,
-          6.9,
+          5.8,
           7.8,
           7.1,
           6.6,
@@ -14821,7 +14906,7 @@
           0.1,
           0.0,
           0.0,
-          0.0,
+          0.45,
           0.0,
           0.0,
           0.0,
@@ -14835,24 +14920,24 @@
           51.8,
           46.4,
           24.8,
-          21.2,
+          28.1,
           20.9,
-          14.8,
+          13.3,
           14.0,
           14.8,
           28.4,
           38.9
         ]
       },
-      "checked_at": "2026-12-04T11:10:09+00:00"
+      "checked_at": "2026-12-04T13:28:02+00:00"
     },
     "dubai": {
       "current": {
-        "time": "2026-12-04T15:00",
+        "time": "2026-12-04T17:15",
         "interval": 900,
-        "temperature_2m": 27.4,
+        "temperature_2m": 26.0,
         "weather_code": 0,
-        "wind_speed_10m": 25.4
+        "wind_speed_10m": 21.8
       },
       "daily": {
         "time": [
@@ -14895,7 +14980,7 @@
           31.4,
           30.8,
           31.3,
-          27.8,
+          27.7,
           27.6,
           28.2,
           28.7,
@@ -14911,7 +14996,7 @@
           22.3,
           21.8,
           22.8,
-          24.0,
+          23.8,
           21.0,
           18.7,
           20.1,
@@ -14944,7 +15029,7 @@
           23.4,
           29.9,
           39.6,
-          29.9,
+          29.5,
           19.8,
           22.3,
           21.6,
@@ -14952,15 +15037,15 @@
           44.3
         ]
       },
-      "checked_at": "2026-12-04T11:10:09+00:00"
+      "checked_at": "2026-12-04T13:28:02+00:00"
     },
     "national": {
       "current": {
-        "time": "2026-12-04T11:00",
+        "time": "2026-12-04T13:15",
         "interval": 900,
-        "temperature_2m": 8.2,
-        "weather_code": 3,
-        "wind_speed_10m": 13.7
+        "temperature_2m": 9.6,
+        "weather_code": 0,
+        "wind_speed_10m": 15.5
       },
       "daily": {
         "time": [
@@ -15021,7 +15106,7 @@
           0.6,
           7.3,
           8.5,
-          7.9,
+          7.8,
           7.2,
           6.6,
           8.3,
@@ -15051,7 +15136,7 @@
           44.3,
           39.6,
           19.4,
-          30.6,
+          31.3,
           24.8,
           22.0,
           17.3,
@@ -15060,7 +15145,7 @@
           30.6
         ]
       },
-      "checked_at": "2026-12-04T11:10:09+00:00"
+      "checked_at": "2026-12-04T13:28:02+00:00"
     }
   },
   "market_tz": {
@@ -15257,6 +15342,21 @@
       "tier": 1
     },
     {
+      "id": "ch-henderson-out",
+      "race_id": "cheltenham",
+      "category": "Field",
+      "priority": "Review",
+      "title": "Jango Baie and Jingko Blue out for the season",
+      "fact": "Nicky Henderson's Jango Baie, described by the Racing Post as the Gold Cup runner-up, and his Cheltenham Festival winner Jingko Blue have both been ruled out for the season.",
+      "implication": "Removes a leading Gold Cup rival to Gaelic Warrior and thins the British challenge in the Festival's feature race.",
+      "source": "https://www.racingpost.com/news/people/trainers/blow-for-nicky-henderson-with-gold-cup-runner-up-and-cheltenham-festival-winner-both-ruled-out-for-the-season-a2VYV0d5B9sI/",
+      "publisher": "Racing Post",
+      "date": "2026-12-04",
+      "evidence": "Racing media",
+      "origin": "Research snapshot",
+      "tier": 2
+    },
+    {
       "id": "e071db804d5b34361fd1",
       "race_id": "cheltenham",
       "category": "Field",
@@ -15303,7 +15403,7 @@
       "date": "2026-12-04",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -15336,7 +15436,7 @@
       "date": "2026-12-04",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -15352,7 +15452,7 @@
       "date": "2026-12-04",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -15368,7 +15468,7 @@
       "date": "2026-12-04",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -15961,6 +16061,21 @@
       "tier": 2
     },
     {
+      "id": "sa-riyadh-debris-1203",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Critical",
+      "title": "Missile debris injures four in Riyadh office tower",
+      "fact": "Saudi Civil Defense said debris from a Houthi missile intercepted over Riyadh on 3 December 2026 fell on an office tower and injured four people.",
+      "implication": "Missile attacks on Riyadh are continuing and have again caused casualties in the city, which keeps pressure on overseas stables, crews and insurers weighing the February trip.",
+      "source": "https://english.aawsat.com/gulf/5348466-saudi-civil-defense-four-injured-riyadh-office-tower-debris-intercepted-houthi-missile",
+      "publisher": "Asharq Al-Awsat",
+      "date": "2026-12-03",
+      "evidence": "Newspaper report citing Saudi Civil Defense; Al Arabiya (https://english.alarabiya.net/News/middle-east/2026/12/03/saudi-civil-defense-agency-says-four-injured-by-debris-from-downed-houthi-missile) reports the same figure",
+      "origin": "Research snapshot",
+      "tier": 3
+    },
+    {
       "id": "4788673b38c47fa9755b",
       "race_id": "saudi",
       "category": "Geopolitical",
@@ -15973,7 +16088,7 @@
       "date": "2026-12-03",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -16040,7 +16155,7 @@
       "date": "2026-12-03",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -16056,7 +16171,7 @@
       "date": "2026-12-03",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -16072,7 +16187,7 @@
       "date": "2026-12-03",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -16686,7 +16801,7 @@
       "date": "2026-12-02",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -16702,7 +16817,7 @@
       "date": "2026-12-02",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -16718,7 +16833,7 @@
       "date": "2026-12-02",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -16734,7 +16849,7 @@
       "date": "2026-12-02",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -17155,7 +17270,7 @@
       "date": "2026-12-01",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -17218,7 +17333,7 @@
       "date": "2026-12-01",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17234,7 +17349,7 @@
       "date": "2026-12-01",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17350,7 +17465,7 @@
       "date": "2026-11-30",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -17451,7 +17566,7 @@
       "date": "2026-11-30",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17467,7 +17582,7 @@
       "date": "2026-11-30",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17483,7 +17598,7 @@
       "date": "2026-11-30",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17499,7 +17614,7 @@
       "date": "2026-11-30",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17649,7 +17764,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -17665,7 +17780,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -17681,7 +17796,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 3
     },
     {
@@ -17697,7 +17812,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17713,7 +17828,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17729,7 +17844,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17745,7 +17860,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17761,7 +17876,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17777,7 +17892,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17793,7 +17908,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17809,7 +17924,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17825,7 +17940,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17841,7 +17956,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17857,7 +17972,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17873,7 +17988,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17889,7 +18004,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -17905,7 +18020,7 @@
       "date": "2026-11-29",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-04T11:09:40+00:00",
+      "collected_at": "2026-12-04T13:27:35+00:00",
       "tier": 4
     },
     {
@@ -19177,7 +19292,7 @@
           "wind_gusts_10m_max": 51.5
         }
       ],
-      "checked_at": "2026-12-04T11:09:09+00:00",
+      "checked_at": "2026-12-04T13:25:56+00:00",
       "source": "https://open-meteo.com/",
       "note": "Model forecast at approximate venue coordinates; thresholds are screening rules, not official warnings."
     },
@@ -19344,161 +19459,161 @@
       "race_id": "hkir",
       "feed": "weather",
       "state": "Forecast screening",
-      "checked_at": "2026-12-04T11:09:09+00:00",
+      "checked_at": "2026-12-04T13:25:56+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-04T11:09:09+00:00",
+      "checked_at": "2026-12-04T13:25:56+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-04T11:09:09+00:00",
+      "checked_at": "2026-12-04T13:25:56+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-04T11:09:09+00:00",
+      "checked_at": "2026-12-04T13:25:56+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-04T11:09:09+00:00",
+      "checked_at": "2026-12-04T13:25:56+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-04T11:09:09+00:00",
+      "checked_at": "2026-12-04T13:25:56+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "news",
-      "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-04T11:09:09+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-04T13:26:03+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "race_id": "pegasus",
       "feed": "news",
-      "state": "OK \u00b7 6 headlines",
-      "checked_at": "2026-12-04T11:09:12+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-04T13:26:11+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "race_id": "saudi",
       "feed": "news",
-      "state": "OK \u00b7 0 headlines",
-      "checked_at": "2026-12-04T11:09:14+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-04T13:26:22+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
-      "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-04T11:09:16+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-04T13:26:29+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "race_id": "dubai",
       "feed": "news",
-      "state": "OK \u00b7 7 headlines",
-      "checked_at": "2026-12-04T11:09:19+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-04T13:26:38+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "race_id": null,
       "feed": "regional",
       "state": "OK \u00b7 56 headlines",
-      "checked_at": "2026-12-04T11:09:40+00:00",
+      "checked_at": "2026-12-04T13:27:35+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-04T11:10:00+00:00",
+      "checked_at": "2026-12-04T13:27:55+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-04T11:10:00+00:00",
+      "checked_at": "2026-12-04T13:27:55+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-04T11:10:01+00:00",
+      "checked_at": "2026-12-04T13:27:55+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-04T11:10:01+00:00",
+      "checked_at": "2026-12-04T13:27:55+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-04T11:10:01+00:00",
+      "checked_at": "2026-12-04T13:27:56+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-04T11:10:05+00:00",
+      "checked_at": "2026-12-04T13:27:59+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:Dubai Racing Club press releases",
-      "state": "OK \u00b7 2 changes",
-      "checked_at": "2026-12-04T11:10:07+00:00",
+      "state": "OK \u00b7 0 changes",
+      "checked_at": "2026-12-04T13:28:01+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-04T11:10:08+00:00",
+      "checked_at": "2026-12-04T13:28:01+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-04T11:10:08+00:00",
+      "checked_at": "2026-12-04T13:28:01+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
-      "state": "OK \u00b7 1 changes",
-      "checked_at": "2026-12-04T11:10:09+00:00",
+      "state": "OK \u00b7 0 changes",
+      "checked_at": "2026-12-04T13:28:02+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-04T11:10:09+00:00",
+      "checked_at": "2026-12-04T13:28:02+00:00",
       "error": null
     }
   ],
