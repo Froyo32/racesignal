@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-04",
  "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
  "races": {
   "hkir": {
@@ -11,7 +11,8 @@
     "Romantic Warrior's farewell appearance after four Hong Kong Cups",
     "Benvenuto Cellini, the Breeders' Cup Turf winner, heads an Aidan O'Brien-led Vase raid",
     "Japan has gone three years without an HKIR win; nine Japanese runners try to end that",
-    "Mandopop star G.E.M. performs on raceday"
+    "Mandopop star G.E.M. performs on raceday",
+    "Australian runners Sir Delius (Cup) and Land Legend (Vase) chase Australia's first HKIR win in 25 years"
    ],
    "factors": [
     {
@@ -24,7 +25,8 @@
      "trend": "stable",
      "evidence": [
       "hk-kyr",
-      "hk-kyr-trial"
+      "hk-kyr-trial",
+      "hk-sprint-field"
      ]
     },
     {
@@ -121,7 +123,8 @@
    "triggers": [
     "Ka Ying Rising misses a trial or is declared a doubtful runner",
     "Final fields are confirmed with fewer than eight overseas runners in the Cup",
-    "Hong Kong Observatory issues an amber rainstorm warning for raceday"
+    "Hong Kong Observatory issues an amber rainstorm warning for raceday",
+    "Barrier draw on 10 December puts Ka Ying Rising wide or a Japanese runner is scratched"
    ],
    "prepare": [
     "Build trailers around the Sprint treble attempt; keep Cup promotion secondary",
@@ -129,7 +132,7 @@
     "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
     "Clear G.E.M. performance rights before cutting any music content"
    ],
-   "reviewed": "2026-12-02"
+   "reviewed": "2026-12-04"
   },
   "pegasus": {
    "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
@@ -137,7 +140,7 @@
    "confidence": "Medium",
    "storylines": [
     "Breeders' Cup Classic 'Win and You're In' for the second year",
-    "2026 winner Skippylongstocking and Nitrogen among early names; no favourite yet",
+    "Breeders' Cup Distaff winner Nitrogen is aimed at the race against males; Forged Steel and 2026 winner Skippylongstocking also in the frame",
     "Whether Saudi uncertainty keeps America's best older dirt horses at home",
     "Gulfstream's owner is exploring a sale of its tracks"
    ],
@@ -243,11 +246,11 @@
     "Watch invitations in early January for horses that would normally go to Riyadh",
     "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
    ],
-   "reviewed": "2026-12-02"
+   "reviewed": "2026-12-04"
   },
   "saudi": {
    "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, airlines have suspended Riyadh routes, and comparable international events have moved or postponed. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, airlines have suspended Riyadh routes, and comparable international events have moved or postponed. Attacks aimed at Riyadh were intercepted on 1, 3 and 4 December, and debris injured four people in an office tower on 3 December. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
    "confidence": "Low",
    "storylines": [
     "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
@@ -260,14 +263,16 @@
      "type": "risk",
      "category": "Security",
      "title": "Active threat to Riyadh and its airport",
-     "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November.",
-     "likelihood": 4,
+     "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Missiles aimed at Riyadh were intercepted on 1, 3 and 4 December; debris from the 3 December interception injured four people in an office tower.",
+     "likelihood": 5,
      "impact": 5,
      "trend": "rising",
      "evidence": [
       "sa-fcdo",
       "sa-riyadh-strike",
-      "sa-riyadh-missiles-1201"
+      "sa-riyadh-missiles-1201",
+      "sa-riyadh-debris-1203",
+      "sa-riyadh-missile-1204"
      ]
     },
     {
@@ -402,14 +407,14 @@
     "Set go and no-go checkpoints at 8 January and 22 January",
     "Prepare a schedule-swap offer for partners in case the meeting moves"
    ],
-   "reviewed": "2026-12-02"
+   "reviewed": "2026-12-04"
   },
   "cheltenham": {
    "verdict": "Recovering, with a calendar gift on Wednesday.",
    "summary": "Crowds rose 3.7% in 2026 to 226,223, the first increase after four years of decline. In 2027 Ladies Day lands on St Patrick's Day, which is a strong hook for Irish and US-Irish audiences. Competing sport is light: the Six Nations finishes the Saturday before, and Champions League second legs kick off after the last race.",
    "confidence": "High",
    "storylines": [
-    "Gaelic Warrior defends the Gold Cup as a short-priced favourite",
+    "Gaelic Warrior defends the Gold Cup as a short-priced favourite; Henderson's Jango Baie is out for the season",
     "Ladies Day on St Patrick's Day",
     "Irish trainers' continued dominance",
     "Whether the crowd recovery holds after 2026"
@@ -514,7 +519,7 @@
     "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
     "Begin weather screening on 1 March"
    ],
-   "reviewed": "2026-12-02"
+   "reviewed": "2026-12-04"
   },
   "dubai": {
    "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
@@ -627,7 +632,7 @@
     "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
     "Track overseas entries after Super Saturday on 27 February"
    ],
-   "reviewed": "2026-12-02"
+   "reviewed": "2026-12-04"
   },
   "national": {
    "verdict": "The largest audience on the slate, up against the Masters.",
@@ -725,7 +730,7 @@
     "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
     "Build an I Am Maximus treble trailer once he is entered"
    ],
-   "reviewed": "2026-12-02"
+   "reviewed": "2026-12-04"
   }
  }
 }

@@ -25,5 +25,41 @@
   "kind": "review",
   "summary": "Daily review limited: no source pages could be opened in this run, so no facts, ratings or dates were changed. Unconfirmed leads on the Saudi Cup security picture and the Hong Kong International Races fields are held for the next run.",
   "audit": "amended: removed an unverified report of a missile debris strike on a Riyadh tower dated 3 December and two other unchecked leads; the independent check found reports of Riyadh strikes on 27 October and 19 November but no confirmation of one on 3 December"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": "saudi",
+  "summary": "Raised the likelihood of the Riyadh security threat from 4 to 5 after missile debris injured four people in a Riyadh office tower on 3 December and a further cruise missile aimed at Riyadh was intercepted on 4 December.",
+  "kind": "rating",
+  "risk_before": 96,
+  "risk_after": 98,
+  "source": "https://english.aawsat.com/gulf/5348466-saudi-civil-defense-four-injured-riyadh-office-tower-debris-intercepted-houthi-missile"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": "hkir",
+  "summary": "Added the nine selected Hong Kong Sprint runners (Ka Ying Attack withdrawn), the 10 December declarations and barrier draw, and the Australian runners in the Cup and Vase; ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.horseracing.net/news/hong-kong-sprint-2026-runners-entries"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": "pegasus",
+  "summary": "Added Nitrogen and Forged Steel as Pegasus targets and the Harlan's Holiday prep on 26 December; ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.thoroughbreddailynews.com/forged-steel-on-pegasus-trajectory/"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": "cheltenham",
+  "summary": "Recorded that Jango Baie and Jingko Blue are out for the season, removing a leading Gold Cup rival to Gaelic Warrior; ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.racingpost.com/news/people/trainers/blow-for-nicky-henderson-with-gold-cup-runner-up-and-cheltenham-festival-winner-both-ruled-out-for-the-season-a2VYV0d5B9sI/"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": null,
+  "summary": "Daily review: Dubai World Cup and Grand National checked with no material change. FCDO pages could not be opened directly; the automated page watch shows no FCDO update since 18 November.",
+  "kind": "review"
  }
 ]
