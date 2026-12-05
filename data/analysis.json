@@ -1,16 +1,16 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
  "races": {
   "hkir": {
    "verdict": "On track. The Sprint is now the headline act.",
-   "summary": "Nothing points to disruption. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook moves to Ka Ying Rising's bid for a record third Sprint and to a Vase stacked with European Group 1 winners.",
+   "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December; he cantered the next day and his trainer expects him to run, with a pre-race gallop planned for 7 or 8 December.",
    "confidence": "High",
    "storylines": [
-    "Ka Ying Rising, rated 135, tries to become the first horse to win three Hong Kong Sprints after his 21-race streak ended in The Everest",
+    "Ka Ying Rising, rated 135, tries to become the first horse to win three Hong Kong Sprints after a colic scare on 4 December; his trainer expects him to run",
     "Romantic Warrior's farewell appearance after four Hong Kong Cups",
     "Benvenuto Cellini, the Breeders' Cup Turf winner, heads an Aidan O'Brien-led Vase raid",
-    "Japan has gone three years without an HKIR win; nine Japanese runners try to end that",
+    "Japan has gone three years without an HKIR win; its Sprint challenge includes Red Mon Reve, Pair Pollux, Puro Magic and Sound Moryana",
     "Mandopop star G.E.M. performs on raceday"
    ],
    "factors": [
@@ -18,13 +18,16 @@
      "type": "opportunity",
      "category": "Audience",
      "title": "World's top-rated horse chasing a record",
-     "detail": "Ka Ying Rising is rated 135 and aims for an unprecedented third Hong Kong Sprint. A clear hero story travels well into markets that do not follow Hong Kong racing week to week.",
+     "detail": "Ka Ying Rising is rated 135 and aims for an unprecedented third Hong Kong Sprint. He was treated for colic on 4 December but cantered the next morning, and his trainer expects him to run; a pre-race gallop on 7 or 8 December is the next test. A clear hero story travels well into markets that do not follow Hong Kong racing week to week.",
      "likelihood": 4,
      "impact": 4,
      "trend": "stable",
      "evidence": [
       "hk-kyr",
-      "hk-kyr-trial"
+      "hk-kyr-trial",
+      "hk-kyr-colic",
+      "hk-kyr-canter",
+      "hk-kyr-gallop"
      ]
     },
     {
@@ -119,17 +122,17 @@
     }
    ],
    "triggers": [
-    "Ka Ying Rising misses a trial or is declared a doubtful runner",
+    "Ka Ying Rising's pre-race gallop on 7 or 8 December is cut short or postponed, or he is declared a doubtful runner",
     "Final fields are confirmed with fewer than eight overseas runners in the Cup",
     "Hong Kong Observatory issues an amber rainstorm warning for raceday"
    ],
    "prepare": [
-    "Build trailers around the Sprint treble attempt; keep Cup promotion secondary",
+    "Build trailers around the Sprint treble attempt, with a fallback cut ready until Ka Ying Rising is declared on 10 December",
     "Offer UK and Irish partners a Vase-led Sunday morning package",
     "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
     "Clear G.E.M. performance rights before cutting any music content"
    ],
-   "reviewed": "2026-12-04"
+   "reviewed": "2026-12-05"
   },
   "pegasus": {
    "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
@@ -137,7 +140,7 @@
    "confidence": "Medium",
    "storylines": [
     "Breeders' Cup Classic 'Win and You're In' for the second year",
-    "2026 winner Skippylongstocking and Nitrogen among early names; no favourite yet",
+    "Breeders' Cup Distaff winner Nitrogen is aimed at the race against males; 2026 winner Skippylongstocking is also among the early names",
     "Whether Saudi uncertainty keeps America's best older dirt horses at home",
     "Gulfstream's owner is exploring a sale of its tracks"
    ],
@@ -243,11 +246,11 @@
     "Watch invitations in early January for horses that would normally go to Riyadh",
     "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
    ],
-   "reviewed": "2026-12-04"
+   "reviewed": "2026-12-05"
   },
   "saudi": {
    "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, airlines have suspended Riyadh routes, and comparable international events have moved or postponed. Saudi Civil Defense said debris from an intercepted Houthi missile injured four people at a Riyadh office tower on 3 December. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, airlines have suspended Riyadh routes, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition reported intercepting a missile aimed at Riyadh on 4 December, and on 5 December said a further missile and a drone aimed at the city had been shot down. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
    "confidence": "Low",
    "storylines": [
     "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
@@ -268,7 +271,9 @@
       "sa-fcdo",
       "sa-riyadh-strike",
       "sa-riyadh-missiles-1201",
-      "sa-riyadh-debris-1203"
+      "sa-riyadh-debris-1203",
+      "sa-riyadh-1204",
+      "sa-riyadh-1205"
      ]
     },
     {
@@ -320,7 +325,8 @@
      "trend": "stable",
      "evidence": [
       "sa-airlines",
-      "g-easa"
+      "g-easa",
+      "sa-kkia-claim"
      ]
     },
     {
@@ -369,7 +375,8 @@
      "trend": "stable",
      "evidence": [
       "du-crowd",
-      "sa-season"
+      "sa-season",
+      "sa-boudot"
      ]
     }
    ],
@@ -403,7 +410,7 @@
     "Set go and no-go checkpoints at 8 January and 22 January",
     "Prepare a schedule-swap offer for partners in case the meeting moves"
    ],
-   "reviewed": "2026-12-04"
+   "reviewed": "2026-12-05"
   },
   "cheltenham": {
    "verdict": "Recovering, with a calendar gift on Wednesday.",
@@ -515,7 +522,7 @@
     "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
     "Begin weather screening on 1 March"
    ],
-   "reviewed": "2026-12-04"
+   "reviewed": "2026-12-05"
   },
   "dubai": {
    "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
@@ -628,7 +635,7 @@
     "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
     "Track overseas entries after Super Saturday on 27 February"
    ],
-   "reviewed": "2026-12-04"
+   "reviewed": "2026-12-05"
   },
   "national": {
    "verdict": "The largest audience on the slate, up against the Masters.",
@@ -726,7 +733,7 @@
     "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
     "Build an I Am Maximus treble trailer once he is entered"
    ],
-   "reviewed": "2026-12-04"
+   "reviewed": "2026-12-05"
   }
  }
 }

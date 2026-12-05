@@ -283,7 +283,13 @@
   "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
   "publisher": "FCDO",
   "date": "2026-11-18",
-  "evidence": "Official travel advice; still current 1 December"
+  "evidence": "Official travel advice; still current 1 December",
+  "check": {
+   "result": "confirmed",
+   "date": "2026-12-05",
+   "note": "The FCDO page still advises against all but essential travel to most of Saudi Arabia, names Riyadh among places facing a heightened threat, and still records the 10 October missile strike on King Khalid International Airport.",
+   "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+  }
  },
  {
   "id": "sa-riyadh-strike",
@@ -648,5 +654,122 @@
   "publisher": "Racing Post",
   "date": "2026-12-04",
   "evidence": "Racing media"
+ },
+ {
+  "id": "hk-kyr-colic",
+  "race_id": "hkir",
+  "category": "Field",
+  "priority": "Critical",
+  "title": "Ka Ying Rising treated for colic",
+  "fact": "The Hong Kong Jockey Club said its vets examined Ka Ying Rising on 4 December after he showed signs of colic following swimming exercise. He stayed bright and comfortable after treatment and remained under monitoring; the Racing Post reported that no decision had then been made on whether he would run in the Sprint.",
+  "implication": "Put a question mark over the Sprint's headline runner, with the race on 13 December. The treble storyline depends on how he recovers before final declarations on 10 December.",
+  "source": "https://www.racingpost.com/news/international/hong-kong/hong-kong-superstar-ka-ying-rising-treated-for-colic-ahead-of-group-1-bid-aj4IG7E6tsbu/",
+  "publisher": "Racing Post",
+  "date": "2026-12-04",
+  "evidence": "Racing media, quoting a Hong Kong Jockey Club statement"
+ },
+ {
+  "id": "hk-kyr-canter",
+  "race_id": "hkir",
+  "category": "Field",
+  "priority": "Critical",
+  "title": "Ka Ying Rising canters; Hayes expects him to run",
+  "fact": "Ka Ying Rising responded to treatment and did a slow canter at Sha Tin on the morning of 5 December. Trainer David Hayes dismissed concerns about him taking his place in the Hong Kong Sprint and plans to complete his preparation early in the week before the race.",
+  "implication": "Eases the immediate doubt over the Sprint's star. The treble storyline is back on, but a final gallop still has to go well.",
+  "source": "https://www.scmp.com/sport/racing/article/3376947/ka-ying-rising-track-hong-kong-sprint-three-peat-despite-colic-scare",
+  "publisher": "South China Morning Post",
+  "date": "2026-12-05",
+  "evidence": "Mainstream media, quoting the trainer"
+ },
+ {
+  "id": "hk-kyr-gallop",
+  "race_id": "hkir",
+  "category": "Field",
+  "priority": "Review",
+  "title": "Pre-race gallop is the next test",
+  "fact": "Hayes told Idol Horse the horse is back in his normal routine, attributed the episode to swimming, and will not swim again before the race. A pre-race gallop is planned for Monday 7 or Tuesday 8 December, which Hayes called the real test of how he has come through it.",
+  "implication": "Gives a specific checkpoint: the gallop report is the signal to watch before final declarations on 10 December.",
+  "source": "https://idolhorse.com/horse-racing-news/hong-kong/ka-ying-rising-in-routine-and-fine-after-colic-but-no-swimming-this-week",
+  "publisher": "Idol Horse",
+  "date": "2026-12-05",
+  "evidence": "Racing media, interview with the trainer"
+ },
+ {
+  "id": "hk-sprint-japan",
+  "race_id": "hkir",
+  "category": "Field",
+  "priority": "Info",
+  "title": "Four Japanese runners in the Sprint",
+  "fact": "The Standard lists Japan's Sprint challengers as Red Mon Reve, Pair Pollux, Puro Magic and Sound Moryana. It also notes Ka Ying Rising has started at the Jockey Club's minimum odds of 1.05 in each of his last 11 Sha Tin starts.",
+  "implication": "Japan is the main overseas threat in the Sprint, which matters for Japanese audience interest if Ka Ying Rising is below his best.",
+  "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350534/Ka-Ying-Rising-under-veterinary-watch-nine-days-before-Hong-Kong-sprint-Hat-Trick-bid",
+  "publisher": "The Standard",
+  "date": "2026-12-05",
+  "evidence": "Mainstream media"
+ },
+ {
+  "id": "sa-riyadh-1204",
+  "race_id": "saudi",
+  "category": "Security",
+  "priority": "Critical",
+  "title": "Ballistic missile intercepted over Riyadh on 4 December",
+  "fact": "Anadolu reported that witnesses heard a loud explosion in Riyadh on 4 December after the early-warning system was activated; the coalition spokesperson said a Houthi ballistic missile aimed at the capital was intercepted. Civil Defence sent alerts by X and text message. On 5 December the coalition said a ballistic missile hit the marine pier at Farasan port, causing limited damage and no injuries.",
+  "implication": "Attacks on Riyadh are now coming on consecutive days. It supports the existing threat rating rather than changing it.",
+  "source": "https://tribune.com.pk/story/2644029/loud-explosion-heard-in-riyadh-as-saudi-led-coalition-intercepts-houthi-missile",
+  "publisher": "The Express Tribune",
+  "date": "2026-12-05",
+  "evidence": "Mainstream media, republishing Anadolu Agency and citing the coalition spokesperson"
+ },
+ {
+  "id": "sa-riyadh-1205",
+  "race_id": "saudi",
+  "category": "Security",
+  "priority": "Critical",
+  "title": "Coalition reports missile and drone aimed at Riyadh shot down",
+  "fact": "Coalition spokesperson Major General Turki Al-Maliki said on 5 December that air defences had destroyed a Houthi ballistic missile and a drone launched toward Riyadh. The report does not give the time of the interception or say whether anyone was hurt.",
+  "implication": "Adds to the run of attempted strikes on Riyadh since 3 December; the report does not make clear whether this is separate from the 4 December interception. No change to the rating, and no sign of the attacks easing before the February meeting.",
+  "source": "https://www.arabnews.pk/saudi-arabia/air-defenses-down-outhi-missile-drone-targeting-riyadh-3009058",
+  "publisher": "Arab News",
+  "date": "2026-12-05",
+  "evidence": "Mainstream media, citing the coalition spokesperson"
+ },
+ {
+  "id": "sa-kkia-claim",
+  "race_id": "saudi",
+  "category": "Aviation",
+  "priority": "Review",
+  "title": "Houthis claim King Khalid airport among 3 December targets",
+  "fact": "The Houthi military spokesperson claimed the group targeted King Khalid International Airport in Riyadh, along with energy and military sites, on 3 December. This is the group's own claim, reported by Al Jazeera.",
+  "implication": "The Saudi Cup's main arrival airport remains a stated target, which bears on flight schedules, crew travel and insurance.",
+  "source": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+  "publisher": "Al Jazeera",
+  "date": "2026-12-03",
+  "evidence": "Mainstream media reporting a Houthi claim"
+ },
+ {
+  "id": "sa-boudot",
+  "race_id": "saudi",
+  "category": "Organiser",
+  "priority": "Info",
+  "title": "International jockeys still riding in Riyadh",
+  "fact": "The Jockey Club of Saudi Arabia said French jockey Pierre-Charles Boudot, who rode a double at King Abdulaziz Racecourse the previous weekend, returns to ride in the Prince Fahad bin Jalawi Cup on 5 December.",
+  "implication": "Riyadh racing and its international riding roster are carrying on, a small sign that the season is operating normally despite the attacks.",
+  "source": "https://jcsa.sa/en/news/20261203_rrs_wk8_preview",
+  "publisher": "Jockey Club of Saudi Arabia",
+  "date": "2026-12-03",
+  "evidence": "Official organiser news"
+ },
+ {
+  "id": "peg-nitrogen",
+  "race_id": "pegasus",
+  "category": "Field",
+  "priority": "Review",
+  "title": "Nitrogen targeted at the Pegasus",
+  "fact": "Trainer Mark Casse said the target for Breeders' Cup Distaff winner Nitrogen is the US$2m Pegasus World Cup, where she would take on males. She won the Distaff by two lengths at Keeneland after a Beldame win, and is resting at Casse's Ocala farm.",
+  "implication": "Gives the Pegasus a champion-level name and a female-versus-males storyline, helpful while no clear favourite has emerged.",
+  "source": "https://www.pegasusworldcup.com/news/trainer-mark-casse-target-is-pegasus-world-cup-for-nitrogen",
+  "publisher": "Pegasus World Cup",
+  "date": "2026-12-02",
+  "evidence": "Official organiser news"
  }
 ]

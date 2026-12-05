@@ -48,6 +48,11 @@
     "label": "Allowance for a late setback or withdrawal",
     "effect": -3,
     "evidence_id": null
+   },
+   {
+    "label": "Colic scare on 4 December; cantered the next day and his trainer expects him to run",
+    "effect": -2,
+    "evidence_id": "hk-kyr-canter"
    }
   ],
   "triggers": [],
@@ -56,6 +61,11 @@
     "date": "2026-12-04",
     "p": 96,
     "note": "Probability first published."
+   },
+   {
+    "date": "2026-12-05",
+    "p": 94,
+    "note": "Colic scare adds a small risk that he misses the race; recovery reports limit the move."
    }
   ],
   "outcome": null,
@@ -75,13 +85,24 @@
    "note": "Market view: priced at 1.06 on 23 November; about 78% once the bookmaker margin across the field is removed.",
    "source": null
   },
-  "drivers": [],
+  "drivers": [
+   {
+    "label": "Colic scare on 4 December; pre-race gallop still to come",
+    "effect": -3,
+    "evidence_id": "hk-kyr-canter"
+   }
+  ],
   "triggers": [],
   "history": [
    {
     "date": "2026-12-04",
     "p": 78,
     "note": "Probability first published."
+   },
+   {
+    "date": "2026-12-05",
+    "p": 75,
+    "note": "Small cut for the colic scare and the chance it blunts his preparation."
    }
   ],
   "outcome": null,
