@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:16:59+00:00",
+ "generated_at": "2026-12-05T13:25:39+00:00",
  "meeting": {
   "id": "hkir",
   "name": "Hong Kong International Races",
@@ -33,7 +33,7 @@
   "silks": "hoops"
  },
  "verdict": "On track. The Sprint is now the headline act.",
- "summary": "Nothing points to disruption. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook moves to Ka Ying Rising's bid for a record third Sprint and to a Vase stacked with European Group 1 winners.",
+ "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December; he cantered the next day and his trainer expects him to run, with a pre-race gallop planned for 7 or 8 December.",
  "scores": {
   "risk": 24,
   "opportunity": 70,
@@ -98,6 +98,11 @@
      "label": "Allowance for a late setback or withdrawal",
      "effect": -3,
      "evidence_id": null
+    },
+    {
+     "label": "Colic scare on 4 December; cantered the next day and his trainer expects him to run",
+     "effect": -2,
+     "evidence_id": "hk-kyr-canter"
     }
    ],
    "triggers": [],
@@ -106,13 +111,18 @@
      "date": "2026-12-04",
      "p": 96,
      "note": "Probability first published."
+    },
+    {
+     "date": "2026-12-05",
+     "p": 94,
+     "note": "Colic scare adds a small risk that he misses the race; recovery reports limit the move."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 96,
+   "p": 94,
    "first": 96,
    "change_7d": null,
    "brier": null,
@@ -130,20 +140,31 @@
     "note": "Market view: priced at 1.06 on 23 November; about 78% once the bookmaker margin across the field is removed.",
     "source": null
    },
-   "drivers": [],
+   "drivers": [
+    {
+     "label": "Colic scare on 4 December; pre-race gallop still to come",
+     "effect": -3,
+     "evidence_id": "hk-kyr-canter"
+    }
+   ],
    "triggers": [],
    "history": [
     {
      "date": "2026-12-04",
      "p": 78,
      "note": "Probability first published."
+    },
+    {
+     "date": "2026-12-05",
+     "p": 75,
+     "note": "Small cut for the colic scare and the chance it blunts his preparation."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 78,
+   "p": 75,
    "first": 78,
    "change_7d": null,
    "brier": null,
