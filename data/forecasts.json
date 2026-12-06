@@ -124,14 +124,9 @@
   },
   "drivers": [
    {
-    "label": "Minnie Hauk's race and travel were under review after the Japan Cup",
-    "effect": -4,
-    "evidence_id": null
-   },
-   {
-    "label": "Aidan O'Brien yet to confirm which of his trio travels",
-    "effect": -3,
-    "evidence_id": null
+    "label": "All 28 overseas challengers in Hong Kong by 6 December; four would have to drop out to miss the mark",
+    "effect": 3,
+    "evidence_id": "hk-overseas-arrived"
    }
   ],
   "triggers": [],
@@ -140,6 +135,11 @@
     "date": "2026-12-04",
     "p": 65,
     "note": "Probability first published."
+   },
+   {
+    "date": "2026-12-06",
+    "p": 75,
+    "note": "Overseas raid has arrived; replaces the drivers on Minnie Hauk and the O'Brien trio, which the arrivals overtake."
    }
   ],
   "outcome": null,
@@ -230,6 +230,11 @@
     "evidence_id": "sa-riyadh-missiles-1201"
    },
    {
+    "label": "Daily attacks on Riyadh from 3 to 6 December and a Houthi warning to airlines on 5 December",
+    "effect": -2,
+    "evidence_id": "sa-airspace-warning"
+   },
+   {
     "label": "UK advises against all but essential travel to Riyadh",
     "effect": -6,
     "evidence_id": null
@@ -262,6 +267,11 @@
     "date": "2026-12-04",
     "p": 80,
     "note": "Probability first published."
+   },
+   {
+    "date": "2026-12-06",
+    "p": 78,
+    "note": "Small cut: attacks on Riyadh continuing daily and the Houthis have now threatened civil aviation."
    }
   ],
   "outcome": null,
