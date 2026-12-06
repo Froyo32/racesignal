@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:10:27+00:00",
+ "generated_at": "2026-12-06T13:31:03+00:00",
  "meeting": {
   "id": "saudi",
   "name": "Saudi Cup",
@@ -40,7 +40,7 @@
   }
  },
  "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
- "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, airlines have suspended Riyadh routes, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition reported intercepting a missile aimed at Riyadh on 4 December, and on 5 December said a further missile and a drone aimed at the city had been shot down. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+ "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, and the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December. On 5 December the Houthis told airlines Saudi airspace was unsafe. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
  "scores": {
   "risk": 96,
   "opportunity": 23,
@@ -68,6 +68,11 @@
      "label": "Missiles aimed at the Riyadh region intercepted on 1 December, the latest of several attacks",
      "effect": -12,
      "evidence_id": "sa-riyadh-missiles-1201"
+    },
+    {
+     "label": "Daily attacks on Riyadh from 3 to 6 December and a Houthi warning to airlines on 5 December",
+     "effect": -2,
+     "evidence_id": "sa-airspace-warning"
     },
     {
      "label": "UK advises against all but essential travel to Riyadh",
@@ -102,13 +107,18 @@
      "date": "2026-12-04",
      "p": 80,
      "note": "Probability first published."
+    },
+    {
+     "date": "2026-12-06",
+     "p": 78,
+     "note": "Small cut: attacks on Riyadh continuing daily and the Houthis have now threatened civil aviation."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 80,
+   "p": 78,
    "first": 80,
    "change_7d": null,
    "brier": null,

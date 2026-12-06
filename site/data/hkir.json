@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:10:27+00:00",
+ "generated_at": "2026-12-06T13:31:03+00:00",
  "meeting": {
   "id": "hkir",
   "name": "Hong Kong International Races",
@@ -33,7 +33,7 @@
   "silks": "hoops"
  },
  "verdict": "On track. The Sprint is now the headline act.",
- "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December; he cantered the next day and his trainer expects him to run, with a pre-race gallop planned for 7 or 8 December.",
+ "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December; he cantered the next day, his trainer does not expect it to affect him, and his final gallop was brought forward to 7 December. All 28 overseas challengers are in Hong Kong.",
  "scores": {
   "risk": 24,
   "opportunity": 70,
@@ -184,14 +184,9 @@
    },
    "drivers": [
     {
-     "label": "Minnie Hauk's race and travel were under review after the Japan Cup",
-     "effect": -4,
-     "evidence_id": null
-    },
-    {
-     "label": "Aidan O'Brien yet to confirm which of his trio travels",
-     "effect": -3,
-     "evidence_id": null
+     "label": "All 28 overseas challengers in Hong Kong by 6 December; four would have to drop out to miss the mark",
+     "effect": 3,
+     "evidence_id": "hk-overseas-arrived"
     }
    ],
    "triggers": [],
@@ -200,13 +195,18 @@
      "date": "2026-12-04",
      "p": 65,
      "note": "Probability first published."
+    },
+    {
+     "date": "2026-12-06",
+     "p": 75,
+     "note": "Overseas raid has arrived; replaces the drivers on Minnie Hauk and the O'Brien trio, which the arrivals overtake."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 65,
+   "p": 75,
    "first": 65,
    "change_7d": null,
    "brier": null,
