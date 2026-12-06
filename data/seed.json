@@ -361,13 +361,13 @@
   "race_id": "saudi",
   "category": "Logistics",
   "priority": "Review",
-  "title": "Airlines suspend Riyadh routes",
-  "fact": "Etihad suspended Abu Dhabi to Riyadh and Dammam flights until at least 30 November; IndiGo cancelled Saudi services to the same date.",
-  "implication": "Fewer routes in for crews, horses' connections and visitors.",
-  "source": "https://www.thetraveler.org/uae-saudi-air-links-disrupted-as-security-tensions-hit-gulf-travel/",
-  "publisher": "The Traveler",
-  "date": "2026-11-29",
-  "evidence": "Travel news report"
+  "title": "Airline suspensions to Riyadh run into 2027",
+  "fact": "The National's 30 November round-up lists Etihad's Abu Dhabi to Riyadh and Dammam flights cancelled until 31 December, Emirates' Dubai to Riyadh service suspended with no end date, Lufthansa Group off Riyadh to 7 January, British Airways' Heathrow to Riyadh restart pushed to 11 January 2027, Cathay Pacific's Hong Kong to Riyadh flights cancelled through 31 January 2027 and Philippine Airlines suspended to 28 February 2027. flydubai, Qatar Airways and Oman Air had resumed Riyadh flights, some at reduced frequency.",
+  "implication": "Direct links from London, Hong Kong and Germany are unlikely to be back long before the Saudi Cup, so crews, connections and visitors from those markets will rely on Gulf hubs that are still flying, at reduced frequency.",
+  "source": "https://www.thenationalnews.com/travel/2026/11/30/saudi-arabia-flight-cancellations-etihad-air-india-and-others-extend-suspensions/",
+  "publisher": "The National",
+  "date": "2026-11-30",
+  "evidence": "Newspaper round-up of airline statements"
  },
  {
   "id": "sa-sixnations",
@@ -771,5 +771,70 @@
   "publisher": "Pegasus World Cup",
   "date": "2026-12-02",
   "evidence": "Official organiser news"
+ },
+ {
+  "id": "sa-airspace-warning",
+  "race_id": "saudi",
+  "category": "Logistics",
+  "priority": "Critical",
+  "title": "Houthis tell airlines Saudi airspace is unsafe",
+  "fact": "Houthi military spokesman Yahya Saree said on 5 December that Saudi airspace, apart from the skies over Mecca and Medina, would be unsafe for airlines because of planned military operations. He urged investors to leave Saudi Arabia and threatened Al Faisaliah Tower and Saudi Aramco's Riyadh offices if the coalition struck Sanaa. By the evening of 5 December (US Eastern time) no airline or Saudi aviation official had responded and no reroutes had been reported.",
+  "implication": "A direct threat to civil aviation adds to the case for airlines to keep Riyadh suspensions in place, and to insurers' caution over crews flying in. Watch for any airline or regulator reacting to it.",
+  "source": "https://www.thecontrail.org/houthi-warning-saudi-airspace-flights/",
+  "publisher": "The Contrail",
+  "date": "2026-12-05",
+  "evidence": "Aviation news site reporting a Houthi statement; the threat is the group's own claim"
+ },
+ {
+  "id": "sa-riyadh-1206",
+  "race_id": "saudi",
+  "category": "Security",
+  "priority": "Critical",
+  "title": "Three drones aimed at Riyadh destroyed on 6 December",
+  "fact": "Coalition spokesman Major General Turki Al-Maliki said on 6 December that air defences intercepted and destroyed three Houthi drones launched toward the Riyadh area and a fourth aimed at the Southern Region. No casualties or damage were reported for the Riyadh interceptions.",
+  "implication": "Attacks on Riyadh have continued daily since 3 December and the coalition has announced a military response, so the threat to the venue city is not easing.",
+  "source": "https://www.arabnews.pk/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-southern-region-3009130",
+  "publisher": "Arab News",
+  "date": "2026-12-06",
+  "evidence": "Newspaper report of coalition statement"
+ },
+ {
+  "id": "hk-kyr-swimcolic",
+  "race_id": "hkir",
+  "category": "Field",
+  "priority": "Review",
+  "title": "Ka Ying Rising's final gallop brought forward to 7 December",
+  "fact": "David Hayes moved Ka Ying Rising's last serious gallop on the Sha Tin turf, under Zac Purton, forward to the morning of Monday 7 December to avoid forecast rain. Hayes described the 4 December episode as colic brought on in the pool, said the horse was comfortable again within about an hour and a half, and does not expect it to affect him; he will not swim before the race.",
+  "implication": "The checkpoint before declarations on 10 December is now Monday's gallop. A good report would close the question over the Sprint's headline runner.",
+  "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350595/International-rivals-land-as-Ka-Ying-Rising-gallops-toward-Sprint-three-peat",
+  "publisher": "The Standard",
+  "date": "2026-12-06",
+  "evidence": "Newspaper report"
+ },
+ {
+  "id": "hk-overseas-arrived",
+  "race_id": "hkir",
+  "category": "Field",
+  "priority": "Info",
+  "title": "All 28 overseas challengers in Hong Kong",
+  "fact": "The Standard reports that all 28 overseas horses for the four Group 1s are now in Hong Kong, with Japan's Durezza and Red Mon Reve the last to fly in. Five overseas sprinters will take on Ka Ying Rising and the Mile is expected to split seven local and seven international runners.",
+  "implication": "The travelling field is smaller than the 31 selected in late November, but the international raid is in place a week out, which supports the multi-market audience case.",
+  "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350595/International-rivals-land-as-Ka-Ying-Rising-gallops-toward-Sprint-three-peat",
+  "publisher": "The Standard",
+  "date": "2026-12-06",
+  "evidence": "Newspaper report"
+ },
+ {
+  "id": "sa-road-kentucky",
+  "race_id": "saudi",
+  "category": "Operations",
+  "priority": "Info",
+  "title": "Saudi 2000 Guineas added to the Road to the Kentucky Derby",
+  "fact": "The Jockey Club of Saudi Arabia announced on 6 December that the Saudi 2000 Guineas, a 1600m race at King Abdulaziz Racecourse on 8 January 2027, will offer Kentucky Derby qualifying points, and that the points for the Saudi Derby on 6 February 2027 have been increased.",
+  "implication": "The organiser is still building the programme around the published Saudi Cup dates and courting American three-year-old connections, a sign it plans to run as scheduled.",
+  "source": "https://jcsa.sa/en/news/20261206_road_kentucky",
+  "publisher": "Jockey Club of Saudi Arabia",
+  "date": "2026-12-06",
+  "evidence": "Official organiser"
  }
 ]
