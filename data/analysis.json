@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
  "races": {
   "hkir": {
    "verdict": "On track. The Sprint is now the headline act.",
-   "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December; he cantered the next day, his trainer does not expect it to affect him, and his final gallop was brought forward to 7 December. All 28 overseas challengers are in Hong Kong.",
+   "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December but breezed at Sha Tin on 7 December with no sign of it, and his trainer expects him to defend his title. All 28 overseas challengers are in Hong Kong.",
    "confidence": "High",
    "storylines": [
-    "Ka Ying Rising, rated 135, tries to become the first horse to win three Hong Kong Sprints after a colic scare on 4 December; his trainer expects him to run",
+    "Ka Ying Rising, rated 135, tries to become the first horse to win three Hong Kong Sprints; he came through his final breeze on 7 December after a colic scare on 4 December",
     "Romantic Warrior's farewell appearance after four Hong Kong Cups",
     "Benvenuto Cellini, the Breeders' Cup Turf winner, heads an Aidan O'Brien-led Vase raid",
     "Japan has gone three years without an HKIR win; its Sprint challenge includes Red Mon Reve, Pair Pollux, Puro Magic and Sound Moryana",
@@ -18,7 +18,7 @@
      "type": "opportunity",
      "category": "Audience",
      "title": "World's top-rated horse chasing a record",
-     "detail": "Ka Ying Rising is rated 135 and aims for an unprecedented third Hong Kong Sprint. He was treated for colic on 4 December but cantered the next morning; his trainer does not expect it to affect him and brought his final gallop forward to 7 December. A clear hero story travels well into markets that do not follow Hong Kong racing week to week.",
+     "detail": "Ka Ying Rising is rated 135 and aims for an unprecedented third Hong Kong Sprint. He was treated for colic on 4 December, breezed at Sha Tin under Zac Purton on 7 December with no sign of it, and his trainer expects him to run. A clear hero story travels well into markets that do not follow Hong Kong racing week to week.",
      "likelihood": 4,
      "impact": 4,
      "trend": "stable",
@@ -28,7 +28,8 @@
       "hk-kyr-colic",
       "hk-kyr-canter",
       "hk-kyr-gallop",
-      "hk-kyr-swimcolic"
+      "hk-kyr-swimcolic",
+      "hk-kyr-breeze-1207"
      ]
     },
     {
@@ -120,21 +121,21 @@
     {
      "name": "Downside",
      "likelihood": "Unlikely",
-     "text": "Ka Ying Rising is withdrawn late. The Sprint loses its hook and the meeting has no single headline horse."
+     "text": "Ka Ying Rising suffers a late setback before or at declarations. The Sprint loses its hook and the meeting has no single headline horse."
     }
    ],
    "triggers": [
-    "Ka Ying Rising's final gallop on 7 December is cut short or postponed, or he is declared a doubtful runner",
+    "Ka Ying Rising is not declared for the Sprint on 10 December, or a vet report flags a problem",
     "Final fields are confirmed with fewer than eight overseas runners in the Cup",
     "Hong Kong Observatory issues an amber rainstorm warning for raceday"
    ],
    "prepare": [
-    "Build trailers around the Sprint treble attempt, with a fallback cut ready until Ka Ying Rising is declared on 10 December",
+    "Build trailers around the Sprint treble attempt, keeping a fallback cut until Ka Ying Rising is declared on 10 December",
     "Offer UK and Irish partners a Vase-led Sunday morning package",
     "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
     "Clear G.E.M. performance rights before cutting any music content"
    ],
-   "reviewed": "2026-12-06"
+   "reviewed": "2026-12-07"
   },
   "pegasus": {
    "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
@@ -248,11 +249,11 @@
     "Watch invitations in early January for horses that would normally go to Riyadh",
     "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
    ],
-   "reviewed": "2026-12-06"
+   "reviewed": "2026-12-07"
   },
   "saudi": {
    "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, and the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December. On 5 December the Houthis told airlines Saudi airspace was unsafe. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
    "confidence": "Low",
    "storylines": [
     "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
@@ -265,7 +266,7 @@
      "type": "risk",
      "category": "Security",
      "title": "Active threat to Riyadh and its airport",
-     "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and the coalition reported three drones aimed at Riyadh destroyed on 6 December.",
+     "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower; on 6 December the coalition reported drones aimed at Riyadh destroyed, and Civil Defense said a drone struck an office tower, causing limited damage and no injuries.",
      "likelihood": 4,
      "impact": 5,
      "trend": "rising",
@@ -276,7 +277,8 @@
       "sa-riyadh-debris-1203",
       "sa-riyadh-1204",
       "sa-riyadh-1205",
-      "sa-riyadh-1206"
+      "sa-riyadh-1206",
+      "sa-riyadh-tower-1206"
      ]
     },
     {
@@ -415,7 +417,7 @@
     "Set go and no-go checkpoints at 8 January and 22 January",
     "Prepare a schedule-swap offer for partners in case the meeting moves"
    ],
-   "reviewed": "2026-12-06"
+   "reviewed": "2026-12-07"
   },
   "cheltenham": {
    "verdict": "Recovering, with a calendar gift on Wednesday.",
@@ -527,7 +529,7 @@
     "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
     "Begin weather screening on 1 March"
    ],
-   "reviewed": "2026-12-06"
+   "reviewed": "2026-12-07"
   },
   "dubai": {
    "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
@@ -640,7 +642,7 @@
     "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
     "Track overseas entries after Super Saturday on 27 February"
    ],
-   "reviewed": "2026-12-06"
+   "reviewed": "2026-12-07"
   },
   "national": {
    "verdict": "The largest audience on the slate, up against the Masters.",
@@ -738,7 +740,7 @@
     "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
     "Build an I Am Maximus treble trailer once he is entered"
    ],
-   "reviewed": "2026-12-06"
+   "reviewed": "2026-12-07"
   }
  }
 }
