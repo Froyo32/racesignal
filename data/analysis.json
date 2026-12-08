@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
  "races": {
   "hkir": {
@@ -81,7 +81,8 @@
      "trend": "stable",
      "evidence": [
       "hk-fields",
-      "hk-voyage"
+      "hk-voyage",
+      "hk-docklands"
      ]
     },
     {
@@ -135,7 +136,7 @@
     "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
     "Clear G.E.M. performance rights before cutting any music content"
    ],
-   "reviewed": "2026-12-07"
+   "reviewed": "2026-12-08"
   },
   "pegasus": {
    "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
@@ -249,7 +250,7 @@
     "Watch invitations in early January for horses that would normally go to Riyadh",
     "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
    ],
-   "reviewed": "2026-12-07"
+   "reviewed": "2026-12-08"
   },
   "saudi": {
    "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
@@ -278,7 +279,8 @@
       "sa-riyadh-1204",
       "sa-riyadh-1205",
       "sa-riyadh-1206",
-      "sa-riyadh-tower-1206"
+      "sa-riyadh-tower-1206",
+      "sa-retaliation-1207"
      ]
     },
     {
@@ -417,7 +419,7 @@
     "Set go and no-go checkpoints at 8 January and 22 January",
     "Prepare a schedule-swap offer for partners in case the meeting moves"
    ],
-   "reviewed": "2026-12-07"
+   "reviewed": "2026-12-08"
   },
   "cheltenham": {
    "verdict": "Recovering, with a calendar gift on Wednesday.",
@@ -427,7 +429,8 @@
     "Gaelic Warrior defends the Gold Cup as a short-priced favourite; Henderson's Jango Baie, runner-up in the Gold Cup, is out for the season",
     "Ladies Day on St Patrick's Day",
     "Irish trainers' continued dominance",
-    "Whether the crowd recovery holds after 2026"
+    "Whether the crowd recovery holds after 2026",
+    "The DPD Cheltenham Festival: the first edition under a title sponsor"
    ],
    "factors": [
     {
@@ -465,6 +468,18 @@
      "evidence": [
       "ch-6n",
       "ch-ucl"
+     ]
+    },
+    {
+     "type": "opportunity",
+     "category": "Commercial",
+     "title": "First title sponsor from 2027",
+     "detail": "DPD becomes the Festival's first naming-rights partner from 2027 in a multi-year deal, as The DPD Cheltenham Festival. Terms were not disclosed.",
+     "likelihood": 5,
+     "impact": 2,
+     "trend": "rising",
+     "evidence": [
+      "ch-dpd"
      ]
     },
     {
@@ -529,7 +544,7 @@
     "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
     "Begin weather screening on 1 March"
    ],
-   "reviewed": "2026-12-07"
+   "reviewed": "2026-12-08"
   },
   "dubai": {
    "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
@@ -581,12 +596,13 @@
      "type": "risk",
      "category": "Security",
      "title": "Regional escalation",
-     "detail": "FCDO warns that attacks across the region are possible at short notice and that falling debris from interceptions is the main danger in the UAE.",
+     "detail": "FCDO warns that attacks across the region are possible at short notice and that falling debris from interceptions is the main danger in the UAE. Tankers were struck off Fujairah and Khor Fakkan from 4 December, the conflict's closest approach to the UAE this winter.",
      "likelihood": 3,
      "impact": 4,
-     "trend": "stable",
+     "trend": "rising",
      "evidence": [
-      "du-fcdo"
+      "du-fcdo",
+      "du-tankers-1205"
      ]
     },
     {
@@ -642,7 +658,7 @@
     "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
     "Track overseas entries after Super Saturday on 27 February"
    ],
-   "reviewed": "2026-12-07"
+   "reviewed": "2026-12-08"
   },
   "national": {
    "verdict": "The largest audience on the slate, up against the Masters.",
@@ -740,7 +756,7 @@
     "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
     "Build an I Am Maximus treble trailer once he is entered"
    ],
-   "reviewed": "2026-12-07"
+   "reviewed": "2026-12-08"
   }
  }
 }

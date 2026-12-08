@@ -72,5 +72,20 @@
    "Confirmed without change: racingnews.co.nz 7 December report (breezed at Sha Tin early Monday 7 December, mild swim-related colic on Friday 4 December, Purton happy and no concerns, kept out of the pool until after the race, Hayes has no concerns about him defending the Sprint on 13 December); aa.com.tr 4149837, published 6 December (Civil Defense: drone struck a Riyadh office tower, 'limited material damage', no injuries; coalition intercepted and destroyed a drone toward the Riyadh region on Sunday; Saree claimed Al Faisaliah Tower); anews.com.tr republication. Forecasts: hkir-c2 99-3-1=95 (1-point move), hkir-f3 78-1=77 (2-point move); history, question, criteria, logged and base unchanged. No rating changes; risk scores identical on both versions (saudi 96, hkir 24). FCDO Saudi and UAE pages unchanged since 18 November per the page watch. Snapshots, notes, outcomes, racecards, markets and the history archive untouched.",
    "Read through the audit fetcher (fetch/2026-12-07): racingnews.co.nz Ka Ying Rising gallop report, aa.com.tr 4149837, anews.com.tr 7 December republication. The review saved no extracts for either new source, and direct fetching was unavailable in this run."
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "branch": "review/2026-12-08",
+  "verdict": "approved with changes",
+  "checked": 10,
+  "issues": [
+   "Riyadh reprisals (dawn.com 2049766): strikes on 7 December, nine killed per Houthi media/Saba, AFP, Al Faisaliah Tower and the work-from-home detail all confirmed; the claim that the Houthis framed the tower strike as retaliation for a Saudi raid on Sanaa is not on the extracts (earlier seed only records a conditional threat by Saree). Implication reworded to that verified threat.",
+   "UAE tankers (marinelink.com 544832): Reuters, Marisks, six possible attacks in about 48 hours, Desh Viraat hit on 5 December, 33 crew safe all confirmed, but the window was stated as running 'from 5 December'; the page says 48 hours to late Sunday 6 December. Reworded in the seed fact and change log.",
+   "UAE tankers supporting link (arabnews.pk 3009065): now redirects to 'Iran's Guards say five tankers catch fire in Hormuz Strait' and does not credit AFP; it does carry UKMTO accounts for 4 and 5 December. Relabelled with the final URL.",
+   "Docklands (thestandard.com.hk 350662): the page is dated 7 December, not undated as the review said; 1,200m gallop under Hollie Doyle and the lame-on-race-morning Jockey Club Cup scratch confirmed, but Eustace's 'see how he pulls up' remark and the exact gallop date were not found. Replaced with the page's own Eustace line (clearing his lungs) and the 7 December report date.",
+   "Lead story (DPD title sponsor): confirmed on the Jockey Club release and Sporting Life (published 8 December), including multi-year, from 2027 and the DPD Liverpool Hurdle at the Grand National meeting; no fee or term on either page. The Riyadh reprisals are a reasonable alternative lead for the highest-risk meeting but changed no rating, so the choice stands.",
+   "Confirmed without change: no rating moves; risk scores identical on both versions (hkir 24, pegasus 30, saudi 96, cheltenham 39, dubai 53, national 39); new Cheltenham opportunity factor does not affect risk. Dubai trend stable to rising is supported by the tanker reports. FCDO Saudi and UAE extracts unchanged (content hash changed but word count and every extract identical). Forecasts, snapshots, notes, outcomes, racecards, markets and the history archive untouched. No relative time phrases or client-name mentions.",
+   "Read through the audit fetcher (fetch/2026-12-08): dawn.com 2049766, nation.com.pk 8 December report, marinelink.com 544832, arabnews.pk 3009065, thestandard.com.hk 350662, sportinglife.com 235919, Jockey Club DPD release (further terms). Direct fetching was unavailable in this run."
+  ]
  }
 ]

@@ -173,5 +173,44 @@
   "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch.",
   "kind": "review",
   "audit": "approved"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": "cheltenham",
+  "summary": "Added the Jockey Club announcement that DPD becomes the Festival's first naming-rights partner from 2027, as The DPD Cheltenham Festival, with a new commercial opportunity factor; risk rating unchanged.",
+  "kind": "evidence",
+  "source": "https://www.thejockeyclub.co.uk/cheltenham/media/press-releases/2026/12/the-uks-leading-premium-parcel-delivery-company-dpd-to-become-first-ever-title-sponsor-of-the-cheltenham-festival/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": "saudi",
+  "summary": "Added AFP's report that Saudi air strikes in Yemen on 7 December followed the 6 December drone strike on Al Faisaliah Tower, with nine killed according to Houthi media; the threat factor already sits at likelihood 4, impact 5 and rising, so ratings and forecasts are unchanged. FCDO still advises against all but essential travel.",
+  "kind": "evidence",
+  "source": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+  "audit": "amended: removed the unsupported claim that the Houthis framed the tower strike as retaliation for a Sanaa raid; the rest confirmed on Dawn"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": "dubai",
+  "summary": "Added Reuters' report of up to six possible tanker attacks off Fujairah, Khor Fakkan and Dibba within about 48 hours to 6 December; regional escalation trend moved from stable to rising, ratings unchanged because Dubai, its airports and FCDO advice on the UAE are unaffected.",
+  "kind": "evidence",
+  "source": "https://www.marinelink.com/news/six-possible-tanker-attacks-off-uae-raise-544832",
+  "audit": "amended: the 48-hour window was misdated as starting 5 December, and the supporting Arab News link was relabelled (the page does not credit AFP and now redirects to a new headline)"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": "hkir",
+  "summary": "Recorded that Hong Kong Cup runner Docklands galloped at Sha Tin, reported on 7 December, after lameness kept him out of the Jockey Club Cup in November; ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350662/Hong-Kong-International-Races-trackwork-Sir-Delius-sharpens-up-for-Hong-Kong-Cup-as-Docklands-returns-to-work-at-Sha-Tin",
+  "audit": "amended: the trainer's 'see how he pulls up' remark and the 7 December gallop date are not confirmed on the page; replaced with the page's own account and the page's 7 December date"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": null,
+  "summary": "Daily review: Pegasus World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE read through the source fetcher and unchanged.",
+  "kind": "review",
+  "audit": "approved"
  }
 ]
