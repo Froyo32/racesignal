@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:52:47+00:00",
+ "generated_at": "2026-12-09T13:33:18+00:00",
  "meeting": {
   "id": "saudi",
   "name": "Saudi Cup",
@@ -40,7 +40,7 @@
   }
  },
  "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
- "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+ "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
  "scores": {
   "risk": 96,
   "opportunity": 23,
@@ -83,6 +83,11 @@
      "label": "Jockey Club of Saudi Arabia still racing every weekend and listing 5 and 6 February",
      "effect": 3,
      "evidence_id": null
+    },
+    {
+     "label": "Kingdom Tower in central Riyadh hit on 9 December, 13 injured, after a public Houthi warning",
+     "effect": -3,
+     "evidence_id": "sa-kingdomtower-1209"
     }
    ],
    "triggers": [
@@ -112,13 +117,18 @@
      "date": "2026-12-06",
      "p": 78,
      "note": "Small cut: attacks on Riyadh continuing daily and the Houthis have now threatened civil aviation."
+    },
+    {
+     "date": "2026-12-09",
+     "p": 75,
+     "note": "Small cut: a publicly named Riyadh landmark was hit with 13 injured, more than in any earlier Riyadh attack in the site's evidence."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 78,
+   "p": 75,
    "first": 80,
    "change_7d": null,
    "brier": null,
