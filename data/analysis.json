@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
  "races": {
   "hkir": {
@@ -136,7 +136,7 @@
     "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
     "Clear G.E.M. performance rights before cutting any music content"
    ],
-   "reviewed": "2026-12-08"
+   "reviewed": "2026-12-09"
   },
   "pegasus": {
    "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
@@ -250,11 +250,11 @@
     "Watch invitations in early January for horses that would normally go to Riyadh",
     "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
    ],
-   "reviewed": "2026-12-08"
+   "reviewed": "2026-12-09"
   },
   "saudi": {
    "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
    "confidence": "Low",
    "storylines": [
     "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
@@ -267,8 +267,8 @@
      "type": "risk",
      "category": "Security",
      "title": "Active threat to Riyadh and its airport",
-     "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower; on 6 December the coalition reported drones aimed at Riyadh destroyed, and Civil Defense said a drone struck an office tower, causing limited damage and no injuries.",
-     "likelihood": 4,
+     "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and on 6 December a drone struck another office tower, causing limited damage and no injuries. The coalition reported a ballistic missile aimed at Riyadh intercepted late on 7 December. On 9 December a projectile hit the Kingdom Tower, injuring 13 people, a day after the Houthis publicly named the building as a target. Attacks on the capital are now reported on most days.",
+     "likelihood": 5,
      "impact": 5,
      "trend": "rising",
      "evidence": [
@@ -280,7 +280,9 @@
       "sa-riyadh-1205",
       "sa-riyadh-1206",
       "sa-riyadh-tower-1206",
-      "sa-retaliation-1207"
+      "sa-retaliation-1207",
+      "sa-riyadh-1207",
+      "sa-kingdomtower-1209"
      ]
     },
     {
@@ -326,7 +328,7 @@
      "type": "risk",
      "category": "Logistics",
      "title": "Flight access",
-     "detail": "Several carriers have kept Riyadh suspended into 2027: British Airways until 11 January, Cathay Pacific until 31 January and Philippine Airlines until 28 February, with Emirates' Dubai to Riyadh passenger service still suspended. On 5 December the Houthis told airlines Saudi airspace was unsafe outside Mecca and Medina. EASA's Gulf advisory runs into late January.",
+     "detail": "Several carriers have kept Riyadh suspended into 2027: British Airways until 11 January, Cathay Pacific until 31 January and Philippine Airlines until 28 February, with Emirates' Dubai to Riyadh passenger service still suspended and IndiGo's Riyadh flights suspended to 31 December. On 5 December the Houthis told airlines Saudi airspace was unsafe outside Mecca and Medina. EASA's Gulf advisory runs into late January.",
      "likelihood": 4,
      "impact": 3,
      "trend": "rising",
@@ -334,7 +336,8 @@
       "sa-airlines",
       "g-easa",
       "sa-kkia-claim",
-      "sa-airspace-warning"
+      "sa-airspace-warning",
+      "sa-riyadh-1207"
      ]
     },
     {
@@ -419,7 +422,7 @@
     "Set go and no-go checkpoints at 8 January and 22 January",
     "Prepare a schedule-swap offer for partners in case the meeting moves"
    ],
-   "reviewed": "2026-12-08"
+   "reviewed": "2026-12-09"
   },
   "cheltenham": {
    "verdict": "Recovering, with a calendar gift on Wednesday.",
@@ -544,7 +547,7 @@
     "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
     "Begin weather screening on 1 March"
    ],
-   "reviewed": "2026-12-08"
+   "reviewed": "2026-12-09"
   },
   "dubai": {
    "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
@@ -658,7 +661,7 @@
     "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
     "Track overseas entries after Super Saturday on 27 February"
    ],
-   "reviewed": "2026-12-08"
+   "reviewed": "2026-12-09"
   },
   "national": {
    "verdict": "The largest audience on the slate, up against the Masters.",
@@ -756,7 +759,7 @@
     "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
     "Build an I Am Maximus treble trailer once he is entered"
    ],
-   "reviewed": "2026-12-08"
+   "reviewed": "2026-12-09"
   }
  }
 }
