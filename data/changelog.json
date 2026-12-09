@@ -212,5 +212,36 @@
   "summary": "Daily review: Pegasus World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE read through the source fetcher and unchanged.",
   "kind": "review",
   "audit": "approved"
+ },
+ {
+  "date": "2026-12-09",
+  "race_id": "saudi",
+  "summary": "Added the projectile strike on Riyadh's Kingdom Tower on 9 December, which injured 13 a day after the Houthis publicly named it as a target, to the Riyadh threat factor; its likelihood stays at 4. Saudi Cup run-as-scheduled forecast cut from 78 to 75.",
+  "kind": "evidence",
+  "source": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+  "audit": "amended: proposed likelihood rise from 4 to 5 (risk 96 to 98) reverted as an overreaction; it rested on general-media reports with no official or racing-press confirmation and FCDO advice is unchanged"
+ },
+ {
+  "date": "2026-12-09",
+  "race_id": "saudi",
+  "summary": "Added the coalition's report of a ballistic missile aimed at Riyadh intercepted late on 7 December and IndiGo's extension of its Riyadh and Dammam suspension to 31 December to the flight access factor; that factor's rating is unchanged.",
+  "kind": "evidence",
+  "source": "https://thedefensepost.com/2026/12/08/saudi-coalition-downed-houthi-missile/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-09",
+  "race_id": "hkir",
+  "summary": "Market: Hong Kong Cup prices dated 7 December, with Minnie Hauk in from 8.5 to 6.5 after switching from the Vase to the Cup; risk ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.bets.com.au/horse-racing/group-1-races/hong-kong-cup-betting-odds-20261123-0006/",
+  "audit": "amended: Hong Kong Sprint quotes removed (no date for the prices on the page, and Crimson Flash and Sound Moryana at 34 not found); unverified race-times sentence removed"
+ },
+ {
+  "date": "2026-12-09",
+  "race_id": null,
+  "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch on 9 December.",
+  "kind": "review",
+  "audit": "approved"
  }
 ]

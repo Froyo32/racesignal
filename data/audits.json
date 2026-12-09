@@ -87,5 +87,19 @@
    "Confirmed without change: no rating moves; risk scores identical on both versions (hkir 24, pegasus 30, saudi 96, cheltenham 39, dubai 53, national 39); new Cheltenham opportunity factor does not affect risk. Dubai trend stable to rising is supported by the tanker reports. FCDO Saudi and UAE extracts unchanged (content hash changed but word count and every extract identical). Forecasts, snapshots, notes, outcomes, racecards, markets and the history archive untouched. No relative time phrases or client-name mentions.",
    "Read through the audit fetcher (fetch/2026-12-08): dawn.com 2049766, nation.com.pk 8 December report, marinelink.com 544832, arabnews.pk 3009065, thestandard.com.hk 350662, sportinglife.com 235919, Jockey Club DPD release (further terms). Direct fetching was unavailable in this run."
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "branch": "review/2026-12-09",
+  "verdict": "approved with changes",
+  "checked": 12,
+  "issues": [
+   "Riyadh threat likelihood raised from 4 to 5 on the 9 December Kingdom Tower strike (aljazeera.com, houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site): overreaction, reverted. The strike itself is confirmed (13 injured, seven Saudis and six foreign residents per Civil Defence; two ballistic missiles intercepted; Saree's Tuesday evacuation warning; Olaya district; emergency alert then all-clear) and corroborated by NBC/Reuters, Asharq Al-Awsat and Gulf News search results, but every source is general media, no official or racing-press confirmation was found, and the FCDO Saudi page is unchanged. The 24 November tower attack with 11 injured was already known when the rating was set at 4. Risk stays at 96 (the proposed 98 was computed correctly). Evidence, factor detail and the 78 to 75 forecast cut (95-12-2-6+3-3=75, history kept) are kept.",
+   "'The worst casualty incident in Riyadh this winter' (seed implication, forecast note, lead 'why') is not on the page and earlier casualty counts are not all known; reworded to 'more injuries than any earlier Riyadh attack in the site's evidence (11 on 24 November)'. Lead 'why' also said RaceSignal now rates the threat at the top of its scale; removed with the revert.",
+   "Hong Kong Sprint quotes (bets.com.au 20261123-0005) dated 5 December: the page carries a 4 December publication date and no date for when the prices were correct, and Crimson Flash and Sound Moryana at 34 are not on the page ('$34' not found). All six quotes removed. Ka Ying Rising 1.04, Raging Blizzard and Puro Magic 16 and Fast Network 19 are on the page and can be re-added once a price date is confirmed.",
+   "HKIR change log: 'official race times were published on 7 December' rests on a Jockey Club page the reviewer could not open; sentence removed.",
+   "Confirmed without change: Hong Kong Cup quotes (bets.com.au 20261123-0006, published 7 December 2026): Map Of Stars and Zaydann 4.8, Almaqam 5, Sir Delius 6.5, Minnie Hauk 6.5 after switching from the Vase. The Defense Post 8 December report: ballistic missile aimed at Riyadh intercepted late Monday 7 December, blast heard after a warning was issued and lifted, IndiGo Riyadh and Dammam suspension to 31 December. FCDO Saudi Arabia and UAE extracts match earlier checks. Lead story is recent, verified and matched to sa-kingdomtower-1209, and is the most important story of the day. No changes to snapshots, notes, outcomes, racecards, base rates or the history archive; no relative time phrases or client-name mentions.",
+   "Read through the audit fetcher (fetch/2026-12-09): aljazeera.com Kingdom Tower report (further terms), thedefensepost.com 8 December report (further terms), bets.com.au Hong Kong Sprint and Hong Kong Cup pages. Direct fetching was unavailable in this run."
+  ]
  }
 ]
