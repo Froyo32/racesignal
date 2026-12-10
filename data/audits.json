@@ -101,5 +101,20 @@
    "Confirmed without change: Hong Kong Cup quotes (bets.com.au 20261123-0006, published 7 December 2026): Map Of Stars and Zaydann 4.8, Almaqam 5, Sir Delius 6.5, Minnie Hauk 6.5 after switching from the Vase. The Defense Post 8 December report: ballistic missile aimed at Riyadh intercepted late Monday 7 December, blast heard after a warning was issued and lifted, IndiGo Riyadh and Dammam suspension to 31 December. FCDO Saudi Arabia and UAE extracts match earlier checks. Lead story is recent, verified and matched to sa-kingdomtower-1209, and is the most important story of the day. No changes to snapshots, notes, outcomes, racecards, base rates or the history archive; no relative time phrases or client-name mentions.",
    "Read through the audit fetcher (fetch/2026-12-09): aljazeera.com Kingdom Tower report (further terms), thedefensepost.com 8 December report (further terms), bets.com.au Hong Kong Sprint and Hong Kong Cup pages. Direct fetching was unavailable in this run."
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "branch": "review/2026-12-10",
+  "verdict": "approved with changes",
+  "checked": 14,
+  "issues": [
+   "HKIR broadcast window moved to a 14:10 provisional start from the Jockey Club event page (campaigns.hkjc.com/racing-event-hub-hkir/en/): the page returned HTTP 403 to the audit fetcher and the review's own fetch never ran, so the time is unconfirmed. Window reverted to the 14:00 estimate, hk-hub-times evidence removed, change log entry marked reverted.",
+   "'No withdrawals were reported' (hk-draw-1210 fact, key date note, HKIR change log) is not on the SCMP draw report (scmp.com 3377560; 'withdraw' and 'scratch' not found); removed.",
+   "Colic recovery was attributed to David Hayes in the lead, seed, summary and forecast driver, but the 'without any issues' line is the reporter's; Hayes is quoted only as saying the horse had 'a perfect week'. Attribution corrected.",
+   "Forecast history note 'with three days to go' and lead 'Thursday's barrier draw' are relative time phrases; replaced with dates.",
+   "Daily review change log entry cited the UAE's condemnation of the 9 December Kingdom Tower strike with no source; clause removed. FCDO Saudi 18 November date confirmed by the page watch.",
+   "Confirmed without change: SCMP 3377560 (published 10 December 2026): Ka Ying Rising barrier 6, Puro Magic gate 5, Tuco Salamanca inside, Benvenuto Cellini 5 in the Vase, Voyage Bubble 13 in the Cup, Galaxy Patch 14 in the Mile, colic scare after swimming then 'perfect week'. SCMP 3377578 (published 10 December 2026): Map Of Stars barrier 10 under James Doyle, Zaydann 9 under Mickael Barzalona, Graffard can't split them, firm ground to suit Map Of Stars. Sporting Life (published 20 November 2026): Townend named 2027 Grand National ambassador, I Am Maximus targeted again, Red Rum 50th anniversary. Forecast hkir-c2 99-2+0=97, a 2-point move, earlier history, question, criteria, logged and base unchanged. No rating changes; recomputed risk scores unchanged on both versions (hkir 24, pegasus 30, saudi 96, cheltenham 39, dubai 53, national 39). Removal of the 25 November key date follows the 14-day rule. No changes to snapshots, notes, outcomes, racecards, base rates, market quotes or the history archive; lead story is recent, verified and matched to hk-draw-1210.",
+   "Read through the audit fetcher (fetch/2026-12-10): scmp.com 3377560 (draw report, two passes for barrier and colic terms), scmp.com 3377578 (Graffard report, barrier terms), campaigns.hkjc.com HKIR event hub (HTTP 403). Direct fetching was unavailable in this run."
+  ]
  }
 ]

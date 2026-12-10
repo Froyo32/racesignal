@@ -243,5 +243,36 @@
   "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch on 9 December.",
   "kind": "review",
   "audit": "approved"
+ },
+ {
+  "date": "2026-12-10",
+  "race_id": "hkir",
+  "summary": "Recorded the 10 December barrier draw: Ka Ying Rising drew 6 in the Sprint with the South China Morning Post reporting no after-effects of the colic scare, Benvenuto Cellini 5 in the Vase and Voyage Bubble 13 in the Cup; the forecast that he starts Sprint favourite rises from 95 to 97 and risk ratings are unchanged.",
+  "kind": "field",
+  "source": "https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir",
+  "audit": "amended: 'no withdrawals reported' removed (not on the page); colic recovery attributed to the SCMP report, with Hayes quoted on a perfect week; 'three days to go' removed from the forecast note; lead 'Thursday's' replaced with the date"
+ },
+ {
+  "date": "2026-12-10",
+  "race_id": "hkir",
+  "summary": "Broadcast window start moved from an estimated 14:00 to 14:10 local, the provisional HKIR start listed on the Jockey Club's event page; individual race times are not yet published, so the window stays unconfirmed and no racecard is filed.",
+  "kind": "dates",
+  "source": "https://campaigns.hkjc.com/racing-event-hub-hkir/en/",
+  "audit": "reverted: the Jockey Club event page returned HTTP 403 to the audit fetcher and was not fetched for the review, so the 14:10 provisional start could not be confirmed; window kept at the 14:00 estimate and the hk-hub-times evidence item removed"
+ },
+ {
+  "date": "2026-12-10",
+  "race_id": "national",
+  "summary": "Added Aintree's appointment of Paul Townend as 2027 Grand National ambassador, with I Am Maximus again targeted at the race, as evidence for the treble-attempt factor; ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.sportinglife.com/racing/news/paul-townend-unveiled-as-ambassador-for-2027-grand-national/235565",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-10",
+  "race_id": null,
+  "summary": "Daily review: Saudi Cup, Pegasus World Cup, Cheltenham Festival and Dubai World Cup checked with no material change; FCDO advice for Saudi Arabia still dated 18 November.",
+  "kind": "review",
+  "audit": "amended: unsourced clause on the UAE's condemnation of the Kingdom Tower strike removed; FCDO 18 November date confirmed by the page watch"
  }
 ]
