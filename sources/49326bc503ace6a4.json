@@ -1,12 +1,17 @@
 {
  "url": "https://scmp.com/sport/racing/article/3377578/francis-henri-graffard-cant-split-map-stars-and-zaydann-he-eyes-first-hong-kong-win",
- "fetched": "2026-12-10T11:44:56+00:00",
+ "fetched": "2026-12-10T13:18:28+00:00",
  "check": [
+  "10",
   "Barzalona",
   "Doyle",
   "Map Of Stars",
   "Zaydann",
-  "firm"
+  "barrier",
+  "draw",
+  "firm",
+  "gate",
+  "nine"
  ],
  "http_status": 200,
  "final_url": "https://www.scmp.com/sport/racing/article/3377578/francis-henri-graffard-cant-split-map-stars-and-zaydann-he-eyes-first-hong-kong-win",
@@ -16,6 +21,18 @@
  "words": 1102,
  "content_hash": "38f494ab32f1ba82",
  "extracts": [
+  {
+   "term": "10",
+   "text": "on Thursday, December 10, 2026 7:00 PM"
+  },
+  {
+   "term": "10",
+   "text": "Graffard was pleased with Map Of Stars’ draw in barrier 10, but he was hoping for a better draw than nine for Zaydann."
+  },
+  {
+   "term": "10",
+   "text": "Zaydann has made a smart impression in his limited career to date with five wins from 10 starts."
+  },
   {
    "term": "Barzalona",
    "text": "James Doyle will ride Map Of Stars, while Mickael Barzalona again rides Zaydann."
@@ -49,8 +66,8 @@
    "text": "Graffard has strong representation in the HK$40 million feature, with Map Of Stars and Zaydann coming off Group One seconds in the Breeders’ Cup Turf (2,400m) in America and Bahrain International Trophy (2,000m) respectively."
   },
   {
-   "term": "firm",
-   "text": "Graffard said Map Of Stars has improved since his fast-finishing Breeders’ Cup Turf performance and will be better suited by the firm ground at Sha Tin."
+   "term": "barrier",
+   "text": "(same sentence as an earlier extract) Graffard was pleased with Map Of Stars’ draw in barrier 10, but he was hoping for a better draw than nine for Zaydann."
   }
  ]
 }
