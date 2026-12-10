@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:59:08+00:00",
+  "generated_at": "2026-12-10T13:32:03+00:00",
   "score_history": {
     "2026-12-01": {
       "hkir": {
@@ -507,6 +507,37 @@
       "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch on 9 December.",
       "kind": "review",
       "audit": "approved"
+    },
+    {
+      "date": "2026-12-10",
+      "race_id": "hkir",
+      "summary": "Recorded the 10 December barrier draw: Ka Ying Rising drew 6 in the Sprint with the South China Morning Post reporting no after-effects of the colic scare, Benvenuto Cellini 5 in the Vase and Voyage Bubble 13 in the Cup; the forecast that he starts Sprint favourite rises from 95 to 97 and risk ratings are unchanged.",
+      "kind": "field",
+      "source": "https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir",
+      "audit": "amended: 'no withdrawals reported' removed (not on the page); colic recovery attributed to the SCMP report, with Hayes quoted on a perfect week; 'three days to go' removed from the forecast note; lead 'Thursday's' replaced with the date"
+    },
+    {
+      "date": "2026-12-10",
+      "race_id": "hkir",
+      "summary": "Broadcast window start moved from an estimated 14:00 to 14:10 local, the provisional HKIR start listed on the Jockey Club's event page; individual race times are not yet published, so the window stays unconfirmed and no racecard is filed.",
+      "kind": "dates",
+      "source": "https://campaigns.hkjc.com/racing-event-hub-hkir/en/",
+      "audit": "reverted: the Jockey Club event page returned HTTP 403 to the audit fetcher and was not fetched for the review, so the 14:10 provisional start could not be confirmed; window kept at the 14:00 estimate and the hk-hub-times evidence item removed"
+    },
+    {
+      "date": "2026-12-10",
+      "race_id": "national",
+      "summary": "Added Aintree's appointment of Paul Townend as 2027 Grand National ambassador, with I Am Maximus again targeted at the race, as evidence for the treble-attempt factor; ratings unchanged.",
+      "kind": "evidence",
+      "source": "https://www.sportinglife.com/racing/news/paul-townend-unveiled-as-ambassador-for-2027-grand-national/235565",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-10",
+      "race_id": null,
+      "summary": "Daily review: Saudi Cup, Pegasus World Cup, Cheltenham Festival and Dubai World Cup checked with no material change; FCDO advice for Saudi Arabia still dated 18 November.",
+      "kind": "review",
+      "audit": "amended: unsourced clause on the UAE's condemnation of the Kingdom Tower strike removed; FCDO 18 November date confirmed by the page watch"
     }
   ],
   "stories": [
@@ -647,6 +678,24 @@
       "latest": "2026-12-10"
     },
     {
+      "id": "story-hk-draw-1210",
+      "race_id": "hkir",
+      "lead": "hk-draw-1210",
+      "members": [
+        "hk-draw-1210"
+      ],
+      "latest": "2026-12-10"
+    },
+    {
+      "id": "story-hk-cup-draw-1210",
+      "race_id": "hkir",
+      "lead": "hk-cup-draw-1210",
+      "members": [
+        "hk-cup-draw-1210"
+      ],
+      "latest": "2026-12-10"
+    },
+    {
       "id": "story-93d52727bff7f3ecbdfb",
       "race_id": "dubai",
       "lead": "93d52727bff7f3ecbdfb",
@@ -715,7 +764,8 @@
       "race_id": "hkir",
       "lead": "watch-de45beb3828d48e75e",
       "members": [
-        "watch-de45beb3828d48e75e"
+        "watch-de45beb3828d48e75e",
+        "68273fbeceee0be96bf2"
       ],
       "latest": "2026-12-09"
     },
@@ -1015,20 +1065,20 @@
       "latest": "2026-12-08"
     },
     {
-      "id": "story-ab7737bb82658e8bdc60",
-      "race_id": "cheltenham",
-      "lead": "ab7737bb82658e8bdc60",
-      "members": [
-        "ab7737bb82658e8bdc60"
-      ],
-      "latest": "2026-12-08"
-    },
-    {
       "id": "story-c8b6013db694806b3e06",
       "race_id": "saudi",
       "lead": "c8b6013db694806b3e06",
       "members": [
         "c8b6013db694806b3e06"
+      ],
+      "latest": "2026-12-08"
+    },
+    {
+      "id": "story-ab7737bb82658e8bdc60",
+      "race_id": "cheltenham",
+      "lead": "ab7737bb82658e8bdc60",
+      "members": [
+        "ab7737bb82658e8bdc60"
       ],
       "latest": "2026-12-08"
     },
@@ -1615,11 +1665,38 @@
       "latest": "2026-12-05"
     },
     {
+      "id": "story-6e2db3cdb35e2ba8fe4b",
+      "race_id": "cheltenham",
+      "lead": "6e2db3cdb35e2ba8fe4b",
+      "members": [
+        "6e2db3cdb35e2ba8fe4b"
+      ],
+      "latest": "2026-12-05"
+    },
+    {
       "id": "story-c8ad25962a10b674484d",
       "race_id": "pegasus",
       "lead": "c8ad25962a10b674484d",
       "members": [
         "c8ad25962a10b674484d"
+      ],
+      "latest": "2026-12-05"
+    },
+    {
+      "id": "story-922a6fff02356503de57",
+      "race_id": "pegasus",
+      "lead": "922a6fff02356503de57",
+      "members": [
+        "922a6fff02356503de57"
+      ],
+      "latest": "2026-12-05"
+    },
+    {
+      "id": "story-4ab0d73d348ddd54deb1",
+      "race_id": "pegasus",
+      "lead": "4ab0d73d348ddd54deb1",
+      "members": [
+        "4ab0d73d348ddd54deb1"
       ],
       "latest": "2026-12-05"
     },
@@ -1647,33 +1724,6 @@
       "lead": "d45ab29f52f656fc7744",
       "members": [
         "d45ab29f52f656fc7744"
-      ],
-      "latest": "2026-12-05"
-    },
-    {
-      "id": "story-6e2db3cdb35e2ba8fe4b",
-      "race_id": "cheltenham",
-      "lead": "6e2db3cdb35e2ba8fe4b",
-      "members": [
-        "6e2db3cdb35e2ba8fe4b"
-      ],
-      "latest": "2026-12-05"
-    },
-    {
-      "id": "story-922a6fff02356503de57",
-      "race_id": "pegasus",
-      "lead": "922a6fff02356503de57",
-      "members": [
-        "922a6fff02356503de57"
-      ],
-      "latest": "2026-12-05"
-    },
-    {
-      "id": "story-4ab0d73d348ddd54deb1",
-      "race_id": "pegasus",
-      "lead": "4ab0d73d348ddd54deb1",
-      "members": [
-        "4ab0d73d348ddd54deb1"
       ],
       "latest": "2026-12-05"
     },
@@ -1818,25 +1868,25 @@
     "fcdo-saudi": {
       "key": "2026-11-18T16:32:22+00:00",
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
-      "checked_at": "2026-12-10T11:58:58+00:00",
+      "checked_at": "2026-12-10T13:31:57+00:00",
       "ok": true
     },
     "fcdo-uae": {
       "key": "2026-11-18T16:33:03+00:00",
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
-      "checked_at": "2026-12-10T11:58:59+00:00",
+      "checked_at": "2026-12-10T13:31:57+00:00",
       "ok": true
     },
     "fcdo-hk": {
       "key": "2026-04-01T16:59:28+01:00",
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
-      "checked_at": "2026-12-10T11:58:59+00:00",
+      "checked_at": "2026-12-10T13:31:57+00:00",
       "ok": true
     },
     "fcdo-usa": {
       "key": "2026-11-20T19:57:12+00:00",
       "note": "Removal of information about air traffic disruptions across the US",
-      "checked_at": "2026-12-10T11:58:59+00:00",
+      "checked_at": "2026-12-10T13:31:57+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -1941,7 +1991,7 @@
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising",
         "\u2018It\u2019s very, very special\u2019 - James McDonald achieves a major career ambition in winning a first LONGINES International Jockeys\u2019 Championship"
       ],
-      "checked_at": "2026-12-10T11:59:00+00:00",
+      "checked_at": "2026-12-10T13:31:58+00:00",
       "ok": true,
       "count": 19
     },
@@ -1962,7 +2012,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2026-12-10T11:59:03+00:00",
+      "checked_at": "2026-12-10T13:32:01+00:00",
       "ok": true,
       "count": 12
     },
@@ -1997,9 +2047,10 @@
         "World Cup Performers Return for Competitive Dubai Creek Mile",
         "World Cup Performers Return for Competitive Dubai Creek Mile Read More \u00bb"
       ],
-      "checked_at": "2026-12-10T11:59:06+00:00",
-      "ok": true,
-      "count": 20
+      "checked_at": "2026-12-10T13:32:01+00:00",
+      "ok": false,
+      "count": 20,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     "pegasus-news": {
       "items": [
@@ -2165,7 +2216,7 @@
         "November 4, 2021 Florida Attracts More Buyers in Search of Better Deals Read more \u2192",
         "October 14, 2021 Hold Your Horses, The Pegasus World Cup Invitational Tickets Go On Sale Soon Read more \u2192"
       ],
-      "checked_at": "2026-12-10T11:59:06+00:00",
+      "checked_at": "2026-12-10T13:32:01+00:00",
       "ok": true,
       "count": 161
     },
@@ -2188,7 +2239,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2026-12-10T11:59:07+00:00",
+      "checked_at": "2026-12-10T13:32:01+00:00",
       "ok": true,
       "count": 13
     },
@@ -2213,7 +2264,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2026-12-10T11:59:07+00:00",
+      "checked_at": "2026-12-10T13:32:01+00:00",
       "ok": true,
       "count": 13
     },
@@ -2363,7 +2414,7 @@
         "Tulip Sho (Japanese 1000 Guineas Trial) (G2)",
         "Yushun Himba (Japanese Oaks) (G1)"
       ],
-      "checked_at": "2026-12-10T11:59:08+00:00",
+      "checked_at": "2026-12-10T13:32:03+00:00",
       "ok": true,
       "count": 124
     },
@@ -2468,6 +2519,16 @@
     }
   ],
   "lead": [
+    {
+      "date": "2026-12-10",
+      "race_id": "hkir",
+      "title": "Ka Ying Rising drawn 6 for his record Sprint bid",
+      "summary": "At the 10 December barrier draw Ka Ying Rising was allotted stall 6 for the Hong Kong Sprint, with the likely leader Puro Magic one gate inside him. The South China Morning Post reports he has come through the colic scare that followed swimming exercise without any issues, and David Hayes said he had had a perfect week.",
+      "why": "The world's top-rated horse is declared, so the meeting's main audience story, a first ever third Hong Kong Sprint, is set to run on 13 December barring a raceday setback.",
+      "source": "https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir",
+      "publisher": "South China Morning Post",
+      "evidence_id": "hk-draw-1210"
+    },
     {
       "date": "2026-12-09",
       "race_id": "saudi",
@@ -3796,20 +3857,20 @@
       {
         "race_id": "pegasus",
         "race": "Pegasus World Cup",
-        "checked": "2026-12-09",
+        "checked": "2026-12-10",
         "note": "No futures prices posted yet; contenders are still choosing between the Pegasus and the Saudi Cup.",
         "source": "https://usracing.com/news/pegasus-world-cup-2027-odds-early-contenders"
       },
       {
         "race_id": "saudi",
         "race": "Saudi Cup",
-        "checked": "2026-12-09",
+        "checked": "2026-12-10",
         "note": "No current ante-post prices found. There is no betting in Saudi Arabia, so the market forms overseas, usually once the field takes shape."
       },
       {
         "race_id": "dubai",
         "race": "Dubai World Cup",
-        "checked": "2026-12-09",
+        "checked": "2026-12-10",
         "note": "No current ante-post prices found. Betting is restricted in the UAE, so prices come from overseas bookmakers."
       }
     ]
@@ -14032,7 +14093,7 @@
     ],
     "problems": [],
     "collect": {
-      "run": "2026-12-10T11:56:24+00:00",
+      "run": "2026-12-10T13:29:10+00:00",
       "weather": 58,
       "football": 58,
       "errors": []
@@ -14140,6 +14201,21 @@
         "HKIR change log: 'official race times were published on 7 December' rests on a Jockey Club page the reviewer could not open; sentence removed.",
         "Confirmed without change: Hong Kong Cup quotes (bets.com.au 20261123-0006, published 7 December 2026): Map Of Stars and Zaydann 4.8, Almaqam 5, Sir Delius 6.5, Minnie Hauk 6.5 after switching from the Vase. The Defense Post 8 December report: ballistic missile aimed at Riyadh intercepted late Monday 7 December, blast heard after a warning was issued and lifted, IndiGo Riyadh and Dammam suspension to 31 December. FCDO Saudi Arabia and UAE extracts match earlier checks. Lead story is recent, verified and matched to sa-kingdomtower-1209, and is the most important story of the day. No changes to snapshots, notes, outcomes, racecards, base rates or the history archive; no relative time phrases or client-name mentions.",
         "Read through the audit fetcher (fetch/2026-12-09): aljazeera.com Kingdom Tower report (further terms), thedefensepost.com 8 December report (further terms), bets.com.au Hong Kong Sprint and Hong Kong Cup pages. Direct fetching was unavailable in this run."
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "branch": "review/2026-12-10",
+      "verdict": "approved with changes",
+      "checked": 14,
+      "issues": [
+        "HKIR broadcast window moved to a 14:10 provisional start from the Jockey Club event page (campaigns.hkjc.com/racing-event-hub-hkir/en/): the page returned HTTP 403 to the audit fetcher and the review's own fetch never ran, so the time is unconfirmed. Window reverted to the 14:00 estimate, hk-hub-times evidence removed, change log entry marked reverted.",
+        "'No withdrawals were reported' (hk-draw-1210 fact, key date note, HKIR change log) is not on the SCMP draw report (scmp.com 3377560; 'withdraw' and 'scratch' not found); removed.",
+        "Colic recovery was attributed to David Hayes in the lead, seed, summary and forecast driver, but the 'without any issues' line is the reporter's; Hayes is quoted only as saying the horse had 'a perfect week'. Attribution corrected.",
+        "Forecast history note 'with three days to go' and lead 'Thursday's barrier draw' are relative time phrases; replaced with dates.",
+        "Daily review change log entry cited the UAE's condemnation of the 9 December Kingdom Tower strike with no source; clause removed. FCDO Saudi 18 November date confirmed by the page watch.",
+        "Confirmed without change: SCMP 3377560 (published 10 December 2026): Ka Ying Rising barrier 6, Puro Magic gate 5, Tuco Salamanca inside, Benvenuto Cellini 5 in the Vase, Voyage Bubble 13 in the Cup, Galaxy Patch 14 in the Mile, colic scare after swimming then 'perfect week'. SCMP 3377578 (published 10 December 2026): Map Of Stars barrier 10 under James Doyle, Zaydann 9 under Mickael Barzalona, Graffard can't split them, firm ground to suit Map Of Stars. Sporting Life (published 20 November 2026): Townend named 2027 Grand National ambassador, I Am Maximus targeted again, Red Rum 50th anniversary. Forecast hkir-c2 99-2+0=97, a 2-point move, earlier history, question, criteria, logged and base unchanged. No rating changes; recomputed risk scores unchanged on both versions (hkir 24, pegasus 30, saudi 96, cheltenham 39, dubai 53, national 39). Removal of the 25 November key date follows the 14-day rule. No changes to snapshots, notes, outcomes, racecards, base rates, market quotes or the history archive; lead story is recent, verified and matched to hk-draw-1210.",
+        "Read through the audit fetcher (fetch/2026-12-10): scmp.com 3377560 (draw report, two passes for barrier and colic terms), scmp.com 3377578 (Graffard report, barrier terms), campaigns.hkjc.com HKIR event hub (HTTP 403). Direct fetching was unavailable in this run."
       ]
     }
   ],
@@ -14356,12 +14432,12 @@
     }
   ],
   "analysis": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
     "races": {
       "hkir": {
         "verdict": "On track. The Sprint is now the headline act.",
-        "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December but breezed at Sha Tin on 7 December with no sign of it, and his trainer expects him to defend his title. All 28 overseas challengers are in Hong Kong.",
+        "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December, breezed cleanly on 7 December and was drawn in barrier 6 at the 10 December draw, with the South China Morning Post reporting no after-effects. All 28 overseas challengers are in Hong Kong.",
         "confidence": "High",
         "storylines": [
           "Ka Ying Rising, rated 135, tries to become the first horse to win three Hong Kong Sprints; he came through his final breeze on 7 December after a colic scare on 4 December",
@@ -14386,7 +14462,8 @@
               "hk-kyr-canter",
               "hk-kyr-gallop",
               "hk-kyr-swimcolic",
-              "hk-kyr-breeze-1207"
+              "hk-kyr-breeze-1207",
+              "hk-draw-1210"
             ]
           },
           {
@@ -14439,7 +14516,8 @@
             "evidence": [
               "hk-fields",
               "hk-voyage",
-              "hk-docklands"
+              "hk-docklands",
+              "hk-cup-draw-1210"
             ]
           },
           {
@@ -14493,7 +14571,7 @@
           "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
           "Clear G.E.M. performance rights before cutting any music content"
         ],
-        "reviewed": "2026-12-09",
+        "reviewed": "2026-12-10",
         "scores": {
           "risk": 24,
           "opportunity": 70,
@@ -14616,7 +14694,7 @@
           "Watch invitations in early January for horses that would normally go to Riyadh",
           "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
         ],
-        "reviewed": "2026-12-09",
+        "reviewed": "2026-12-10",
         "scores": {
           "risk": 30,
           "opportunity": 47,
@@ -14797,7 +14875,7 @@
           "Set go and no-go checkpoints at 8 January and 22 January",
           "Prepare a schedule-swap offer for partners in case the meeting moves"
         ],
-        "reviewed": "2026-12-09",
+        "reviewed": "2026-12-10",
         "scores": {
           "risk": 96,
           "opportunity": 23,
@@ -14931,7 +15009,7 @@
           "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
           "Begin weather screening on 1 March"
         ],
-        "reviewed": "2026-12-09",
+        "reviewed": "2026-12-10",
         "scores": {
           "risk": 39,
           "opportunity": 50,
@@ -15054,7 +15132,7 @@
           "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
           "Track overseas entries after Super Saturday on 27 February"
         ],
-        "reviewed": "2026-12-09",
+        "reviewed": "2026-12-10",
         "scores": {
           "risk": 53,
           "opportunity": 44,
@@ -15096,7 +15174,8 @@
             "impact": 4,
             "trend": "stable",
             "evidence": [
-              "gn-maximus"
+              "gn-maximus",
+              "gn-townend-ambassador"
             ]
           },
           {
@@ -15161,7 +15240,7 @@
           "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
           "Build an I Am Maximus treble trailer once he is entered"
         ],
-        "reviewed": "2026-12-09",
+        "reviewed": "2026-12-10",
         "scores": {
           "risk": 39,
           "opportunity": 47,
@@ -15465,13 +15544,6 @@
   ],
   "key_dates": [
     {
-      "date": "2026-11-25",
-      "title": "Hong Kong International Races selected runners published",
-      "race_id": "hkir",
-      "note": "The Jockey Club published the selected runners for all four Group 1 races.",
-      "source": "https://racingnews.hkjc.com/english/2026/11/25/2026-longines-hong-kong-international-races-selected-runners/"
-    },
-    {
       "date": "2026-12-07",
       "title": "Ka Ying Rising's pre-race gallop",
       "race_id": "hkir",
@@ -15480,10 +15552,10 @@
     },
     {
       "date": "2026-12-10",
-      "title": "Hong Kong International Races final declarations",
+      "title": "Hong Kong International Races barrier draw",
       "race_id": "hkir",
-      "note": "Fields are confirmed when runners are declared on Thursday 10 December; the barrier draw is normally held the same day. Race times can still change.",
-      "source": "https://www.jra.go.jp/news/202611/pdf/112607.pdf"
+      "note": "Barriers allocated for all four Group 1s. Ka Ying Rising drew 6 in the Sprint.",
+      "source": "https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir"
     },
     {
       "date": "2026-12-18",
@@ -15568,21 +15640,21 @@
     {
       "name": "Ka Ying Rising",
       "race_id": "hkir",
-      "target": "Hong Kong Sprint, 13 Dec",
+      "target": "Hong Kong Sprint, 13 Dec, barrier 6",
       "note": "Rated 135, top of the world rankings. Won the Sprint in 2024 and 2025; no horse has won it three times. Treated for colic on 4 December; his trainer does not expect it to affect him and moved his final gallop to 7 December.",
       "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350595/International-rivals-land-as-Ka-Ying-Rising-gallops-toward-Sprint-three-peat"
     },
     {
       "name": "Benvenuto Cellini",
       "race_id": "hkir",
-      "target": "Hong Kong Vase, 13 Dec",
+      "target": "Hong Kong Vase, 13 Dec, barrier 5",
       "note": "Breeders' Cup Turf winner and top-rated in the Vase. Leads an Aidan O'Brien raid.",
       "source": "https://idolhorse.com/horse-racing-news/hong-kong/hong-kong-international-races-fields-are-out-heres-what-you-need-to-know/"
     },
     {
       "name": "Voyage Bubble",
       "race_id": "hkir",
-      "target": "Hong Kong Cup, 13 Dec",
+      "target": "Hong Kong Cup, 13 Dec, barrier 13",
       "note": "Hong Kong Triple Crown winner and dual Mile winner, stepping up to fill the gap left by Romantic Warrior.",
       "source": "https://www.drf.com/news/ka-ying-rising-benvenuto-cellini-among-global-stars-selected-longines-hong-kong-international-races"
     },
@@ -15632,11 +15704,11 @@
   "outlook": {
     "hkir": {
       "current": {
-        "time": "2026-12-10T19:45",
+        "time": "2026-12-10T21:30",
         "interval": 900,
-        "temperature_2m": 18.2,
-        "weather_code": 2,
-        "wind_speed_10m": 6.5
+        "temperature_2m": 17.2,
+        "weather_code": 3,
+        "wind_speed_10m": 8.8
       },
       "daily": {
         "time": [
@@ -15674,9 +15746,9 @@
           95,
           51,
           81,
-          55,
-          80,
-          80,
+          53,
+          81,
+          2,
           3,
           51,
           51,
@@ -15698,12 +15770,12 @@
           26.8,
           24.0,
           23.5,
-          17.4,
-          21.2,
-          24.4,
+          16.3,
+          21.3,
+          25.5,
           23.0,
-          21.9,
-          21.2,
+          21.5,
+          22.5,
           23.5,
           20.8,
           26.6,
@@ -15723,11 +15795,11 @@
           23.2,
           17.6,
           14.3,
-          13.9,
-          15.0,
-          20.3,
-          14.9,
-          13.5,
+          13.6,
+          14.5,
+          19.1,
+          13.3,
+          13.3,
           17.0,
           15.9,
           18.1,
@@ -15748,12 +15820,12 @@
           9.7,
           15.8,
           0.2,
-          24.3,
-          3.9,
-          18.4,
-          2.8,
+          39.7,
+          3.3,
+          19.4,
           0.0,
-          0.3,
+          0.0,
+          1.2,
           0.3,
           2.7,
           4.8,
@@ -15773,12 +15845,12 @@
           33.1,
           25.6,
           30.6,
-          38.5,
-          58.0,
-          41.8,
-          36.0,
-          44.3,
-          46.4,
+          34.2,
+          61.6,
+          50.0,
+          37.8,
+          47.2,
+          42.5,
           32.4,
           54.0,
           46.8,
@@ -15787,7 +15859,7 @@
           29.2,
           36.0,
           36.7,
-          56.9
+          22.0
         ],
         "precipitation_probability_max": [
           18,
@@ -15812,18 +15884,18 @@
           14,
           8,
           2,
-          7
+          11
         ]
       },
-      "checked_at": "2026-12-10T11:59:08+00:00"
+      "checked_at": "2026-12-10T13:32:03+00:00"
     },
     "pegasus": {
       "current": {
-        "time": "2026-12-10T06:45",
+        "time": "2026-12-10T08:30",
         "interval": 900,
-        "temperature_2m": 22.5,
-        "weather_code": 2,
-        "wind_speed_10m": 6.8
+        "temperature_2m": 24.9,
+        "weather_code": 0,
+        "wind_speed_10m": 10.6
       },
       "daily": {
         "time": [
@@ -15859,10 +15931,10 @@
           3,
           45,
           1,
-          53,
+          61,
           3,
           3,
-          51,
+          95,
           95,
           82,
           3,
@@ -15872,7 +15944,7 @@
           81,
           51,
           81,
-          81,
+          95,
           1,
           3
         ],
@@ -15884,7 +15956,7 @@
           29.7,
           28.3,
           29.2,
-          30.4,
+          30.3,
           18.7,
           24.5,
           26.5,
@@ -15909,7 +15981,7 @@
           23.4,
           22.2,
           21.5,
-          18.5,
+          18.7,
           10.5,
           17.4,
           24.5,
@@ -15934,7 +16006,7 @@
           0.0,
           0.0,
           0.0,
-          0.5,
+          1.4,
           0.0,
           0.0,
           1.8,
@@ -15959,22 +16031,22 @@
           23.0,
           16.2,
           25.6,
-          41.4,
-          49.0,
-          31.7,
-          45.4,
-          46.1,
-          37.8,
-          46.4,
-          29.9,
-          21.2,
-          28.4,
-          40.7,
-          22.3,
-          21.6,
-          45.7,
-          29.5,
-          null
+          38.2,
+          47.0,
+          31.3,
+          51.1,
+          49.7,
+          32.4,
+          41.8,
+          23.0,
+          28.1,
+          37.1,
+          68.8,
+          42.5,
+          47.2,
+          52.6,
+          30.2,
+          14.8
         ],
         "precipitation_probability_max": [
           33,
@@ -15984,7 +16056,7 @@
           17,
           14,
           13,
-          11,
+          19,
           1,
           0,
           63,
@@ -15994,23 +16066,23 @@
           9,
           10,
           16,
-          20,
-          26,
-          26,
-          24,
-          48,
+          19,
+          39,
+          39,
+          30,
+          37,
           40
         ]
       },
-      "checked_at": "2026-12-10T11:59:08+00:00"
+      "checked_at": "2026-12-10T13:32:03+00:00"
     },
     "saudi": {
       "current": {
-        "time": "2026-12-10T14:45",
+        "time": "2026-12-10T16:30",
         "interval": 900,
-        "temperature_2m": 14.9,
+        "temperature_2m": 13.9,
         "weather_code": 0,
-        "wind_speed_10m": 19.6
+        "wind_speed_10m": 19.0
       },
       "daily": {
         "time": [
@@ -16071,8 +16143,8 @@
           23.4,
           25.3,
           17.9,
-          15.0,
-          16.8,
+          14.9,
+          16.7,
           20.1,
           22.8,
           26.8,
@@ -16097,7 +16169,7 @@
           16.7,
           9.8,
           7.3,
-          6.7,
+          6.9,
           7.0,
           10.0,
           12.7,
@@ -16146,8 +16218,8 @@
           32.4,
           34.9,
           39.6,
-          30.2,
-          20.5,
+          29.5,
+          23.4,
           17.6,
           25.9,
           27.0,
@@ -16161,7 +16233,7 @@
           22.7,
           18.7,
           15.5,
-          20.9
+          27.7
         ],
         "precipitation_probability_max": [
           15,
@@ -16186,18 +16258,18 @@
           2,
           2,
           4,
-          3
+          2
         ]
       },
-      "checked_at": "2026-12-10T11:59:08+00:00"
+      "checked_at": "2026-12-10T13:32:03+00:00"
     },
     "cheltenham": {
       "current": {
-        "time": "2026-12-10T11:45",
+        "time": "2026-12-10T13:30",
         "interval": 900,
-        "temperature_2m": 12.1,
+        "temperature_2m": 11.8,
         "weather_code": 3,
-        "wind_speed_10m": 18.0
+        "wind_speed_10m": 22.3
       },
       "daily": {
         "time": [
@@ -16258,7 +16330,7 @@
           8.3,
           10.1,
           12.7,
-          12.5,
+          12.4,
           9.0,
           11.3,
           11.1,
@@ -16308,7 +16380,7 @@
           0.0,
           0.3,
           0.0,
-          0.9,
+          0.7,
           0.4,
           0.6,
           0.3,
@@ -16333,7 +16405,7 @@
           16.6,
           24.8,
           32.4,
-          46.4,
+          45.4,
           27.7,
           40.0,
           39.2,
@@ -16376,15 +16448,15 @@
           null
         ]
       },
-      "checked_at": "2026-12-10T11:59:08+00:00"
+      "checked_at": "2026-12-10T13:32:03+00:00"
     },
     "dubai": {
       "current": {
-        "time": "2026-12-10T15:45",
+        "time": "2026-12-10T17:30",
         "interval": 900,
-        "temperature_2m": 22.7,
+        "temperature_2m": 21.7,
         "weather_code": 0,
-        "wind_speed_10m": 27.3
+        "wind_speed_10m": 22.9
       },
       "daily": {
         "time": [
@@ -16446,7 +16518,7 @@
           31.1,
           31.1,
           24.3,
-          23.7,
+          23.8,
           25.9,
           27.3,
           26.6,
@@ -16471,7 +16543,7 @@
           20.0,
           21.5,
           21.1,
-          20.9,
+          21.0,
           17.7,
           14.9,
           14.2,
@@ -16520,8 +16592,8 @@
           20.2,
           20.9,
           44.6,
-          44.6,
-          43.6,
+          43.9,
+          42.8,
           24.5,
           21.6,
           17.6,
@@ -16563,15 +16635,15 @@
           3
         ]
       },
-      "checked_at": "2026-12-10T11:59:08+00:00"
+      "checked_at": "2026-12-10T13:32:03+00:00"
     },
     "national": {
       "current": {
-        "time": "2026-12-10T11:45",
+        "time": "2026-12-10T13:30",
         "interval": 900,
-        "temperature_2m": 10.7,
-        "weather_code": 3,
-        "wind_speed_10m": 27.4
+        "temperature_2m": 10.1,
+        "weather_code": 55,
+        "wind_speed_10m": 24.1
       },
       "daily": {
         "time": [
@@ -16682,7 +16754,7 @@
           0.0,
           1.2,
           2.6,
-          4.8,
+          6.3,
           0.0,
           8.4,
           1.2,
@@ -16707,7 +16779,7 @@
           23.0,
           46.1,
           45.4,
-          54.4,
+          58.3,
           20.2,
           40.7,
           46.8,
@@ -16750,7 +16822,7 @@
           null
         ]
       },
-      "checked_at": "2026-12-10T11:59:08+00:00"
+      "checked_at": "2026-12-10T13:32:03+00:00"
     }
   },
   "market_tz": {
@@ -16989,6 +17061,36 @@
       "tier": 1
     },
     {
+      "id": "hk-draw-1210",
+      "race_id": "hkir",
+      "category": "Field",
+      "priority": "Review",
+      "title": "Ka Ying Rising drawn in barrier 6 as HKIR barriers are allocated",
+      "fact": "At the barrier draw on 10 December, Ka Ying Rising drew stall 6 for the Hong Kong Sprint, with the Japanese mare Puro Magic, the expected leader, in 5. The report says he came through the colic scare that followed swimming exercise without any issues, and David Hayes said he had had a perfect week. In the other races Benvenuto Cellini drew 5 in the Vase, Voyage Bubble 13 in the Cup and Galaxy Patch 14 in the Mile.",
+      "implication": "Ka Ying Rising is declared and drawn, so the record Sprint bid, the meeting's main audience hook, is set to go ahead barring a raceday setback.",
+      "source": "https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir",
+      "publisher": "South China Morning Post",
+      "date": "2026-12-10",
+      "evidence": "Racing press report on the official barrier draw",
+      "origin": "Research snapshot",
+      "tier": 3
+    },
+    {
+      "id": "hk-cup-draw-1210",
+      "race_id": "hkir",
+      "category": "Field",
+      "priority": "Info",
+      "title": "Graffard's Cup pair drawn wide",
+      "fact": "Francis-Henri Graffard's Hong Kong Cup runners drew wide at the 10 December barrier draw: Zaydann in 9 under Mickael Barzalona and Map Of Stars in 10 under James Doyle. Graffard said he could not separate them and expects Map Of Stars to suit Sha Tin's firm ground.",
+      "implication": "The Cup's market leaders both start from outside draws, which keeps the race open in a year without a marquee home runner.",
+      "source": "https://scmp.com/sport/racing/article/3377578/francis-henri-graffard-cant-split-map-stars-and-zaydann-he-eyes-first-hong-kong-win",
+      "publisher": "South China Morning Post",
+      "date": "2026-12-10",
+      "evidence": "Racing press report on the official barrier draw",
+      "origin": "Research snapshot",
+      "tier": 3
+    },
+    {
       "id": "93d52727bff7f3ecbdfb",
       "race_id": "dubai",
       "category": "Field",
@@ -17002,7 +17104,7 @@
       "date": "2026-12-10",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:34+00:00",
+      "collected_at": "2026-12-10T13:29:22+00:00",
       "tier": 4
     },
     {
@@ -17291,7 +17393,7 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 2
     },
     {
@@ -17308,7 +17410,7 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:29+00:00",
+      "collected_at": "2026-12-10T13:29:18+00:00",
       "tier": 2
     },
     {
@@ -17325,7 +17427,7 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
+      "collected_at": "2026-12-10T13:29:15+00:00",
       "tier": 2
     },
     {
@@ -17342,7 +17444,7 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
+      "collected_at": "2026-12-10T13:29:15+00:00",
       "tier": 2
     },
     {
@@ -17359,7 +17461,7 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
+      "collected_at": "2026-12-10T13:29:15+00:00",
       "tier": 2
     },
     {
@@ -17376,7 +17478,24 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
+      "collected_at": "2026-12-10T13:29:15+00:00",
+      "tier": 2
+    },
+    {
+      "id": "68273fbeceee0be96bf2",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Ed Walker eyes dream LONGINES Hong Kong Cup victory with Almaqam",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNlFuSUFibGxFQmNfU0RldnRVcUFqMnFXYWdFbURmaXNzeTNjVjJyZDdxNXhhcGRlUEhVX2dITUNjUGQ0b0huN2gyVjFqNHpsalZZNFVWSFpUSzRETlIxZGFFTXlJbHZhdmtyX0NVbmREQkFkdEpBTHJNODBLZjhBU2tLV2xCRmgwcFVDOA?oc=5",
+      "source_domain": "www.drf.com",
+      "publisher": "Daily Racing Form",
+      "date": "2026-12-09",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 2
     },
     {
@@ -17424,7 +17543,7 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:34+00:00",
+      "collected_at": "2026-12-10T13:29:22+00:00",
       "tier": 4
     },
     {
@@ -17441,7 +17560,7 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 4
     },
     {
@@ -17458,7 +17577,7 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 4
     },
     {
@@ -17475,7 +17594,7 @@
       "date": "2026-12-09",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 4
     },
     {
@@ -17828,7 +17947,7 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 2
     },
     {
@@ -17845,7 +17964,7 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 2
     },
     {
@@ -17862,7 +17981,7 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 2
     },
     {
@@ -17879,7 +17998,24 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
+      "tier": 2
+    },
+    {
+      "id": "c8b6013db694806b3e06",
+      "race_id": "saudi",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Disco Time Shines Brightly in Cigar Mile",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS05aRDNQSUdPOElWV0pQWTh1endfbmpGYkZjY0pOcUI5VHZPc19RQVI5eUMzU0hNUXZHSy1PTlJLbjBfT0NuYzFPTVRfU3FaR1RzaS1wMWtPT1NtZDh4Ry1wYnM2LWwzSThnNkl2MFJpYVNoUmxLZ0E1Q1pDdU9Lb0xUemNmdXJFeFJacEM5STQ3ZFZObG5qcTVWMkw?oc=5",
+      "source_domain": "www.bloodhorse.com",
+      "publisher": "BloodHorse",
+      "date": "2026-12-08",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:18+00:00",
       "tier": 2
     },
     {
@@ -17897,23 +18033,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-10T11:56:32+00:00",
-      "tier": 2
-    },
-    {
-      "id": "c8b6013db694806b3e06",
-      "race_id": "saudi",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Disco Time Shines Brightly in Cigar Mile",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS05aRDNQSUdPOElWV0pQWTh1endfbmpGYkZjY0pOcUI5VHZPc19RQVI5eUMzU0hNUXZHSy1PTlJLbjBfT0NuYzFPTVRfU3FaR1RzaS1wMWtPT1NtZDh4Ry1wYnM2LWwzSThnNkl2MFJpYVNoUmxLZ0E1Q1pDdU9Lb0xUemNmdXJFeFJacEM5STQ3ZFZObG5qcTVWMkw?oc=5",
-      "source_domain": "www.bloodhorse.com",
-      "publisher": "BloodHorse",
-      "date": "2026-12-08",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:29+00:00",
       "tier": 2
     },
     {
@@ -18045,7 +18164,7 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 4
     },
     {
@@ -18062,7 +18181,7 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 4
     },
     {
@@ -18079,7 +18198,7 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 4
     },
     {
@@ -18096,7 +18215,7 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 4
     },
     {
@@ -18113,7 +18232,7 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 4
     },
     {
@@ -18130,7 +18249,7 @@
       "date": "2026-12-08",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 4
     },
     {
@@ -18163,7 +18282,7 @@
       "date": "2026-12-07",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 1
     },
     {
@@ -18180,7 +18299,7 @@
       "date": "2026-12-07",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 1
     },
     {
@@ -18516,7 +18635,7 @@
       "date": "2026-12-07",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 2
     },
     {
@@ -18533,7 +18652,7 @@
       "date": "2026-12-07",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:32+00:00",
+      "collected_at": "2026-12-10T13:29:20+00:00",
       "tier": 2
     },
     {
@@ -18550,7 +18669,7 @@
       "date": "2026-12-07",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 2
     },
     {
@@ -18567,7 +18686,7 @@
       "date": "2026-12-07",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 2
     },
     {
@@ -18584,7 +18703,7 @@
       "date": "2026-12-07",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 2
     },
     {
@@ -18682,7 +18801,7 @@
       "date": "2026-12-07",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 4
     },
     {
@@ -18693,13 +18812,13 @@
       "title": "All systems go for Ka Ying Rising this weekend",
       "fact": "",
       "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWlfTEVQZ1pDMkJwZGllaDZ2MWhlMWQzT0F2R2djZXJ6WVA1bG9SVHp0dGZUNjRFRDZVU2hwTlA0X1NFSWw0OE5UVXBZM1VMeFg3MnBxOEk1UEMxMHI0WFpsUjNrdFRFdGNxcXY1XzB5NzdLWEVVSzZHdHVra2RCb0g3MjZSZ3ZxdUZ5d00xUnAzeG4yV3NUQWs4T0V0clFtdlE?oc=5",
-      "source_domain": "www.becclesandbungayjournal.co.uk",
-      "publisher": "Beccles & Bungay Journal",
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2hTdkRYUkU1TTJWbTVVMWlCUzRYWWhCRDZjTXRPOWdGcmdBMXJfY3dpRG1DSXV4TUFFUktMeGRuQmthOXoxOF8yY0xwUnYtWVA1UzQtTkxfMFNiUnhxcVF0SmMwQmhLdlNYTWNjVWg5RkpUUjlLaVJ2Q0Q4SWpWekp2VDdUa2tZWDhEUmxjQnBDSkRhUlE0?oc=5",
+      "source_domain": "www.dunmowbroadcast.co.uk",
+      "publisher": "Dunmow Broadcast",
       "date": "2026-12-07",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 4
     },
     {
@@ -18910,7 +19029,7 @@
       "date": "2026-12-06",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 2
     },
     {
@@ -18927,7 +19046,7 @@
       "date": "2026-12-06",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 2
     },
     {
@@ -18944,7 +19063,75 @@
       "date": "2026-12-06",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
+      "tier": 2
+    },
+    {
+      "id": "1b69680caef679e22880",
+      "race_id": "saudi",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Belmont: Disco Time draws clear to win Cigar Mile",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVpjOVRkWk9iSGNRcTNPRXhsaGdPa3drc3R0anNqR1M1T1hRaWk4ckR1TmQ1ZEp3WmxOVDJ1NElqdFZDbGNwaVh6VkdqMEZTVDBFWTR1Q283ZHZ2Y3ZsUUZXLUhTdVNicGkwbC0xUTNHNFlfd1hDd05RdmhVS1BXWGFORF9GeklrVDdEaG81aDZJd2N4bnfSAZYBQVVfeXFMTWxaeWN5cXI4ZFZrQVpHZXBmTi1xT25FUDNsRGtwMlZWQ3p6N0lsY1RjQXhnU0diSXR2dTB6TEtfc2tNLVJmWWVDaWVOVjRiVDZ4OWEwT3RGak1DYldNc05ocTkxZ0NzN0xOVnN0dEd1ZEV3SEtWcUNHRE1GY1g3Tk1qOFhNMk1BZjRUNG5HMGRoT2pKd3dn?oc=5",
+      "source_domain": "www.horseracingnation.com",
+      "publisher": "Horse Racing Nation",
+      "date": "2026-12-06",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:18+00:00",
+      "tier": 2
+    },
+    {
+      "id": "22e3c8299dcd17295ab9",
+      "race_id": "pegasus",
+      "category": "Field",
+      "priority": "Info",
+      "title": "Champions Cup Odds 2026: Mikki Fight 2-1 Favorite in Japan",
+      "fact": "",
+      "implication": "Review for editorial or promotional use.",
+      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FamZKYV9tdzhNZnE3SXdCMGxWSGxreXFYeHBUR3liMnpjWWZoaXF5Zk10WVFCcHpIWG10TVRDZU12bkV3a3V1NC1GemVZVG5CQjNTc2JUY1JiZ3M4QXdYUkhZSHk0VDNUTXNIQWVsTQ?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "US Racing",
+      "date": "2026-12-06",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:15+00:00",
+      "tier": 2
+    },
+    {
+      "id": "9049ca1e38549ad84379",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Hayes Confident Ka Ying Rising Okay After Colic Scare",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTU5STXpNeEUxR2NtOEtRcFp4QmN2NVc1VUtCcU9VaFZ0R1pkLWdOWlZJbmRHYWNKU0VjMG9uSy1maU1VdXN6TjBJcjZDeXQzdnMtYnJPbnZGRzZNdmtnRkszcHk2ZFQ5clpHWWs5NlEwWk91aGV0bW9XQl9EVVpoazc3QW41aXVfTXFVMFBVWGZfeHdxNEpJcDNxYXYxc3Z3MmFlWHBiMDcxaUM5b2c?oc=5",
+      "source_domain": "www.bloodhorse.com",
+      "publisher": "BloodHorse",
+      "date": "2026-12-06",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:13+00:00",
+      "tier": 2
+    },
+    {
+      "id": "99e536047dfaa66417cc",
+      "race_id": "hkir",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Hayes Remains Upbeat After Ka Ying Rising's Colic Scare",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTdWak5DU0hhNXFJVjJnTkY0aXVRck5TYkV0TUpWWHo2anBNWTVubG52NVlhWlN6UE1iMnEyTDk2Wjd2S1JQRnktX3I0OHhMUzdtWU0zR203MDFOYlpXSmVsT1MyXzdfeEVjMDlKYmJGRmk3d1RGSUpMeEp1LWptQVlvc2xITXdSWlk0c1R4SjdTY0FGQWFwSQ?oc=5",
+      "source_domain": "www.thoroughbreddailynews.com",
+      "publisher": "Thoroughbred Daily News",
+      "date": "2026-12-06",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 2
     },
     {
@@ -18962,74 +19149,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-10T11:56:36+00:00",
-      "tier": 2
-    },
-    {
-      "id": "1b69680caef679e22880",
-      "race_id": "saudi",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Belmont: Disco Time draws clear to win Cigar Mile",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVpjOVRkWk9iSGNRcTNPRXhsaGdPa3drc3R0anNqR1M1T1hRaWk4ckR1TmQ1ZEp3WmxOVDJ1NElqdFZDbGNwaVh6VkdqMEZTVDBFWTR1Q283ZHZ2Y3ZsUUZXLUhTdVNicGkwbC0xUTNHNFlfd1hDd05RdmhVS1BXWGFORF9GeklrVDdEaG81aDZJd2N4bnfSAZYBQVVfeXFMTWxaeWN5cXI4ZFZrQVpHZXBmTi1xT25FUDNsRGtwMlZWQ3p6N0lsY1RjQXhnU0diSXR2dTB6TEtfc2tNLVJmWWVDaWVOVjRiVDZ4OWEwT3RGak1DYldNc05ocTkxZ0NzN0xOVnN0dEd1ZEV3SEtWcUNHRE1GY1g3Tk1qOFhNMk1BZjRUNG5HMGRoT2pKd3dn?oc=5",
-      "source_domain": "www.horseracingnation.com",
-      "publisher": "Horse Racing Nation",
-      "date": "2026-12-06",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:29+00:00",
-      "tier": 2
-    },
-    {
-      "id": "22e3c8299dcd17295ab9",
-      "race_id": "pegasus",
-      "category": "Field",
-      "priority": "Info",
-      "title": "Champions Cup Odds 2026: Mikki Fight 2-1 Favorite in Japan",
-      "fact": "",
-      "implication": "Review for editorial or promotional use.",
-      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FamZKYV9tdzhNZnE3SXdCMGxWSGxreXFYeHBUR3liMnpjWWZoaXF5Zk10WVFCcHpIWG10TVRDZU12bkV3a3V1NC1GemVZVG5CQjNTc2JUY1JiZ3M4QXdYUkhZSHk0VDNUTXNIQWVsTQ?oc=5",
-      "source_domain": "usracing.com",
-      "publisher": "US Racing",
-      "date": "2026-12-06",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
-      "tier": 2
-    },
-    {
-      "id": "9049ca1e38549ad84379",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Hayes Confident Ka Ying Rising Okay After Colic Scare",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTU5STXpNeEUxR2NtOEtRcFp4QmN2NVc1VUtCcU9VaFZ0R1pkLWdOWlZJbmRHYWNKU0VjMG9uSy1maU1VdXN6TjBJcjZDeXQzdnMtYnJPbnZGRzZNdmtnRkszcHk2ZFQ5clpHWWs5NlEwWk91aGV0bW9XQl9EVVpoazc3QW41aXVfTXFVMFBVWGZfeHdxNEpJcDNxYXYxc3Z3MmFlWHBiMDcxaUM5b2c?oc=5",
-      "source_domain": "www.bloodhorse.com",
-      "publisher": "BloodHorse",
-      "date": "2026-12-06",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
-      "tier": 2
-    },
-    {
-      "id": "99e536047dfaa66417cc",
-      "race_id": "hkir",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Hayes Remains Upbeat After Ka Ying Rising's Colic Scare",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTdWak5DU0hhNXFJVjJnTkY0aXVRck5TYkV0TUpWWHo2anBNWTVubG52NVlhWlN6UE1iMnEyTDk2Wjd2S1JQRnktX3I0OHhMUzdtWU0zR203MDFOYlpXSmVsT1MyXzdfeEVjMDlKYmJGRmk3d1RGSUpMeEp1LWptQVlvc2xITXdSWlk0c1R4SjdTY0FGQWFwSQ?oc=5",
-      "source_domain": "www.thoroughbreddailynews.com",
-      "publisher": "Thoroughbred Daily News",
-      "date": "2026-12-06",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
       "tier": 2
     },
     {
@@ -19174,7 +19293,7 @@
       "date": "2026-12-06",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 4
     },
     {
@@ -19191,7 +19310,7 @@
       "date": "2026-12-06",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:34+00:00",
+      "collected_at": "2026-12-10T13:29:22+00:00",
       "tier": 4
     },
     {
@@ -19208,7 +19327,7 @@
       "date": "2026-12-06",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:29+00:00",
+      "collected_at": "2026-12-10T13:29:18+00:00",
       "tier": 4
     },
     {
@@ -19225,7 +19344,7 @@
       "date": "2026-12-06",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 4
     },
     {
@@ -19341,6 +19460,23 @@
       "tier": 2
     },
     {
+      "id": "6e2db3cdb35e2ba8fe4b",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Two Cheltenham Festival wins and Champion Chase in her sights \u2013 but Kargese must first get past last year's Hilly Way winner",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ210Y2syeHBnSldoZl9uQXZhdXJHRHJfM0V4Nm9qdjVrZXY3Q0d1RUtuRXNTRE5xbFVibXAtM1RCMTl5cDdXUG44Y0N3M1VIZUk1TERPSWJvS2wtZER4T09qY0FmUkVnNE1wcVBpLWRMVzVSOEFBdzE3akpDUXR6bXFaNmM2NlFSbVlEVTVJeHVicXhlTE5EVTZWbGViNF9tOExmd3JLTzBKTHJsSzI2QnFTLXNSMnlKaHdvVHY4RTdURDhUQkNXWml1elZNVXJVZFB6TzM2VEE0VjRDaDdMdjczUVRsZjN3Q2hQRk1MU2h3WmtYc01tZ1gtT2VtaERRdVNYOUFBeS1lUDlTTmc?oc=5",
+      "source_domain": "www.racingpost.com",
+      "publisher": "Racing Post",
+      "date": "2026-12-05",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:20+00:00",
+      "tier": 2
+    },
+    {
       "id": "c8ad25962a10b674484d",
       "race_id": "pegasus",
       "category": "Race news",
@@ -19354,7 +19490,41 @@
       "date": "2026-12-05",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
+      "collected_at": "2026-12-10T13:29:15+00:00",
+      "tier": 2
+    },
+    {
+      "id": "922a6fff02356503de57",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Belmont Park Picks Sunday, Dec. 6, 2026: Comely Stakes Card",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tLVR3ejJBMTNUYjdkV3BpZEVlckRhMUlKQ3RZMElFWWZTNXJMQlR3WVdhcGEwaEwxRVdhSU1nZ2dKTGxqa1RIQndVYloyQ0t1M2NyRGRrUGRyTUNCTWdKWFh6MGp1aGhnY1dLMGx5cXk0QmlSSElST1VfcXdocVk?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "US Racing",
+      "date": "2026-12-05",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:15+00:00",
+      "tier": 2
+    },
+    {
+      "id": "4ab0d73d348ddd54deb1",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Horse Racing Picks Today: 2026 Cigar Mile, Remsen and Demoiselle at Belmont Park",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdjZZUmYwNTJHbFNsNVYtSnRodVRmeXdQQ2NfX0JWV05DODgyS0NnUE1UUWdQUjJDNjZGeVRfcDVXdUZaV0dValkzQl9jZU5OLUk3Ml9sd2V1UXp1ek90VXoyWEF3MDgxWDdQRzJGazd4enJWc09xUkxYNm9leFlhQ0NXVGZpZw?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "US Racing",
+      "date": "2026-12-05",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:15+00:00",
       "tier": 2
     },
     {
@@ -19371,7 +19541,7 @@
       "date": "2026-12-05",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 2
     },
     {
@@ -19388,7 +19558,7 @@
       "date": "2026-12-05",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 2
     },
     {
@@ -19406,57 +19576,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-10T10:14:17+00:00",
-      "tier": 2
-    },
-    {
-      "id": "6e2db3cdb35e2ba8fe4b",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Two Cheltenham Festival wins and Champion Chase in her sights \u2013 but Kargese must first get past last year's Hilly Way winner",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ210Y2syeHBnSldoZl9uQXZhdXJHRHJfM0V4Nm9qdjVrZXY3Q0d1RUtuRXNTRE5xbFVibXAtM1RCMTl5cDdXUG44Y0N3M1VIZUk1TERPSWJvS2wtZER4T09qY0FmUkVnNE1wcVBpLWRMVzVSOEFBdzE3akpDUXR6bXFaNmM2NlFSbVlEVTVJeHVicXhlTE5EVTZWbGViNF9tOExmd3JLTzBKTHJsSzI2QnFTLXNSMnlKaHdvVHY4RTdURDhUQkNXWml1elZNVXJVZFB6TzM2VEE0VjRDaDdMdjczUVRsZjN3Q2hQRk1MU2h3WmtYc01tZ1gtT2VtaERRdVNYOUFBeS1lUDlTTmc?oc=5",
-      "source_domain": "www.racingpost.com",
-      "publisher": "Racing Post",
-      "date": "2026-12-05",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T08:05:59+00:00",
-      "tier": 2
-    },
-    {
-      "id": "922a6fff02356503de57",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Belmont Park Picks Sunday, Dec. 6, 2026: Comely Stakes Card",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tLVR3ejJBMTNUYjdkV3BpZEVlckRhMUlKQ3RZMElFWWZTNXJMQlR3WVdhcGEwaEwxRVdhSU1nZ2dKTGxqa1RIQndVYloyQ0t1M2NyRGRrUGRyTUNCTWdKWFh6MGp1aGhnY1dLMGx5cXk0QmlSSElST1VfcXdocVk?oc=5",
-      "source_domain": "usracing.com",
-      "publisher": "US Racing",
-      "date": "2026-12-05",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T01:51:01+00:00",
-      "tier": 2
-    },
-    {
-      "id": "4ab0d73d348ddd54deb1",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Horse Racing Picks Today: 2026 Cigar Mile, Remsen and Demoiselle at Belmont Park",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdjZZUmYwNTJHbFNsNVYtSnRodVRmeXdQQ2NfX0JWV05DODgyS0NnUE1UUWdQUjJDNjZGeVRfcDVXdUZaV0dValkzQl9jZU5OLUk3Ml9sd2V1UXp1ek90VXoyWEF3MDgxWDdQRzJGazd4enJWc09xUkxYNm9leFlhQ0NXVGZpZw?oc=5",
-      "source_domain": "usracing.com",
-      "publisher": "US Racing",
-      "date": "2026-12-05",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-09T23:18:30+00:00",
       "tier": 2
     },
     {
@@ -19667,7 +19786,7 @@
       "date": "2026-12-05",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 4
     },
     {
@@ -19768,7 +19887,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:34+00:00",
+      "collected_at": "2026-12-10T13:29:22+00:00",
       "tier": 1
     },
     {
@@ -20027,7 +20146,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 2
     },
     {
@@ -20044,7 +20163,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:34+00:00",
+      "collected_at": "2026-12-10T13:29:22+00:00",
       "tier": 2
     },
     {
@@ -20061,7 +20180,24 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:34+00:00",
+      "collected_at": "2026-12-10T13:29:22+00:00",
+      "tier": 2
+    },
+    {
+      "id": "e47dcc488f36af161a6b",
+      "race_id": "dubai",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Dubai World Cup Digital Sale Archives",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpdjU4eDFsWFB3Q1ExRm40cWw3MzlRSXY5TmV2dGNUcWxFUWRQTENVVDdlRVM3dWtRZ1ZnZ3M0bVNJd1B5aDJuR0NfdFg2X1B4T01mMm9NR1VsR3lxZGpoc1hlMEZhems0ZnBJN3N6cG9JeXNGektieV9xaw?oc=5",
+      "source_domain": "www.thoroughbreddailynews.com",
+      "publisher": "Thoroughbred Daily News",
+      "date": "2026-12-04",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:22+00:00",
       "tier": 2
     },
     {
@@ -20078,7 +20214,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:29+00:00",
+      "collected_at": "2026-12-10T13:29:18+00:00",
       "tier": 2
     },
     {
@@ -20095,7 +20231,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
+      "collected_at": "2026-12-10T13:29:15+00:00",
       "tier": 2
     },
     {
@@ -20112,7 +20248,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
+      "collected_at": "2026-12-10T13:29:15+00:00",
       "tier": 2
     },
     {
@@ -20129,7 +20265,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 2
     },
     {
@@ -20146,7 +20282,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 2
     },
     {
@@ -20198,23 +20334,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-09T19:14:07+00:00",
-      "tier": 2
-    },
-    {
-      "id": "e47dcc488f36af161a6b",
-      "race_id": "dubai",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Dubai World Cup Digital Sale Archives",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpdjU4eDFsWFB3Q1ExRm40cWw3MzlRSXY5TmV2dGNUcWxFUWRQTENVVDdlRVM3dWtRZ1ZnZ3M0bVNJd1B5aDJuR0NfdFg2X1B4T01mMm9NR1VsR3lxZGpoc1hlMEZhems0ZnBJN3N6cG9JeXNGektieV9xaw?oc=5",
-      "source_domain": "www.thoroughbreddailynews.com",
-      "publisher": "Thoroughbred Daily News",
-      "date": "2026-12-04",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-09T13:50:22+00:00",
       "tier": 2
     },
     {
@@ -20435,7 +20554,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:34+00:00",
+      "collected_at": "2026-12-10T13:29:22+00:00",
       "tier": 3
     },
     {
@@ -20501,7 +20620,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 4
     },
     {
@@ -20518,7 +20637,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 4
     },
     {
@@ -20535,7 +20654,24 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:36+00:00",
+      "collected_at": "2026-12-10T13:29:25+00:00",
+      "tier": 4
+    },
+    {
+      "id": "b52068c7a9cfd20d5eab",
+      "race_id": "national",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "2026 Tingle Creek Chase \u2013 Can Jonbon turn the tables on Il Etait Temps?",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3VFZFbmlncno0emtMT1Q0aGdTODF1MjB4YzVWa2J6bXh2cE1zS0xhcHhiQVRfRWFjTTNWb3NqY2tRcm9ha3RIdm95N2NyRkNZUEU1OHpuenprUVNOVEkyZjdQSEF0eEhaaVQ4Tw?oc=5",
+      "source_domain": "www.grandnational.fans",
+      "publisher": "Grand National Fans",
+      "date": "2026-12-04",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:25+00:00",
       "tier": 4
     },
     {
@@ -20552,7 +20688,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 4
     },
     {
@@ -20569,7 +20705,7 @@
       "date": "2026-12-04",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:24+00:00",
+      "collected_at": "2026-12-10T13:29:13+00:00",
       "tier": 4
     },
     {
@@ -21039,6 +21175,23 @@
       "tier": 1
     },
     {
+      "id": "c2d833edfd5336384b02",
+      "race_id": "national",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Liam Firkin's Tip for Grand Sefton Chase at Aintree",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTZjdHZmdC1KR09NSFVhaHV0ckJCZV9aNmo1c0JHQ29LUFNPVm44YTItRFFjcjRLc0swV2NZUUotRzdWajBjQ0s5dXJQR19IZk5aRkg0RjZ5UElxTkNOV0dOM2JhRm5URUhYVGttSFlkMy1yeGE4RTJQWUhmMGpwOU1YQTFqWTVBWjQxWVhzNzJrUG5XQWttR1RKdXluc1lJd2tZb2w2MEc?oc=5",
+      "source_domain": "www.oddschecker.com",
+      "publisher": "Oddschecker",
+      "date": "2026-12-03",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:25+00:00",
+      "tier": 2
+    },
+    {
       "id": "f936ddb8a5409e0f9a76",
       "race_id": "dubai",
       "category": "Race news",
@@ -21052,7 +21205,75 @@
       "date": "2026-12-03",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:34+00:00",
+      "collected_at": "2026-12-10T13:29:22+00:00",
+      "tier": 2
+    },
+    {
+      "id": "91d95d92d7562b958cd6",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Forged Steel On Target for Pegasus, Big 'Cap",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjFmZlZRMENXb2lHUlZTYW5qNDRpRDJ3QnZabmMwR29DYjlTQnJnRzNTVWpGbkg1VDhwU2VPQTNnOWZOMG0ySURBbEw4RlRfUkJrWm9QelU4Y2lnUThoR29jRkNfZ3RNU0x2cGczdjBMQlQ5QzE3WklPYjJ3ZEhuY2RHekdmRGxfLWQ3TUlTdVRjdGFjeFBLNUxfT3VvVkU?oc=5",
+      "source_domain": "www.bloodhorse.com",
+      "publisher": "BloodHorse",
+      "date": "2026-12-03",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:15+00:00",
+      "tier": 2
+    },
+    {
+      "id": "081567825fec79544ca6",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Cigar Mile Odds: Is Disco Time the Right Choice? Analysis, Picks",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEM3NVdUUjNfOVlTdEVEcVNDZkdMa0Yza21xS3N4dDJNRmtpRUdpVU9heHljcVJnOE5uWV85dVhsdXF3RlFDcGI4VGtNb3RLQnRNZmNMdXF6VUp2UnZOWFE1dERKbmxuNEJaVUlJdXRxOFQxWHc?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "US Racing",
+      "date": "2026-12-03",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:15+00:00",
+      "tier": 2
+    },
+    {
+      "id": "a39fbdb1fae6fe24d8bf",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Cigar Mile 2026 Odds, Post Positions and Picks",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QYXk1d3NQUjdhN0VCRkVpekFzcVpIQkdXQ2MwbUpTZXpQcGxIdDBLTkZyNERDZ0tzYTRzYlFJU2pONTlkcW1LOUJtMWVOc25aanJJQjFIb3lyVUJkZVY4Um9pSm9hdnBtc3JWMkN5Ni1FQmV3TnYtcmtxaDVZTTg?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "US Racing",
+      "date": "2026-12-03",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:15+00:00",
+      "tier": 2
+    },
+    {
+      "id": "95202592d2dad1bdb729",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Remsen Stakes 2026 Odds, Post Positions and Picks",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnUW9LUmt3V3BIMTJtcnlaY2V3cnZFSXFXUUxaeWxiTWpKd295V3JVS05EeVVoMnF3WThDTFpURVlSQm1nRGFGMFgzWE4wRWhUOWYxRjJmcnc1WlAtczU5YnVxZTZFZDUyWHdfZ0RNelhmbTM2UThjZzl3?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "US Racing",
+      "date": "2026-12-03",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:15+00:00",
       "tier": 2
     },
     {
@@ -21073,23 +21294,6 @@
       "tier": 2
     },
     {
-      "id": "91d95d92d7562b958cd6",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Forged Steel On Target for Pegasus, Big 'Cap",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjFmZlZRMENXb2lHUlZTYW5qNDRpRDJ3QnZabmMwR29DYjlTQnJnRzNTVWpGbkg1VDhwU2VPQTNnOWZOMG0ySURBbEw4RlRfUkJrWm9QelU4Y2lnUThoR29jRkNfZ3RNU0x2cGczdjBMQlQ5QzE3WklPYjJ3ZEhuY2RHekdmRGxfLWQ3TUlTdVRjdGFjeFBLNUxfT3VvVkU?oc=5",
-      "source_domain": "www.bloodhorse.com",
-      "publisher": "BloodHorse",
-      "date": "2026-12-03",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
-      "tier": 2
-    },
-    {
       "id": "e0b06471a561e4446bee",
       "race_id": "pegasus",
       "category": "Race news",
@@ -21098,40 +21302,6 @@
       "fact": "",
       "implication": "Read the original to judge relevance; no impact inferred.",
       "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XM2U2WUctdUI3Qk9fcFFyeE84UlprYmNjNHlGSEpTWHplNXdZTTdrcm9NRnpsc2VUdkNkUjFIVUJoR3dNeDdWTWxhZUFUNERpOGVHMFFiTU9lMVVHSWc?oc=5",
-      "source_domain": "usracing.com",
-      "publisher": "US Racing",
-      "date": "2026-12-03",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
-      "tier": 2
-    },
-    {
-      "id": "081567825fec79544ca6",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Cigar Mile Odds: Is Disco Time the Right Choice? Analysis, Picks",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEM3NVdUUjNfOVlTdEVEcVNDZkdMa0Yza21xS3N4dDJNRmtpRUdpVU9heHljcVJnOE5uWV85dVhsdXF3RlFDcGI4VGtNb3RLQnRNZmNMdXF6VUp2UnZOWFE1dERKbmxuNEJaVUlJdXRxOFQxWHc?oc=5",
-      "source_domain": "usracing.com",
-      "publisher": "US Racing",
-      "date": "2026-12-03",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
-      "tier": 2
-    },
-    {
-      "id": "a39fbdb1fae6fe24d8bf",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Cigar Mile 2026 Odds, Post Positions and Picks",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QYXk1d3NQUjdhN0VCRkVpekFzcVpIQkdXQ2MwbUpTZXpQcGxIdDBLTkZyNERDZ0tzYTRzYlFJU2pONTlkcW1LOUJtMWVOc25aanJJQjFIb3lyVUJkZVY4Um9pSm9hdnBtc3JWMkN5Ni1FQmV3TnYtcmtxaDVZTTg?oc=5",
       "source_domain": "usracing.com",
       "publisher": "US Racing",
       "date": "2026-12-03",
@@ -21155,40 +21325,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-10T11:56:24+00:00",
-      "tier": 2
-    },
-    {
-      "id": "c2d833edfd5336384b02",
-      "race_id": "national",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Liam Firkin's Tip for Grand Sefton Chase at Aintree",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTZjdHZmdC1KR09NSFVhaHV0ckJCZV9aNmo1c0JHQ29LUFNPVm44YTItRFFjcjRLc0swV2NZUUotRzdWajBjQ0s5dXJQR19IZk5aRkg0RjZ5UElxTkNOV0dOM2JhRm5URUhYVGttSFlkMy1yeGE4RTJQWUhmMGpwOU1YQTFqWTVBWjQxWVhzNzJrUG5XQWttR1RKdXluc1lJd2tZb2w2MEc?oc=5",
-      "source_domain": "www.oddschecker.com",
-      "publisher": "Oddschecker",
-      "date": "2026-12-03",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T10:14:19+00:00",
-      "tier": 2
-    },
-    {
-      "id": "95202592d2dad1bdb729",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Remsen Stakes 2026 Odds, Post Positions and Picks",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnUW9LUmt3V3BIMTJtcnlaY2V3cnZFSXFXUUxaeWxiTWpKd295V3JVS05EeVVoMnF3WThDTFpURVlSQm1nRGFGMFgzWE4wRWhUOWYxRjJmcnc1WlAtczU5YnVxZTZFZDUyWHdfZ0RNelhmbTM2UThjZzl3?oc=5",
-      "source_domain": "usracing.com",
-      "publisher": "US Racing",
-      "date": "2026-12-03",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-08T19:11:36+00:00",
       "tier": 2
     },
     {
@@ -21493,6 +21629,23 @@
       "tier": 3
     },
     {
+      "id": "02b61ab0e305f38de9d9",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Forged Steel Breezes At Gulfstream Park For Harlan\u2019s Holiday Stakes",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNzJiOWdhNEtZWjVQWEEtZkd4MjJYR0pVQjdqdmVDOE1zVXpzMksyR1hOT3pmb0ItSHRCSXJLdTRCdHZPTi15YlR6OGJJclJDTlY1WDhXUzB5b2NBalE1a1p5RVlpbllzcXlpWkZyTHh2M1dldktRVWdMa0t1TUZnVE5oeVYtNURXNHV3dWxCX0RWZWFHQTRuZXdUaU15bHM?oc=5",
+      "source_domain": "sports.yahoo.com",
+      "publisher": "Yahoo Sports",
+      "date": "2026-12-03",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-10T13:29:15+00:00",
+      "tier": 4
+    },
+    {
       "id": "407553718fd2ee9205ca",
       "race_id": "national",
       "category": "Race news",
@@ -21507,23 +21660,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-10T11:56:36+00:00",
-      "tier": 4
-    },
-    {
-      "id": "02b61ab0e305f38de9d9",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Forged Steel Breezes At Gulfstream Park For Harlan\u2019s Holiday Stakes",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNzJiOWdhNEtZWjVQWEEtZkd4MjJYR0pVQjdqdmVDOE1zVXpzMksyR1hOT3pmb0ItSHRCSXJLdTRCdHZPTi15YlR6OGJJclJDTlY1WDhXUzB5b2NBalE1a1p5RVlpbllzcXlpWkZyTHh2M1dldktRVWdMa0t1TUZnVE5oeVYtNURXNHV3dWxCX0RWZWFHQTRuZXdUaU15bHM?oc=5",
-      "source_domain": "sports.yahoo.com",
-      "publisher": "Yahoo Sports",
-      "date": "2026-12-03",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-10T11:56:27+00:00",
       "tier": 4
     },
     {
@@ -24445,6 +24581,21 @@
       "tier": 1
     },
     {
+      "id": "gn-townend-ambassador",
+      "race_id": "national",
+      "category": "Audience opportunity",
+      "priority": "Info",
+      "title": "Townend named 2027 Grand National ambassador; I Am Maximus targeted again",
+      "fact": "Aintree named Paul Townend, who won the National on I Am Maximus in 2024 and 2026, an ambassador for the 2027 Randox Grand National Festival. The report says I Am Maximus is again being targeted at the race, which falls 50 years after Red Rum's third win in 1977.",
+      "implication": "The racecourse is already building its promotion around the treble attempt and the Red Rum anniversary.",
+      "source": "https://www.sportinglife.com/racing/news/paul-townend-unveiled-as-ambassador-for-2027-grand-national/235565",
+      "publisher": "Sporting Life",
+      "date": "2026-11-20",
+      "evidence": "Racing press report quoting Aintree's managing director",
+      "origin": "Research snapshot",
+      "tier": 2
+    },
+    {
       "id": "sa-fcdo",
       "race_id": "saudi",
       "category": "Geopolitical",
@@ -24863,13 +25014,13 @@
         {
           "date": "2026-12-13",
           "flags": [],
-          "temperature_2m_max": 24.4,
-          "temperature_2m_min": 20.3,
-          "precipitation_sum": 18.4,
-          "wind_gusts_10m_max": 41.8
+          "temperature_2m_max": 25.5,
+          "temperature_2m_min": 19.1,
+          "precipitation_sum": 19.4,
+          "wind_gusts_10m_max": 50.0
         }
       ],
-      "checked_at": "2026-12-10T11:56:24+00:00",
+      "checked_at": "2026-12-10T13:29:12+00:00",
       "source": "https://open-meteo.com/",
       "note": "Model forecast at approximate venue coordinates; thresholds are screening rules, not official warnings."
     },
@@ -25036,175 +25187,175 @@
       "race_id": "hkir",
       "feed": "weather",
       "state": "Forecast screening",
-      "checked_at": "2026-12-10T11:56:24+00:00",
+      "checked_at": "2026-12-10T13:29:12+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-10T11:56:24+00:00",
+      "checked_at": "2026-12-10T13:29:12+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-10T11:56:24+00:00",
+      "checked_at": "2026-12-10T13:29:12+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-10T11:56:24+00:00",
+      "checked_at": "2026-12-10T13:29:12+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-10T11:56:24+00:00",
+      "checked_at": "2026-12-10T13:29:12+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-10T11:56:24+00:00",
+      "checked_at": "2026-12-10T13:29:12+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-10T11:56:24+00:00",
+      "checked_at": "2026-12-10T13:29:13+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-10T11:56:27+00:00",
+      "checked_at": "2026-12-10T13:29:15+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
       "state": "OK \u00b7 5 headlines",
-      "checked_at": "2026-12-10T11:56:29+00:00",
+      "checked_at": "2026-12-10T13:29:18+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-10T11:56:32+00:00",
+      "checked_at": "2026-12-10T13:29:20+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "news",
-      "state": "OK \u00b7 10 headlines",
-      "checked_at": "2026-12-10T11:56:34+00:00",
+      "state": "OK \u00b7 9 headlines",
+      "checked_at": "2026-12-10T13:29:22+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-10T11:56:36+00:00",
+      "checked_at": "2026-12-10T13:29:25+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "regional",
       "state": "Error",
-      "checked_at": "2026-12-10T11:58:38+00:00",
+      "checked_at": "2026-12-10T13:31:37+00:00",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:58:58+00:00",
+      "checked_at": "2026-12-10T13:31:57+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:58:59+00:00",
+      "checked_at": "2026-12-10T13:31:57+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:58:59+00:00",
+      "checked_at": "2026-12-10T13:31:57+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:58:59+00:00",
+      "checked_at": "2026-12-10T13:31:57+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
-      "state": "OK \u00b7 1 changes",
-      "checked_at": "2026-12-10T11:59:00+00:00",
+      "state": "OK \u00b7 0 changes",
+      "checked_at": "2026-12-10T13:31:58+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:59:03+00:00",
+      "checked_at": "2026-12-10T13:32:01+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:Dubai Racing Club press releases",
-      "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:59:06+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-10T13:32:01+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:59:06+00:00",
+      "checked_at": "2026-12-10T13:32:01+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:59:07+00:00",
+      "checked_at": "2026-12-10T13:32:01+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:59:07+00:00",
+      "checked_at": "2026-12-10T13:32:01+00:00",
       "error": null
     },
     {
       "race_id": "global",
       "feed": "watch:Japan Racing Association overseas news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-10T11:59:08+00:00",
+      "checked_at": "2026-12-10T13:32:03+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-10T11:59:08+00:00",
+      "checked_at": "2026-12-10T13:32:03+00:00",
       "error": null
     }
   ],
@@ -25275,14 +25426,14 @@
         },
         "drivers": [
           {
-            "label": "Allowance for a late setback or withdrawal",
-            "effect": -3,
+            "label": "Allowance for a late setback or raceday withdrawal",
+            "effect": -2,
             "evidence_id": null
           },
           {
-            "label": "Colic scare on 4 December; breezed on 7 December with no sign of it, small residual risk before declarations",
-            "effect": -1,
-            "evidence_id": "hk-kyr-breeze-1207"
+            "label": "Declared and drawn barrier 6 on 10 December; racing press reports no after-effects of the colic scare",
+            "effect": 0,
+            "evidence_id": "hk-draw-1210"
           }
         ],
         "triggers": [],
@@ -25301,13 +25452,18 @@
             "date": "2026-12-07",
             "p": 95,
             "note": "Clean breeze on 7 December after the colic scare; small residual risk kept until he is declared."
+          },
+          {
+            "date": "2026-12-10",
+            "p": 97,
+            "note": "Declared and drawn after a clean week; the setback allowance shrinks before the 13 December race."
           }
         ],
         "outcome": null,
         "resolved_on": null,
         "resolution_source": null,
         "resolution_note": null,
-        "p": 95,
+        "p": 97,
         "first": 96,
         "change_7d": null,
         "brier": null,

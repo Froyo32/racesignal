@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:59:08+00:00",
+ "generated_at": "2026-12-10T13:32:03+00:00",
  "meeting": {
   "id": "hkir",
   "name": "Hong Kong International Races",
@@ -33,7 +33,7 @@
   "silks": "hoops"
  },
  "verdict": "On track. The Sprint is now the headline act.",
- "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December but breezed at Sha Tin on 7 December with no sign of it, and his trainer expects him to defend his title. All 28 overseas challengers are in Hong Kong.",
+ "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December, breezed cleanly on 7 December and was drawn in barrier 6 at the 10 December draw, with the South China Morning Post reporting no after-effects. All 28 overseas challengers are in Hong Kong.",
  "scores": {
   "risk": 24,
   "opportunity": 70,
@@ -95,14 +95,14 @@
    },
    "drivers": [
     {
-     "label": "Allowance for a late setback or withdrawal",
-     "effect": -3,
+     "label": "Allowance for a late setback or raceday withdrawal",
+     "effect": -2,
      "evidence_id": null
     },
     {
-     "label": "Colic scare on 4 December; breezed on 7 December with no sign of it, small residual risk before declarations",
-     "effect": -1,
-     "evidence_id": "hk-kyr-breeze-1207"
+     "label": "Declared and drawn barrier 6 on 10 December; racing press reports no after-effects of the colic scare",
+     "effect": 0,
+     "evidence_id": "hk-draw-1210"
     }
    ],
    "triggers": [],
@@ -121,13 +121,18 @@
      "date": "2026-12-07",
      "p": 95,
      "note": "Clean breeze on 7 December after the colic scare; small residual risk kept until he is declared."
+    },
+    {
+     "date": "2026-12-10",
+     "p": 97,
+     "note": "Declared and drawn after a clean week; the setback allowance shrinks before the 13 December race."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 95,
+   "p": 97,
    "first": 96,
    "change_7d": null,
    "brier": null,
