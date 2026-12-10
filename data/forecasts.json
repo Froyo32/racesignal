@@ -45,14 +45,14 @@
   },
   "drivers": [
    {
-    "label": "Allowance for a late setback or withdrawal",
-    "effect": -3,
+    "label": "Allowance for a late setback or raceday withdrawal",
+    "effect": -2,
     "evidence_id": null
    },
    {
-    "label": "Colic scare on 4 December; breezed on 7 December with no sign of it, small residual risk before declarations",
-    "effect": -1,
-    "evidence_id": "hk-kyr-breeze-1207"
+    "label": "Declared and drawn barrier 6 on 10 December; trainer reports no after-effects of the colic scare",
+    "effect": 0,
+    "evidence_id": "hk-draw-1210"
    }
   ],
   "triggers": [],
@@ -71,6 +71,11 @@
     "date": "2026-12-07",
     "p": 95,
     "note": "Clean breeze on 7 December after the colic scare; small residual risk kept until he is declared."
+   },
+   {
+    "date": "2026-12-10",
+    "p": 97,
+    "note": "Declared and drawn after a clean week; the setback allowance shrinks with three days to go."
    }
   ],
   "outcome": null,
