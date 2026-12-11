@@ -1,7 +1,8 @@
 {
  "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
- "fetched": "2026-12-09T11:44:14+00:00",
+ "fetched": "2026-12-11T11:44:49+00:00",
  "check": [
+  "18 November",
   "December",
   "Dubai",
   "Fujairah",
@@ -9,7 +10,8 @@
   "November",
   "airspace",
   "all but essential",
-  "missile"
+  "missile",
+  "regional tensions"
  ],
  "http_status": 200,
  "final_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
@@ -17,8 +19,12 @@
  "title": "United Arab Emirates travel advice",
  "published": "2013-02-21T00:00:00+00:00",
  "words": 581,
- "content_hash": "239ba2dca16eafdb",
+ "content_hash": "15080bdc9a2b4049",
  "extracts": [
+  {
+   "term": "18 November",
+   "text": null
+  },
   {
    "term": "December",
    "text": null
@@ -54,6 +60,10 @@
   {
    "term": "missile",
    "text": "Do not approach or touch any drone or missile fragments or unusual objects"
+  },
+  {
+   "term": "regional tensions",
+   "text": "Updated information about regional tensions (See ‘Warnings and insurance’ page)."
   }
  ]
 }

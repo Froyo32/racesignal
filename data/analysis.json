@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
  "races": {
   "hkir": {
@@ -103,11 +103,13 @@
      "type": "risk",
      "category": "Weather",
      "title": "Weather disruption",
-     "detail": "December is Hong Kong's dry season and typhoon risk is negligible. Kept on the list so a late forecast change shows up.",
+     "detail": "December is usually Hong Kong's dry season, but 11 December was forecast to bring showers, heavy at times, and isolated thunderstorms. The Observatory expects an upper-air disturbance to bring a few showers to Guangdong on 13 December, not a rainstorm, so disruption stays unlikely; showers could soften the turf.",
      "likelihood": 1,
      "impact": 3,
      "trend": "stable",
-     "evidence": []
+     "evidence": [
+      "hk-weather-1211"
+     ]
     }
    ],
    "scenarios": [
@@ -136,9 +138,10 @@
     "Build trailers around the Sprint treble attempt, keeping a fallback cut until Ka Ying Rising is declared on 10 December",
     "Offer UK and Irish partners a Vase-led Sunday morning package",
     "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
-    "Clear G.E.M. performance rights before cutting any music content"
+    "Clear G.E.M. performance rights before cutting any music content",
+    "Have going-related copy ready in case showers on 13 December soften the Sha Tin turf"
    ],
-   "reviewed": "2026-12-10"
+   "reviewed": "2026-12-11"
   },
   "pegasus": {
    "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
@@ -252,11 +255,11 @@
     "Watch invitations in early January for horses that would normally go to Riyadh",
     "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
    ],
-   "reviewed": "2026-12-10"
+   "reviewed": "2026-12-11"
   },
   "saudi": {
    "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
    "confidence": "Low",
    "storylines": [
     "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
@@ -284,7 +287,8 @@
       "sa-riyadh-tower-1206",
       "sa-retaliation-1207",
       "sa-riyadh-1207",
-      "sa-kingdomtower-1209"
+      "sa-kingdomtower-1209",
+      "sa-drones-1211"
      ]
     },
     {
@@ -424,7 +428,7 @@
     "Set go and no-go checkpoints at 8 January and 22 January",
     "Prepare a schedule-swap offer for partners in case the meeting moves"
    ],
-   "reviewed": "2026-12-10"
+   "reviewed": "2026-12-11"
   },
   "cheltenham": {
    "verdict": "Recovering, with a calendar gift on Wednesday.",
@@ -549,7 +553,7 @@
     "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
     "Begin weather screening on 1 March"
    ],
-   "reviewed": "2026-12-10"
+   "reviewed": "2026-12-11"
   },
   "dubai": {
    "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
@@ -663,7 +667,7 @@
     "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
     "Track overseas entries after Super Saturday on 27 February"
    ],
-   "reviewed": "2026-12-10"
+   "reviewed": "2026-12-11"
   },
   "national": {
    "verdict": "The largest audience on the slate, up against the Masters.",
@@ -762,7 +766,7 @@
     "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
     "Build an I Am Maximus treble trailer once he is entered"
    ],
-   "reviewed": "2026-12-10"
+   "reviewed": "2026-12-11"
   }
  }
 }
