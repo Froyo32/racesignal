@@ -1,13 +1,22 @@
 {
  "url": "https://www.hko.gov.hk/textonly/v2/forecast/nday.htm",
- "fetched": "2026-12-11T11:47:24+00:00",
+ "fetched": "2026-12-11T13:18:42+00:00",
  "check": [
+  "(Sunday)",
   "12 Dec",
+  "12/12",
   "13 Dec",
+  "13/12",
   "Bulletin updated",
+  "Sun",
   "Sunday",
+  "a few showers",
+  "northeast monsoon",
   "rain",
-  "showers"
+  "rainstorm",
+  "showers",
+  "thunderstorm",
+  "upper-air disturbance"
  ],
  "http_status": 200,
  "final_url": "https://www.hko.gov.hk/textonly/v2/forecast/nday.htm",
@@ -18,11 +27,23 @@
  "content_hash": "af27cd71b7b3d9ac",
  "extracts": [
   {
+   "term": "(Sunday)",
+   "text": null
+  },
+  {
    "term": "12 Dec",
    "text": null
   },
   {
+   "term": "12/12",
+   "text": "Date/Month 12/12 (Saturday)"
+  },
+  {
    "term": "13 Dec",
+   "text": null
+  },
+  {
+   "term": "13/12",
    "text": null
   },
   {
@@ -30,36 +51,28 @@
    "text": "Bulletin updated at 16:30 HKT 11/Dec/2026"
   },
   {
-   "term": "Sunday",
+   "term": "Sun",
    "text": "few showers to Guangdong on Sunday."
   },
   {
-   "term": "Sunday",
+   "term": "Sun",
    "text": "will reach southern China later on Sunday."
   },
   {
-   "term": "rain",
-   "text": "Weather: Mainly cloudy with one or two rain patches."
+   "term": "Sun",
+   "text": "Weather: Sunny intervals."
   },
   {
-   "term": "rain",
-   "text": "Cool with one or two light rain"
-  },
-  {
-   "term": "rain",
-   "text": "(same sentence as an earlier extract) Weather: Mainly cloudy with one or two rain patches."
-  },
-  {
-   "term": "showers",
+   "term": "Sunday",
    "text": "(same sentence as an earlier extract) few showers to Guangdong on Sunday."
   },
   {
-   "term": "showers",
-   "text": "Weather: Mainly cloudy with a few showers and relatively low"
+   "term": "Sunday",
+   "text": "(same sentence as an earlier extract) will reach southern China later on Sunday."
   },
   {
-   "term": "showers",
-   "text": "54 - Sunny Intervals with Showers"
+   "term": "a few showers",
+   "text": "Weather: Mainly cloudy with a few showers and relatively low"
   }
  ]
 }
