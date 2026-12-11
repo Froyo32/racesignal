@@ -1,0 +1,20 @@
+{
+ "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
+ "fetched": "2026-12-11T11:44:44+00:00",
+ "check": [
+  "20261212",
+  "20261213",
+  "PSR",
+  "rain",
+  "showers",
+  "updateTime"
+ ],
+ "http_status": 200,
+ "final_url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en",
+ "ok": true,
+ "title": null,
+ "published": null,
+ "extracts": [],
+ "note": "Not an HTML page (application/json; charset=utf-8)",
+ "content_hash": "3bb5a3f7f48f20bb"
+}
