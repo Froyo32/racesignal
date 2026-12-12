@@ -312,27 +312,31 @@
     "race_id": "hkir",
     "summary": "Filed the HKIR racecard with published race times (Vase 14:10, Sprint 14:50, Mile 16:00, Cup 16:50 local), which confirms the broadcast window at 14:10 to 17:05 on the built site; runners not yet filed and risk ratings unchanged.",
     "kind": "dates",
-    "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350968/Hong-Kong-racing-tips-and-early-analysis-Sha-Tin-Sunday-December-13"
+    "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350968/Hong-Kong-racing-tips-and-early-analysis-Sha-Tin-Sunday-December-13",
+    "audit": "amended: racecard published date set to 10 December to match The Standard's card; times confirmed on The Standard 350968 and the Racing Post Sha Tin card; seed implication corrected from 'late Saturday night' to 'the early hours of Sunday' on the US East Coast (14:10 HKT is 01:10 EST)"
   },
   {
     "date": "2026-12-12",
     "race_id": "hkir",
     "summary": "Market: Hong Kong Sprint prices correct on 5 December from Betr, with Ka Ying Rising at 1.04 and Raging Blizzard and Puro Magic joint second favourites at 16.",
     "kind": "evidence",
-    "source": "https://www.bets.com.au/horse-racing/group-1-races/hong-kong-sprint-betting-odds-20261123-0005/"
+    "source": "https://www.bets.com.au/horse-racing/group-1-races/hong-kong-sprint-betting-odds-20261123-0005/",
+    "audit": "approved"
   },
   {
     "date": "2026-12-12",
     "race_id": "saudi",
-    "summary": "Added the coalition's report of two ballistic missiles aimed at Riyadh intercepted on 11 December and two drones aimed at the Riyadh region and western Saudi Arabia destroyed on 12 December, with no damage reported; the threat factor stays at likelihood 4, impact 5 and rising, and forecasts are unchanged.",
+    "summary": "Added the coalition's report of two ballistic missiles aimed at Riyadh intercepted on 11 December and two drones aimed at the Riyadh region and western Saudi Arabia destroyed on 12 December. The coalition gave no further details. The threat factor stays at likelihood 4, impact 5 and rising, and forecasts are unchanged.",
     "kind": "evidence",
-    "source": "https://kuwaittimes.com/article/55385/world/saudi-led-coalition-intercepts-houthi-drones-missiles-aimed-at-riyadh/"
+    "source": "https://kuwaittimes.com/article/55385/world/saudi-led-coalition-intercepts-houthi-drones-missiles-aimed-at-riyadh/",
+    "audit": "amended: 'with no damage reported' replaced with 'the coalition gave no further details' (damage not mentioned on the page); unverified Al Arabiya corroboration removed from the seed"
   },
   {
     "date": "2026-12-12",
     "race_id": null,
     "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; saved FCDO pages for Saudi Arabia and the UAE show no change in advice, and no 2027 Pegasus futures prices are posted yet.",
     "kind": "review",
-    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+    "audit": "approved"
   }
 ]
