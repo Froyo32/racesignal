@@ -1,772 +1,774 @@
 {
- "as_of": "2026-12-11",
- "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
- "races": {
-  "hkir": {
-   "verdict": "On track. The Sprint is now the headline act.",
-   "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December, breezed cleanly on 7 December and was drawn in barrier 6 at the 10 December draw, with the South China Morning Post reporting no after-effects. All 28 overseas challengers are in Hong Kong.",
-   "confidence": "High",
-   "storylines": [
-    "Ka Ying Rising, rated 135, tries to become the first horse to win three Hong Kong Sprints; he came through his final breeze on 7 December after a colic scare on 4 December",
-    "Romantic Warrior's farewell appearance after four Hong Kong Cups",
-    "Benvenuto Cellini, the Breeders' Cup Turf winner, heads an Aidan O'Brien-led Vase raid",
-    "Japan has gone three years without an HKIR win; its Sprint challenge includes Red Mon Reve, Pair Pollux, Puro Magic and Sound Moryana",
-    "Mandopop star G.E.M. performs on raceday"
-   ],
-   "factors": [
-    {
-     "type": "opportunity",
-     "category": "Audience",
-     "title": "World's top-rated horse chasing a record",
-     "detail": "Ka Ying Rising is rated 135 and aims for an unprecedented third Hong Kong Sprint. He was treated for colic on 4 December, breezed at Sha Tin under Zac Purton on 7 December with no sign of it, and his trainer expects him to run. A clear hero story travels well into markets that do not follow Hong Kong racing week to week.",
-     "likelihood": 4,
-     "impact": 4,
-     "trend": "stable",
-     "evidence": [
-      "hk-kyr",
-      "hk-kyr-trial",
-      "hk-kyr-colic",
-      "hk-kyr-canter",
-      "hk-kyr-gallop",
-      "hk-kyr-swimcolic",
-      "hk-kyr-breeze-1207",
-      "hk-draw-1210"
-     ]
+  "as_of": "2026-12-12",
+  "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
+  "races": {
+    "hkir": {
+      "verdict": "On track. The Sprint is now the headline act.",
+      "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December, breezed cleanly on 7 December and was drawn in barrier 6 at the 10 December draw, with the South China Morning Post reporting no after-effects. All 28 overseas challengers are in Hong Kong. Race times are published: the Vase opens the Group 1 sequence at 14:10 and the Cup closes it at 16:50 local time.",
+      "confidence": "High",
+      "storylines": [
+        "Ka Ying Rising, rated 135, tries to become the first horse to win three Hong Kong Sprints; he came through his final breeze on 7 December after a colic scare on 4 December",
+        "Romantic Warrior's farewell appearance after four Hong Kong Cups",
+        "Benvenuto Cellini, the Breeders' Cup Turf winner, heads an Aidan O'Brien-led Vase raid",
+        "Japan has gone three years without an HKIR win; its Sprint challenge includes Red Mon Reve, Pair Pollux, Puro Magic and Sound Moryana",
+        "Mandopop star G.E.M. performs on raceday"
+      ],
+      "factors": [
+        {
+          "type": "opportunity",
+          "category": "Audience",
+          "title": "World's top-rated horse chasing a record",
+          "detail": "Ka Ying Rising is rated 135 and aims for an unprecedented third Hong Kong Sprint. He was treated for colic on 4 December, breezed at Sha Tin under Zac Purton on 7 December with no sign of it, and his trainer expects him to run. A clear hero story travels well into markets that do not follow Hong Kong racing week to week.",
+          "likelihood": 4,
+          "impact": 4,
+          "trend": "stable",
+          "evidence": [
+            "hk-kyr",
+            "hk-kyr-trial",
+            "hk-kyr-colic",
+            "hk-kyr-canter",
+            "hk-kyr-gallop",
+            "hk-kyr-swimcolic",
+            "hk-kyr-breeze-1207",
+            "hk-draw-1210"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Wagering",
+          "title": "Record overseas betting into Hong Kong races",
+          "detail": "Commingled turnover reached HK$34.4bn from 26 jurisdictions in 2025/26, up 8.3%. Partners that take the pool have a direct revenue reason to carry the meeting.",
+          "likelihood": 4,
+          "impact": 3,
+          "trend": "rising",
+          "evidence": [
+            "hk-turnover"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Audience",
+          "title": "European heavyweights in the Vase",
+          "detail": "Benvenuto Cellini, Minnie Hauk and other O'Brien runners give UK and Irish audiences a Sunday-morning reason to watch.",
+          "likelihood": 4,
+          "impact": 3,
+          "trend": "stable",
+          "evidence": [
+            "hk-fields",
+            "hk-runners",
+            "hk-overseas-arrived"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Audience",
+          "title": "Entertainment and farewell content",
+          "detail": "G.E.M.'s performance and Romantic Warrior's farewell give Greater China and South-east Asian partners shoulder content beyond the races. Music and footage rights need clearing first.",
+          "likelihood": 5,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "hk-entertainment",
+            "hk-romantic"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Audience",
+          "title": "Cup lacks a marquee runner",
+          "detail": "With Romantic Warrior retired and Calandagan absent, Idol Horse described the overseas Cup runners as solid rather than stars. Voyage Bubble, stepping up from the Mile, is the main local hope.",
+          "likelihood": 4,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "hk-fields",
+            "hk-voyage",
+            "hk-docklands",
+            "hk-cup-draw-1210"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Broadcast competition",
+          "title": "Japanese Group 1 on the same afternoon",
+          "detail": "The Hanshin Juvenile Fillies goes off at 15:40 in Japan (14:40 in Hong Kong) on 13 December, between the Vase at 14:10 and the Sprint at 14:50. Japanese broadcasters will prioritise the home race, but it does not sit on top of an HKIR Group 1 off time.",
+          "likelihood": 4,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "hk-hanshin",
+            "hk-racetimes-1212"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Weather",
+          "title": "Weather disruption",
+          "detail": "December is usually Hong Kong's dry season, but 11 December was forecast to bring showers, heavy at times, and isolated thunderstorms. The Observatory expects an upper-air disturbance to bring a few showers to Guangdong on 13 December, not a rainstorm, so disruption stays unlikely; showers could soften the turf.",
+          "likelihood": 1,
+          "impact": 3,
+          "trend": "stable",
+          "evidence": [
+            "hk-weather-1211"
+          ]
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "Base",
+          "likelihood": "Likely",
+          "text": "Meeting runs as planned. Ka Ying Rising starts a short-priced favourite and carries promotional weight in Asia and the UK."
+        },
+        {
+          "name": "Upside",
+          "likelihood": "Possible",
+          "text": "Ka Ying Rising completes the treble and a Japanese or European horse wins the Cup, creating two exportable stories from one card."
+        },
+        {
+          "name": "Downside",
+          "likelihood": "Unlikely",
+          "text": "Ka Ying Rising suffers a late setback before or at declarations. The Sprint loses its hook and the meeting has no single headline horse."
+        }
+      ],
+      "triggers": [
+        "Ka Ying Rising is not declared for the Sprint on 10 December, or a vet report flags a problem",
+        "Final fields are confirmed with fewer than eight overseas runners in the Cup",
+        "Hong Kong Observatory issues an amber rainstorm warning for raceday"
+      ],
+      "prepare": [
+        "Schedule live coverage for 14:10 to 17:05 Hong Kong time (06:10 to 09:05 UK): Vase 14:10, Sprint 14:50, Mile 16:00, Cup 16:50",
+        "Offer UK and Irish partners a Vase-led Sunday morning package",
+        "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
+        "Clear G.E.M. performance rights before cutting any music content",
+        "Have going-related copy ready in case showers on 13 December soften the Sha Tin turf"
+      ],
+      "reviewed": "2026-12-12"
     },
-    {
-     "type": "opportunity",
-     "category": "Wagering",
-     "title": "Record overseas betting into Hong Kong races",
-     "detail": "Commingled turnover reached HK$34.4bn from 26 jurisdictions in 2025/26, up 8.3%. Partners that take the pool have a direct revenue reason to carry the meeting.",
-     "likelihood": 4,
-     "impact": 3,
-     "trend": "rising",
-     "evidence": [
-      "hk-turnover"
-     ]
+    "pegasus": {
+      "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
+      "summary": "The 2027 Pegasus is worth US$2m, down from US$3m, which weakens its international pull. Its broadcast position is strong: a confirmed NBC window on a Saturday with no NFL playoff game. Gulfstream's future is uncertain beyond 2028 but the 2027 meeting is not in doubt. A weak Saudi Cup could push more top American dirt horses toward Florida.",
+      "confidence": "Medium",
+      "storylines": [
+        "Breeders' Cup Classic 'Win and You're In' for the second year",
+        "Breeders' Cup Distaff winner Nitrogen is aimed at the race against males; 2026 winner Skippylongstocking is also among the early names",
+        "Whether Saudi uncertainty keeps America's best older dirt horses at home",
+        "Gulfstream's owner is exploring a sale of its tracks"
+      ],
+      "factors": [
+        {
+          "type": "opportunity",
+          "category": "Broadcast",
+          "title": "Clean network window",
+          "detail": "NBC and Peacock carry the race from 4:30 to 6pm ET. The NFL conference championships are on Sunday 31 January, so Saturday has no competing playoff game.",
+          "likelihood": 5,
+          "impact": 3,
+          "trend": "stable",
+          "evidence": [
+            "peg-purse",
+            "peg-nfl"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Field",
+          "title": "Saudi uncertainty could strengthen the field",
+          "detail": "If US connections skip Riyadh, the Pegasus becomes the main winter target for older dirt horses. This is a judgement, not yet reported intent.",
+          "likelihood": 3,
+          "impact": 3,
+          "trend": "rising",
+          "evidence": [
+            "sa-fy",
+            "sa-fcdo"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Field",
+          "title": "Breeders' Cup qualifier status",
+          "detail": "The winner gets a fees-paid Breeders' Cup Classic place, which helps attract quality despite the lower purse.",
+          "likelihood": 4,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "peg-bc"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Commercial",
+          "title": "Purse cut signals lower ambition",
+          "detail": "The feature drops from US$3m to US$2m. Expect fewer international shippers and less mainstream press outside the US.",
+          "likelihood": 4,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "peg-purse"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Venue",
+          "title": "Gulfstream's long-term future",
+          "detail": "1/ST is exploring a sale. Decoupling failed in the 2025 and 2026 legislative sessions and a court dismissed its lawsuit in August 2026. A framework with horsemen runs to 2028, so the risk is to multi-year rights, not this edition.",
+          "likelihood": 2,
+          "impact": 4,
+          "trend": "stable",
+          "evidence": [
+            "peg-decouple",
+            "peg-framework"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Weather",
+          "title": "Weather disruption",
+          "detail": "Late January in South Florida is dry season; hurricane risk is nil.",
+          "likelihood": 1,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": []
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "Base",
+          "likelihood": "Likely",
+          "text": "Competitive domestic field, solid US audience, modest international pick-up."
+        },
+        {
+          "name": "Upside",
+          "likelihood": "Possible",
+          "text": "Saudi uncertainty brings two or three Grade 1 winners to Gulfstream who would otherwise have gone to Riyadh."
+        },
+        {
+          "name": "Downside",
+          "likelihood": "Unlikely",
+          "text": "Thin field after early-January defections, and the lower purse becomes the story."
+        }
+      ],
+      "triggers": [
+        "Invitation list includes a recent Grade 1 winner previously aimed at the Saudi Cup",
+        "1/ST announces a buyer or a change to Gulfstream's racing commitment",
+        "NBC moves or shortens the broadcast window"
+      ],
+      "prepare": [
+        "Sell the confirmed NBC Saturday window and the Breeders' Cup link to international partners",
+        "Watch invitations in early January for horses that would normally go to Riyadh",
+        "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
+      ],
+      "reviewed": "2026-12-12"
     },
-    {
-     "type": "opportunity",
-     "category": "Audience",
-     "title": "European heavyweights in the Vase",
-     "detail": "Benvenuto Cellini, Minnie Hauk and other O'Brien runners give UK and Irish audiences a Sunday-morning reason to watch.",
-     "likelihood": 4,
-     "impact": 3,
-     "trend": "stable",
-     "evidence": [
-      "hk-fields",
-      "hk-runners",
-      "hk-overseas-arrived"
-     ]
+    "saudi": {
+      "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
+      "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+      "confidence": "Low",
+      "storylines": [
+        "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
+        "Whether international stables travel at all",
+        "Saudi Derby upgraded to Group 2",
+        "How much of the broadcast can be produced remotely"
+      ],
+      "factors": [
+        {
+          "type": "risk",
+          "category": "Security",
+          "title": "Active threat to Riyadh and its airport",
+          "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and on 6 December a drone struck another office tower, causing limited damage and no injuries. The coalition reported a ballistic missile aimed at Riyadh intercepted late on 7 December. On 9 December a projectile hit the Kingdom Tower, injuring 13 people, a day after the Houthis publicly named the building as a target. Attacks on the capital are now reported on most days.",
+          "likelihood": 4,
+          "impact": 5,
+          "trend": "rising",
+          "evidence": [
+            "sa-fcdo",
+            "sa-riyadh-strike",
+            "sa-riyadh-missiles-1201",
+            "sa-riyadh-debris-1203",
+            "sa-riyadh-1204",
+            "sa-riyadh-1205",
+            "sa-riyadh-1206",
+            "sa-riyadh-tower-1206",
+            "sa-retaliation-1207",
+            "sa-riyadh-1207",
+            "sa-kingdomtower-1209",
+            "sa-drones-1211",
+            "sa-riyadh-1212"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Field",
+          "title": "International runners stay away",
+          "detail": "Forever Young's trainer ruled out a third Saudi Cup as too risky. Other Japanese and American connections face the same calculation, and the 2026 Dubai precedent saw US and Japanese withdrawals.",
+          "likelihood": 4,
+          "impact": 4,
+          "trend": "rising",
+          "evidence": [
+            "sa-fy",
+            "du-2026"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Production",
+          "title": "Crew travel and insurance",
+          "detail": "Travelling against FCDO advice can invalidate travel insurance. The international broadcast relies on travelling production crews, presenters and commentators.",
+          "likelihood": 4,
+          "impact": 4,
+          "trend": "rising",
+          "evidence": [
+            "sa-fcdo"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Operations",
+          "title": "Postponement or cancellation",
+          "detail": "Organisers of the Asian Cup, Dakar Rally, Six Kings Slam and other events have already moved or postponed. Ramadan from about 8 February leaves no room to slip the date by a few weeks.",
+          "likelihood": 3,
+          "impact": 5,
+          "trend": "rising",
+          "evidence": [
+            "sa-asiancup",
+            "sa-events",
+            "g-ramadan"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Logistics",
+          "title": "Flight access",
+          "detail": "Several carriers have kept Riyadh suspended into 2027: British Airways until 11 January, Cathay Pacific until 31 January and Philippine Airlines until 28 February, with Emirates' Dubai to Riyadh passenger service still suspended and IndiGo's Riyadh flights suspended to 31 December. On 5 December the Houthis told airlines Saudi airspace was unsafe outside Mecca and Medina. EASA's Gulf advisory runs into late January.",
+          "likelihood": 4,
+          "impact": 3,
+          "trend": "rising",
+          "evidence": [
+            "sa-airlines",
+            "g-easa",
+            "sa-kkia-claim",
+            "sa-airspace-warning",
+            "sa-riyadh-1207"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Broadcast competition",
+          "title": "Six Nations opening weekend",
+          "detail": "Ireland v England is on Friday night and France v Wales kicks off at 16:40 GMT on Saturday, close to the expected Saudi Cup window for UK and Irish viewers.",
+          "likelihood": 3,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "sa-sixnations"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Broadcast competition",
+          "title": "Lunar New Year falls on Saudi Cup day",
+          "detail": "6 February is Lunar New Year, a public holiday across Greater China. Hong Kong audiences will be busy; racing interest there may still be strong if the HKJC simulcasts.",
+          "likelihood": 3,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "g-cny"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Calendar",
+          "title": "Asian Cup moved out of the way",
+          "detail": "The Asian Cup final was due in Saudi Arabia on 5 February. Moving the tournament to December 2027 removes a competing headline and frees security and hotel capacity.",
+          "likelihood": 5,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "sa-asiancup"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Audience",
+          "title": "The event that went ahead",
+          "detail": "If it runs safely, the Saudi Cup gets the same resilience story Dubai told in 2026, when a big crowd turned out during active conflict.",
+          "likelihood": 2,
+          "impact": 3,
+          "trend": "stable",
+          "evidence": [
+            "du-crowd",
+            "sa-season",
+            "sa-boudot",
+            "sa-road-kentucky"
+          ]
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "Base",
+          "likelihood": "Likely",
+          "text": "Runs on 5 and 6 February with a mostly Saudi and Middle Eastern field, a handful of international runners, and a remote-heavy production."
+        },
+        {
+          "name": "Downside",
+          "likelihood": "Possible",
+          "text": "Postponed after a further strike on Riyadh in January. Ramadan pushes any rescheduling past 10 March, into the Dubai World Cup's slot."
+        },
+        {
+          "name": "Upside",
+          "likelihood": "Unlikely",
+          "text": "A de-escalation in January restores flights and FCDO advice, and international entries recover close to normal."
+        }
+      ],
+      "triggers": [
+        "FCDO changes Riyadh advice in either direction",
+        "Any strike on King Khalid International Airport after 1 December",
+        "JCSA publishes or withholds international entries for the 8 January trials",
+        "A major Japanese or American stable confirms or rules out travelling"
+      ],
+      "prepare": [
+        "Draw up three production plans by 18 December: full, remote-heavy, postponed",
+        "Review force majeure and make-good terms with broadcast and betting partners",
+        "Confirm crew insurance and duty-of-care position under the current FCDO advice",
+        "Set go and no-go checkpoints at 8 January and 22 January",
+        "Prepare a schedule-swap offer for partners in case the meeting moves"
+      ],
+      "reviewed": "2026-12-12"
     },
-    {
-     "type": "opportunity",
-     "category": "Audience",
-     "title": "Entertainment and farewell content",
-     "detail": "G.E.M.'s performance and Romantic Warrior's farewell give Greater China and South-east Asian partners shoulder content beyond the races. Music and footage rights need clearing first.",
-     "likelihood": 5,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "hk-entertainment",
-      "hk-romantic"
-     ]
+    "cheltenham": {
+      "verdict": "Recovering, with a calendar gift on Wednesday.",
+      "summary": "Crowds rose 3.7% in 2026 to 226,223, the first increase after four years of decline. In 2027 Ladies Day lands on St Patrick's Day, which is a strong hook for Irish and US-Irish audiences. Competing sport is light: the Six Nations finishes the Saturday before, and Champions League second legs kick off after the last race.",
+      "confidence": "High",
+      "storylines": [
+        "Gaelic Warrior defends the Gold Cup as a short-priced favourite; Henderson's Jango Baie, runner-up in the Gold Cup, is out for the season",
+        "Ladies Day on St Patrick's Day",
+        "Irish trainers' continued dominance",
+        "Whether the crowd recovery holds after 2026",
+        "The DPD Cheltenham Festival: the first edition under a title sponsor"
+      ],
+      "factors": [
+        {
+          "type": "opportunity",
+          "category": "Audience",
+          "title": "St Patrick's Day on day two",
+          "detail": "Ladies Day is Wednesday 17 March, St Patrick's Day. The Irish diaspora in the US, UK and Australia gives partners a date with ready-made promotion.",
+          "likelihood": 5,
+          "impact": 3,
+          "trend": "stable",
+          "evidence": [
+            "ch-ladies"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Audience",
+          "title": "Attendance has turned upward",
+          "detail": "226,223 racegoers in 2026, up 3.7%, after a 60,000-plus fall from 2022.",
+          "likelihood": 4,
+          "impact": 2,
+          "trend": "rising",
+          "evidence": [
+            "ch-attendance"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Broadcast competition",
+          "title": "Light competing schedule",
+          "detail": "The Six Nations ends on 13 March. Champions League round-of-16 second legs on 16 and 17 March kick off at 17:45 GMT at the earliest, after the final race.",
+          "likelihood": 4,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "ch-6n",
+            "ch-ucl"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Commercial",
+          "title": "First title sponsor from 2027",
+          "detail": "DPD becomes the Festival's first naming-rights partner from 2027 in a multi-year deal, as The DPD Cheltenham Festival. Terms were not disclosed.",
+          "likelihood": 5,
+          "impact": 2,
+          "trend": "rising",
+          "evidence": [
+            "ch-dpd"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Weather",
+          "title": "Frost, waterlogging or high wind",
+          "detail": "Mid-March jumps racing is exposed to ground and wind. A day was lost to high winds in 2008. Forecast screening starts 16 days out.",
+          "likelihood": 2,
+          "impact": 4,
+          "trend": "stable",
+          "evidence": []
+        },
+        {
+          "type": "risk",
+          "category": "Reputation",
+          "title": "Welfare incidents",
+          "detail": "Coverage of the 2026 Festival noted equine fatalities alongside the crowd rise. Any repeat draws mainstream scrutiny on the biggest broadcast days.",
+          "likelihood": 3,
+          "impact": 3,
+          "trend": "stable",
+          "evidence": [
+            "ch-welfare"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Audience",
+          "title": "Domestic TV audience softness",
+          "detail": "Sportcal reported ITV's 2026 Cheltenham coverage dipped even as crowds rose. It shapes how the event is perceived abroad, even for viewers outside the UK.",
+          "likelihood": 3,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "ch-itv"
+          ]
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "Base",
+          "likelihood": "Likely",
+          "text": "Four full days, attendance flat to slightly up, St Patrick's Day lifts Wednesday's international pick-up."
+        },
+        {
+          "name": "Upside",
+          "likelihood": "Possible",
+          "text": "Gaelic Warrior repeats in the Gold Cup with a British-trained challenger close, giving both main markets a story."
+        },
+        {
+          "name": "Downside",
+          "likelihood": "Unlikely",
+          "text": "A day is lost to weather or a high-profile fatality dominates coverage."
+        }
+      ],
+      "triggers": [
+        "Met Office warning for Gloucestershire in the week of the Festival",
+        "Gaelic Warrior ruled out",
+        "Ticket sales announcements from the Jockey Club in February"
+      ],
+      "prepare": [
+        "Package Wednesday as a St Patrick's Day product for US and Australian partners",
+        "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
+        "Begin weather screening on 1 March"
+      ],
+      "reviewed": "2026-12-12"
     },
-    {
-     "type": "risk",
-     "category": "Audience",
-     "title": "Cup lacks a marquee runner",
-     "detail": "With Romantic Warrior retired and Calandagan absent, Idol Horse described the overseas Cup runners as solid rather than stars. Voyage Bubble, stepping up from the Mile, is the main local hope.",
-     "likelihood": 4,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "hk-fields",
-      "hk-voyage",
-      "hk-docklands",
-      "hk-cup-draw-1210"
-     ]
+    "dubai": {
+      "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
+      "summary": "Dubai ran its 2026 World Cup four weeks into the Iran war, with a large crowd and about 100 horses, though some US and Japanese runners withdrew. FCDO no longer advises against travel to the UAE, though it warns of short-notice attacks and airspace closures. If the Saudi Cup weakens, Meydan is where displaced dirt horses go.",
+      "confidence": "Medium",
+      "storylines": [
+        "Magnitude, the 2026 winner, and the American dirt contingent",
+        "Whether Japanese stables return after 2026 withdrawals",
+        "Record international Carnival participation",
+        "Easter weekend timing"
+      ],
+      "factors": [
+        {
+          "type": "opportunity",
+          "category": "Field",
+          "title": "Beneficiary of Saudi disruption",
+          "detail": "International dirt horses that skip Riyadh need another early target. Super Saturday on 27 February and World Cup night are the obvious alternatives.",
+          "likelihood": 3,
+          "impact": 4,
+          "trend": "rising",
+          "evidence": [
+            "sa-fy",
+            "du-carnival"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Field",
+          "title": "Record international Carnival",
+          "detail": "The 2025/26 Carnival drew 130 overseas horses and 47 international trainers, its most international season.",
+          "likelihood": 4,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "du-intl"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Audience",
+          "title": "Holiday-weekend slot",
+          "detail": "27 March is the Saturday before Easter Sunday. The US moves to daylight time on 14 March, putting the feature around midday on the East Coast.",
+          "likelihood": 4,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": []
+        },
+        {
+          "type": "risk",
+          "category": "Security",
+          "title": "Regional escalation",
+          "detail": "FCDO warns that attacks across the region are possible at short notice and that falling debris from interceptions is the main danger in the UAE. Tankers were struck off Fujairah and Khor Fakkan from 4 December, the conflict's closest approach to the UAE this winter.",
+          "likelihood": 3,
+          "impact": 4,
+          "trend": "rising",
+          "evidence": [
+            "du-fcdo",
+            "du-tankers-1205"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Field",
+          "title": "Repeat of 2026 withdrawals",
+          "detail": "Some US and Japanese horses pulled out in 2026 while European trainers watched the conflict. A similar pattern would thin the international card.",
+          "likelihood": 3,
+          "impact": 3,
+          "trend": "stable",
+          "evidence": [
+            "du-2026"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Logistics",
+          "title": "Airspace advisories",
+          "detail": "EASA's Gulf advisory covers UAE waters into late January. Major carriers are flying to Dubai but warn of short-notice changes.",
+          "likelihood": 3,
+          "impact": 3,
+          "trend": "easing",
+          "evidence": [
+            "du-flights",
+            "g-easa"
+          ]
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "Base",
+          "likelihood": "Likely",
+          "text": "Runs as planned with a field similar to 2026 and stronger dirt depth if Riyadh is weakened."
+        },
+        {
+          "name": "Upside",
+          "likelihood": "Possible",
+          "text": "Becomes the de facto Gulf championship for 2027, drawing the dirt horses that would have run in the Saudi Cup."
+        },
+        {
+          "name": "Downside",
+          "likelihood": "Unlikely",
+          "text": "Escalation in March forces a postponement or a closed-doors meeting."
+        }
+      ],
+      "triggers": [
+        "FCDO reintroduces advice against travel to the UAE",
+        "Major stable announces a switch from Riyadh to Meydan",
+        "EASA extends its Gulf advisory beyond January"
+      ],
+      "prepare": [
+        "Prepare a Dubai upside offer for partners who hold Saudi Cup rights",
+        "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
+        "Track overseas entries after Super Saturday on 27 February"
+      ],
+      "reviewed": "2026-12-12"
     },
-    {
-     "type": "risk",
-     "category": "Broadcast competition",
-     "title": "Japanese Group 1 on the same afternoon",
-     "detail": "The Hanshin Juvenile Fillies goes off at 15:40 in Japan on 13 December, inside HKIR's likely window. Japanese broadcasters will prioritise the home race.",
-     "likelihood": 4,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "hk-hanshin"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Weather",
-     "title": "Weather disruption",
-     "detail": "December is usually Hong Kong's dry season, but 11 December was forecast to bring showers, heavy at times, and isolated thunderstorms. The Observatory expects an upper-air disturbance to bring a few showers to Guangdong on 13 December, not a rainstorm, so disruption stays unlikely; showers could soften the turf.",
-     "likelihood": 1,
-     "impact": 3,
-     "trend": "stable",
-     "evidence": [
-      "hk-weather-1211"
-     ]
+    "national": {
+      "verdict": "The largest audience on the slate, up against the Masters.",
+      "summary": "ITV's 2026 National drew about 5 million viewers, though its share fell from 38.8% to 34.9%. 2027 brings two new conditions: the Masters third round is on the same Saturday, and the race will be the first major UK fixture after online betting duty on other sports jumps to 25% while racing stays at 15%.",
+      "confidence": "High",
+      "storylines": [
+        "I Am Maximus attempts a third National; Red Rum is the only three-time winner",
+        "First big race under the new duty split",
+        "Masters weekend clash in the US"
+      ],
+      "factors": [
+        {
+          "type": "opportunity",
+          "category": "Commercial",
+          "title": "Racing's tax advantage starts 1 April",
+          "detail": "Online bets on UK racing stay at 15% duty; other online sports bets go to 25%. Bookmakers have a margin incentive to promote the National ten days later.",
+          "likelihood": 4,
+          "impact": 3,
+          "trend": "rising",
+          "evidence": [
+            "g-tax"
+          ]
+        },
+        {
+          "type": "opportunity",
+          "category": "Audience",
+          "title": "Treble attempt by I Am Maximus",
+          "detail": "A two-time winner going for a third is the National's strongest storyline since Tiger Roll. Ante-post at 12/1 in autumn 2026.",
+          "likelihood": 3,
+          "impact": 4,
+          "trend": "stable",
+          "evidence": [
+            "gn-maximus",
+            "gn-townend-ambassador"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Broadcast competition",
+          "title": "Masters third round",
+          "detail": "The Masters runs 8 to 11 April. In the US the National goes off at 11:00 ET on the Saturday of Masters week.",
+          "likelihood": 4,
+          "impact": 2,
+          "trend": "stable",
+          "evidence": [
+            "gn-masters"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Audience",
+          "title": "Falling audience share",
+          "detail": "Share fell from 38.8% in 2025 to 34.9% in 2026 even though total viewers held near 5 million.",
+          "likelihood": 3,
+          "impact": 3,
+          "trend": "stable",
+          "evidence": [
+            "gn-itv"
+          ]
+        },
+        {
+          "type": "risk",
+          "category": "Reputation",
+          "title": "Welfare scrutiny",
+          "detail": "The National remains the race most exposed to protest and welfare criticism, despite field-size and fence reforms.",
+          "likelihood": 3,
+          "impact": 3,
+          "trend": "stable",
+          "evidence": []
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "Base",
+          "likelihood": "Likely",
+          "text": "Audience close to 5 million in the UK; international partners take the race as a standalone feature."
+        },
+        {
+          "name": "Upside",
+          "likelihood": "Possible",
+          "text": "I Am Maximus is in the field and in form, and bookmaker promotion lifts betting-led audiences in the UK and Ireland."
+        },
+        {
+          "name": "Downside",
+          "likelihood": "Unlikely",
+          "text": "Weather or a protest incident disrupts the race and dominates coverage."
+        }
+      ],
+      "triggers": [
+        "I Am Maximus confirmed in the weights in February",
+        "Bookmaker marketing plans for April announced",
+        "Augusta weather forcing a Saturday schedule change"
+      ],
+      "prepare": [
+        "Brief betting-partner channels on the duty change and its timing",
+        "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
+        "Build an I Am Maximus treble trailer once he is entered"
+      ],
+      "reviewed": "2026-12-12"
     }
-   ],
-   "scenarios": [
-    {
-     "name": "Base",
-     "likelihood": "Likely",
-     "text": "Meeting runs as planned. Ka Ying Rising starts a short-priced favourite and carries promotional weight in Asia and the UK."
-    },
-    {
-     "name": "Upside",
-     "likelihood": "Possible",
-     "text": "Ka Ying Rising completes the treble and a Japanese or European horse wins the Cup, creating two exportable stories from one card."
-    },
-    {
-     "name": "Downside",
-     "likelihood": "Unlikely",
-     "text": "Ka Ying Rising suffers a late setback before or at declarations. The Sprint loses its hook and the meeting has no single headline horse."
-    }
-   ],
-   "triggers": [
-    "Ka Ying Rising is not declared for the Sprint on 10 December, or a vet report flags a problem",
-    "Final fields are confirmed with fewer than eight overseas runners in the Cup",
-    "Hong Kong Observatory issues an amber rainstorm warning for raceday"
-   ],
-   "prepare": [
-    "Build trailers around the Sprint treble attempt, keeping a fallback cut until Ka Ying Rising is declared on 10 December",
-    "Offer UK and Irish partners a Vase-led Sunday morning package",
-    "Check the live window against Hanshin Juvenile Fillies with Japanese partners",
-    "Clear G.E.M. performance rights before cutting any music content",
-    "Have going-related copy ready in case showers on 13 December soften the Sha Tin turf"
-   ],
-   "reviewed": "2026-12-11"
-  },
-  "pegasus": {
-   "verdict": "Smaller purse, better slot. Venue questions are long term, not this year.",
-   "summary": "The 2027 Pegasus is worth US$2m, down from US$3m, which weakens its international pull. Its broadcast position is strong: a confirmed NBC window on a Saturday with no NFL playoff game. Gulfstream's future is uncertain beyond 2028 but the 2027 meeting is not in doubt. A weak Saudi Cup could push more top American dirt horses toward Florida.",
-   "confidence": "Medium",
-   "storylines": [
-    "Breeders' Cup Classic 'Win and You're In' for the second year",
-    "Breeders' Cup Distaff winner Nitrogen is aimed at the race against males; 2026 winner Skippylongstocking is also among the early names",
-    "Whether Saudi uncertainty keeps America's best older dirt horses at home",
-    "Gulfstream's owner is exploring a sale of its tracks"
-   ],
-   "factors": [
-    {
-     "type": "opportunity",
-     "category": "Broadcast",
-     "title": "Clean network window",
-     "detail": "NBC and Peacock carry the race from 4:30 to 6pm ET. The NFL conference championships are on Sunday 31 January, so Saturday has no competing playoff game.",
-     "likelihood": 5,
-     "impact": 3,
-     "trend": "stable",
-     "evidence": [
-      "peg-purse",
-      "peg-nfl"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Field",
-     "title": "Saudi uncertainty could strengthen the field",
-     "detail": "If US connections skip Riyadh, the Pegasus becomes the main winter target for older dirt horses. This is a judgement, not yet reported intent.",
-     "likelihood": 3,
-     "impact": 3,
-     "trend": "rising",
-     "evidence": [
-      "sa-fy",
-      "sa-fcdo"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Field",
-     "title": "Breeders' Cup qualifier status",
-     "detail": "The winner gets a fees-paid Breeders' Cup Classic place, which helps attract quality despite the lower purse.",
-     "likelihood": 4,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "peg-bc"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Commercial",
-     "title": "Purse cut signals lower ambition",
-     "detail": "The feature drops from US$3m to US$2m. Expect fewer international shippers and less mainstream press outside the US.",
-     "likelihood": 4,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "peg-purse"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Venue",
-     "title": "Gulfstream's long-term future",
-     "detail": "1/ST is exploring a sale. Decoupling failed in the 2025 and 2026 legislative sessions and a court dismissed its lawsuit in August 2026. A framework with horsemen runs to 2028, so the risk is to multi-year rights, not this edition.",
-     "likelihood": 2,
-     "impact": 4,
-     "trend": "stable",
-     "evidence": [
-      "peg-decouple",
-      "peg-framework"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Weather",
-     "title": "Weather disruption",
-     "detail": "Late January in South Florida is dry season; hurricane risk is nil.",
-     "likelihood": 1,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": []
-    }
-   ],
-   "scenarios": [
-    {
-     "name": "Base",
-     "likelihood": "Likely",
-     "text": "Competitive domestic field, solid US audience, modest international pick-up."
-    },
-    {
-     "name": "Upside",
-     "likelihood": "Possible",
-     "text": "Saudi uncertainty brings two or three Grade 1 winners to Gulfstream who would otherwise have gone to Riyadh."
-    },
-    {
-     "name": "Downside",
-     "likelihood": "Unlikely",
-     "text": "Thin field after early-January defections, and the lower purse becomes the story."
-    }
-   ],
-   "triggers": [
-    "Invitation list includes a recent Grade 1 winner previously aimed at the Saudi Cup",
-    "1/ST announces a buyer or a change to Gulfstream's racing commitment",
-    "NBC moves or shortens the broadcast window"
-   ],
-   "prepare": [
-    "Sell the confirmed NBC Saturday window and the Breeders' Cup link to international partners",
-    "Watch invitations in early January for horses that would normally go to Riyadh",
-    "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
-   ],
-   "reviewed": "2026-12-11"
-  },
-  "saudi": {
-   "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-   "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
-   "confidence": "Low",
-   "storylines": [
-    "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
-    "Whether international stables travel at all",
-    "Saudi Derby upgraded to Group 2",
-    "How much of the broadcast can be produced remotely"
-   ],
-   "factors": [
-    {
-     "type": "risk",
-     "category": "Security",
-     "title": "Active threat to Riyadh and its airport",
-     "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and on 6 December a drone struck another office tower, causing limited damage and no injuries. The coalition reported a ballistic missile aimed at Riyadh intercepted late on 7 December. On 9 December a projectile hit the Kingdom Tower, injuring 13 people, a day after the Houthis publicly named the building as a target. Attacks on the capital are now reported on most days.",
-     "likelihood": 4,
-     "impact": 5,
-     "trend": "rising",
-     "evidence": [
-      "sa-fcdo",
-      "sa-riyadh-strike",
-      "sa-riyadh-missiles-1201",
-      "sa-riyadh-debris-1203",
-      "sa-riyadh-1204",
-      "sa-riyadh-1205",
-      "sa-riyadh-1206",
-      "sa-riyadh-tower-1206",
-      "sa-retaliation-1207",
-      "sa-riyadh-1207",
-      "sa-kingdomtower-1209",
-      "sa-drones-1211"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Field",
-     "title": "International runners stay away",
-     "detail": "Forever Young's trainer ruled out a third Saudi Cup as too risky. Other Japanese and American connections face the same calculation, and the 2026 Dubai precedent saw US and Japanese withdrawals.",
-     "likelihood": 4,
-     "impact": 4,
-     "trend": "rising",
-     "evidence": [
-      "sa-fy",
-      "du-2026"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Production",
-     "title": "Crew travel and insurance",
-     "detail": "Travelling against FCDO advice can invalidate travel insurance. The international broadcast relies on travelling production crews, presenters and commentators.",
-     "likelihood": 4,
-     "impact": 4,
-     "trend": "rising",
-     "evidence": [
-      "sa-fcdo"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Operations",
-     "title": "Postponement or cancellation",
-     "detail": "Organisers of the Asian Cup, Dakar Rally, Six Kings Slam and other events have already moved or postponed. Ramadan from about 8 February leaves no room to slip the date by a few weeks.",
-     "likelihood": 3,
-     "impact": 5,
-     "trend": "rising",
-     "evidence": [
-      "sa-asiancup",
-      "sa-events",
-      "g-ramadan"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Logistics",
-     "title": "Flight access",
-     "detail": "Several carriers have kept Riyadh suspended into 2027: British Airways until 11 January, Cathay Pacific until 31 January and Philippine Airlines until 28 February, with Emirates' Dubai to Riyadh passenger service still suspended and IndiGo's Riyadh flights suspended to 31 December. On 5 December the Houthis told airlines Saudi airspace was unsafe outside Mecca and Medina. EASA's Gulf advisory runs into late January.",
-     "likelihood": 4,
-     "impact": 3,
-     "trend": "rising",
-     "evidence": [
-      "sa-airlines",
-      "g-easa",
-      "sa-kkia-claim",
-      "sa-airspace-warning",
-      "sa-riyadh-1207"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Broadcast competition",
-     "title": "Six Nations opening weekend",
-     "detail": "Ireland v England is on Friday night and France v Wales kicks off at 16:40 GMT on Saturday, close to the expected Saudi Cup window for UK and Irish viewers.",
-     "likelihood": 3,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "sa-sixnations"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Broadcast competition",
-     "title": "Lunar New Year falls on Saudi Cup day",
-     "detail": "6 February is Lunar New Year, a public holiday across Greater China. Hong Kong audiences will be busy; racing interest there may still be strong if the HKJC simulcasts.",
-     "likelihood": 3,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "g-cny"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Calendar",
-     "title": "Asian Cup moved out of the way",
-     "detail": "The Asian Cup final was due in Saudi Arabia on 5 February. Moving the tournament to December 2027 removes a competing headline and frees security and hotel capacity.",
-     "likelihood": 5,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "sa-asiancup"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Audience",
-     "title": "The event that went ahead",
-     "detail": "If it runs safely, the Saudi Cup gets the same resilience story Dubai told in 2026, when a big crowd turned out during active conflict.",
-     "likelihood": 2,
-     "impact": 3,
-     "trend": "stable",
-     "evidence": [
-      "du-crowd",
-      "sa-season",
-      "sa-boudot",
-      "sa-road-kentucky"
-     ]
-    }
-   ],
-   "scenarios": [
-    {
-     "name": "Base",
-     "likelihood": "Likely",
-     "text": "Runs on 5 and 6 February with a mostly Saudi and Middle Eastern field, a handful of international runners, and a remote-heavy production."
-    },
-    {
-     "name": "Downside",
-     "likelihood": "Possible",
-     "text": "Postponed after a further strike on Riyadh in January. Ramadan pushes any rescheduling past 10 March, into the Dubai World Cup's slot."
-    },
-    {
-     "name": "Upside",
-     "likelihood": "Unlikely",
-     "text": "A de-escalation in January restores flights and FCDO advice, and international entries recover close to normal."
-    }
-   ],
-   "triggers": [
-    "FCDO changes Riyadh advice in either direction",
-    "Any strike on King Khalid International Airport after 1 December",
-    "JCSA publishes or withholds international entries for the 8 January trials",
-    "A major Japanese or American stable confirms or rules out travelling"
-   ],
-   "prepare": [
-    "Draw up three production plans by 18 December: full, remote-heavy, postponed",
-    "Review force majeure and make-good terms with broadcast and betting partners",
-    "Confirm crew insurance and duty-of-care position under the current FCDO advice",
-    "Set go and no-go checkpoints at 8 January and 22 January",
-    "Prepare a schedule-swap offer for partners in case the meeting moves"
-   ],
-   "reviewed": "2026-12-11"
-  },
-  "cheltenham": {
-   "verdict": "Recovering, with a calendar gift on Wednesday.",
-   "summary": "Crowds rose 3.7% in 2026 to 226,223, the first increase after four years of decline. In 2027 Ladies Day lands on St Patrick's Day, which is a strong hook for Irish and US-Irish audiences. Competing sport is light: the Six Nations finishes the Saturday before, and Champions League second legs kick off after the last race.",
-   "confidence": "High",
-   "storylines": [
-    "Gaelic Warrior defends the Gold Cup as a short-priced favourite; Henderson's Jango Baie, runner-up in the Gold Cup, is out for the season",
-    "Ladies Day on St Patrick's Day",
-    "Irish trainers' continued dominance",
-    "Whether the crowd recovery holds after 2026",
-    "The DPD Cheltenham Festival: the first edition under a title sponsor"
-   ],
-   "factors": [
-    {
-     "type": "opportunity",
-     "category": "Audience",
-     "title": "St Patrick's Day on day two",
-     "detail": "Ladies Day is Wednesday 17 March, St Patrick's Day. The Irish diaspora in the US, UK and Australia gives partners a date with ready-made promotion.",
-     "likelihood": 5,
-     "impact": 3,
-     "trend": "stable",
-     "evidence": [
-      "ch-ladies"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Audience",
-     "title": "Attendance has turned upward",
-     "detail": "226,223 racegoers in 2026, up 3.7%, after a 60,000-plus fall from 2022.",
-     "likelihood": 4,
-     "impact": 2,
-     "trend": "rising",
-     "evidence": [
-      "ch-attendance"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Broadcast competition",
-     "title": "Light competing schedule",
-     "detail": "The Six Nations ends on 13 March. Champions League round-of-16 second legs on 16 and 17 March kick off at 17:45 GMT at the earliest, after the final race.",
-     "likelihood": 4,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "ch-6n",
-      "ch-ucl"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Commercial",
-     "title": "First title sponsor from 2027",
-     "detail": "DPD becomes the Festival's first naming-rights partner from 2027 in a multi-year deal, as The DPD Cheltenham Festival. Terms were not disclosed.",
-     "likelihood": 5,
-     "impact": 2,
-     "trend": "rising",
-     "evidence": [
-      "ch-dpd"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Weather",
-     "title": "Frost, waterlogging or high wind",
-     "detail": "Mid-March jumps racing is exposed to ground and wind. A day was lost to high winds in 2008. Forecast screening starts 16 days out.",
-     "likelihood": 2,
-     "impact": 4,
-     "trend": "stable",
-     "evidence": []
-    },
-    {
-     "type": "risk",
-     "category": "Reputation",
-     "title": "Welfare incidents",
-     "detail": "Coverage of the 2026 Festival noted equine fatalities alongside the crowd rise. Any repeat draws mainstream scrutiny on the biggest broadcast days.",
-     "likelihood": 3,
-     "impact": 3,
-     "trend": "stable",
-     "evidence": [
-      "ch-welfare"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Audience",
-     "title": "Domestic TV audience softness",
-     "detail": "Sportcal reported ITV's 2026 Cheltenham coverage dipped even as crowds rose. It shapes how the event is perceived abroad, even for viewers outside the UK.",
-     "likelihood": 3,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "ch-itv"
-     ]
-    }
-   ],
-   "scenarios": [
-    {
-     "name": "Base",
-     "likelihood": "Likely",
-     "text": "Four full days, attendance flat to slightly up, St Patrick's Day lifts Wednesday's international pick-up."
-    },
-    {
-     "name": "Upside",
-     "likelihood": "Possible",
-     "text": "Gaelic Warrior repeats in the Gold Cup with a British-trained challenger close, giving both main markets a story."
-    },
-    {
-     "name": "Downside",
-     "likelihood": "Unlikely",
-     "text": "A day is lost to weather or a high-profile fatality dominates coverage."
-    }
-   ],
-   "triggers": [
-    "Met Office warning for Gloucestershire in the week of the Festival",
-    "Gaelic Warrior ruled out",
-    "Ticket sales announcements from the Jockey Club in February"
-   ],
-   "prepare": [
-    "Package Wednesday as a St Patrick's Day product for US and Australian partners",
-    "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
-    "Begin weather screening on 1 March"
-   ],
-   "reviewed": "2026-12-11"
-  },
-  "dubai": {
-   "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
-   "summary": "Dubai ran its 2026 World Cup four weeks into the Iran war, with a large crowd and about 100 horses, though some US and Japanese runners withdrew. FCDO no longer advises against travel to the UAE, though it warns of short-notice attacks and airspace closures. If the Saudi Cup weakens, Meydan is where displaced dirt horses go.",
-   "confidence": "Medium",
-   "storylines": [
-    "Magnitude, the 2026 winner, and the American dirt contingent",
-    "Whether Japanese stables return after 2026 withdrawals",
-    "Record international Carnival participation",
-    "Easter weekend timing"
-   ],
-   "factors": [
-    {
-     "type": "opportunity",
-     "category": "Field",
-     "title": "Beneficiary of Saudi disruption",
-     "detail": "International dirt horses that skip Riyadh need another early target. Super Saturday on 27 February and World Cup night are the obvious alternatives.",
-     "likelihood": 3,
-     "impact": 4,
-     "trend": "rising",
-     "evidence": [
-      "sa-fy",
-      "du-carnival"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Field",
-     "title": "Record international Carnival",
-     "detail": "The 2025/26 Carnival drew 130 overseas horses and 47 international trainers, its most international season.",
-     "likelihood": 4,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "du-intl"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Audience",
-     "title": "Holiday-weekend slot",
-     "detail": "27 March is the Saturday before Easter Sunday. The US moves to daylight time on 14 March, putting the feature around midday on the East Coast.",
-     "likelihood": 4,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": []
-    },
-    {
-     "type": "risk",
-     "category": "Security",
-     "title": "Regional escalation",
-     "detail": "FCDO warns that attacks across the region are possible at short notice and that falling debris from interceptions is the main danger in the UAE. Tankers were struck off Fujairah and Khor Fakkan from 4 December, the conflict's closest approach to the UAE this winter.",
-     "likelihood": 3,
-     "impact": 4,
-     "trend": "rising",
-     "evidence": [
-      "du-fcdo",
-      "du-tankers-1205"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Field",
-     "title": "Repeat of 2026 withdrawals",
-     "detail": "Some US and Japanese horses pulled out in 2026 while European trainers watched the conflict. A similar pattern would thin the international card.",
-     "likelihood": 3,
-     "impact": 3,
-     "trend": "stable",
-     "evidence": [
-      "du-2026"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Logistics",
-     "title": "Airspace advisories",
-     "detail": "EASA's Gulf advisory covers UAE waters into late January. Major carriers are flying to Dubai but warn of short-notice changes.",
-     "likelihood": 3,
-     "impact": 3,
-     "trend": "easing",
-     "evidence": [
-      "du-flights",
-      "g-easa"
-     ]
-    }
-   ],
-   "scenarios": [
-    {
-     "name": "Base",
-     "likelihood": "Likely",
-     "text": "Runs as planned with a field similar to 2026 and stronger dirt depth if Riyadh is weakened."
-    },
-    {
-     "name": "Upside",
-     "likelihood": "Possible",
-     "text": "Becomes the de facto Gulf championship for 2027, drawing the dirt horses that would have run in the Saudi Cup."
-    },
-    {
-     "name": "Downside",
-     "likelihood": "Unlikely",
-     "text": "Escalation in March forces a postponement or a closed-doors meeting."
-    }
-   ],
-   "triggers": [
-    "FCDO reintroduces advice against travel to the UAE",
-    "Major stable announces a switch from Riyadh to Meydan",
-    "EASA extends its Gulf advisory beyond January"
-   ],
-   "prepare": [
-    "Prepare a Dubai upside offer for partners who hold Saudi Cup rights",
-    "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
-    "Track overseas entries after Super Saturday on 27 February"
-   ],
-   "reviewed": "2026-12-11"
-  },
-  "national": {
-   "verdict": "The largest audience on the slate, up against the Masters.",
-   "summary": "ITV's 2026 National drew about 5 million viewers, though its share fell from 38.8% to 34.9%. 2027 brings two new conditions: the Masters third round is on the same Saturday, and the race will be the first major UK fixture after online betting duty on other sports jumps to 25% while racing stays at 15%.",
-   "confidence": "High",
-   "storylines": [
-    "I Am Maximus attempts a third National; Red Rum is the only three-time winner",
-    "First big race under the new duty split",
-    "Masters weekend clash in the US"
-   ],
-   "factors": [
-    {
-     "type": "opportunity",
-     "category": "Commercial",
-     "title": "Racing's tax advantage starts 1 April",
-     "detail": "Online bets on UK racing stay at 15% duty; other online sports bets go to 25%. Bookmakers have a margin incentive to promote the National ten days later.",
-     "likelihood": 4,
-     "impact": 3,
-     "trend": "rising",
-     "evidence": [
-      "g-tax"
-     ]
-    },
-    {
-     "type": "opportunity",
-     "category": "Audience",
-     "title": "Treble attempt by I Am Maximus",
-     "detail": "A two-time winner going for a third is the National's strongest storyline since Tiger Roll. Ante-post at 12/1 in autumn 2026.",
-     "likelihood": 3,
-     "impact": 4,
-     "trend": "stable",
-     "evidence": [
-      "gn-maximus",
-      "gn-townend-ambassador"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Broadcast competition",
-     "title": "Masters third round",
-     "detail": "The Masters runs 8 to 11 April. In the US the National goes off at 11:00 ET on the Saturday of Masters week.",
-     "likelihood": 4,
-     "impact": 2,
-     "trend": "stable",
-     "evidence": [
-      "gn-masters"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Audience",
-     "title": "Falling audience share",
-     "detail": "Share fell from 38.8% in 2025 to 34.9% in 2026 even though total viewers held near 5 million.",
-     "likelihood": 3,
-     "impact": 3,
-     "trend": "stable",
-     "evidence": [
-      "gn-itv"
-     ]
-    },
-    {
-     "type": "risk",
-     "category": "Reputation",
-     "title": "Welfare scrutiny",
-     "detail": "The National remains the race most exposed to protest and welfare criticism, despite field-size and fence reforms.",
-     "likelihood": 3,
-     "impact": 3,
-     "trend": "stable",
-     "evidence": []
-    }
-   ],
-   "scenarios": [
-    {
-     "name": "Base",
-     "likelihood": "Likely",
-     "text": "Audience close to 5 million in the UK; international partners take the race as a standalone feature."
-    },
-    {
-     "name": "Upside",
-     "likelihood": "Possible",
-     "text": "I Am Maximus is in the field and in form, and bookmaker promotion lifts betting-led audiences in the UK and Ireland."
-    },
-    {
-     "name": "Downside",
-     "likelihood": "Unlikely",
-     "text": "Weather or a protest incident disrupts the race and dominates coverage."
-    }
-   ],
-   "triggers": [
-    "I Am Maximus confirmed in the weights in February",
-    "Bookmaker marketing plans for April announced",
-    "Augusta weather forcing a Saturday schedule change"
-   ],
-   "prepare": [
-    "Brief betting-partner channels on the duty change and its timing",
-    "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
-    "Build an I Am Maximus treble trailer once he is entered"
-   ],
-   "reviewed": "2026-12-11"
   }
- }
 }
