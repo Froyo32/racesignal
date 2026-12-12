@@ -1,12 +1,17 @@
 {
  "url": "https://kuwaittimes.com/article/55385/world/saudi-led-coalition-intercepts-houthi-drones-missiles-aimed-at-riyadh/",
- "fetched": "2026-12-12T11:44:07+00:00",
+ "fetched": "2026-12-12T13:19:13+00:00",
  "check": [
   "Friday",
   "Maliki",
   "Riyadh",
   "Saturday",
-  "ballistic"
+  "airport",
+  "ballistic",
+  "casualt",
+  "damage",
+  "injur",
+  "western"
  ],
  "http_status": 200,
  "final_url": "https://kuwaittimes.com/article/55385/world/saudi-led-coalition-intercepts-houthi-drones-missiles-aimed-at-riyadh/",
@@ -41,8 +46,28 @@
    "text": "(same sentence as an earlier extract) RIYADH: The Coalition to Restore Legitimacy in Yemen said on Saturday it had intercepted and destroyed two drones launch"
   },
   {
+   "term": "airport",
+   "text": null
+  },
+  {
    "term": "ballistic",
    "text": "(same sentence as an earlier extract) The announcement came a day after the coalition said it had intercepted and destroyed two ballistic missiles fired by th"
+  },
+  {
+   "term": "casualt",
+   "text": null
+  },
+  {
+   "term": "damage",
+   "text": null
+  },
+  {
+   "term": "injur",
+   "text": null
+  },
+  {
+   "term": "western",
+   "text": "(same sentence as an earlier extract) RIYADH: The Coalition to Restore Legitimacy in Yemen said on Saturday it had intercepted and destroyed two drones launch"
   }
  ]
 }
