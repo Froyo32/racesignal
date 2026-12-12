@@ -1,9 +1,11 @@
 {
  "url": "https://www.hko.gov.hk/textonly/v2/forecast/nday.htm",
- "fetched": "2026-12-11T11:47:24+00:00",
+ "fetched": "2026-12-12T11:44:11+00:00",
  "check": [
   "12 Dec",
   "13 Dec",
+  "13 December",
+  "Bulletin",
   "Bulletin updated",
   "Sunday",
   "rain",
@@ -14,8 +16,8 @@
  "ok": true,
  "title": "9-day Weather Forecast",
  "published": null,
- "words": 615,
- "content_hash": "af27cd71b7b3d9ac",
+ "words": 642,
+ "content_hash": "926f95526dc6359f",
  "extracts": [
   {
    "term": "12 Dec",
@@ -26,16 +28,24 @@
    "text": null
   },
   {
+   "term": "13 December",
+   "text": null
+  },
+  {
+   "term": "Bulletin",
+   "text": "Bulletin updated at 19:40 HKT 12/Dec/2026"
+  },
+  {
    "term": "Bulletin updated",
-   "text": "Bulletin updated at 16:30 HKT 11/Dec/2026"
+   "text": "(same sentence as an earlier extract) Bulletin updated at 19:40 HKT 12/Dec/2026"
   },
   {
    "term": "Sunday",
-   "text": "few showers to Guangdong on Sunday."
+   "text": "Date/Month 13/12 (Sunday)"
   },
   {
-   "term": "Sunday",
-   "text": "will reach southern China later on Sunday."
+   "term": "rain",
+   "text": "light rain patches in the morning and at night."
   },
   {
    "term": "rain",
@@ -46,20 +56,16 @@
    "text": "Cool with one or two light rain"
   },
   {
-   "term": "rain",
-   "text": "(same sentence as an earlier extract) Weather: Mainly cloudy with one or two rain patches."
+   "term": "showers",
+   "text": "Upper-air disturbances will bring a few showers to Guangdong"
   },
   {
    "term": "showers",
-   "text": "(same sentence as an earlier extract) few showers to Guangdong on Sunday."
+   "text": "Showers will be heavier in some areas with chance"
   },
   {
    "term": "showers",
-   "text": "Weather: Mainly cloudy with a few showers and relatively low"
-  },
-  {
-   "term": "showers",
-   "text": "54 - Sunny Intervals with Showers"
+   "text": "Weather: Mainly cloudy with a few showers."
   }
  ]
 }
