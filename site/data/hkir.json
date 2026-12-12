@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:17:43+00:00",
+ "generated_at": "2026-12-12T13:26:23+00:00",
  "meeting": {
   "id": "hkir",
   "name": "Hong Kong International Races",
@@ -15,10 +15,10 @@
   "source": "https://campaigns.hkjc.com/racing-event-hub-hkir/en/hkvase-racing-info",
   "organiser": "Hong Kong Jockey Club",
   "window": {
-   "start": "2026-12-13T14:00:00+08:00",
-   "end": "2026-12-13T17:30:00+08:00",
-   "basis": "Estimate. Prior editions ran the four Group 1s mid-afternoon (Cup at 16:40 local in 2024).",
-   "confirmed": false
+   "start": "2026-12-13T14:10:00+08:00",
+   "end": "2026-12-13T17:05:00+08:00",
+   "confirmed": true,
+   "basis": "Official race times from the published racecard (4 races, first 14:10, last 16:50 local)."
   },
   "markets": [
    "Hong Kong",
@@ -33,7 +33,7 @@
   "silks": "hoops"
  },
  "verdict": "On track. The Sprint is now the headline act.",
- "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December, breezed cleanly on 7 December and was drawn in barrier 6 at the 10 December draw, with the South China Morning Post reporting no after-effects. All 28 overseas challengers are in Hong Kong.",
+ "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December, breezed cleanly on 7 December and was drawn in barrier 6 at the 10 December draw, with the South China Morning Post reporting no after-effects. All 28 overseas challengers are in Hong Kong. Race times are published: the Vase opens the Group 1 sequence at 14:10 and the Cup closes it at 16:50 local time.",
  "scores": {
   "risk": 24,
   "opportunity": 70,
@@ -357,10 +357,10 @@
  "markets": [
   {
    "market": "Hong Kong",
-   "local_start": "2026-12-13T14:00:00+08:00",
-   "local_end": "2026-12-13T17:30:00+08:00",
+   "local_start": "2026-12-13T14:10:00+08:00",
+   "local_end": "2026-12-13T17:05:00+08:00",
    "slot": "Prime",
-   "confirmed": false,
+   "confirmed": true,
    "home_runners": null,
    "broadcaster": null,
    "audience": null,
@@ -374,10 +374,10 @@
   },
   {
    "market": "Japan",
-   "local_start": "2026-12-13T15:00:00+09:00",
-   "local_end": "2026-12-13T18:30:00+09:00",
+   "local_start": "2026-12-13T15:10:00+09:00",
+   "local_end": "2026-12-13T18:05:00+09:00",
    "slot": "Prime",
-   "confirmed": false,
+   "confirmed": true,
    "home_runners": null,
    "broadcaster": null,
    "audience": null,
@@ -391,10 +391,10 @@
   },
   {
    "market": "UK",
-   "local_start": "2026-12-13T06:00:00+00:00",
-   "local_end": "2026-12-13T09:30:00+00:00",
+   "local_start": "2026-12-13T06:10:00+00:00",
+   "local_end": "2026-12-13T09:05:00+00:00",
    "slot": "Early morning",
-   "confirmed": false,
+   "confirmed": true,
    "home_runners": null,
    "broadcaster": {
     "edition": 2024,
@@ -409,10 +409,10 @@
   },
   {
    "market": "Ireland",
-   "local_start": "2026-12-13T06:00:00+00:00",
-   "local_end": "2026-12-13T09:30:00+00:00",
+   "local_start": "2026-12-13T06:10:00+00:00",
+   "local_end": "2026-12-13T09:05:00+00:00",
    "slot": "Early morning",
-   "confirmed": false,
+   "confirmed": true,
    "home_runners": null,
    "broadcaster": {
     "edition": 2024,
@@ -426,10 +426,10 @@
   },
   {
    "market": "Australia",
-   "local_start": "2026-12-13T17:00:00+11:00",
-   "local_end": "2026-12-13T20:30:00+11:00",
+   "local_start": "2026-12-13T17:10:00+11:00",
+   "local_end": "2026-12-13T20:05:00+11:00",
    "slot": "Prime",
-   "confirmed": false,
+   "confirmed": true,
    "home_runners": null,
    "broadcaster": {
     "edition": 2024,
