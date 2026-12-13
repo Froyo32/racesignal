@@ -952,7 +952,13 @@
     "source": "https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir",
     "publisher": "South China Morning Post",
     "date": "2026-12-10",
-    "evidence": "Racing press report on the official barrier draw"
+    "evidence": "Racing press report on the official barrier draw",
+    "check": {
+      "result": "confirmed",
+      "date": "2026-12-13",
+      "note": "Ka Ying Rising ran from his draw and won the Hong Kong Sprint on 13 December.",
+      "source": "https://www.thoroughbreddailynews.com/ka-ying-rising-makes-light-work-of-rivals-wins-third-hk-sprint/"
+    }
   },
   {
     "id": "hk-cup-draw-1210",
@@ -1031,5 +1037,57 @@
     "publisher": "Kuwait Times (KUNA)",
     "date": "2026-12-12",
     "evidence": "Mainstream media report from the Kuwait News Agency relaying the coalition spokesman's posts on X"
+  },
+  {
+    "id": "hk-results-1213",
+    "race_id": "hkir",
+    "category": "Race operations",
+    "priority": "Info",
+    "title": "Hong Kong-trained horses win all four HKIR Group 1s",
+    "fact": "All four Group 1s ran at Sha Tin on 13 December 2026. Massive Sovereign (Zac Purton, Frankie Lor) won the Cup from Almaqam, Little Paradise (James McDonald, Danny Shum) won the Mile from Helios Express, Ka Ying Rising won the Sprint and Numbers (Derek Leung, Frankie Lor) won the Vase from Winning Wing, so every Group 1 went to a home-trained horse.",
+    "implication": "The meeting ran as scheduled with no reported disruption beyond a late jockey change. A clean home sweep is a strong domestic story but gives the UK, Irish and Japanese markets no winner of their own to follow.",
+    "source": "https://www.thoroughbreddailynews.com/the-improbable-becomes-reality-hong-kong-sweeps-the-hkir/",
+    "publisher": "Thoroughbred Daily News",
+    "date": "2026-12-13",
+    "evidence": "Specialist racing press results report with official result charts"
+  },
+  {
+    "id": "hk-kyr-sprint-1213",
+    "race_id": "hkir",
+    "category": "Audience opportunity",
+    "priority": "Info",
+    "title": "Ka Ying Rising wins a record third Hong Kong Sprint",
+    "fact": "Ka Ying Rising, sent off at 1-20 under Zac Purton for David Hayes, won the Hong Kong Sprint for the third year running in 1:08.53, with Raging Blizzard second and Crimson Flash third in a local one-two-three.",
+    "implication": "The headline story the meeting was sold on was delivered. He is the first horse to win the race three times, which gives the Sprint a ready-made hook for future promotion.",
+    "source": "https://www.thoroughbreddailynews.com/ka-ying-rising-makes-light-work-of-rivals-wins-third-hk-sprint/",
+    "publisher": "Thoroughbred Daily News",
+    "date": "2026-12-13",
+    "evidence": "Specialist racing press race report with the official result chart"
+  },
+  {
+    "id": "hk-jockeychange-1213",
+    "race_id": "hkir",
+    "category": "Race operations",
+    "priority": "Info",
+    "title": "Loughnane ruled out by illness; McDonald rides Survie in the Vase",
+    "fact": "Billy Loughnane was ruled out through illness and James McDonald replaced him on George Boughey's Survie, who finished third in the Vase. Benvenuto Cellini, the Vase favourite, finished fourth for Aidan O'Brien.",
+    "implication": "A late jockey change is the only operational hitch found in the race reports, which counts as minor disruption on the outcome scale.",
+    "source": "https://www.racingpost.com/news/reports/numbers-ends-eight-year-wait-for-a-local-winner-in-hong-kong-vase-with-survie-and-benvenuto-cellini-finishing-third-and-fourth-a5zY79j2yGi3/",
+    "publisher": "Racing Post",
+    "date": "2026-12-13",
+    "evidence": "Specialist racing press race report"
+  },
+  {
+    "id": "sa-drone-1213",
+    "race_id": "saudi",
+    "category": "Security",
+    "priority": "Review",
+    "title": "Another drone aimed at the Riyadh region intercepted",
+    "fact": "The Saudi-led coalition said its forces intercepted and destroyed a Houthi drone launched towards the Riyadh region on Sunday 13 December. Spokesman Maj Gen Turki Al Maliki confirmed the interception in a statement; the report gives no details of damage or injuries.",
+    "implication": "Attacks aimed at the capital continued for a further day. The report adds to an existing pattern and does not by itself move the rating.",
+    "source": "https://thepeninsulaqatar.com/article/13/12/2026/coalition-forces-intercept-drone-launched-towards-riyadh",
+    "publisher": "The Peninsula (QNA)",
+    "date": "2026-12-13",
+    "evidence": "Mainstream media report from the Qatar News Agency relaying a coalition statement"
   }
 ]

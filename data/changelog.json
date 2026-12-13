@@ -338,5 +338,29 @@
     "kind": "review",
     "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
     "audit": "approved"
+  },
+  {
+    "date": "2026-12-13",
+    "race_id": "hkir",
+    "summary": "HKIR ran as scheduled on 13 December and Hong Kong-trained horses won all four Group 1s, with Ka Ying Rising taking a record third Sprint; results filed on the racecard, outcome logged as minor disruption (a late jockey change), verdict set to the result, forecasts hkir-c1, hkir-c2 and hkir-f3 resolved true, the 2026 edition added to the archive and the three HKIR horse profiles (Ka Ying Rising, Benvenuto Cellini, Voyage Bubble) removed now the meeting has run. hkir-f4 (overseas starters) is left open until the overseas count is checked.",
+    "kind": "field",
+    "source": "https://www.thoroughbreddailynews.com/the-improbable-becomes-reality-hong-kong-sweeps-the-hkir/",
+    "audit": "amended: outcome note no longer says the races ran at the scheduled times (no source shows the times); horse-profile removal added to this summary"
+  },
+  {
+    "date": "2026-12-13",
+    "race_id": "saudi",
+    "summary": "Added the coalition statement that a Houthi drone launched towards the Riyadh region was intercepted on 13 December; the threat factor stays at likelihood 4, impact 5 and rising, and forecasts are unchanged.",
+    "kind": "evidence",
+    "source": "https://thepeninsulaqatar.com/article/13/12/2026/coalition-forces-intercept-drone-launched-towards-riyadh",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-13",
+    "race_id": null,
+    "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch on 13 December, and the 2027 Pegasus odds page still shows no prices.",
+    "kind": "review",
+    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+    "audit": "amended: Pegasus market note reworded to what the odds page shows (odds marked TBA, not active prices) instead of claiming every row reads TBA"
   }
 ]
