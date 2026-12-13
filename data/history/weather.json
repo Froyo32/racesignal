@@ -694,5 +694,17 @@
   "source": "https://open-meteo.com/en/docs/historical-weather-api",
   "method": "ERA5 reanalysis at the racecourse coordinates",
   "collected": "2026-12-02"
+ },
+ "hkir-2026": {
+  "date": "2026-12-13",
+  "temp_max": 25.8,
+  "temp_min": 17.0,
+  "rain_mm": 11.8,
+  "gust_kmh": 40.0,
+  "weather_code": 63,
+  "rain_prior_7d_mm": 67.7,
+  "source": "https://open-meteo.com/en/docs/historical-weather-api",
+  "method": "ERA5 reanalysis at the racecourse coordinates",
+  "collected": "2026-12-13"
  }
 }

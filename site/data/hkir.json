@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T11:34:06+00:00",
+ "generated_at": "2026-12-13T13:28:01+00:00",
  "meeting": {
   "id": "hkir",
   "name": "Hong Kong International Races",
@@ -32,8 +32,8 @@
   "climate": "December is Hong Kong's dry season: mild, mostly sunny afternoons around 17 to 22 °C.",
   "silks": "hoops"
  },
- "verdict": "On track. The Sprint is now the headline act.",
- "summary": "Nothing points to disruption to the meeting itself. The commercial question is narrative: Romantic Warrior's retirement leaves the Cup without a star, so the audience hook is Ka Ying Rising's bid for a record third Sprint and a Vase stacked with European Group 1 winners. Ka Ying Rising was treated for colic on 4 December, breezed cleanly on 7 December and was drawn in barrier 6 at the 10 December draw, with the South China Morning Post reporting no after-effects. All 28 overseas challengers are in Hong Kong. Race times are published: the Vase opens the Group 1 sequence at 14:10 and the Cup closes it at 16:50 local time.",
+ "verdict": "Ran as planned on 13 December: Hong Kong-trained horses won all four Group 1s, led by Ka Ying Rising's record third Sprint (source: Thoroughbred Daily News).",
+ "summary": "The meeting ran on 13 December 2026 with no reported disruption beyond Billy Loughnane being ruled out through illness before the Vase. Massive Sovereign won the Cup from Almaqam, Little Paradise the Mile, Ka Ying Rising the Sprint at 1-20 and Numbers the Vase, a clean sweep for Hong Kong-trained horses. Ratings stop here and are scored against the outcome.",
  "scores": {
   "risk": 24,
   "opportunity": 70,
@@ -71,15 +71,15 @@
      "note": "Probability first published."
     }
    ],
-   "outcome": null,
-   "resolved_on": null,
-   "resolution_source": null,
-   "resolution_note": null,
+   "outcome": true,
+   "resolved_on": "2026-12-13",
+   "resolution_source": "https://www.thoroughbreddailynews.com/the-improbable-becomes-reality-hong-kong-sweeps-the-hkir/",
+   "resolution_note": "Vase, Sprint, Mile and Cup all ran at Sha Tin on 13 December 2026.",
    "p": 98,
    "first": 98,
    "change_7d": 0,
-   "brier": null,
-   "base_brier": null
+   "brier": 0.0004,
+   "base_brier": 0.0009
   },
   {
    "id": "hkir-c2",
@@ -128,15 +128,15 @@
      "note": "Declared and drawn after a clean week; the setback allowance shrinks before the 13 December race."
     }
    ],
-   "outcome": null,
-   "resolved_on": null,
-   "resolution_source": null,
-   "resolution_note": null,
+   "outcome": true,
+   "resolved_on": "2026-12-13",
+   "resolution_source": "https://www.thoroughbreddailynews.com/ka-ying-rising-makes-light-work-of-rivals-wins-third-hk-sprint/",
+   "resolution_note": "Ka Ying Rising started at 1-20, the minimum odds, as favourite.",
    "p": 97,
    "first": 96,
    "change_7d": 3,
-   "brier": null,
-   "base_brier": null
+   "brier": 0.0009,
+   "base_brier": 0.0001
   },
   {
    "id": "hkir-f3",
@@ -175,15 +175,15 @@
      "note": "Most of the colic cut reversed after a clean final breeze; a small allowance stays for the disrupted week."
     }
    ],
-   "outcome": null,
-   "resolved_on": null,
-   "resolution_source": null,
-   "resolution_note": null,
+   "outcome": true,
+   "resolved_on": "2026-12-13",
+   "resolution_source": "https://www.thoroughbreddailynews.com/ka-ying-rising-makes-light-work-of-rivals-wins-third-hk-sprint/",
+   "resolution_note": "Won by two and a quarter lengths from Raging Blizzard in 1:08.53.",
    "p": 77,
    "first": 78,
    "change_7d": 2,
-   "brier": null,
-   "base_brier": null
+   "brier": 0.0529,
+   "base_brier": 0.0484
   },
   {
    "id": "hkir-f4",
