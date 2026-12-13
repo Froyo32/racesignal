@@ -148,5 +148,20 @@
    "Confirmed without change: no rating changes; recomputed risk scores identical on both versions (hkir 24, pegasus 30, saudi 96, cheltenham 39, dubai 53, national 39). Removal of the stale 10 December trailer prepare line is correct. No changes to forecasts, snapshots, notes, outcomes, base rates or the history archive; no client-name mentions.",
    "Read through the audit fetcher (fetch/2026-12-12): kuwaittimes.com article 55385 (damage and casualty terms), usracing.com Pegasus 2027 odds guide, thestandard.com.hk 350968 (race number terms), english.alarabiya.net 12 December report (HTTP 403). The Racing Post Sha Tin card, bets.com.au Sprint page and the first Standard and Kuwait Times terms read from the review's saved extracts. Direct fetching was unavailable in this run."
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "branch": "review/2026-12-13",
+  "verdict": "approved with changes",
+  "checked": 17,
+  "issues": [
+   "Pegasus market note (usracing.com/pegasus-world-cup/odds, read through the audit fetcher): the page says odds marked TBA are not active betting prices, but nothing confirms that every 2027 row reads TBA; note reworded to what the page shows.",
+   "HKIR outcome note (TDN sweep report, Racing Post Vase report): 'ran at the scheduled times' is not shown by either source; reworded to say all four Group 1s ran at Sha Tin on 13 December with a late jockey change the only hitch found. Disruption level 1 is correct under the RESEARCH.md scale.",
+   "Removal of the three HKIR horse profiles from data/horses.json had no change log mention; added to the HKIR change log summary.",
+   "Confirmed without change: all four Group 1 winners and placings on the racecard (Cup: Massive Sovereign, Almaqam, Voyage Bubble; Mile: Little Paradise, Helios Express, Never So Brave; Sprint: Ka Ying Rising, Raging Blizzard, Crimson Flash; Vase: Numbers, Winning Wing, Survie), winning jockeys and trainers, Sprint time 1:08.53, 1-20 starting odds, 2 1/4-length margin, record third Sprint, Benvenuto Cellini fourth as $1.70 Vase favourite, Loughnane ruled out by illness and replaced by McDonald on Survie (TDN sweep and Sprint reports, Racing Post report, all 13 December).",
+   "Confirmed without change: forecasts hkir-c1, hkir-c2 and hkir-f3 and prediction claims resolved true with racing-press sources matching their criteria; only outcome fields changed, history, question, criteria, logged and base untouched; hkir-f4 correctly left open. No changes to snapshots or notes. Edition record hkir-2026 matches the TDN chart (Massive Sovereign, Zac Purton, Frankie Lor). Lead story is the most important verified story and matches seed hk-results-1213.",
+   "Confirmed without change: Riyadh drone interception (The Peninsula, 13 December, coalition spokesman Turki Al Maliki; no damage or injury terms on the page); no rating changes and recomputed risk scores identical on both versions (hkir 24, pegasus 30, saudi 96, cheltenham 39, dubai 53, national 39); FCDO Saudi Arabia and UAE watch keys still 18 November 2026, checked 13 December 11:33 UTC. No relative time phrases or client-name mentions.",
+   "Read through the audit fetcher (fetch/2026-12-13): TDN sweep report (Voyage Bubble, Never So Brave, Winning Wing, Survie, favourite terms), TDN Sprint report (margin, trainer, jockey), Racing Post Vase report (margin, Never So Brave), usracing.com 2027 Pegasus odds page, The Peninsula drone report (damage and injury terms). First-pass terms read from the review's saved extracts. Direct fetching was refused in this run."
+  ]
  }
 ]
