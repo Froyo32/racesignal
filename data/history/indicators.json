@@ -108,5 +108,61 @@
   "published": "2018-03-29",
   "tier": 3,
   "note": "More than one billion viewers \"had access\" across 150 territories: potential reach, not viewing."
+ },
+ {
+  "edition_id": "hkir-2026",
+  "metric": "Attendance",
+  "value": 42682,
+  "unit": "people",
+  "source": "https://www.scmp.com/sport/racing/article/3377902/jockey-club-boss-hails-hong-kong-international-races-success-despite-wet-weather",
+  "publisher": "South China Morning Post",
+  "published": "2026-12-13",
+  "tier": 2,
+  "note": "Reported as down on 48,494 in 2025; the article says the day had a yellow rainstorm signal. Conflicts with TDN's 46,727."
+ },
+ {
+  "edition_id": "hkir-2026",
+  "metric": "Attendance",
+  "value": 46727,
+  "unit": "people",
+  "source": "https://www.thoroughbreddailynews.com/longines-hkir-draw-46727-fans-to-sha-tin/",
+  "publisher": "Thoroughbred Daily News",
+  "published": "2026-12-13",
+  "tier": 2,
+  "status": "conflicting",
+  "note": "Published earlier on race day than the SCMP figure of 42,682; the two cannot be reconciled from these pages and no official Jockey Club figure was opened."
+ },
+ {
+  "edition_id": "hkir-2026",
+  "metric": "Tourist attendance",
+  "value": 15477,
+  "unit": "people",
+  "source": "https://www.scmp.com/sport/racing/article/3377902/jockey-club-boss-hails-hong-kong-international-races-success-despite-wet-weather",
+  "publisher": "South China Morning Post",
+  "published": "2026-12-13",
+  "tier": 2,
+  "note": "Up 16%, including 11,527 from mainland China."
+ },
+ {
+  "edition_id": "hkir-2026",
+  "metric": "Betting turnover",
+  "value": 1624,
+  "unit": "HK$ million",
+  "source": "https://www.thoroughbreddailynews.com/longines-hkir-draw-46727-fans-to-sha-tin/",
+  "publisher": "Thoroughbred Daily News",
+  "published": "2026-12-13",
+  "tier": 2,
+  "note": "SCMP gives the same total and says it was down 2% on 2025."
+ },
+ {
+  "edition_id": "hkir-2026",
+  "metric": "Commingled turnover from overseas",
+  "value": 511.9,
+  "unit": "HK$ million",
+  "source": "https://www.thoroughbreddailynews.com/longines-hkir-draw-46727-fans-to-sha-tin/",
+  "publisher": "Thoroughbred Daily News",
+  "published": "2026-12-13",
+  "tier": 2,
+  "note": "A record, across 10 races."
  }
 ]
