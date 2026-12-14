@@ -362,5 +362,39 @@
     "kind": "review",
     "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
     "audit": "amended: Pegasus market note reworded to what the odds page shows (odds marked TBA, not active prices) instead of claiming every row reads TBA"
+  },
+  {
+    "date": "2026-12-14",
+    "race_id": "pegasus",
+    "summary": "Raised the likelihood of 'Saudi uncertainty could strengthen the field' from 3 to 4 after Preakness winner Napoleon Solo's trainer named the Pegasus as the alternative to a Saudi Cup he doubts will be run; the factor is an opportunity, so the risk score does not move.",
+    "kind": "rating",
+    "risk_before": 30,
+    "risk_after": 30,
+    "source": "https://www.drf.com/news/napoleon-solos-first-2027-start-will-be-saudi-cup-or-pegasus-trainer-says",
+    "audit": "reverted: the DRF article returned HTTP 403 to the audit fetcher and could not be opened directly; only its headline was seen, so the trainer comments behind the 3 to 4 move are unverified"
+  },
+  {
+    "date": "2026-12-14",
+    "race_id": "saudi",
+    "summary": "Added Chad Summers' comments that Napoleon Solo's owners prefer the Saudi Cup but that he doubts the race will be held because of the Saudi-Yemen fighting; added as evidence to the overseas-runners factor, with ratings and forecasts unchanged because no plan has changed and his claim that Japanese horses lack permission to travel is unconfirmed.",
+    "kind": "evidence",
+    "source": "https://www.drf.com/news/napoleon-solos-first-2027-start-will-be-saudi-cup-or-pegasus-trainer-says",
+    "audit": "reverted: Chad Summers quotes (Saudi Cup doubt, Yemen fighting, holding pattern, Japanese travel permission) unverified because the DRF page could not be read; lead, seed item and horse entry removed. The review also added the item to the Dubai beneficiary factor, which this entry did not mention"
+  },
+  {
+    "date": "2026-12-14",
+    "race_id": "hkir",
+    "summary": "History archive: added 2026 HKIR attendance (42,682 per SCMP, 46,727 per TDN, marked conflicting), 15,477 tourists, HK$1,624 million turnover and a record HK$511.9 million in commingled turnover. hkir-f4 stays open because no source opened gives the final overseas starter count.",
+    "kind": "evidence",
+    "source": "https://www.scmp.com/sport/racing/article/3377902/jockey-club-boss-hails-hong-kong-international-races-success-despite-wet-weather",
+    "audit": "amended: figures confirmed on SCMP and TDN; unconfirmed yellow rainstorm detail removed, SCMP record also marked conflicting, and TDN note corrected (TDN published after SCMP, not before)"
+  },
+  {
+    "date": "2026-12-14",
+    "race_id": null,
+    "summary": "Daily review: Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO Saudi Arabia and UAE advice unchanged since 18 November per the page watch on 14 December, and the 13 December Riyadh drone interception is already logged.",
+    "kind": "review",
+    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+    "audit": "approved"
   }
 ]

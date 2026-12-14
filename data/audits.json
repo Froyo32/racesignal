@@ -163,5 +163,28 @@
    "Confirmed without change: Riyadh drone interception (The Peninsula, 13 December, coalition spokesman Turki Al Maliki; no damage or injury terms on the page); no rating changes and recomputed risk scores identical on both versions (hkir 24, pegasus 30, saudi 96, cheltenham 39, dubai 53, national 39); FCDO Saudi Arabia and UAE watch keys still 18 November 2026, checked 13 December 11:33 UTC. No relative time phrases or client-name mentions.",
    "Read through the audit fetcher (fetch/2026-12-13): TDN sweep report (Voyage Bubble, Never So Brave, Winning Wing, Survie, favourite terms), TDN Sprint report (margin, trainer, jockey), Racing Post Vase report (margin, Never So Brave), usracing.com 2027 Pegasus odds page, The Peninsula drone report (damage and injury terms). First-pass terms read from the review's saved extracts. Direct fetching was refused in this run."
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "branch": "review/2026-12-14",
+  "verdict": "approved with changes",
+  "checked": 12,
+  "fetched_by_audit": [
+   "https://www.drf.com/news/napoleon-solos-first-2027-start-will-be-saudi-cup-or-pegasus-trainer-says (HTTP 403)",
+   "https://www.scmp.com/sport/racing/article/3377902/jockey-club-boss-hails-hong-kong-international-races-success-despite-wet-weather",
+   "https://www.thoroughbreddailynews.com/longines-hkir-draw-46727-fans-to-sha-tin/",
+   "https://sports.yahoo.com/articles/report-napoleon-solo-could-reappear-202157272.html",
+   "https://www.bloodhorse.com/horse-racing/articles/296088/napoleon-solo-could-return-in-dec-26-harlans-holiday (too little text)"
+  ],
+  "issues": [
+   "Napoleon Solo / Chad Summers story (drf.com, napoleon-solos-first-2027-start-will-be-saudi-cup-or-pegasus-trainer-says): the page returned HTTP 403 to the audit fetcher, a direct read failed, and the review saved no extract. Only the headline (Saudi Cup or Pegasus) was seen. The trainer's doubt that the Saudi Cup will be run, the Yemen link, 'holding pattern', the Dubai World Cup plan and the Japanese travel claim are unverified. Lead story, seed item sa-napoleon-1213, horses.json entry and the evidence links on the Saudi, Pegasus and Dubai factors reverted.",
+   "Pegasus opportunity 'Saudi uncertainty could strengthen the field' raised 3 to 4 on the same unverified DRF article: reverted to 3. Risk score unaffected (30 before and after, recomputed).",
+   "Saudi evidence change log entry said the item was added only to the overseas-runners factor; the review also added it to Dubai's 'Beneficiary of Saudi disruption' factor.",
+   "Yahoo Sports (17 November) and BloodHorse pages checked as alternatives: the Yahoo piece predates the comments and does not mention Yemen or a doubtful Saudi Cup; BloodHorse returned almost no text.",
+   "HKIR 2026 archive: SCMP figures (42,682 attendance, 48,494 in 2025, 15,477 tourists up 16% including 11,527 mainland, HK$1.624 billion turnover down 2%) and TDN figures (46,727 attendance, HK$1,624 million, record HK$511.9 million commingling across 10 races) confirmed through the fetcher. The yellow rainstorm signal detail was not found and was removed; the SCMP record now also carries status conflicting.",
+   "TDN attendance note said TDN published earlier than SCMP; the saved dates show SCMP at 20:20 Hong Kong time on 13 December and TDN at 21:57 UTC (05:57 Hong Kong time on 14 December), so TDN came later. Note corrected.",
+   "Pegasus market note: the review dropped the verified TBA detail and re-dated the check to 14 December with no new read of the US Racing page (the saved copy is from 13 December). Restored to the 13 December audited note.",
+   "FCDO Saudi Arabia and UAE: page watch shows 0 changes at 12:01 UTC on 14 December, consistent with the review entry."
+  ]
  }
 ]
