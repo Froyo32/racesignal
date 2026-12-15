@@ -157,10 +157,10 @@
     "note": "Overseas raid has arrived; replaces the drivers on Minnie Hauk and the O'Brien trio, which the arrivals overtake."
    }
   ],
-  "outcome": null,
-  "resolved_on": null,
-  "resolution_source": null,
-  "resolution_note": null
+  "outcome": true,
+  "resolved_on": "2026-12-15",
+  "resolution_source": "https://racing.hkjc.com/en-us/local/information/localresults?RaceDate=2026%2F12%2F13&amp=&Racecourse=ST&amp=&RaceNo=7",
+  "resolution_note": "At least 27 overseas-trained starters, counted from the result pages: six in the Vase and five in the Sprint (Racing Post), seven in the Mile (Hong Kong Jockey Club) and nine in the Cup (Sporting Life). Thoroughbred Daily News put the declared total at 28 of 47, and all 47 ran."
  },
  {
   "id": "pegasus-c1",
@@ -411,6 +411,11 @@
     "label": "Clear market leader at around 9/4 in every report from August to November",
     "effect": 5,
     "evidence_id": null
+   },
+   {
+    "label": "Beaten behind Final Demand in the John Durkan on 22 November; still market leader but a closer rival has emerged",
+    "effect": -3,
+    "evidence_id": "ch-durkan-1122"
    }
   ],
   "triggers": [],
@@ -419,6 +424,11 @@
     "date": "2026-12-04",
     "p": 55,
     "note": "Probability first published."
+   },
+   {
+    "date": "2026-12-15",
+    "p": 52,
+    "note": "Small cut: the 22 November defeat by Final Demand, not previously logged, halved that rival's price."
    }
   ],
   "outcome": null,
