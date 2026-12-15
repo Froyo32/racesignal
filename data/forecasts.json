@@ -157,10 +157,10 @@
     "note": "Overseas raid has arrived; replaces the drivers on Minnie Hauk and the O'Brien trio, which the arrivals overtake."
    }
   ],
-  "outcome": null,
-  "resolved_on": null,
-  "resolution_source": null,
-  "resolution_note": null
+  "outcome": true,
+  "resolved_on": "2026-12-15",
+  "resolution_source": "https://www.thoroughbreddailynews.com/the-improbable-becomes-reality-hong-kong-sweeps-the-hkir/",
+  "resolution_note": "Thoroughbred Daily News put the declared overseas total at 28 of 47. Its result charts show full fields in the Sprint, Mile and Cup with 21 overseas starters, and the Hong Kong Jockey Club stewards' report shows at least five more in the Vase, so the mark of 25 was passed."
  },
  {
   "id": "pegasus-c1",
@@ -411,6 +411,11 @@
     "label": "Clear market leader at around 9/4 in every report from August to November",
     "effect": 5,
     "evidence_id": null
+   },
+   {
+    "label": "Beaten behind Final Demand in the John Durkan on 22 November; still market leader but a closer rival has emerged",
+    "effect": -3,
+    "evidence_id": "ch-durkan-1122"
    }
   ],
   "triggers": [],
@@ -419,6 +424,11 @@
     "date": "2026-12-04",
     "p": 55,
     "note": "Probability first published."
+   },
+   {
+    "date": "2026-12-15",
+    "p": 52,
+    "note": "Small cut: the 22 November defeat by Final Demand, not previously logged, halved that rival's price."
    }
   ],
   "outcome": null,

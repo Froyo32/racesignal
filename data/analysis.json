@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
   "races": {
     "hkir": {
@@ -151,7 +151,7 @@
       "confidence": "Medium",
       "storylines": [
         "Breeders' Cup Classic 'Win and You're In' for the second year",
-        "Breeders' Cup Distaff winner Nitrogen is aimed at the race against males; 2026 winner Skippylongstocking is also among the early names",
+        "Breeders' Cup Distaff winner Nitrogen is back in work for a race against males; 2026 winner Skippylongstocking is being prepared to defend, without a run since August",
         "Whether Saudi uncertainty keeps America's best older dirt horses at home",
         "Gulfstream's owner is exploring a sale of its tracks"
       ],
@@ -173,13 +173,14 @@
           "type": "opportunity",
           "category": "Field",
           "title": "Saudi uncertainty could strengthen the field",
-          "detail": "If US connections skip Riyadh, the Pegasus becomes the main winter target for older dirt horses. This is a judgement, not yet reported intent.",
+          "detail": "If US connections skip Riyadh, the Pegasus becomes the main winter target for older dirt horses. Preakness winner Napoleon Solo is a named case: the Saudi Cup is his target, but his trainer doubts it will be run and says the Pegasus remains possible. No switch has been announced.",
           "likelihood": 3,
           "impact": 3,
           "trend": "rising",
           "evidence": [
             "sa-fy",
-            "sa-fcdo"
+            "sa-fcdo",
+            "sa-napoleon-1214"
           ]
         },
         {
@@ -257,14 +258,15 @@
         "Watch invitations in early January for horses that would normally go to Riyadh",
         "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
       ],
-      "reviewed": "2026-12-14"
+      "reviewed": "2026-12-15"
     },
     "saudi": {
       "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-      "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+      "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. On 14 December it said a drone attack on a civilian landmark in Riyadh had been thwarted, after a blast and smoke near Al Faisaliah Tower, and on 15 December a missile and three more drones aimed at the capital were intercepted. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
       "confidence": "Low",
       "storylines": [
         "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
+        "Preakness winner Napoleon Solo is pointed at Riyadh, though his trainer doubts the race will be run and is keeping the Pegasus open",
         "Whether international stables travel at all",
         "Saudi Derby upgraded to Group 2",
         "How much of the broadcast can be produced remotely"
@@ -274,7 +276,7 @@
           "type": "risk",
           "category": "Security",
           "title": "Active threat to Riyadh and its airport",
-          "detail": "FCDO advises against all but essential travel to Riyadh and says further attacks on airports are very likely. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and on 6 December a drone struck another office tower, causing limited damage and no injuries. The coalition reported a ballistic missile aimed at Riyadh intercepted late on 7 December. On 9 December a projectile hit the Kingdom Tower, injuring 13 people, a day after the Houthis publicly named the building as a target. Attacks on the capital are now reported on most days.",
+          "detail": "FCDO advises against all but essential travel to Riyadh, says the main airport remains at risk of further attacks, and on 15 December added landmarks and tower blocks to the places it says face a heightened threat. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and on 6 December a drone struck another office tower, causing limited damage and no injuries. The coalition reported a ballistic missile aimed at Riyadh intercepted late on 7 December. On 9 December a projectile hit the Kingdom Tower, injuring 13 people, a day after the Houthis publicly named the building as a target. On 14 December the coalition said it thwarted a drone attack on an unnamed civilian landmark in the capital. Attacks on the capital are now reported on most days.",
           "likelihood": 4,
           "impact": 5,
           "trend": "rising",
@@ -292,20 +294,24 @@
             "sa-kingdomtower-1209",
             "sa-drones-1211",
             "sa-riyadh-1212",
-            "sa-drone-1213"
+            "sa-drone-1213",
+            "sa-faisaliah-1214",
+            "sa-riyadh-1215",
+            "sa-ceasefire-1130"
           ]
         },
         {
           "type": "risk",
           "category": "Field",
           "title": "International runners stay away",
-          "detail": "Forever Young's trainer ruled out a third Saudi Cup as too risky. Other Japanese and American connections face the same calculation, and the 2026 Dubai precedent saw US and Japanese withdrawals.",
+          "detail": "Forever Young's trainer ruled out a third Saudi Cup as too risky. Other Japanese and American connections face the same calculation, and the 2026 Dubai precedent saw US and Japanese withdrawals. Napoleon Solo's American owner still leans towards Riyadh, but his trainer doubts the race will go ahead and has the Pegasus as an alternative.",
           "likelihood": 4,
           "impact": 4,
           "trend": "rising",
           "evidence": [
             "sa-fy",
-            "du-2026"
+            "du-2026",
+            "sa-napoleon-1214"
           ]
         },
         {
@@ -416,7 +422,7 @@
         {
           "name": "Upside",
           "likelihood": "Unlikely",
-          "text": "A de-escalation in January restores flights and FCDO advice, and international entries recover close to normal."
+          "text": "A de-escalation in January restores flights and FCDO advice, and international entries recover close to normal. The Houthis' ceasefire proposal, sent through Oman in late November, is the visible route to this, but there is no agreement."
         }
       ],
       "triggers": [
@@ -432,14 +438,14 @@
         "Set go and no-go checkpoints at 8 January and 22 January",
         "Prepare a schedule-swap offer for partners in case the meeting moves"
       ],
-      "reviewed": "2026-12-14"
+      "reviewed": "2026-12-15"
     },
     "cheltenham": {
       "verdict": "Recovering, with a calendar gift on Wednesday.",
-      "summary": "Crowds rose 3.7% in 2026 to 226,223, the first increase after four years of decline. In 2027 Ladies Day lands on St Patrick's Day, which is a strong hook for Irish and US-Irish audiences. Competing sport is light: the Six Nations finishes the Saturday before, and Champions League second legs kick off after the last race.",
+      "summary": "Crowds rose 3.7% in 2026 to 226,223, the first increase after four years of decline. In 2027 Ladies Day lands on St Patrick's Day, which is a strong hook for Irish and US-Irish audiences. Competing sport is light: the Six Nations finishes the Saturday before, and Champions League second legs kick off after the last race. One new uncertainty is the ground: dry weather has kept racing on the Old course, and Cheltenham has not ruled out changing the Festival's course plan or race order.",
       "confidence": "High",
       "storylines": [
-        "Gaelic Warrior defends the Gold Cup as a short-priced favourite; Henderson's Jango Baie, runner-up in the Gold Cup, is out for the season",
+        "Gaelic Warrior defends the Gold Cup as favourite after being beaten by Final Demand in the John Durkan; Henderson's Jango Baie, the 2026 runner-up, is out for the season",
         "Ladies Day on St Patrick's Day",
         "Irish trainers' continued dominance",
         "Whether the crowd recovery holds after 2026",
@@ -528,6 +534,18 @@
           "evidence": [
             "ch-itv"
           ]
+        },
+        {
+          "type": "risk",
+          "category": "Operations",
+          "title": "Course plan and race order may change",
+          "detail": "Dry weather has left the New course too quick to use and put extra racing on the Old course, including New Year's Day. The clerk of the course says the intention is to run the Festival as normal but that everything is open for discussion, and he has not ruled out moving races between days.",
+          "likelihood": 2,
+          "impact": 2,
+          "trend": "rising",
+          "evidence": [
+            "ch-ground-1211"
+          ]
         }
       ],
       "scenarios": [
@@ -550,14 +568,16 @@
       "triggers": [
         "Met Office warning for Gloucestershire in the week of the Festival",
         "Gaelic Warrior ruled out",
-        "Ticket sales announcements from the Jockey Club in February"
+        "Ticket sales announcements from the Jockey Club in February",
+        "Cheltenham announces which course or race order the Festival will use, or fails to return to the New course for Trials day on 30 January"
       ],
       "prepare": [
         "Package Wednesday as a St Patrick's Day product for US and Australian partners",
         "Offer Irish-diaspora markets a highlights edition timed for evening viewing",
-        "Begin weather screening on 1 March"
+        "Begin weather screening on 1 March",
+        "Keep race-by-race broadcast and betting schedules provisional until Cheltenham confirms the course plan"
       ],
-      "reviewed": "2026-12-14"
+      "reviewed": "2026-12-15"
     },
     "dubai": {
       "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
@@ -574,13 +594,14 @@
           "type": "opportunity",
           "category": "Field",
           "title": "Beneficiary of Saudi disruption",
-          "detail": "International dirt horses that skip Riyadh need another early target. Super Saturday on 27 February and World Cup night are the obvious alternatives.",
+          "detail": "International dirt horses that skip Riyadh need another early target. Super Saturday on 27 February and World Cup night are the obvious alternatives. Napoleon Solo, the Preakness winner, also has the Dubai World Cup on his programme.",
           "likelihood": 3,
           "impact": 4,
           "trend": "rising",
           "evidence": [
             "sa-fy",
-            "du-carnival"
+            "du-carnival",
+            "sa-napoleon-1214"
           ]
         },
         {
@@ -609,13 +630,14 @@
           "type": "risk",
           "category": "Security",
           "title": "Regional escalation",
-          "detail": "FCDO warns that attacks across the region are possible at short notice and that falling debris from interceptions is the main danger in the UAE. Tankers were struck off Fujairah and Khor Fakkan from 4 December, the conflict's closest approach to the UAE this winter.",
+          "detail": "FCDO warns that attacks across the region are possible at short notice and that falling debris from interceptions is the main danger in the UAE. Tankers were struck off Fujairah and Khor Fakkan from 4 December, the conflict's closest approach to the UAE this winter. A UAE-flagged dhow bound for Sharjah was hit off Oman on 13 December.",
           "likelihood": 3,
           "impact": 4,
           "trend": "rising",
           "evidence": [
             "du-fcdo",
-            "du-tankers-1205"
+            "du-tankers-1205",
+            "du-hormuz-1213"
           ]
         },
         {
@@ -671,7 +693,7 @@
         "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
         "Track overseas entries after Super Saturday on 27 February"
       ],
-      "reviewed": "2026-12-14"
+      "reviewed": "2026-12-15"
     },
     "national": {
       "verdict": "The largest audience on the slate, up against the Masters.",
@@ -736,11 +758,13 @@
           "type": "risk",
           "category": "Reputation",
           "title": "Welfare scrutiny",
-          "detail": "The National remains the race most exposed to protest and welfare criticism, despite field-size and fence reforms.",
+          "detail": "The National remains the race most exposed to protest and welfare criticism, despite field-size and fence reforms. On 11 December eight activists were found not guilty of public nuisance over the protest that delayed the 2023 race.",
           "likelihood": 3,
           "impact": 3,
           "trend": "stable",
-          "evidence": []
+          "evidence": [
+            "gn-protest-1211"
+          ]
         }
       ],
       "scenarios": [
@@ -770,7 +794,7 @@
         "Offer US partners a delayed-highlights cut that avoids the Masters' live window",
         "Build an I Am Maximus treble trailer once he is entered"
       ],
-      "reviewed": "2026-12-14"
+      "reviewed": "2026-12-15"
     }
   }
 }
