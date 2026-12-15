@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:52:00+00:00",
+ "generated_at": "2026-12-15T13:32:35+00:00",
  "meeting": {
   "id": "hkir",
   "name": "Hong Kong International Races",
@@ -217,15 +217,15 @@
      "note": "Overseas raid has arrived; replaces the drivers on Minnie Hauk and the O'Brien trio, which the arrivals overtake."
     }
    ],
-   "outcome": null,
-   "resolved_on": null,
-   "resolution_source": null,
-   "resolution_note": null,
+   "outcome": true,
+   "resolved_on": "2026-12-15",
+   "resolution_source": "https://www.thoroughbreddailynews.com/the-improbable-becomes-reality-hong-kong-sweeps-the-hkir/",
+   "resolution_note": "Thoroughbred Daily News put the declared overseas total at 28 of 47. Its result charts show full fields in the Sprint, Mile and Cup with 21 overseas starters, and the Hong Kong Jockey Club stewards' report shows at least five more in the Vase, so the mark of 25 was passed.",
    "p": 75,
    "first": 65,
    "change_7d": 0,
-   "brier": null,
-   "base_brier": null
+   "brier": 0.0625,
+   "base_brier": 0.0784
   }
  ],
  "field": [
@@ -254,6 +254,23 @@
      "note": "31 international runners selected across the four Group 1s, including three from Australia.",
      "source": "https://www.thestandard.com.hk/hong-kong-racing/article/349590/Hong-Kong-International-Races-fields-are-out-heres-what-you-need-to-know",
      "publisher": "The Standard"
+    },
+    {
+     "stage": "Runners",
+     "date": "2026-12-13",
+     "days_before": 0,
+     "total": 47,
+     "overseas": 28,
+     "by_country": {
+      "Japan": 9,
+      "UK": 9,
+      "France": 5,
+      "Ireland": 3,
+      "Australia": 2
+     },
+     "note": "Total and overseas figures as reported on 11 December; all 47 ran. Country split counted by RaceSignal from the trainers on the result pages (Racing Post, HKJC, Sporting Life), taking Land Legend, listed under Ciaron Maher, as Australian.",
+     "source": "https://www.thoroughbreddailynews.com/foreign-visitors-set-to-leave-their-mark-on-longines-hkir/",
+     "publisher": "Thoroughbred Daily News"
     }
    ]
   },
@@ -378,7 +395,7 @@
    "local_end": "2026-12-13T18:05:00+09:00",
    "slot": "Prime",
    "confirmed": true,
-   "home_runners": null,
+   "home_runners": 9,
    "broadcaster": null,
    "audience": null,
    "clashes": [
@@ -395,7 +412,7 @@
    "local_end": "2026-12-13T09:05:00+00:00",
    "slot": "Early morning",
    "confirmed": true,
-   "home_runners": null,
+   "home_runners": 9,
    "broadcaster": {
     "edition": 2024,
     "names": [
@@ -413,7 +430,7 @@
    "local_end": "2026-12-13T09:05:00+00:00",
    "slot": "Early morning",
    "confirmed": true,
-   "home_runners": null,
+   "home_runners": 3,
    "broadcaster": {
     "edition": 2024,
     "names": [
@@ -430,7 +447,7 @@
    "local_end": "2026-12-13T20:05:00+11:00",
    "slot": "Prime",
    "confirmed": true,
-   "home_runners": null,
+   "home_runners": 2,
    "broadcaster": {
     "edition": 2024,
     "names": [

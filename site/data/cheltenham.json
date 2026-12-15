@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:52:00+00:00",
+ "generated_at": "2026-12-15T13:32:35+00:00",
  "meeting": {
   "id": "cheltenham",
   "name": "Cheltenham Festival",
@@ -32,11 +32,11 @@
   "silks": "chevrons"
  },
  "verdict": "Recovering, with a calendar gift on Wednesday.",
- "summary": "Crowds rose 3.7% in 2026 to 226,223, the first increase after four years of decline. In 2027 Ladies Day lands on St Patrick's Day, which is a strong hook for Irish and US-Irish audiences. Competing sport is light: the Six Nations finishes the Saturday before, and Champions League second legs kick off after the last race.",
+ "summary": "Crowds rose 3.7% in 2026 to 226,223, the first increase after four years of decline. In 2027 Ladies Day lands on St Patrick's Day, which is a strong hook for Irish and US-Irish audiences. Competing sport is light: the Six Nations finishes the Saturday before, and Champions League second legs kick off after the last race. One new uncertainty is the ground: dry weather has kept racing on the Old course, and Cheltenham has not ruled out changing the Festival's course plan or race order.",
  "scores": {
-  "risk": 39,
+  "risk": 42,
   "opportunity": 50,
-  "net": 11,
+  "net": 8,
   "risk_band": "Moderate",
   "opportunity_band": "Good",
   "top_risk": "Frost, waterlogging or high wind",
@@ -91,6 +91,11 @@
      "label": "Clear market leader at around 9/4 in every report from August to November",
      "effect": 5,
      "evidence_id": null
+    },
+    {
+     "label": "Beaten behind Final Demand in the John Durkan on 22 November; still market leader but a closer rival has emerged",
+     "effect": -3,
+     "evidence_id": "ch-durkan-1122"
     }
    ],
    "triggers": [],
@@ -99,15 +104,20 @@
      "date": "2026-12-04",
      "p": 55,
      "note": "Probability first published."
+    },
+    {
+     "date": "2026-12-15",
+     "p": 52,
+     "note": "Small cut: the 22 November defeat by Final Demand, not previously logged, halved that rival's price."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 55,
+   "p": 52,
    "first": 55,
-   "change_7d": 0,
+   "change_7d": -3,
    "brier": null,
    "base_brier": null
   },
