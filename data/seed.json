@@ -278,16 +278,16 @@
     "category": "Geopolitical",
     "priority": "Critical",
     "title": "FCDO: all but essential travel only, including Riyadh",
-    "fact": "FCDO advises against all but essential travel to most of Saudi Arabia, including Riyadh. King Khalid International Airport was struck by a missile on 10 October and is described as remaining at risk of further attacks. A revision of the page on 15 December added prominent landmarks and tower blocks to the places it says face a heightened threat and named the Kingdom Tower attack; the level of advice did not change.",
+    "fact": "FCDO advises against all but essential travel to most of Saudi Arabia, including Riyadh. A revision on 15 December widened its threat warning: it now describes a heightened threat across the country, including Riyadh, Jeddah and Dammam, and adds prominent landmarks, tower blocks and commercial locations to the places at risk, naming the attacks on Kingdom Tower and the King Abdullah Financial District. It says King Khalid International Airport, struck by a missile on 10 October with 14 people killed and more than 300 injured, continues to be targeted. The level of advice did not change.",
     "implication": "Crew travel needs a duty-of-care decision and insurance check; foreign stables face the same advice.",
     "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
     "publisher": "FCDO",
     "date": "2026-12-15",
-    "evidence": "Official travel advice; page text read on 15 December, when it was revised without a change in the level of advice",
+    "evidence": "Official travel advice; page text read on 15 and 16 December, with no change in the level of advice",
     "check": {
       "result": "confirmed",
-      "date": "2026-12-05",
-      "note": "The FCDO page still advises against all but essential travel to most of Saudi Arabia, names Riyadh among places facing a heightened threat, and still records the 10 October missile strike on King Khalid International Airport.",
+      "date": "2026-12-16",
+      "note": "Read again on 16 December: the same level of advice for Riyadh, with the landmark and airport warnings from the 15 December revision in place.",
       "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
     }
   },
@@ -362,11 +362,11 @@
     "category": "Logistics",
     "priority": "Review",
     "title": "Airline suspensions to Riyadh run into 2027",
-    "fact": "The National's 30 November round-up lists Etihad's Abu Dhabi to Riyadh and Dammam flights cancelled until 31 December, Emirates' Dubai to Riyadh passenger service still suspended, Lufthansa Group off Riyadh to 7 January, British Airways' Heathrow to Riyadh restart pushed to 11 January 2027, Cathay Pacific's Hong Kong to Riyadh flights cancelled through 31 January 2027 and Philippine Airlines suspended to 28 February 2027. flydubai had resumed its Dubai to Riyadh service.",
+    "fact": "The National's round-up, updated on 9 December, lists Etihad's Abu Dhabi to Riyadh and Dammam flights cancelled until 31 December, Air France off Riyadh to 4 January, Lufthansa Group to 7 January, KLM to 10 January, British Airways' Heathrow to Riyadh restart pushed to 11 January 2027, Cathay Pacific's Hong Kong to Riyadh flights cancelled through 31 January 2027 and Philippine Airlines suspended to 28 February 2027. Emirates' passenger service to Riyadh is still suspended, while flydubai and Qatar Airways are flying there. Delta has put back its planned Atlanta to Riyadh launch to March 2027.",
     "implication": "Direct links from London, Hong Kong and Germany are unlikely to be back long before the Saudi Cup, so crews, connections and visitors from those markets will rely on the Gulf connections that are still flying.",
-    "source": "https://www.thenationalnews.com/travel/2026/11/30/saudi-arabia-flight-cancellations-etihad-air-india-and-others-extend-suspensions/",
+    "source": "https://www.thenationalnews.com/travel/2026/12/09/saudi-arabia-flight-cancellations-riyadh-dammam/",
     "publisher": "The National",
-    "date": "2026-11-30",
+    "date": "2026-12-09",
     "evidence": "Newspaper round-up of airline statements"
   },
   {
@@ -523,7 +523,7 @@
     "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
     "publisher": "FCDO",
     "date": "2026-11-18",
-    "evidence": "Official travel advice; still current 1 December"
+    "evidence": "Official travel advice; page read again on 16 December with no advice against travel and no update since 18 November"
   },
   {
     "id": "du-flights",
@@ -1219,5 +1219,109 @@
     "publisher": "The Sentinel (IANS)",
     "date": "2026-12-15",
     "evidence": "News agency report quoting the Indian government; tanker damage from the Associated Press via CP24 (https://www.cp24.com/news/world/2026/12/15/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/)"
+  },
+  {
+    "id": "sa-riyadh-1216",
+    "race_id": "saudi",
+    "category": "Security",
+    "priority": "Review",
+    "title": "Cruise missile aimed at Riyadh intercepted on 16 December",
+    "fact": "Coalition spokesman Turki al-Maliki said on 16 December that air defences destroyed a Houthi cruise missile fired towards Riyadh, a day after a missile and three drones aimed at the capital were shot down. He gave no further details, and the reports mention no injuries or damage.",
+    "implication": "Coalition statements have now reported attacks aimed at Riyadh on every day from 11 to 16 December, which supports the top likelihood score for the threat factor.",
+    "source": "https://www.click2houston.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+    "publisher": "Click2Houston (Associated Press)",
+    "date": "2026-12-16",
+    "evidence": "News agency report of a coalition statement; matched by IntelliNews (https://www.intellinews.com/saudi-arabia-intercepts-houthi-cruise-missile-fired-at-riyadh/)"
+  },
+  {
+    "id": "sa-pipeline-1213",
+    "race_id": "saudi",
+    "category": "Security",
+    "priority": "Review",
+    "title": "Houthis claim hits on Riyadh financial district, a pipeline and Jeddah port",
+    "fact": "The Houthis claimed early on 13 December to have attacked a pumping station on the East-West oil pipeline, a gas supply facility serving Riyadh, the King Abdullah Financial District in the capital and Jeddah port. Saudi Arabia had not commented when the report was published.",
+    "implication": "If accurate, the campaign is reaching Riyadh's utilities and Jeddah port as well as landmarks. It is the group's own claim and does not move a rating by itself.",
+    "source": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143",
+    "publisher": "Anadolu Agency",
+    "date": "2026-12-13",
+    "evidence": "State news agency report of a Houthi claim; not confirmed by Saudi Arabia. Reuters carried the pipeline and port claims on 12 December (https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html)"
+  },
+  {
+    "id": "sa-ortiz-1215",
+    "race_id": "saudi",
+    "category": "Field",
+    "priority": "Info",
+    "title": "Jose Ortiz booked for 12 rides in Riyadh on Kings' Weekend",
+    "fact": "Jose Ortiz, a Kentucky Derby-winning jockey, is scheduled to ride 12 horses for Prince Faisal bin Khalid's Red Stables over two days at King Abdulaziz Racecourse. The Friday card has four Group 2 races and the Saturday card three Group 1s.",
+    "implication": "A leading American rider is still willing to travel to Riyadh during the attacks, and the domestic programme is going ahead. Whether he rides is a useful test before overseas stables decide about February.",
+    "source": "https://sports.yahoo.com/horse-racing/articles/jose-ortiz-scheduled-ride-saudi-212922552.html",
+    "publisher": "Paulick Report (via Yahoo Sports)",
+    "date": "2026-12-15",
+    "evidence": "Racing press report citing the Jockey Club of Saudi Arabia; the organiser lists racing on 18 and 19 December (https://jcsa.sa/en/)"
+  },
+  {
+    "id": "sa-viking-1213",
+    "race_id": "saudi",
+    "category": "Field",
+    "priority": "Info",
+    "title": "American sprinter Viking aimed at Saudi Cup day",
+    "fact": "Viking, who won the Ring the Bell Stakes at Oaklawn on 12 December in stakes-record time, will target the US$2m Riyadh Dirt Sprint on 6 February. Assistant trainer Eric Gary described a plan to breeze once more at Oaklawn, move to Miami and then fly to Saudi Arabia. Trainer David Fawkes won the 1351 Turf Sprint at the 2026 meeting with Reef Runner.",
+    "implication": "A second American stable is planning for Riyadh, this time for the undercard. It tempers the case for a wholesale US withdrawal, though the report mentions no invitation or entry.",
+    "source": "https://www.thoroughbreddailynews.com/oaklawns-ring-the-bell-winner-viking-pointing-to-riyadh-dirt-sprint/",
+    "publisher": "Thoroughbred Daily News",
+    "date": "2026-12-13",
+    "evidence": "Racing press report quoting the owner and assistant trainer"
+  },
+  {
+    "id": "peg-puma-1111",
+    "race_id": "pegasus",
+    "category": "Field",
+    "priority": "Review",
+    "title": "The Puma to go straight to the Pegasus or the Saudi Cup",
+    "fact": "The Puma, runner-up in the Breeders' Cup Classic, will run next in either the Pegasus World Cup or the Saudi Cup without a prep race, according to Gustavo Delgado Jr., son of the Gulfstream-based trainer. No choice had been announced.",
+    "implication": "With Napoleon Solo, he is the second leading American dirt horse whose owners are choosing between Gulfstream and Riyadh, so his decision will show which way the field is moving.",
+    "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html",
+    "publisher": "Paulick Report (via Yahoo Sports)",
+    "date": "2026-11-11",
+    "evidence": "Racing press report of comments to Daily Racing Form"
+  },
+  {
+    "id": "du-carnival-1216",
+    "race_id": "dubai",
+    "category": "Audience",
+    "priority": "Info",
+    "title": "Meydan crowds up as 111 overseas horses join the Carnival",
+    "fact": "Dubai Racing Club chief executive Ali Al Ali told Gulf News that opening night on 6 November drew 47% more people than the same meeting a year earlier, when the club had braced for a 20% fall. The Carnival has 111 international horses from 13 countries and 34 international trainers so far, with more expected until the end of February. He also said the conflict had reduced the number of horses travelling for the 2026 World Cup, and described a new online sale of shares in World Cup night runners.",
+    "implication": "Overseas stables and racegoers are still committing to Dubai this winter, which supports the case that Meydan can gain if Riyadh weakens. The 2025/26 Carnival finished with 130 overseas horses, so the total is on course but not yet a record.",
+    "source": "https://gulfnews.com/sport/horse-racing/meydan-crowds-surge-as-fans-get-chance-to-own-a-world-cup-runner-1.500785763",
+    "publisher": "Gulf News",
+    "date": "2026-12-16",
+    "evidence": "Newspaper interview with the organiser; the figures are the club's own"
+  },
+  {
+    "id": "ch-trainers-1213",
+    "race_id": "cheltenham",
+    "category": "Operations",
+    "priority": "Info",
+    "title": "Trainers back Cheltenham putting the ground first",
+    "fact": "Trainers who spoke to the Racing Post on 13 December supported clerk of the course Jon Pullin in putting ground conditions first, even if it means switching races between courses at the Festival. They raised concerns about the state of the cross-country course and about quick ground on the opening day.",
+    "implication": "A late change of course plan would face less resistance from trainers, so it stays a live possibility. No change has been announced and the rating is unchanged.",
+    "source": "https://www.racingpost.com/news/festivals/cheltenham-festival/trainers-back-cheltenhams-ground-first-approach-but-warn-festivals-opening-day-cannot-repeat-this-seasons-conditions-a0xce2E6ZsRN/",
+    "publisher": "Racing Post",
+    "date": "2026-12-13",
+    "evidence": "Racing press report"
+  },
+  {
+    "id": "gn-odds-1202",
+    "race_id": "national",
+    "category": "Market",
+    "priority": "Info",
+    "title": "I Am Maximus shortens to 15/2 for a third National",
+    "fact": "Betfred's prices on 2 December had I Am Maximus as 15/2 favourite for the 2027 Grand National, ahead of Jordans at 11/1, Soldier In Milan at 12/1 and Iroko at 14/1. He was 12/1 in April reports and 9/1 with bet365 on 12 November.",
+    "implication": "The market is giving more weight to the treble attempt, which helps the strongest storyline of the meeting. Different bookmakers are being compared, so part of the move may be pricing style.",
+    "source": "https://www.grandnational.fans/runners-odds/",
+    "publisher": "Grand National Fans",
+    "date": "2026-12-02",
+    "evidence": "Fan-site price table crediting Betfred and dated 2 December; earlier prices from reports already in the market record"
   }
 ]
