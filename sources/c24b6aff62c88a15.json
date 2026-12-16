@@ -1,10 +1,20 @@
 {
  "url": "https://www.gov.uk/api/content/foreign-travel-advice/saudi-arabia",
- "fetched": "2026-12-12T11:44:13+00:00",
+ "fetched": "2026-12-16T11:45:55+00:00",
  "check": [
+  "10km",
+  "15 December",
+  "2026-12-15",
+  "Jeddah",
+  "Makkah",
   "Riyadh",
+  "Yemen",
+  "all travel",
   "change_description",
-  "public_updated_at"
+  "except",
+  "public_updated_at",
+  "rest of Saudi Arabia",
+  "this includes"
  ],
  "http_status": 200,
  "final_url": "https://www.gov.uk/api/content/foreign-travel-advice/saudi-arabia",
@@ -13,5 +23,5 @@
  "published": null,
  "extracts": [],
  "note": "Not an HTML page (application/json; charset=utf-8)",
- "content_hash": "61052b4864800f8c"
+ "content_hash": "b16265acfd627bc6"
 }
