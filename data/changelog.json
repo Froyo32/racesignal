@@ -494,62 +494,79 @@
     "kind": "rating",
     "risk_before": 96,
     "risk_after": 98,
-    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+    "audit": "approved"
   },
   {
     "date": "2026-12-16",
     "race_id": "saudi",
     "summary": "Added the cruise missile intercepted on 16 December and the Houthis' unconfirmed 13 December claim of hits on the financial district, a pipeline and Jeddah port. The forecast that the Saudi Cup runs on 6 February stays at 75: the level of UK advice has not changed, the organiser still lists the meeting and US riders and stables are still planning to travel.",
     "kind": "evidence",
-    "source": "https://www.click2houston.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/"
+    "source": "https://www.click2houston.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+    "audit": "approved"
   },
   {
     "date": "2026-12-16",
     "race_id": "saudi",
     "summary": "Added American sprinter Viking (aimed at the Riyadh Dirt Sprint) and Jose Ortiz's 12 booked rides in Riyadh on 18 and 19 December as evidence that some US connections still plan to travel; the field factor's rating is unchanged.",
     "kind": "field",
-    "source": "https://www.thoroughbreddailynews.com/oaklawns-ring-the-bell-winner-viking-pointing-to-riyadh-dirt-sprint/"
+    "source": "https://www.thoroughbreddailynews.com/oaklawns-ring-the-bell-winner-viking-pointing-to-riyadh-dirt-sprint/",
+    "audit": "approved"
   },
   {
     "date": "2026-12-16",
     "race_id": "saudi",
-    "summary": "Updated Riyadh flight suspensions from The National's 9 December round-up, adding Air France to 4 January and KLM to 10 January.",
+    "summary": "Updated Riyadh flight suspensions from The National's 9 December round-up, adding Air France to 4 January.",
     "kind": "evidence",
-    "source": "https://www.thenationalnews.com/travel/2026/12/09/saudi-arabia-flight-cancellations-riyadh-dammam/"
+    "source": "https://www.thenationalnews.com/travel/2026/12/09/saudi-arabia-flight-cancellations-riyadh-dammam/",
+    "audit": "amended: KLM's 10 January date replaced by its 16 December statement (see the separate entry); 'Qatar Airways is flying to Riyadh' removed because the cited page does not mention the airline"
   },
   {
     "date": "2026-12-16",
     "race_id": "pegasus",
     "summary": "Added The Puma, the Breeders' Cup Classic runner-up, who goes straight to either the Pegasus or the Saudi Cup according to a November report; also added the Harlan's Holiday Stakes to key dates. Ratings unchanged.",
     "kind": "field",
-    "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html"
+    "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html",
+    "audit": "amended: the Harlan's Holiday note on Napoleon Solo removed, because the latest report of his plans (14 December) does not mention that race"
   },
   {
     "date": "2026-12-16",
     "race_id": "dubai",
     "summary": "Added Dubai Racing Club's Carnival figures: 111 overseas horses from 13 countries so far and an opening night crowd up 47%. Ratings unchanged; FCDO advice for the UAE is unchanged since 18 November.",
     "kind": "evidence",
-    "source": "https://gulfnews.com/sport/horse-racing/meydan-crowds-surge-as-fans-get-chance-to-own-a-world-cup-runner-1.500785763"
+    "source": "https://gulfnews.com/sport/horse-racing/meydan-crowds-surge-as-fans-get-chance-to-own-a-world-cup-runner-1.500785763",
+    "audit": "amended: 'on course' for a record removed as unsupported"
   },
   {
     "date": "2026-12-16",
     "race_id": "cheltenham",
-    "summary": "Added trainers' support for putting the ground first, even if races switch course at the Festival; rating unchanged. Removed the 26 November Final Demand price of 16/1 (JohnnyBet) after a recheck: the horse is no longer on that page and the price conflicts with 7/1 reported after his 22 November win.",
+    "summary": "Added trainers' support for putting the ground first, even if races switch course at the Festival; rating unchanged. Removed the 26 November Final Demand price of 16/1 (JohnnyBet) after a recheck: the horse could not be found in the saved text of that page and the price conflicts with 7/1 reported after his 22 November win.",
     "kind": "evidence",
-    "source": "https://www.racingpost.com/news/festivals/cheltenham-festival/trainers-back-cheltenhams-ground-first-approach-but-warn-festivals-opening-day-cannot-repeat-this-seasons-conditions-a0xce2E6ZsRN/"
+    "source": "https://www.racingpost.com/news/festivals/cheltenham-festival/trainers-back-cheltenhams-ground-first-approach-but-warn-festivals-opening-day-cannot-repeat-this-seasons-conditions-a0xce2E6ZsRN/",
+    "audit": "amended: reason for the price removal reworded to what the saved copy of the page shows"
   },
   {
     "date": "2026-12-16",
     "race_id": "national",
     "summary": "Added Betfred's 2 December Grand National prices, with I Am Maximus 15/2 favourite. No reason for the shortening was found; rating and forecasts unchanged.",
     "kind": "evidence",
-    "source": "https://www.grandnational.fans/runners-odds/"
+    "source": "https://www.grandnational.fans/runners-odds/",
+    "audit": "reverted: the page confirms only that its odds are Betfred's of 2 December and that I Am Maximus is favourite; none of the five prices could be read in four fetches or found elsewhere, so the prices, the evidence item and the factor text were removed"
   },
   {
     "date": "2026-12-16",
     "race_id": "pegasus",
     "summary": "History archive: added the organiser's US$48.5 million handle for the 2026 Pegasus raceday.",
     "kind": "evidence",
-    "source": "https://www.pegasusworldcup.com/news/mark-wahlberg-kevin-oleary-braxton-berrios-and-more-attend-the-10th-anniversary-pegasus-world-cup"
+    "source": "https://www.pegasusworldcup.com/news/mark-wahlberg-kevin-oleary-braxton-berrios-and-more-attend-the-10th-anniversary-pegasus-world-cup",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-16",
+    "race_id": "saudi",
+    "summary": "KLM extended its Riyadh cancellations to 26 March 2027 and Cathay Pacific to 27 March 2027, both past the Saudi Cup; the flight access factor is updated and its rating is unchanged.",
+    "kind": "evidence",
+    "source": "https://news.klm.com/statement-situation-middle-east/",
+    "audit": "amended: entry added by the independent check"
   }
 ]

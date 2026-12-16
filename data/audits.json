@@ -222,5 +222,45 @@
    "Ceasefire proposal (Al Jazeera): 'Riyadh had not responded positively' is a commentator's statement, now attributed.",
    "Confirmed without change: 15 December missile and drones (AP via CP24, Arab News), dhow and tanker attacks, Skippylongstocking, Nitrogen, the Grand National acquittals, White Abarrio's 2024 defeat, Pegasus odds marked TBA. No changes to snapshots or notes."
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "branch": "review/2026-12-16",
+  "verdict": "approved with changes",
+  "checked": 20,
+  "fetched_by_audit": [
+   "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+   "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+   "https://www.thenationalnews.com/travel/2026/12/09/saudi-arabia-flight-cancellations-riyadh-dammam/",
+   "https://www.thenationalnews.com/travel/2026/12/16/uae-dubai-abu-dhabi-flights-status/",
+   "https://news.klm.com/statement-situation-middle-east/",
+   "https://www.grandnational.fans/runners-odds/ (no prices readable; two HTTP 502, one empty page)",
+   "https://www.pegasusworldcup.com/news/mark-wahlberg-kevin-oleary-braxton-berrios-and-more-attend-the-10th-anniversary-pegasus-world-cup",
+   "https://inthemoneypodcast.com/pegasus-world-cup/",
+   "https://www.thoroughbreddailynews.com/oaklawns-ring-the-bell-winner-viking-pointing-to-riyadh-dirt-sprint/",
+   "https://www.thoroughbreddailynews.com/napoleon-solo-possible-for-saudi-cup-pegasus-also-remains-an-option/",
+   "https://sports.yahoo.com/horse-racing/articles/jose-ortiz-scheduled-ride-saudi-212922552.html",
+   "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html",
+   "https://www.racingpost.com/news/festivals/cheltenham-festival/trainers-back-cheltenhams-ground-first-approach-but-warn-festivals-opening-day-cannot-repeat-this-seasons-conditions-a0xce2E6ZsRN/",
+   "https://www.click2houston.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+   "https://www.intellinews.com/saudi-arabia-intercepts-houthi-cruise-missile-fired-at-riyadh/",
+   "https://gulfnews.com/sport/horse-racing/meydan-crowds-surge-as-fans-get-chance-to-own-a-world-cup-runner-1.500785763",
+   "https://www.johnnybet.com/cheltenham-predictions",
+   "https://usracing.com/pegasus-world-cup/odds",
+   "https://www.siasat.com/indigo-extends-flight-cancellations-to-riyadh-dammam-3595708/amp/"
+  ],
+  "issues": [
+   "Riyadh threat likelihood 4 to 5: approved. It is one step, and the official confirmation missing on 9 December now exists: the FCDO page names the Kingdom Tower and financial district attacks and says the airport continues to be targeted. The site's evidence has a coalition report of an attack aimed at Riyadh on every day from 11 to 16 December. Risk 96 to 98 recomputed correctly; all other meetings unchanged.",
+   "KLM and Cathay Pacific dates were out of date: KLM's statement, updated on 16 December after the review ran, cancels Riyadh to 26 March 2027, not 10 January, and The National's 16 December report has Cathay Pacific suspended to 27 March 2027, not 31 January. Both run past the Saudi Cup. Evidence item and change log entry added, flight access factor corrected, rating not moved.",
+   "Qatar Airways 'flying' to Riyadh (The National, 9 December): the airline is not mentioned on the cited page; removed. The same claim was removed on 6 December.",
+   "Grand National prices (grandnational.fans): the page confirms Betfred, 2 December and I Am Maximus as favourite, but none of the five prices (15/2, 11/1, 12/1, 14/1, 16/1) could be read in the review's fetch or the audit's; quotes, seed item and factor text reverted.",
+   "Harlan's Holiday key date (inthemoneypodcast.com): 26 December confirmed, but the Thoroughbred Daily News report of 14 December on Napoleon Solo does not mention the race; that sentence removed.",
+   "Final Demand 16/1 removal (johnnybet.com): accepted because of the conflict with 7/1 on 22 November, but 'no longer on that page' was too strong, since the fetcher does not save short table cells; reworded.",
+   "Dubai Carnival (Gulf News): 'on course' for a record is not supported by the page; removed. All figures confirmed. Jose Ortiz described as US-based rather than American.",
+   "For the next review: LoyaltyLobby's 11 December headline says Air France has extended to 28 February 2027, but the page is blocked (HTTP 403); the site now says 'at least 4 January'. Reconsider the flight access rating and the Saudi forecasts in light of the KLM and Cathay Pacific dates, and check Lufthansa and British Airways, whose dates come from 9 December.",
+   "For the next review: the fetcher cannot read odds tables, because it drops text under 25 characters. Price quotes need a source that gives them in sentences.",
+   "Confirmed without change: lead story (FCDO revision, recent, matched to sa-fcdo), 16 December cruise missile (AP, IntelliNews, Saudi Gazette), Houthi claims of 12 and 13 December, Viking, The Puma, Ortiz's 12 mounts, Cheltenham trainers, US$48.5 million Pegasus handle (organiser, 26 January 2026, race-day record), Pegasus odds marked TBA. No changes to forecasts, outcomes, racecards, base rates, snapshots or notes.",
+   "Direct page reading was not available in this run; every page was read through the fetcher or the review's saved extracts."
+  ]
  }
 ]
