@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:01:59+00:00",
+ "generated_at": "2026-12-17T13:33:56+00:00",
  "meeting": {
   "id": "saudi",
   "name": "Saudi Cup",
@@ -40,7 +40,7 @@
   }
  },
  "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
- "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. On 14 December it said a drone attack on a civilian landmark in Riyadh had been thwarted, after a blast and smoke near Al Faisaliah Tower, and a missile and three more drones aimed at the capital were intercepted on 15 December, followed by a cruise missile on 16 December. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+ "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. On 14 December it said a drone attack on a civilian landmark in Riyadh had been thwarted, after a blast and smoke near Al Faisaliah Tower, and a missile and three more drones aimed at the capital were intercepted on 15 December, followed by a cruise missile on 16 December. On 17 December two ballistic missiles were aimed at the east of the country. The US requires its own staff to get special authorisation before using any Saudi airport. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
  "scores": {
   "risk": 98,
   "opportunity": 23,
@@ -209,7 +209,25 @@
    "base_brier": null
   }
  ],
- "field": [],
+ "field": [
+  {
+   "race_id": "saudi",
+   "edition": 2026,
+   "stages": [
+    {
+     "stage": "Nominations",
+     "date": "2026-01-02",
+     "days_before": 43,
+     "total": null,
+     "overseas": null,
+     "by_country": {},
+     "note": "The whole 2026 meeting drew 57 Group or Grade 1 winners from 22 countries at nomination stage. Date is the publication date of the report. This is the comparison point for the 2027 nominations.",
+     "source": "https://www.thoroughbreddailynews.com/forever-young-among-57-group-1-winners-nominated-to-2026-saudi-cup-programme/",
+     "publisher": "Thoroughbred Daily News"
+    }
+   ]
+  }
+ ],
  "markets": [
   {
    "market": "Saudi Arabia",

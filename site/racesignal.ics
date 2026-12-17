@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:RaceSignal key dates
 BEGIN:VEVENT
 UID:race-hkir@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Hong Kong International Races
@@ -14,7 +14,7 @@ URL:https://campaigns.hkjc.com/racing-event-hub-hkir/en/hkvase-racing-info
 END:VEVENT
 BEGIN:VEVENT
 UID:race-pegasus@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Pegasus World Cup
@@ -23,7 +23,7 @@ URL:https://www.pegasusworldcup.com/news/2027-pegasus-world-cup-announces-4-5-mi
 END:VEVENT
 BEGIN:VEVENT
 UID:race-saudi@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 SUMMARY:Saudi Cup
@@ -32,7 +32,7 @@ URL:https://jcsa.sa/en/venues/our-racecourses-riyadh/
 END:VEVENT
 BEGIN:VEVENT
 UID:race-cheltenham@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270320
 SUMMARY:Cheltenham Festival
@@ -41,7 +41,7 @@ URL:https://www.thejockeyclub.co.uk/cheltenham-festival/ever-evolving/experience
 END:VEVENT
 BEGIN:VEVENT
 UID:race-dubai@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Dubai World Cup
@@ -50,7 +50,7 @@ URL:https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-a
 END:VEVENT
 BEGIN:VEVENT
 UID:race-national@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270411
 SUMMARY:Grand National Festival
@@ -59,7 +59,7 @@ URL:https://www.thejockeyclub.co.uk/the-grand-national/about-the-event
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-19694c9c77@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Ka Ying Rising's pre-race gallop
@@ -68,7 +68,7 @@ URL:https://www.racingnews.co.nz/ka-ying-rising-dispels-fitness-fears-with-monda
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-690d2c60bd@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Hong Kong International Races barrier draw
@@ -77,7 +77,7 @@ URL:https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barr
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-e632bf8e1b@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Hong Kong Vase\, first HKIR Group 1
@@ -86,7 +86,7 @@ URL:https://www.thestandard.com.hk/hong-kong-racing/article/350968/Hong-Kong-rac
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-1e30eb0942@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Festive Friday at Meydan
@@ -95,7 +95,7 @@ URL:https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-a
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-244905355b@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Kings' Weekend in Riyadh
@@ -104,7 +104,7 @@ URL:https://sports.yahoo.com/horse-racing/articles/jose-ortiz-scheduled-ride-sau
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-98f1c553cc@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Boxing Day racing at Aintree
@@ -113,16 +113,25 @@ URL:https://thejockeyclub.co.uk/aintree
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-74cb9d5bd8@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Harlan's Holiday Stakes at Gulfstream
-DESCRIPTION:Local prep five weeks before the Pegasus.
-URL:https://inthemoneypodcast.com/pegasus-world-cup/
+DESCRIPTION:Local prep five weeks before the Pegasus. Fourteen nominations\, including Grade 1 winners Forged Steel\, Leading Change and Napoleon Solo.
+URL:https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123
+END:VEVENT
+BEGIN:VEVENT
+UID:kd-5bbfe36bd9@racesignal
+DTSTAMP:20261217T133356Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Savills Chase at Leopardstown
+DESCRIPTION:Likely rematch between Gold Cup winner Gaelic Warrior and Final Demand.
+URL:https://www.expressandstar.com/uk-sports/kitzbuhel-on-track-to-fly-mullins-flag-in-king-george-9511814
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-d5a8d70ef5@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Forever Young's planned final start
@@ -131,7 +140,7 @@ URL:https://www.americasbestracing.net/node/73290
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-25e215404c@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:New Year's Day at Cheltenham
@@ -140,7 +149,7 @@ URL:https://www.racingpost.com/news/jump-racing/cheltenhams-new-years-day-card-t
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-390a7f9eb6@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Custodian of the Two Holy Mosques Cup
@@ -148,8 +157,17 @@ DESCRIPTION:Key Riyadh trial four weeks before the Saudi Cup. Watch for overseas
 URL:https://jcsa.sa/en/venues/our-racecourses-riyadh/
 END:VEVENT
 BEGIN:VEVENT
+UID:kd-1db36c13f9@racesignal
+DTSTAMP:20261217T133356Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Classic Chase at Warwick
+DESCRIPTION:Second of three trials in William Hill's £500\,000 Grand National bonus.
+URL:https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/
+END:VEVENT
+BEGIN:VEVENT
 UID:kd-29f6b448e3@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Fashion Friday at Meydan
@@ -157,8 +175,17 @@ DESCRIPTION:Second Carnival feature day.
 URL:https://www.khaleejtimes.com/entertainment/dubai-racing-carnival-2026-meydan-racecourse-new-restaurants
 END:VEVENT
 BEGIN:VEVENT
+UID:kd-a122ff7d6f@racesignal
+DTSTAMP:20261217T133356Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Soldier In Milan's planned return
+DESCRIPTION:The Grand National second favourite goes to Thurles or Windsor. He needs the run to qualify.
+URL:https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485
+END:VEVENT
+BEGIN:VEVENT
 UID:kd-f799d44853@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Festival Trials day at Cheltenham
@@ -166,8 +193,17 @@ DESCRIPTION:Last Cheltenham meeting before the Festival\, and the target for a r
 URL:https://www.racingpost.com/news/jump-racing/cheltenhams-new-years-day-meeting-faces-course-switch-and-even-festival-changes-open-for-discussion-aqiN56m61KKZ/
 END:VEVENT
 BEGIN:VEVENT
+UID:kd-248a34a448@racesignal
+DTSTAMP:20261217T133356Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Grand National Trial at Haydock
+DESCRIPTION:Last of three trials in William Hill's £500\,000 Grand National bonus.
+URL:https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/
+END:VEVENT
+BEGIN:VEVENT
 UID:kd-5b02854dd0@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Emirates Super Saturday
@@ -176,7 +212,7 @@ URL:https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-a
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-67376ed40b@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:King Abdulaziz Cup and last Carnival meeting
@@ -185,7 +221,7 @@ URL:https://tradearabia.com/News/466575/Riyadh-Racing-Season-to-offer-$63m-prize
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-6ad9b4fac2@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:US clocks go forward
@@ -194,7 +230,7 @@ URL:https://www.timeanddate.com/time/change/usa
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-e0d7260ce0@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:UK clocks go forward
@@ -203,7 +239,7 @@ URL:https://www.gov.uk/when-do-the-clocks-change
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-4356145b8f@racesignal
-DTSTAMP:20261217T130159Z
+DTSTAMP:20261217T133356Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Riyadh racing season ends
