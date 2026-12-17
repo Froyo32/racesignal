@@ -452,6 +452,14 @@
           "bookmaker": "bet365",
           "publisher": "JohnnyBet",
           "source": "https://www.johnnybet.com/grand-national-betting-odds-2"
+        },
+        {
+          "date": "2026-12-16",
+          "horse": "Soldier In Milan",
+          "price": "12/1",
+          "bookmaker": null,
+          "publisher": "Express & Star",
+          "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485"
         }
       ]
     },
@@ -546,20 +554,21 @@
     {
       "race_id": "pegasus",
       "race": "Pegasus World Cup",
-      "checked": "2026-12-16",
-      "note": "No active 2027 futures prices found as of 16 December; the US Racing 2027 odds page marks its odds TBA, which it says are not active betting prices.",
+      "checked": "2026-12-17",
+      "note": "No dated 2027 futures prices found in a search on 17 December; on 16 December the US Racing 2027 odds page marked its odds TBA.",
       "source": "https://usracing.com/pegasus-world-cup/odds"
     },
     {
       "race_id": "saudi",
       "race": "Saudi Cup",
-      "checked": "2026-12-16",
-      "note": "No current ante-post prices found. There is no betting in Saudi Arabia, so the market forms overseas, usually once the field takes shape."
+      "checked": "2026-12-17",
+      "note": "No current ante-post prices found. There is no betting in Saudi Arabia, so the market forms overseas, usually once the field takes shape. US Racing's 2027 page shows undated prices with no bookmaker named, so they are not used.",
+      "source": "https://usracing.com/saudi-cup/odds"
     },
     {
       "race_id": "dubai",
       "race": "Dubai World Cup",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "note": "No current ante-post prices found. Betting is restricted in the UAE, so prices come from overseas bookmakers."
     }
   ]

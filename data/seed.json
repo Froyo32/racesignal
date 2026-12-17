@@ -283,11 +283,11 @@
     "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
     "publisher": "FCDO",
     "date": "2026-12-15",
-    "evidence": "Official travel advice; page text read on 15 and 16 December, with no change in the level of advice",
+    "evidence": "Official travel advice; page text read on 15, 16 and 17 December, with no change in the level of advice",
     "check": {
       "result": "confirmed",
-      "date": "2026-12-16",
-      "note": "Read again on 16 December: the same level of advice for Riyadh, with the landmark and airport warnings from the 15 December revision in place.",
+      "date": "2026-12-17",
+      "note": "Read again on 17 December: the airport, Kingdom Tower and landmark warnings from the 15 December revision are in place, and no later update is recorded.",
       "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
     }
   },
@@ -341,7 +341,13 @@
     "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/",
     "publisher": "Jockey Club of Saudi Arabia",
     "date": "2026-12-01",
-    "evidence": "Official organiser; checked date"
+    "evidence": "Official organiser; checked date",
+    "check": {
+      "result": "confirmed",
+      "date": "2026-12-17",
+      "note": "The organiser's page still lists the Saudi Cup on 5 and 6 February 2027 and racing on 18 and 19 December.",
+      "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/"
+    }
   },
   {
     "id": "sa-fy",
@@ -393,7 +399,13 @@
     "source": "https://www.racingpost.com/news/festivals/cheltenham-festival/crowds-and-british-fortunes-on-the-up-at-cheltenham-festival-but-willie-mullins-and-paul-townend-ensure-some-things-remain-the-same-aoWEA3a07GJR/",
     "publisher": "Racing Post",
     "date": "2026-03-13",
-    "evidence": "Racing media report of organiser figures"
+    "evidence": "Racing media report of organiser figures",
+    "check": {
+      "result": "confirmed",
+      "date": "2026-12-17",
+      "note": "The Two Circles UK Attendance Review for 2026 gives the same 226,223 total and 3.7% rise.",
+      "source": "https://www.racingpost.com/news/industry/horseracing-remains-uks-second-best-attended-sport-in-2026-after-cheltenham-festival-and-royal-ascot-attendances-rise-aGnPP9p7jVw6/"
+    }
   },
   {
     "id": "ch-itv",
@@ -523,7 +535,7 @@
     "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
     "publisher": "FCDO",
     "date": "2026-11-18",
-    "evidence": "Official travel advice; page read again on 16 December with no advice against travel and no update since 18 November"
+    "evidence": "Official travel advice; page read again on 17 December with no advice against travel found and no update since 18 November"
   },
   {
     "id": "du-flights",
@@ -1277,9 +1289,9 @@
     "race_id": "pegasus",
     "category": "Field",
     "priority": "Review",
-    "title": "The Puma to go straight to the Pegasus or the Saudi Cup",
-    "fact": "The Puma, runner-up in the Breeders' Cup Classic, will run next in either the Pegasus World Cup or the Saudi Cup without a prep race, according to Gustavo Delgado Jr., son of the Gulfstream-based trainer. No choice had been announced.",
-    "implication": "With Napoleon Solo, he is the second leading American dirt horse whose owners are choosing between Gulfstream and Riyadh, so his decision will show which way the field is moving.",
+    "title": "November: The Puma to go straight to the Pegasus or the Saudi Cup",
+    "fact": "The Puma, runner-up in the Breeders' Cup Classic, will run next in either the Pegasus World Cup or the Saudi Cup without a prep race, according to Gustavo Delgado Jr., son of the Gulfstream-based trainer. No choice had been announced at that point; his stable named Riyadh as first choice in December (recorded separately).",
+    "implication": "He will go to one of the two races without a prep, so a late switch between Riyadh and Gulfstream remains possible.",
     "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html",
     "publisher": "Paulick Report (via Yahoo Sports)",
     "date": "2026-11-11",
@@ -1323,5 +1335,122 @@
     "publisher": "KLM",
     "date": "2026-12-16",
     "evidence": "Airline statement, read on 16 December; the Cathay Pacific date is from The National (https://www.thenationalnews.com/travel/2026/12/16/uae-dubai-abu-dhabi-flights-status/)"
+  },
+  {
+    "id": "sa-puma-1216",
+    "race_id": "saudi",
+    "category": "Field",
+    "priority": "Review",
+    "title": "Breeders' Cup Classic runner-up The Puma now aimed at Riyadh",
+    "fact": "Gustavo Delgado Jr., son of The Puma's trainer, told Daily Racing Form that the colt's target is the Saudi Cup on 6 February, citing its US$20m purse against US$2m for the Pegasus. He called the Pegasus the fallback and said the political situation in the Middle East, which is outside the stable's control, could change the plan. The Puma had his first work since the Classic at Gulfstream Park on 13 December.",
+    "implication": "With Napoleon Solo, he is the second leading American dirt horse to put Riyadh first. No travel date was given, and the stable can still switch to Florida without changing his preparation.",
+    "source": "https://www.drf.com/news/puma-gets-back-work-sets-sights-saudi-cup",
+    "publisher": "Daily Racing Form",
+    "date": "2026-12-16",
+    "evidence": "Racing press interview with the trainer's son"
+  },
+  {
+    "id": "sa-us-embassy-1216",
+    "race_id": "saudi",
+    "category": "Geopolitical",
+    "priority": "Critical",
+    "title": "US keeps staff restrictions on every Saudi airport",
+    "fact": "The US Mission's 16 December security alert says its employees in Saudi Arabia need special authorisation from the Chief of Mission to use any airport in the kingdom, after missile and drone attacks on airports. It repeats that non-emergency US government staff and family members were ordered to leave from 23 October, and tells US citizens to expect possible airport attacks, airspace closures and cancellations.",
+    "implication": "American owners, trainers, riders and broadcast crews face an official warning about the airports they would use in February. It adds to the UK's advice against all but essential travel to Riyadh.",
+    "source": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/",
+    "publisher": "US Embassy Riyadh",
+    "date": "2026-12-16",
+    "evidence": "Official US government security alert"
+  },
+  {
+    "id": "sa-eastern-1217",
+    "race_id": "saudi",
+    "category": "Security",
+    "priority": "Review",
+    "title": "Two ballistic missiles aimed at eastern Saudi Arabia intercepted on 17 December",
+    "fact": "The coalition said its air defences destroyed two Houthi ballistic missiles fired towards the kingdom's Eastern region on 17 December. The Energy Ministry said an attack on a power station in Jazan, in the south, on 16 December caused no casualties.",
+    "implication": "The attacks are reaching beyond the capital to the east and south, so Dammam is not a safe assumption as a fallback airport for Riyadh travel.",
+    "source": "https://tribune.com.pk/story/2646003/saudi-led-coalition-air-defences-destroy-two-houthi-ballistic-missiles-launched-towards-east",
+    "publisher": "The Express Tribune",
+    "date": "2026-12-17",
+    "evidence": "News agency report of coalition and ministry statements"
+  },
+  {
+    "id": "du-magnitude-1029",
+    "race_id": "dubai",
+    "category": "Field",
+    "priority": "Review",
+    "title": "Dubai World Cup winner Magnitude has been retired",
+    "fact": "Coolmore America announced on 29 October that Magnitude, winner of the 2026 Dubai World Cup, had been retired after being scratched from the Breeders' Cup Classic on veterinary advice. He will stand at Ashford Stud in 2027.",
+    "implication": "There will be no defending champion at Meydan on 27 March, which leaves the feature without its natural promotional lead.",
+    "source": "https://www.thoroughbreddailynews.com/magnitude-and-paladin-retired-plan-to-take-up-stud-duty-at-ashford-stud/",
+    "publisher": "Thoroughbred Daily News",
+    "date": "2026-10-29",
+    "evidence": "Racing press report of a stud farm announcement"
+  },
+  {
+    "id": "du-airlines-1216",
+    "race_id": "dubai",
+    "category": "Logistics",
+    "priority": "Review",
+    "title": "Several airlines stay out of Dubai past the World Cup",
+    "fact": "The National's 16 December round-up has Singapore Airlines' Dubai flights suspended until 30 April 2027 and Cathay Pacific's until 27 March 2027. KLM says it will not fly between Amsterdam and Dubai up to and including 27 March 2027. British Airways and some Lufthansa Group services to Dubai have resumed.",
+    "implication": "Visitors and crews from Hong Kong, Singapore and Amsterdam will need other carriers for the 27 March meeting. Dubai stays reachable on Gulf and other European airlines.",
+    "source": "https://www.thenationalnews.com/travel/2026/12/16/uae-dubai-abu-dhabi-flights-status/",
+    "publisher": "The National",
+    "date": "2026-12-16",
+    "evidence": "Newspaper round-up of airline statements; the KLM date is from its own statement (https://news.klm.com/statement-situation-middle-east/)"
+  },
+  {
+    "id": "ch-savills-1217",
+    "race_id": "cheltenham",
+    "category": "Field",
+    "priority": "Review",
+    "title": "Gaelic Warrior and Final Demand set for a Savills Chase rematch",
+    "fact": "Patrick Mullins said on 17 December that the Savills Chase at Leopardstown on 28 December is the likely next race for Gold Cup winner Gaelic Warrior, and the more likely option for Final Demand, who beat him in the John Durkan. Kitzbuhel looks set for the King George at Kempton on 26 December.",
+    "implication": "The two leading Gold Cup horses could meet again before the New Year, and the result will decide who leads the market into Cheltenham.",
+    "source": "https://www.expressandstar.com/uk-sports/kitzbuhel-on-track-to-fly-mullins-flag-in-king-george-9511814",
+    "publisher": "Express & Star",
+    "date": "2026-12-17",
+    "evidence": "Press agency report quoting the assistant trainer"
+  },
+  {
+    "id": "peg-harlans-1216",
+    "race_id": "pegasus",
+    "category": "Field",
+    "priority": "Review",
+    "title": "Three Grade 1 winners among Harlan's Holiday nominations",
+    "fact": "Grade 1 winners Forged Steel, Leading Change and Napoleon Solo are among 14 nominations for the Grade 3 Harlan's Holiday Stakes at Gulfstream Park on 26 December, a prep for the Pegasus World Cup.",
+    "implication": "A nomination is not a commitment, but Napoleon Solo's shows his stable is keeping a Florida route open. The final field will be the first real guide to the Pegasus line-up.",
+    "source": "https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123",
+    "publisher": "Horse Racing Nation",
+    "date": "2026-12-16",
+    "evidence": "Racecourse release carried by the racing press"
+  },
+  {
+    "id": "gn-milan-1216",
+    "race_id": "national",
+    "category": "Field",
+    "priority": "Info",
+    "title": "Grand National second favourite Soldier In Milan due back on 24 January",
+    "fact": "Emmet Mullins said Soldier In Milan, the Irish Grand National winner, will probably return in either the Kinloch Brae Chase at Thurles or the Fleur de Lys Chase at Windsor, both on 24 January. He needs one more run over fences to qualify for the Grand National. The report has him at a general 12-1, behind only I Am Maximus.",
+    "implication": "The main market rival to the treble story is not yet qualified, so his January run matters to the field.",
+    "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485",
+    "publisher": "Express & Star",
+    "date": "2026-12-16",
+    "evidence": "Press agency report quoting the trainer"
+  },
+  {
+    "id": "gn-bonus-1126",
+    "race_id": "national",
+    "category": "Commercial",
+    "priority": "Info",
+    "title": "William Hill offers £500,000 for a trial and National double",
+    "fact": "Aintree confirmed on 26 November that William Hill will again pay £500,000 to connections of a horse that wins one of three trials and then the Grand National on 10 April. The trials are the Becher Chase on 5 December, the Classic Chase at Warwick on 16 January and the Grand National Trial at Haydock on 20 February. Montregard, trained by Tom Lacey, won the Becher and is in line for the bonus.",
+    "implication": "It gives partners dated stories through the winter and shows a bookmaker still spending on the race ahead of the April duty change.",
+    "source": "https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/",
+    "publisher": "The Jockey Club",
+    "date": "2026-11-26",
+    "evidence": "Organiser press release; the Becher Chase result is from a second Jockey Club release (https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/12/montregard-chasing-huge-bonus-after-victory-over-the-grand-national-fences-in-todays-william-hill-half-a-mill-becher-chase/)"
   }
 ]
