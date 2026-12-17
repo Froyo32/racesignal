@@ -262,5 +262,53 @@
    "Confirmed without change: lead story (FCDO revision, recent, matched to sa-fcdo), 16 December cruise missile (AP, IntelliNews, Saudi Gazette), Houthi claims of 12 and 13 December, Viking, The Puma, Ortiz's 12 mounts, Cheltenham trainers, US$48.5 million Pegasus handle (organiser, 26 January 2026, race-day record), Pegasus odds marked TBA. No changes to forecasts, outcomes, racecards, base rates, snapshots or notes.",
    "Direct page reading was not available in this run; every page was read through the fetcher or the review's saved extracts."
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "branch": "review/2026-12-17",
+  "verdict": "approved with changes",
+  "checked": 20,
+  "fetched_by_audit": [
+   "https://sports.yahoo.com/articles/puma-comes-big-gulfstream-175210011.html",
+   "https://drfenespanol.com/the-puma-se-prepara-para-dirigir-la-manada-en-2027/",
+   "https://drfenespanol.com/the-puma-y-napoleon-solo-con-objetivos-proximos-similares/",
+   "https://www.olbg.com/blogs/saudi-cup-preview-tips-runners-trends",
+   "https://www.racingpost.com/results/1016/riyadh/2026-02-14/913642",
+   "https://www.racingpost.com/news/reports/dubai-world-cup-next-for-forever-young-after-denying-romantic-warrior-in-epic-finish-to-16m-saudi-cup-attjV0k4Yhv0/",
+   "https://sportinglife.com/racing/news/forever-young-edges-super-saudi-cup-battle-with-romantic-warrior/223908",
+   "https://www.cityam.com/epic-saudi-cup-night-awaits-forever-young/",
+   "https://www.sportytrader.com/en/news/saudi-cup-2025/",
+   "https://en.wikipedia.org/wiki/Saudi_Cup",
+   "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+   "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+   "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/",
+   "https://www.thenationalnews.com/travel/2026/12/16/uae-dubai-abu-dhabi-flights-status/",
+   "https://www.thenationalnews.com/travel/2026/12/09/saudi-arabia-flight-cancellations-riyadh-dammam/",
+   "https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123",
+   "https://www.nation.com.pk/17-Dec-2026/saudi-air-defences-intercept-houthi-cruise-missile-targeting-riyadh",
+   "https://www.israelnationalnews.com/news/438881",
+   "https://tribune.com.pk/story/2646003/saudi-led-coalition-air-defences-destroy-two-houthi-ballistic-missiles-launched-towards-east",
+   "https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/",
+   "https://www.horseracingnation.com/stakes/Pegasus_World_Cup",
+   "https://www.racingpost.com/news/industry/horseracing-remains-uks-second-best-attended-sport-in-2026-after-cheltenham-festival-and-royal-ascot-attendances-rise-aGnPP9p7jVw6/",
+   "https://sa.usembassy.gov/travel-advisory-saudi-arabia-level-3-reconsider-travel-2/",
+   "https://www.gov.uk/foreign-travel-advice/saudi-arabia.atom",
+   "https://www.gov.uk/foreign-travel-advice/united-arab-emirates.atom",
+   "https://www.gambling.com/uk/news/william-hill-brings-back-500-000-grand-national-bonus-for-a-second-season",
+   "https://news.williamhill.com/horse-racing/grand-national-half-a-mill-returns/",
+   "https://www.expressandstar.com/uk-sports/kitzbuhel-on-track-to-fly-mullins-flag-in-king-george-9511814",
+   "https://www.horseracingnation.com/p/stakes-tracker"
+  ],
+  "issues": [
+   "Lead story and The Puma's switch to Riyadh (drf.com/news/puma-gets-back-work-sets-sights-saudi-cup): unverified. The page returned HTTP 403 to both of the review's fetches, and no readable report says the Saudi Cup is now first choice; DRF en Español on 15 December still has both races open. Lead story, evidence item, horse entry, storylines, two trend changes and the cut in forecast saudi-c2 from 55 to 53 all reverted. No lead story is published for 17 December.",
+   "Starting prices for the 2025 and 2026 Saudi Cups (11/8F and 1/3F, cited to racingpost.com): neither price could be read on the cited pages in the review's fetches or the audit's; removed. The favourite's record of two wins from seven is confirmed by OLBG, which lists finishing positions of DSQ, 4, 14, 8, 10, 1, 1.",
+   "Dubai airlines (thenationalnews.com and KLM): all dates confirmed, but the title said the airlines stay out past the World Cup, while Cathay Pacific and KLM end on 27 March, the day of the race; reworded.",
+   "William Hill bonus (thejockeyclub.co.uk): terms and trial dates confirmed, but the release shows no date; the 26 November announcement was confirmed on gambling.com and noted. The Jockey Club's Becher Chase release gives the National as 11 April; the other sources say 10 April, which is kept.",
+   "Saudi flight access likelihood 4 to 5: approved. It is one step, KLM's own statement cancels Riyadh to 26 March 2027 and The National has Cathay Pacific out to 27 March, both past the race. Risk recomputed as 98 before and after; every other meeting is unchanged on both versions.",
+   "For the next review: the US Mission's rule on airports also appears in its 11 December alert, so it is a continuing restriction and not new pressure. A Level 3 advisory dated 12 October is the latest found; travel.state.gov could not be opened to confirm the current level.",
+   "For the next review: do not use a DRF page that returns HTTP 403 as a source. If The Puma's plan is reported elsewhere, it can be added then. The KLM and Cathay Pacific extensions were the strongest verified racing-relevant story available as a lead. An Express Tribune link headline mentions three cruise missiles fired at Riyadh, with no date shown; check it.",
+   "Confirmed without change: FCDO pages (gov.uk update feeds show 15 December for Saudi Arabia and 18 November for the UAE), the US Mission alert, the 17 December missiles and Jazan power station attack, Harlan's Holiday nominations, Magnitude's retirement, Patrick Mullins on the Savills Chase, Soldier In Milan at a general 12-1 (report dated 16 December), 57 Group 1 winners from 22 countries at 2026 nominations, Cheltenham's 226,223 attendance. No changes to outcomes, racecards, snapshots or notes.",
+   "Direct page reading was not available in this run; every page was read through the fetcher or the review's saved extracts."
+  ]
  }
 ]
