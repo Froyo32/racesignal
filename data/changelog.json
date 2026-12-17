@@ -568,5 +568,79 @@
     "kind": "evidence",
     "source": "https://news.klm.com/statement-situation-middle-east/",
     "audit": "amended: entry added by the independent check"
+  },
+  {
+    "date": "2026-12-17",
+    "race_id": "saudi",
+    "summary": "Raised the likelihood of the flight access factor from 4 to 5: KLM (to 26 March) and Cathay Pacific (to 27 March) have both cancelled Riyadh flights past the Saudi Cup, and the US Mission's 16 December alert requires its staff to get special authorisation for any Saudi airport. The overall score does not move because it was already near the ceiling.",
+    "kind": "rating",
+    "risk_before": 98,
+    "risk_after": 98,
+    "source": "https://news.klm.com/statement-situation-middle-east/",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-17",
+    "race_id": "saudi",
+    "summary": "A Daily Racing Form report on The Puma's plans was checked but could not be read, so nothing was changed: he stays listed for either the Pegasus or the Saudi Cup, and the forecast on overseas runners stays at 55.",
+    "kind": "review",
+    "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html",
+    "audit": "reverted: the only source returned HTTP 403 and no readable report says Riyadh is now his first choice"
+  },
+  {
+    "date": "2026-12-17",
+    "race_id": "saudi",
+    "summary": "Added the US Mission's 16 December alert, including the standing order for non-emergency staff to leave, and the two ballistic missiles intercepted on their way to eastern Saudi Arabia on 17 December. UK advice was read again with no change. The forecast that the race runs stays at 75: the organiser still lists 5 and 6 February and the US has not raised its advice to the trigger level.",
+    "kind": "evidence",
+    "source": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-17",
+    "race_id": "pegasus",
+    "summary": "Added the 14 Harlan's Holiday nominations, including Forged Steel, Leading Change and Napoleon Solo. Ratings and trends unchanged.",
+    "kind": "field",
+    "source": "https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123",
+    "audit": "amended: the change of trend was removed because it rested on the unconfirmed report about The Puma"
+  },
+  {
+    "date": "2026-12-17",
+    "race_id": "dubai",
+    "summary": "Corrected the dossier: 2026 winner Magnitude was retired on 29 October, so he is removed from the horses to watch and the storyline now says there is no defending champion. Ratings unchanged.",
+    "kind": "field",
+    "source": "https://www.thoroughbreddailynews.com/magnitude-and-paladin-retired-plan-to-take-up-stud-duty-at-ashford-stud/",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-17",
+    "race_id": "dubai",
+    "summary": "Added the airlines staying out of Dubai up to or past the World Cup: Singapore Airlines to 30 April, Cathay Pacific and KLM to 27 March. The airspace factor's trend moves from easing to stable; rating unchanged because several European routes are back.",
+    "kind": "evidence",
+    "source": "https://www.thenationalnews.com/travel/2026/12/16/uae-dubai-abu-dhabi-flights-status/",
+    "audit": "amended: evidence title reworded, since two of the three suspensions end on World Cup day, not after it"
+  },
+  {
+    "date": "2026-12-17",
+    "race_id": "cheltenham",
+    "summary": "Added the likely Savills Chase rematch between Gaelic Warrior and Final Demand on 28 December to evidence, key dates and signals to watch; ratings and forecasts unchanged.",
+    "kind": "field",
+    "source": "https://www.expressandstar.com/uk-sports/kitzbuhel-on-track-to-fly-mullins-flag-in-king-george-9511814",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-17",
+    "race_id": "national",
+    "summary": "Added Soldier In Milan's planned 24 January return (12-1 second favourite, still to qualify) and William Hill's £500,000 trials bonus, with the Warwick and Haydock trials added to key dates. Ratings unchanged.",
+    "kind": "evidence",
+    "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-17",
+    "race_id": "saudi",
+    "summary": "History archive: added the favourite's Saudi Cup record (two wins from seven, in 2025 and 2026) and the 2026 nominations as a comparison point for the 2027 field.",
+    "kind": "evidence",
+    "source": "https://www.olbg.com/blogs/saudi-cup-preview-tips-runners-trends",
+    "audit": "amended: starting prices for 2025 and 2026 removed because they could not be read on the cited pages"
   }
 ]
