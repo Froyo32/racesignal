@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:48:50+00:00",
+  "generated_at": "2026-12-17T22:44:24+00:00",
   "score_history": {
     "2026-12-01": {
       "hkir": {
@@ -1092,6 +1092,15 @@
   ],
   "stories": [
     {
+      "id": "story-bc7a9258e5ba3cfcff21",
+      "race_id": "cheltenham",
+      "lead": "bc7a9258e5ba3cfcff21",
+      "members": [
+        "bc7a9258e5ba3cfcff21"
+      ],
+      "latest": "2026-12-17"
+    },
+    {
       "id": "story-2697a65add02ca72b323",
       "race_id": "pegasus",
       "lead": "2697a65add02ca72b323",
@@ -1603,20 +1612,20 @@
       "latest": "2026-12-14"
     },
     {
-      "id": "story-38789c37011d309d23b1",
-      "race_id": "pegasus",
-      "lead": "38789c37011d309d23b1",
-      "members": [
-        "38789c37011d309d23b1"
-      ],
-      "latest": "2026-12-14"
-    },
-    {
       "id": "story-dcc13d6a8fd8a1eff7a5",
       "race_id": "pegasus",
       "lead": "dcc13d6a8fd8a1eff7a5",
       "members": [
         "dcc13d6a8fd8a1eff7a5"
+      ],
+      "latest": "2026-12-14"
+    },
+    {
+      "id": "story-38789c37011d309d23b1",
+      "race_id": "pegasus",
+      "lead": "38789c37011d309d23b1",
+      "members": [
+        "38789c37011d309d23b1"
       ],
       "latest": "2026-12-14"
     },
@@ -1666,20 +1675,20 @@
       "latest": "2026-12-14"
     },
     {
-      "id": "story-ecaa8b411c0315274d24",
-      "race_id": "national",
-      "lead": "ecaa8b411c0315274d24",
-      "members": [
-        "ecaa8b411c0315274d24"
-      ],
-      "latest": "2026-12-14"
-    },
-    {
       "id": "story-78ec7068a0e31d05fb32",
       "race_id": "cheltenham",
       "lead": "78ec7068a0e31d05fb32",
       "members": [
         "78ec7068a0e31d05fb32"
+      ],
+      "latest": "2026-12-14"
+    },
+    {
+      "id": "story-ecaa8b411c0315274d24",
+      "race_id": "national",
+      "lead": "ecaa8b411c0315274d24",
+      "members": [
+        "ecaa8b411c0315274d24"
       ],
       "latest": "2026-12-14"
     },
@@ -1766,16 +1775,6 @@
       "latest": "2026-12-13"
     },
     {
-      "id": "story-bbb94a95ab694ec7ee2b",
-      "race_id": "cheltenham",
-      "lead": "bbb94a95ab694ec7ee2b",
-      "members": [
-        "bbb94a95ab694ec7ee2b",
-        "77987fd4b1aa3c3ef491"
-      ],
-      "latest": "2026-12-13"
-    },
-    {
       "id": "story-fc892df18913594e8c0c",
       "race_id": "cheltenham",
       "lead": "fc892df18913594e8c0c",
@@ -1808,6 +1807,16 @@
       "lead": "e4ab25d15f472e986c06",
       "members": [
         "e4ab25d15f472e986c06"
+      ],
+      "latest": "2026-12-13"
+    },
+    {
+      "id": "story-bbb94a95ab694ec7ee2b",
+      "race_id": "cheltenham",
+      "lead": "bbb94a95ab694ec7ee2b",
+      "members": [
+        "bbb94a95ab694ec7ee2b",
+        "77987fd4b1aa3c3ef491"
       ],
       "latest": "2026-12-13"
     },
@@ -2123,6 +2132,15 @@
       "latest": "2026-12-12"
     },
     {
+      "id": "story-fa49b977dd870fcba1db",
+      "race_id": "national",
+      "lead": "fa49b977dd870fcba1db",
+      "members": [
+        "fa49b977dd870fcba1db"
+      ],
+      "latest": "2026-12-12"
+    },
+    {
       "id": "story-36210e76b9dc53c764d1",
       "race_id": "cheltenham",
       "lead": "36210e76b9dc53c764d1",
@@ -2208,25 +2226,25 @@
     "fcdo-saudi": {
       "key": "2026-12-15T12:36:19+00:00",
       "note": "Updated information about regional tensions (\u2018Warnings and insurance\u2019 page)",
-      "checked_at": "2026-12-17T20:48:41+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "ok": true
     },
     "fcdo-uae": {
       "key": "2026-11-18T16:33:03+00:00",
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
-      "checked_at": "2026-12-17T20:48:41+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "ok": true
     },
     "fcdo-hk": {
       "key": "2026-04-01T16:59:28+01:00",
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
-      "checked_at": "2026-12-17T20:48:41+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "ok": true
     },
     "fcdo-usa": {
       "key": "2026-11-20T19:57:12+00:00",
       "note": "Removal of information about air traffic disruptions across the US",
-      "checked_at": "2026-12-17T20:48:41+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -2395,7 +2413,7 @@
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising",
         "\u2018It\u2019s very, very special\u2019 - James McDonald achieves a major career ambition in winning a first LONGINES International Jockeys\u2019 Championship"
       ],
-      "checked_at": "2026-12-17T20:48:43+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "ok": true,
       "count": 19
     },
@@ -2418,7 +2436,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2026-12-17T20:48:46+00:00",
+      "checked_at": "2026-12-17T22:44:20+00:00",
       "ok": true,
       "count": 12
     },
@@ -2457,7 +2475,7 @@
         "World Cup Performers Return for Competitive Dubai Creek Mile",
         "World Cup Performers Return for Competitive Dubai Creek Mile Read More \u00bb"
       ],
-      "checked_at": "2026-12-17T20:48:48+00:00",
+      "checked_at": "2026-12-17T22:44:22+00:00",
       "ok": true,
       "count": 20
     },
@@ -2625,7 +2643,7 @@
         "November 4, 2021 Florida Attracts More Buyers in Search of Better Deals Read more \u2192",
         "October 14, 2021 Hold Your Horses, The Pegasus World Cup Invitational Tickets Go On Sale Soon Read more \u2192"
       ],
-      "checked_at": "2026-12-17T20:48:48+00:00",
+      "checked_at": "2026-12-17T22:44:22+00:00",
       "ok": true,
       "count": 161
     },
@@ -2650,7 +2668,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2026-12-17T20:48:49+00:00",
+      "checked_at": "2026-12-17T22:44:23+00:00",
       "ok": true,
       "count": 14
     },
@@ -2676,7 +2694,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2026-12-17T20:48:49+00:00",
+      "checked_at": "2026-12-17T22:44:23+00:00",
       "ok": true,
       "count": 12
     },
@@ -2840,7 +2858,7 @@
         "Tulip Sho (Japanese 1000 Guineas Trial) (G2)",
         "Yushun Himba (Japanese Oaks) (G1)"
       ],
-      "checked_at": "2026-12-17T20:48:50+00:00",
+      "checked_at": "2026-12-17T22:44:24+00:00",
       "ok": true,
       "count": 125
     },
@@ -14984,7 +15002,7 @@
     ],
     "problems": [],
     "collect": {
-      "run": "2026-12-17T20:47:50+00:00",
+      "run": "2026-12-17T22:43:26+00:00",
       "weather": 59,
       "football": 59,
       "errors": []
@@ -16889,11 +16907,11 @@
   "outlook": {
     "hkir": {
       "current": {
-        "time": "2026-12-18T04:45",
+        "time": "2026-12-18T06:30",
         "interval": 900,
-        "temperature_2m": 19.2,
-        "weather_code": 51,
-        "wind_speed_10m": 12.5
+        "temperature_2m": 18.7,
+        "weather_code": 81,
+        "wind_speed_10m": 11.4
       },
       "daily": {
         "time": [
@@ -17072,15 +17090,15 @@
           10
         ]
       },
-      "checked_at": "2026-12-17T20:48:50+00:00"
+      "checked_at": "2026-12-17T22:44:24+00:00"
     },
     "pegasus": {
       "current": {
-        "time": "2026-12-17T15:45",
+        "time": "2026-12-17T17:30",
         "interval": 900,
-        "temperature_2m": 21.6,
+        "temperature_2m": 22.2,
         "weather_code": 3,
-        "wind_speed_10m": 16.2
+        "wind_speed_10m": 19.9
       },
       "daily": {
         "time": [
@@ -17191,8 +17209,8 @@
           0.0,
           28.2,
           8.5,
-          29.0,
-          23.0,
+          31.0,
+          15.95,
           0.0,
           0.0,
           0.8,
@@ -17217,7 +17235,7 @@
           49.0,
           43.6,
           45.7,
-          43.9,
+          47.5,
           40.7,
           31.0,
           27.4,
@@ -17242,16 +17260,16 @@
           90,
           96,
           100,
-          52,
-          53,
-          1,
-          8,
-          24,
-          21,
+          41,
           39,
-          39,
-          34,
-          33,
+          0,
+          9,
+          16,
+          16,
+          23,
+          32,
+          36,
+          30,
           28,
           32,
           30,
@@ -17259,19 +17277,18 @@
           48
         ]
       },
-      "checked_at": "2026-12-17T20:48:50+00:00"
+      "checked_at": "2026-12-17T22:44:24+00:00"
     },
     "saudi": {
       "current": {
-        "time": "2026-12-17T23:45",
+        "time": "2026-12-18T01:30",
         "interval": 900,
-        "temperature_2m": 18.4,
+        "temperature_2m": 16.8,
         "weather_code": 0,
-        "wind_speed_10m": 14.9
+        "wind_speed_10m": 14.8
       },
       "daily": {
         "time": [
-          "2026-12-10",
           "2026-12-11",
           "2026-12-12",
           "2026-12-13",
@@ -17293,10 +17310,10 @@
           "2026-12-29",
           "2026-12-30",
           "2026-12-31",
-          "2027-01-01"
+          "2027-01-01",
+          "2027-01-02"
         ],
         "weather_code": [
-          0,
           0,
           0,
           0,
@@ -17318,10 +17335,10 @@
           80,
           80,
           51,
-          51
+          51,
+          null
         ],
         "temperature_2m_max": [
-          14.9,
           16.1,
           19.7,
           22.7,
@@ -17329,11 +17346,11 @@
           22.4,
           24.9,
           23.2,
-          20.1,
-          16.2,
-          14.7,
-          16.2,
-          17.5,
+          20.3,
+          15.9,
+          14.4,
+          16.0,
+          17.7,
           16.6,
           18.8,
           18.6,
@@ -17343,10 +17360,10 @@
           22.6,
           18.4,
           12.2,
-          23.5
+          23.5,
+          null
         ],
         "temperature_2m_min": [
-          7.3,
           6.9,
           6.9,
           10.6,
@@ -17354,11 +17371,11 @@
           14.4,
           12.2,
           15.5,
-          11.8,
-          8.3,
-          5.4,
-          3.4,
-          2.9,
+          12.0,
+          8.5,
+          5.1,
+          3.5,
+          4.2,
           3.3,
           3.3,
           3.1,
@@ -17368,10 +17385,10 @@
           12.6,
           8.5,
           8.5,
-          9.7
+          9.7,
+          null
         ],
         "precipitation_sum": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -17393,10 +17410,10 @@
           2.8,
           6.8,
           0.6,
-          1.2
+          1.2,
+          null
         ],
         "wind_gusts_10m_max": [
-          29.9,
           22.3,
           13.0,
           26.3,
@@ -17404,11 +17421,11 @@
           24.1,
           41.8,
           27.4,
-          27.4,
-          36.0,
+          26.3,
+          35.3,
           24.5,
-          10.4,
-          16.8,
+          12.2,
+          14.0,
           18.0,
           13.0,
           12.2,
@@ -17418,18 +17435,18 @@
           43.6,
           34.9,
           31.0,
-          24.8
+          24.8,
+          null
         ],
         "precipitation_probability_max": [
-          0,
           0,
           0,
           0,
           3,
           0,
           0,
-          5,
-          0,
+          3,
+          3,
           0,
           0,
           0,
@@ -17443,18 +17460,19 @@
           4,
           8,
           5,
-          6
+          6,
+          1
         ]
       },
-      "checked_at": "2026-12-17T20:48:50+00:00"
+      "checked_at": "2026-12-17T22:44:24+00:00"
     },
     "cheltenham": {
       "current": {
-        "time": "2026-12-17T20:45",
+        "time": "2026-12-17T22:30",
         "interval": 900,
-        "temperature_2m": 9.6,
+        "temperature_2m": 9.7,
         "weather_code": 3,
-        "wind_speed_10m": 26.6
+        "wind_speed_10m": 27.7
       },
       "daily": {
         "time": [
@@ -17490,13 +17508,13 @@
           51,
           3,
           63,
-          3,
+          51,
           63,
           61,
           51,
-          53,
-          3,
-          0,
+          55,
+          51,
+          2,
           3,
           3,
           51,
@@ -17515,13 +17533,13 @@
           12.7,
           14.2,
           12.8,
-          10.0,
-          10.0,
-          9.1,
-          7.2,
-          8.1,
-          5.8,
-          7.3,
+          9.9,
+          9.9,
+          9.2,
+          7.7,
+          7.4,
+          6.2,
+          5.2,
           11.8,
           12.4,
           11.8,
@@ -17542,12 +17560,12 @@
           6.1,
           5.0,
           7.7,
-          6.1,
-          4.7,
-          0.4,
-          -0.5,
-          -4.0,
-          6.9,
+          5.8,
+          3.9,
+          -0.8,
+          0.0,
+          -3.8,
+          -3.6,
           10.5,
           7.4,
           7.9,
@@ -17565,12 +17583,12 @@
           0.3,
           0.0,
           14.6,
-          0.0,
-          7.6,
-          6.03,
-          1.0,
-          2.1,
-          0.0,
+          0.1,
+          8.2,
+          5.48,
+          0.43,
+          4.8,
+          0.6,
           0.0,
           0.0,
           0.0,
@@ -17590,13 +17608,13 @@
           46.8,
           45.4,
           56.2,
-          55.1,
-          51.1,
-          66.2,
+          54.0,
+          53.3,
+          70.6,
           37.4,
           46.8,
-          29.2,
-          22.5,
+          32.8,
+          13.0,
           39.2,
           40.0,
           63.7,
@@ -17633,15 +17651,15 @@
           null
         ]
       },
-      "checked_at": "2026-12-17T20:48:50+00:00"
+      "checked_at": "2026-12-17T22:44:24+00:00"
     },
     "dubai": {
       "current": {
-        "time": "2026-12-18T00:45",
+        "time": "2026-12-18T02:30",
         "interval": 900,
-        "temperature_2m": 20.1,
+        "temperature_2m": 18.9,
         "weather_code": 0,
-        "wind_speed_10m": 3.2
+        "wind_speed_10m": 4.1
       },
       "daily": {
         "time": [
@@ -17702,11 +17720,11 @@
           25.5,
           28.0,
           30.4,
-          28.2,
-          24.3,
-          22.9,
-          24.3,
-          23.9,
+          27.9,
+          24.4,
+          23.3,
+          24.4,
+          24.2,
           24.1,
           24.6,
           23.5,
@@ -17727,11 +17745,11 @@
           15.8,
           17.6,
           17.3,
-          18.4,
-          20.6,
-          15.2,
-          11.7,
-          12.0,
+          18.7,
+          20.5,
+          16.2,
+          12.6,
+          11.6,
           12.6,
           10.7,
           11.4,
@@ -17778,10 +17796,10 @@
           21.2,
           26.6,
           43.6,
-          35.3,
-          49.7,
-          20.2,
-          23.6,
+          39.2,
+          46.8,
+          22.3,
+          24.1,
           21.2,
           19.8,
           29.5,
@@ -17820,15 +17838,15 @@
           3
         ]
       },
-      "checked_at": "2026-12-17T20:48:50+00:00"
+      "checked_at": "2026-12-17T22:44:24+00:00"
     },
     "national": {
       "current": {
-        "time": "2026-12-17T20:45",
+        "time": "2026-12-17T22:30",
         "interval": 900,
-        "temperature_2m": 9.5,
+        "temperature_2m": 9.4,
         "weather_code": 3,
-        "wind_speed_10m": 31.0
+        "wind_speed_10m": 27.4
       },
       "daily": {
         "time": [
@@ -17865,12 +17883,12 @@
           61,
           63,
           3,
+          53,
           55,
-          61,
           51,
           61,
-          53,
-          0,
+          51,
+          51,
           51,
           51,
           53,
@@ -17889,13 +17907,13 @@
           13.9,
           14.6,
           9.0,
-          9.7,
-          9.7,
+          9.5,
+          9.6,
           8.5,
+          7.5,
+          7.1,
           7.0,
-          7.2,
-          6.6,
-          9.0,
+          7.7,
           12.4,
           13.3,
           12.6,
@@ -17917,11 +17935,11 @@
           5.0,
           7.1,
           2.9,
-          1.7,
-          3.7,
-          4.7,
-          4.9,
-          9.7,
+          2.7,
+          3.0,
+          5.3,
+          4.0,
+          3.9,
           11.3,
           7.5,
           7.9,
@@ -17940,12 +17958,12 @@
           11.2,
           11.9,
           0.0,
-          2.6,
-          4.9,
+          2.4,
+          3.2,
+          0.6,
+          5.6,
           1.8,
-          9.1,
-          3.8,
-          0.0,
+          0.1,
           1.7,
           0.1,
           5.4,
@@ -17964,14 +17982,14 @@
           41.0,
           46.8,
           27.4,
-          62.3,
-          60.8,
-          53.3,
-          45.4,
-          41.4,
-          37.4,
-          33.1,
-          42.5,
+          56.9,
+          61.6,
+          53.6,
+          51.5,
+          36.0,
+          38.9,
+          25.6,
+          37.8,
           48.6,
           82.8,
           72.4,
@@ -18007,7 +18025,7 @@
           null
         ]
       },
-      "checked_at": "2026-12-17T20:48:50+00:00"
+      "checked_at": "2026-12-17T22:44:24+00:00"
     }
   },
   "market_tz": {
@@ -18022,6 +18040,23 @@
   },
   "alerts": [
     {
+      "id": "bc7a9258e5ba3cfcff21",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Hugh Taylor | Cheltenham Festival | At The Races & Sky Sports Racing",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaXNuTjdLVjJTeHJGWWd3YnVGRTUwWlpyQ3BMcWZUS0hMdk5tU2RHRnhieGRQVDFxMnUxSDNiU1lLSy1wS3NiVjFUbXN0endwRURFakhmYWRpLTk1WHFQT2ZXYkRuZml5UzJZRzlseHJIZUg3NlZSLVMzWnFlcEhiQUoxeUh1RU9ZQnh5TU5XTEVlaHFQV3c?oc=5",
+      "source_domain": "www.attheraces.com",
+      "publisher": "At The Races",
+      "date": "2026-12-17",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-17T22:43:32+00:00",
+      "tier": 2
+    },
+    {
       "id": "2697a65add02ca72b323",
       "race_id": "pegasus",
       "category": "Race news",
@@ -18035,7 +18070,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -18052,7 +18087,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -18099,7 +18134,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 3
     },
     {
@@ -18116,7 +18151,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 3
     },
     {
@@ -18132,7 +18167,7 @@
       "date": "2026-12-17",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-17T20:48:21+00:00",
+      "collected_at": "2026-12-17T22:43:55+00:00",
       "tier": 4
     },
     {
@@ -18149,7 +18184,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -18166,7 +18201,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -18183,7 +18218,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -18200,7 +18235,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 4
     },
     {
@@ -18217,7 +18252,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 4
     },
     {
@@ -18234,7 +18269,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 4
     },
     {
@@ -18251,7 +18286,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 4
     },
     {
@@ -18268,7 +18303,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 4
     },
     {
@@ -18285,7 +18320,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 4
     },
     {
@@ -18302,7 +18337,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 4
     },
     {
@@ -18400,7 +18435,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 2
     },
     {
@@ -18417,7 +18452,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 2
     },
     {
@@ -18434,7 +18469,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:53+00:00",
+      "collected_at": "2026-12-17T22:43:29+00:00",
       "tier": 2
     },
     {
@@ -18451,7 +18486,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -18468,7 +18503,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -18485,7 +18520,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -18596,7 +18631,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 3
     },
     {
@@ -18613,7 +18648,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 3
     },
     {
@@ -18645,7 +18680,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -18662,7 +18697,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -18679,7 +18714,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 4
     },
     {
@@ -18696,7 +18731,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:53+00:00",
+      "collected_at": "2026-12-17T22:43:29+00:00",
       "tier": 4
     },
     {
@@ -18768,7 +18803,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 2
     },
     {
@@ -18846,7 +18881,7 @@
       "date": "2026-12-15",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-17T20:48:21+00:00",
+      "collected_at": "2026-12-17T22:43:55+00:00",
       "tier": 4
     },
     {
@@ -18862,7 +18897,7 @@
       "date": "2026-12-15",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-17T20:48:21+00:00",
+      "collected_at": "2026-12-17T22:43:55+00:00",
       "tier": 4
     },
     {
@@ -18878,7 +18913,7 @@
       "date": "2026-12-15",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-17T20:48:21+00:00",
+      "collected_at": "2026-12-17T22:43:55+00:00",
       "tier": 4
     },
     {
@@ -18895,7 +18930,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -18912,7 +18947,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 4
     },
     {
@@ -18929,7 +18964,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 4
     },
     {
@@ -18961,7 +18996,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:53+00:00",
+      "collected_at": "2026-12-17T22:43:29+00:00",
       "tier": 2
     },
     {
@@ -18978,7 +19013,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -18995,24 +19030,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
-      "tier": 2
-    },
-    {
-      "id": "38789c37011d309d23b1",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Untapable Stakes 2026 Odds: Kentucky Oaks Preview",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40OW5BTk81LWpKaWhDZ1BDb05KclU4LURCSFBSc2x3RHQ0bjlna0Rva3R5dHdyd19teUM2N2RQMVZDNDdYN243cXViSnVVOHpESUtrdm5Xa3BtYnN6MG5qYzFB?oc=5",
-      "source_domain": "usracing.com",
-      "publisher": "US Racing",
-      "date": "2026-12-14",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-17T16:51:16+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -19024,6 +19042,23 @@
       "fact": "",
       "implication": "Read the original to judge relevance; no impact inferred.",
       "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BcFVOZG1MVFY5S2xfVmQxUnI0dkxRUVN4MklYLVV0UjI3a29Qczd6YTFLdWZDOVh4WHA4Vnk2anNpSGZyRFMyQ3JJc1phb2h6SVJhZ1dUeldvbzRxRU9rNm5n?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "US Racing",
+      "date": "2026-12-14",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-17T22:43:27+00:00",
+      "tier": 2
+    },
+    {
+      "id": "38789c37011d309d23b1",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Untapable Stakes 2026 Odds: Kentucky Oaks Preview",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40OW5BTk81LWpKaWhDZ1BDb05KclU4LURCSFBSc2x3RHQ0bjlna0Rva3R5dHdyd19teUM2N2RQMVZDNDdYN243cXViSnVVOHpESUtrdm5Xa3BtYnN6MG5qYzFB?oc=5",
       "source_domain": "usracing.com",
       "publisher": "US Racing",
       "date": "2026-12-14",
@@ -19095,7 +19130,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -19112,7 +19147,24 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
+      "tier": 4
+    },
+    {
+      "id": "78ec7068a0e31d05fb32",
+      "race_id": "cheltenham",
+      "category": "Field",
+      "priority": "Info",
+      "title": "Carmarthenshire jockey among racing\u2019s highest earners ahead of Cheltenham Festival",
+      "fact": "",
+      "implication": "Review for editorial or promotional use.",
+      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk80aEhnVlVDS0NYVDVUd0gxVTlKYVhfXzZSREdFTktxLU50LUJpY3dqSjh6Tm05aWtSMTlCOGhRd0RJNURQWElPZ2VibWE1dGQ2dlpGT1FqVWR4U0dwUG40UmJheHc2a0J5dDlfa2RVaWxGVU5pSlE3bFZNU0RIb3BXV00zLTM4dU56bHdxa0ZBYk5NUWVQUHkzTnByQ0gwUVNJZWtPdzhnWTNxQmhYeDlfSUY2dTByODVMRlZTRHZZRm83MGJyQ1JR?oc=5",
+      "source_domain": "herald.wales",
+      "publisher": "Herald.Wales",
+      "date": "2026-12-14",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 4
     },
     {
@@ -19130,23 +19182,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-17T20:48:00+00:00",
-      "tier": 4
-    },
-    {
-      "id": "78ec7068a0e31d05fb32",
-      "race_id": "cheltenham",
-      "category": "Field",
-      "priority": "Info",
-      "title": "Carmarthenshire jockey among racing\u2019s highest earners ahead of Cheltenham Festival",
-      "fact": "",
-      "implication": "Review for editorial or promotional use.",
-      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk80aEhnVlVDS0NYVDVUd0gxVTlKYVhfXzZSREdFTktxLU50LUJpY3dqSjh6Tm05aWtSMTlCOGhRd0RJNURQWElPZ2VibWE1dGQ2dlpGT1FqVWR4U0dwUG40UmJheHc2a0J5dDlfa2RVaWxGVU5pSlE3bFZNU0RIb3BXV00zLTM4dU56bHdxa0ZBYk5NUWVQUHkzTnByQ0gwUVNJZWtPdzhnWTNxQmhYeDlfSUY2dTByODVMRlZTRHZZRm83MGJyQ1JR?oc=5",
-      "source_domain": "herald.wales",
-      "publisher": "Herald.Wales",
-      "date": "2026-12-14",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
       "tier": 4
     },
     {
@@ -19342,23 +19377,6 @@
       "tier": 2
     },
     {
-      "id": "bbb94a95ab694ec7ee2b",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Cheltenham Tracker: Racing Lee looks back on the week and is adding two novice hurdlers to his antepost bets",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbDYyMkt4WDQtczN3ajkyNnRHVDlQbjRBeU4xN2Z6LUo1QmxoOUdlT29WZnhwNFN2OU1mX3dsVUs4UTFWT2dEdF9SZTJ5UklacUdsVGlrTHkzMjdjb0NuV2czOGhfN1ZLQm14NE5wbnVUTVlnNWZHQUpXZ1BaMWtReDBiTTdoZ1JCUTRvLVBVWVdBQWU0NUpUY1VmNmM0bkV3VllSVkJxT0RPX2FIemU1d3VCcll3ZWhlN2hfWHR5NmF5cHczcExyZ2JROTIwNUptdlpIVV9nVl85UlltTmdyZFQyWGtDLVd2S1ZYNVRDdjMtTHBhLTNV0gH_AUFVX3lxTE5WalA5dnV2cUZQTlhSVkNtQlZDa3owSzU1T0Z6dmJXdm1NRzZ0NWk0WHhFN25tNGw2dkVEWlFldmVBeWhMOTRaN1FWUDhyTWtLS2dRZjlfVjIxVnR5YTcyblBtMjUtZi1ocXFXSmh0bHNxc0gwN0hGS2drXzdVOERfa2lnZDQxNGEzSG1ycC1qckxDR1JXNnFTcXJqdGNNcGVibEU5eXU1bWV2NG5meUhXMWc0SEVYU2JaSmQ2bDdhRlB3VFhrNzdwTDFyandTRGQxaFFHdW1xVGxFRDR1ajg0UEY4MVNRV2VfQk81OFpUNEJScHdNTHc5T2ZGbHI0WQ?oc=5",
-      "source_domain": "betting.betfair.com",
-      "publisher": "Betfair",
-      "date": "2026-12-13",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
-      "tier": 2
-    },
-    {
       "id": "fc892df18913594e8c0c",
       "race_id": "cheltenham",
       "category": "Race news",
@@ -19372,7 +19390,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 2
     },
     {
@@ -19389,7 +19407,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:53+00:00",
+      "collected_at": "2026-12-17T22:43:29+00:00",
       "tier": 2
     },
     {
@@ -19406,7 +19424,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -19423,7 +19441,24 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
+      "tier": 2
+    },
+    {
+      "id": "bbb94a95ab694ec7ee2b",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Cheltenham Tracker: Racing Lee looks back on the week and is adding two novice hurdlers to his antepost bets",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbDYyMkt4WDQtczN3ajkyNnRHVDlQbjRBeU4xN2Z6LUo1QmxoOUdlT29WZnhwNFN2OU1mX3dsVUs4UTFWT2dEdF9SZTJ5UklacUdsVGlrTHkzMjdjb0NuV2czOGhfN1ZLQm14NE5wbnVUTVlnNWZHQUpXZ1BaMWtReDBiTTdoZ1JCUTRvLVBVWVdBQWU0NUpUY1VmNmM0bkV3VllSVkJxT0RPX2FIemU1d3VCcll3ZWhlN2hfWHR5NmF5cHczcExyZ2JROTIwNUptdlpIVV9nVl85UlltTmdyZFQyWGtDLVd2S1ZYNVRDdjMtTHBhLTNV0gH_AUFVX3lxTE5WalA5dnV2cUZQTlhSVkNtQlZDa3owSzU1T0Z6dmJXdm1NRzZ0NWk0WHhFN25tNGw2dkVEWlFldmVBeWhMOTRaN1FWUDhyTWtLS2dRZjlfVjIxVnR5YTcyblBtMjUtZi1ocXFXSmh0bHNxc0gwN0hGS2drXzdVOERfa2lnZDQxNGEzSG1ycC1qckxDR1JXNnFTcXJqdGNNcGVibEU5eXU1bWV2NG5meUhXMWc0SEVYU2JaSmQ2bDdhRlB3VFhrNzdwTDFyandTRGQxaFFHdW1xVGxFRDR1ajg0UEY4MVNRV2VfQk81OFpUNEJScHdNTHc5T2ZGbHI0WQ?oc=5",
+      "source_domain": "betting.betfair.com",
+      "publisher": "Betfair",
+      "date": "2026-12-13",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-17T20:47:55+00:00",
       "tier": 2
     },
     {
@@ -19659,7 +19694,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 3
     },
     {
@@ -19676,7 +19711,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 3
     },
     {
@@ -19693,7 +19728,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 3
     },
     {
@@ -19710,7 +19745,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 3
     },
     {
@@ -19757,7 +19792,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 4
     },
     {
@@ -19873,7 +19908,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 2
     },
     {
@@ -19890,7 +19925,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 2
     },
     {
@@ -19907,7 +19942,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -19924,7 +19959,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -19941,7 +19976,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -19958,7 +19993,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:51+00:00",
+      "collected_at": "2026-12-17T22:43:27+00:00",
       "tier": 2
     },
     {
@@ -20130,6 +20165,23 @@
       "tier": 3
     },
     {
+      "id": "fa49b977dd870fcba1db",
+      "race_id": "national",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "ITV Racing - Series 10 - Episode 108",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtcFJWNGZkV1gzbmRnVDYzb0NLeV9NYVVRb1R0b0V6SGd6eExuNzM5YUdNeF9LeDN1ZE1kRDM4VDFCbUdpa2dCUFBLeUViZ00yM1R1WGtDOHVkRngxRnUzQkJjTWhHdw?oc=5",
+      "source_domain": "www.itv.com",
+      "publisher": "ITVX",
+      "date": "2026-12-12",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-17T22:43:36+00:00",
+      "tier": 3
+    },
+    {
       "id": "36210e76b9dc53c764d1",
       "race_id": "cheltenham",
       "category": "Race news",
@@ -20143,7 +20195,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 3
     },
     {
@@ -20211,7 +20263,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -20638,22 +20690,6 @@
       "tier": 1
     },
     {
-      "id": "watch-a810217b9bf2d6b87f",
-      "watch_id": "drc-press",
-      "race_id": "dubai",
-      "category": "Organiser",
-      "priority": "Review",
-      "title": "Mitchell\u2019s Magnificent Four as Mesaafi Stars Again Read More \u00bb",
-      "fact": "New on Dubai Racing Club press releases.",
-      "implication": "New item on an official page. Open it to see whether it changes fields, times or the meeting itself.",
-      "source": "https://dubairacingclub.com/press-releases/mitchells-magnificent-four-as-mesaafi-stars-againrs-as-turf-season-begins-at-meydan/",
-      "publisher": "Dubai Racing Club press releases",
-      "date": "2026-12-11",
-      "evidence": "Official page change detected automatically",
-      "origin": "Page watch",
-      "tier": 1
-    },
-    {
       "id": "ch-ground-1211",
       "race_id": "cheltenham",
       "category": "Operations",
@@ -20683,23 +20719,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-17T08:58:31+00:00",
-      "tier": 2
-    },
-    {
-      "id": "bc7a9258e5ba3cfcff21",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Hugh Taylor | Cheltenham Festival | At The Races & Sky Sports Racing",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1M0FvUDhKYXhvbkc2cUdDQ05TN3JPTWtmdzVmQUtKcm55RU9VajM4aGxnb3pORWgwOHFUdkJFajJLOVE5UXV4ZGtOWUI3UVFua0tUYTkwVWFLdkdNUFlmdG1qM2hEN05BVTRITDFXVTZUT1BUbDhEcGlqR2Y?oc=5",
-      "source_domain": "m.attheraces.com",
-      "publisher": "At The Races",
-      "date": "2026-12-11",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-16T16:50:46+00:00",
       "tier": 2
     },
     {
@@ -20884,7 +20903,7 @@
       "date": "2026-12-11",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:58+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
       "tier": 3
     },
     {
@@ -21001,7 +21020,7 @@
       "date": "2026-12-11",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -21018,24 +21037,7 @@
       "date": "2026-12-11",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T20:48:00+00:00",
-      "tier": 4
-    },
-    {
-      "id": "8fb5f6d21d4442e2c371",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "DPD jockeys into first with Cheltenham sponsorship",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1dQcllzUXdCVDFUVGNqOWJiZV9scmFTUTFtYThFZnVjM1ZndEJuWl9oODMzOTlwenNzRnF2ellyZVhCZTFWeGlpUEFtQ1ZrMTVYZ0dKeF9nbF9sUnNzWnNkTFF1LXVLLVZhOWRuQUdZTkgwZXRsdTZCQ0NMNlV6Z2QydjJ3aDljWlFOTGZfUXdsZUN1Q3RLb0xzQmgwRFl4V01yYXhid1F6eVE?oc=5",
-      "source_domain": "motortransport.co.uk",
-      "publisher": "Motor Transport",
-      "date": "2026-12-11",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-17T20:47:55+00:00",
+      "collected_at": "2026-12-17T22:43:36+00:00",
       "tier": 4
     },
     {
@@ -21052,7 +21054,24 @@
       "date": "2026-12-11",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-17T10:51:36+00:00",
+      "collected_at": "2026-12-17T22:43:34+00:00",
+      "tier": 4
+    },
+    {
+      "id": "8fb5f6d21d4442e2c371",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "DPD jockeys into first with Cheltenham sponsorship",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1dQcllzUXdCVDFUVGNqOWJiZV9scmFTUTFtYThFZnVjM1ZndEJuWl9oODMzOTlwenNzRnF2ellyZVhCZTFWeGlpUEFtQ1ZrMTVYZ0dKeF9nbF9sUnNzWnNkTFF1LXVLLVZhOWRuQUdZTkgwZXRsdTZCQ0NMNlV6Z2QydjJ3aDljWlFOTGZfUXdsZUN1Q3RLb0xzQmgwRFl4V01yYXhid1F6eVE?oc=5",
+      "source_domain": "motortransport.co.uk",
+      "publisher": "Motor Transport",
+      "date": "2026-12-11",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-17T22:43:32+00:00",
       "tier": 4
     },
     {
@@ -28251,161 +28270,161 @@
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-17T20:47:50+00:00",
+      "checked_at": "2026-12-17T22:43:27+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-17T20:47:50+00:00",
+      "checked_at": "2026-12-17T22:43:27+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-17T20:47:50+00:00",
+      "checked_at": "2026-12-17T22:43:27+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-17T20:47:50+00:00",
+      "checked_at": "2026-12-17T22:43:27+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-17T20:47:50+00:00",
+      "checked_at": "2026-12-17T22:43:27+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
-      "state": "OK \u00b7 14 headlines",
-      "checked_at": "2026-12-17T20:47:51+00:00",
+      "state": "OK \u00b7 15 headlines",
+      "checked_at": "2026-12-17T22:43:27+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
       "state": "OK \u00b7 4 headlines",
-      "checked_at": "2026-12-17T20:47:53+00:00",
+      "checked_at": "2026-12-17T22:43:29+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-17T20:47:55+00:00",
+      "checked_at": "2026-12-17T22:43:32+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "news",
-      "state": "OK \u00b7 11 headlines",
-      "checked_at": "2026-12-17T20:47:58+00:00",
+      "state": "OK \u00b7 12 headlines",
+      "checked_at": "2026-12-17T22:43:34+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-17T20:48:00+00:00",
+      "checked_at": "2026-12-17T22:43:36+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "regional",
       "state": "OK \u00b7 4 headlines",
-      "checked_at": "2026-12-17T20:48:21+00:00",
+      "checked_at": "2026-12-17T22:43:55+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:41+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:41+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:41+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:41+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:43+00:00",
+      "checked_at": "2026-12-17T22:44:16+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:46+00:00",
+      "checked_at": "2026-12-17T22:44:20+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:Dubai Racing Club press releases",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:48+00:00",
+      "checked_at": "2026-12-17T22:44:22+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:48+00:00",
+      "checked_at": "2026-12-17T22:44:22+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:49+00:00",
+      "checked_at": "2026-12-17T22:44:23+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:49+00:00",
+      "checked_at": "2026-12-17T22:44:23+00:00",
       "error": null
     },
     {
       "race_id": "global",
       "feed": "watch:Japan Racing Association overseas news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-17T20:48:50+00:00",
+      "checked_at": "2026-12-17T22:44:24+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-17T20:48:50+00:00",
+      "checked_at": "2026-12-17T22:44:24+00:00",
       "error": null
     }
   ],
