@@ -310,5 +310,35 @@
    "Confirmed without change: FCDO pages (gov.uk update feeds show 15 December for Saudi Arabia and 18 November for the UAE), the US Mission alert, the 17 December missiles and Jazan power station attack, Harlan's Holiday nominations, Magnitude's retirement, Patrick Mullins on the Savills Chase, Soldier In Milan at a general 12-1 (report dated 16 December), 57 Group 1 winners from 22 countries at 2026 nominations, Cheltenham's 226,223 attendance. No changes to outcomes, racecards, snapshots or notes.",
    "Direct page reading was not available in this run; every page was read through the fetcher or the review's saved extracts."
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "branch": "review/2026-12-18",
+  "verdict": "approved with changes",
+  "checked": 18,
+  "fetched_by_audit": [
+   "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en",
+   "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100",
+   "https://www.grandnational.org.uk/grand-national-favourites.php",
+   "https://www.olbg.com/blogs/pegasus-world-cup-preview-trends-analysis",
+   "https://www.gulftoday.ae/sport/2026/12/17/strong-international-field-assembles-for-festive-friday-card-at-meydan-racecourse",
+   "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+   "https://www.gov.uk/foreign-travel-advice/saudi-arabia.atom",
+   "https://www.gov.uk/foreign-travel-advice/united-arab-emirates.atom",
+   "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-riyadh/4163085",
+   "https://usracing.com/news/pegasus-world-cup-odds-2027-gulfstream-championship-meet-betting-guide",
+   "https://www.racinginsider.com/racing-news/willie-mullins-stable-tour-2026-27-20261117-0002/",
+   "https://www.sportinglife.com/racing/news/what-the-john-durkan-taught-us/235612"
+  ],
+  "issues": [
+   "I Am Maximus (racingpost.com, 8 December): last in the John Durkan confirmed, but the trainer's quoted route is the Savills Chase, then the Bobbyjo Chase, then Aintree. The review left out the Savills and called the Bobbyjo the next check. The quote also opens with the John Durkan still to come, so it appears to predate the defeat, and 'the defeat has not changed the plan' was not supported. Seed item, factor, signal to watch, horse entry and change log corrected. Racing Insider's stable tour of 17 November gives the same route.",
+   "Kings' Weekend and lead story (turfdiario.com, 17 December): Ortiz on both days, Al Haram unbeaten and the King Saud Cup over 2000 metres confirmed. The preview gives Oisin Murphy no ride on 18 December, so the claim that he rides on both days was reworded. 'Before the Saudi Cup trials' is not in the preview and was removed. The figure of 14 runners sits in the King Saud Cup paragraph and is kept.",
+   "Lead story: recent, verified after the rewording and matched to sa-kings-1217. The 17 December drones are a reasonable alternative, but they continue a daily pattern and moved no rating, so the choice stands.",
+   "For the next review: confirm from results whether Ortiz and Murphy rode and whether both Riyadh cards ran on time; no result could be found when this check ran. Check the Savills Chase declarations for I Am Maximus.",
+   "For the next review: the fetcher got only a bot-check page from the Racing Post for the I Am Maximus report, and its Grand National extracts did not pair horses with prices. Both claims were confirmed here by opening the pages, but the review's saved extracts did not support them. Say how a page was read when the extract is empty.",
+   "Confirmed without change: two drones aimed at the Riyadh region on 17 December (Xinhua, Middle East Eye, Anadolu); The Puma's priority for Riyadh, reported by Meridiano only and attributed as such; all six Grand National prices and the 17 December update date, with four horses at 20/1 and no bookmaker named; five winning favourites in ten runnings of the Pegasus (OLBG lists 1, 1, 3, 10, 1, 1, 6, 1, 2, 8) and the 2026 winner at 216/10; the 2017 date (NBC Sports); the Festive Friday card; no 2027 Pegasus odds as of 9 December; FCDO advice for Saudi Arabia, read again at 13:28 UTC with the level unchanged.",
+   "No rating or forecast changes; risk scores identical on both versions (hkir 24, pegasus 30, saudi 98, cheltenham 42, dubai 53, national 39). Forecasts, outcomes, racecards, the track record, snapshots and notes untouched.",
+   "The Racing Post, Grand National and Turf Diario pages were opened directly; everything else was read through the fetcher or the review's saved extracts."
+  ]
  }
 ]
