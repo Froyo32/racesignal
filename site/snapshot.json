@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:03:21+00:00",
+  "generated_at": "2026-12-18T13:33:23+00:00",
   "score_history": {
     "2026-12-01": {
       "hkir": {
@@ -1114,9 +1114,82 @@
       "kind": "evidence",
       "source": "https://www.olbg.com/blogs/saudi-cup-preview-tips-runners-trends",
       "audit": "amended: starting prices for 2025 and 2026 removed because they could not be read on the cited pages"
+    },
+    {
+      "date": "2026-12-18",
+      "race_id": "saudi",
+      "summary": "Corrected the threat factor: Riyadh was also a target on 17 December, when two drones heading for the region were shot down hours after the missiles aimed at the east. UK advice was read again with no change since 15 December. Ratings and the 75% forecast that the race runs are unchanged.",
+      "kind": "evidence",
+      "source": "https://english.news.cn/20261218/3ec334f9b9674d60a55926c7506b2fe4/c.html",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-18",
+      "race_id": "saudi",
+      "summary": "The Puma: a readable report now says Riyadh is his camp's priority and the Pegasus the fallback. Daily Racing Form's Spanish edition states no preference, so both races stay listed and no rating or forecast moves.",
+      "kind": "field",
+      "source": "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-18",
+      "race_id": "saudi",
+      "summary": "Added Jose Ortiz and Oisin Murphy's bookings for the Kings' Weekend in Riyadh on 18 and 19 December; the preview gives Murphy no ride on the first day. The preparation list now ties the three production plans to the 8 January checkpoint, because its 18 December deadline has arrived.",
+      "kind": "evidence",
+      "source": "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en",
+      "audit": "amended: Murphy's rides limited to what the preview states, with none on 18 December"
+    },
+    {
+      "date": "2026-12-18",
+      "race_id": "dubai",
+      "summary": "Added the Festive Friday card at Meydan, with horses from nine countries. Ratings unchanged; UK advice for the UAE has not been updated since 18 November.",
+      "kind": "evidence",
+      "source": "https://www.gulftoday.ae/sport/2026/12/17/strong-international-field-assembles-for-festive-friday-card-at-meydan-racecourse",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-18",
+      "race_id": "national",
+      "summary": "Added Grand National prices dated 17 December. I Am Maximus is 8/1 favourite, from 9/1 with bet365 on 12 November; the two prices come from different sources and no reason for the move was found.",
+      "kind": "evidence",
+      "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-18",
+      "race_id": "national",
+      "summary": "Added I Am Maximus's likely route: last in the John Durkan, then the Savills Chase, the Bobbyjo Chase and Aintree. Rating and forecast unchanged, since the target itself is not new.",
+      "kind": "field",
+      "source": "https://www.racingpost.com/news/people/trainers/gaelic-warrior-kitzbuhel-lossiemouth-where-willie-mullins-stars-now-stand-and-their-likely-routes-to-the-cheltenham-festival-aqQCt6C9nrUW/",
+      "audit": "amended: the Savills Chase, which the trainer names before the Bobbyjo Chase, was missing; plan described as likely"
+    },
+    {
+      "date": "2026-12-18",
+      "race_id": "pegasus",
+      "summary": "Base rates and archive: favourites have won five of the ten runnings of the Pegasus. Also confirmed the 2017 date and added the 2026 winner's starting price. Ratings unchanged.",
+      "kind": "evidence",
+      "source": "https://www.olbg.com/blogs/pegasus-world-cup-preview-trends-analysis",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-18",
+      "race_id": "cheltenham",
+      "summary": "Checked with no material change. Mid-December Gold Cup prices were found but left out because the pages give no exact date for them.",
+      "kind": "review",
+      "source": "https://www.thejockeyclub.co.uk/cheltenham/",
+      "audit": "approved"
     }
   ],
   "stories": [
+    {
+      "id": "story-sa-riyadh-1217",
+      "race_id": "saudi",
+      "lead": "sa-riyadh-1217",
+      "members": [
+        "sa-riyadh-1217"
+      ],
+      "latest": "2026-12-18"
+    },
     {
       "id": "story-3368333b8f6f18898d00",
       "race_id": "dubai",
@@ -1151,15 +1224,6 @@
       "lead": "e3c98de655dbd2647638",
       "members": [
         "e3c98de655dbd2647638"
-      ],
-      "latest": "2026-12-18"
-    },
-    {
-      "id": "story-f7bfa2c7d1dddab0c323",
-      "race_id": "national",
-      "lead": "f7bfa2c7d1dddab0c323",
-      "members": [
-        "f7bfa2c7d1dddab0c323"
       ],
       "latest": "2026-12-18"
     },
@@ -1206,11 +1270,11 @@
       "latest": "2026-12-17"
     },
     {
-      "id": "story-bc7a9258e5ba3cfcff21",
-      "race_id": "cheltenham",
-      "lead": "bc7a9258e5ba3cfcff21",
+      "id": "story-sa-kings-1217",
+      "race_id": "saudi",
+      "lead": "sa-kings-1217",
       "members": [
-        "bc7a9258e5ba3cfcff21"
+        "sa-kings-1217"
       ],
       "latest": "2026-12-17"
     },
@@ -1251,6 +1315,15 @@
       "latest": "2026-12-17"
     },
     {
+      "id": "story-bc7a9258e5ba3cfcff21",
+      "race_id": "cheltenham",
+      "lead": "bc7a9258e5ba3cfcff21",
+      "members": [
+        "bc7a9258e5ba3cfcff21"
+      ],
+      "latest": "2026-12-17"
+    },
+    {
       "id": "story-2cae1c76a31a1e36408b",
       "race_id": "cheltenham",
       "lead": "2cae1c76a31a1e36408b",
@@ -1278,6 +1351,15 @@
       "latest": "2026-12-17"
     },
     {
+      "id": "story-du-festive-1217",
+      "race_id": "dubai",
+      "lead": "du-festive-1217",
+      "members": [
+        "du-festive-1217"
+      ],
+      "latest": "2026-12-17"
+    },
+    {
       "id": "story-1f2cdb5425ba39671d77",
       "race_id": "dubai",
       "lead": "1f2cdb5425ba39671d77",
@@ -1292,6 +1374,15 @@
       "lead": "b76ade502af0d893b871",
       "members": [
         "b76ade502af0d893b871"
+      ],
+      "latest": "2026-12-17"
+    },
+    {
+      "id": "story-gn-odds-1217",
+      "race_id": "national",
+      "lead": "gn-odds-1217",
+      "members": [
+        "gn-odds-1217"
       ],
       "latest": "2026-12-17"
     },
@@ -1397,20 +1488,20 @@
       "latest": "2026-12-16"
     },
     {
-      "id": "story-acdb1d339d9ac1ffc93c",
-      "race_id": "dubai",
-      "lead": "acdb1d339d9ac1ffc93c",
-      "members": [
-        "acdb1d339d9ac1ffc93c"
-      ],
-      "latest": "2026-12-16"
-    },
-    {
       "id": "story-95de43d70a36671b6fce",
       "race_id": "saudi",
       "lead": "95de43d70a36671b6fce",
       "members": [
         "95de43d70a36671b6fce"
+      ],
+      "latest": "2026-12-16"
+    },
+    {
+      "id": "story-acdb1d339d9ac1ffc93c",
+      "race_id": "dubai",
+      "lead": "acdb1d339d9ac1ffc93c",
+      "members": [
+        "acdb1d339d9ac1ffc93c"
       ],
       "latest": "2026-12-16"
     },
@@ -1453,33 +1544,6 @@
       "latest": "2026-12-16"
     },
     {
-      "id": "story-585ad347b5474754bc94",
-      "race_id": "dubai",
-      "lead": "585ad347b5474754bc94",
-      "members": [
-        "585ad347b5474754bc94"
-      ],
-      "latest": "2026-12-16"
-    },
-    {
-      "id": "story-575cc56cbcba448e1a1f",
-      "race_id": "cheltenham",
-      "lead": "575cc56cbcba448e1a1f",
-      "members": [
-        "575cc56cbcba448e1a1f"
-      ],
-      "latest": "2026-12-16"
-    },
-    {
-      "id": "story-cc7401e1da98196f741e",
-      "race_id": "cheltenham",
-      "lead": "cc7401e1da98196f741e",
-      "members": [
-        "cc7401e1da98196f741e"
-      ],
-      "latest": "2026-12-16"
-    },
-    {
       "id": "story-9ac818bffac3ba9214af",
       "race_id": "saudi",
       "lead": "9ac818bffac3ba9214af",
@@ -1503,6 +1567,33 @@
       "lead": "e702f6729f46a6352db5",
       "members": [
         "e702f6729f46a6352db5"
+      ],
+      "latest": "2026-12-16"
+    },
+    {
+      "id": "story-585ad347b5474754bc94",
+      "race_id": "dubai",
+      "lead": "585ad347b5474754bc94",
+      "members": [
+        "585ad347b5474754bc94"
+      ],
+      "latest": "2026-12-16"
+    },
+    {
+      "id": "story-575cc56cbcba448e1a1f",
+      "race_id": "cheltenham",
+      "lead": "575cc56cbcba448e1a1f",
+      "members": [
+        "575cc56cbcba448e1a1f"
+      ],
+      "latest": "2026-12-16"
+    },
+    {
+      "id": "story-cc7401e1da98196f741e",
+      "race_id": "cheltenham",
+      "lead": "cc7401e1da98196f741e",
+      "members": [
+        "cc7401e1da98196f741e"
       ],
       "latest": "2026-12-16"
     },
@@ -1598,6 +1689,15 @@
       "latest": "2026-12-16"
     },
     {
+      "id": "story-db6db833f8d97bc1c240",
+      "race_id": "saudi",
+      "lead": "db6db833f8d97bc1c240",
+      "members": [
+        "db6db833f8d97bc1c240"
+      ],
+      "latest": "2026-12-16"
+    },
+    {
       "id": "story-b862780ad07c77f672bb",
       "race_id": "dubai",
       "lead": "b862780ad07c77f672bb",
@@ -1612,15 +1712,6 @@
       "lead": "d948dec3dd53471e5f91",
       "members": [
         "d948dec3dd53471e5f91"
-      ],
-      "latest": "2026-12-16"
-    },
-    {
-      "id": "story-db6db833f8d97bc1c240",
-      "race_id": "saudi",
-      "lead": "db6db833f8d97bc1c240",
-      "members": [
-        "db6db833f8d97bc1c240"
       ],
       "latest": "2026-12-16"
     },
@@ -1797,6 +1888,15 @@
       "latest": "2026-12-14"
     },
     {
+      "id": "story-sa-puma-1214",
+      "race_id": "saudi",
+      "lead": "sa-puma-1214",
+      "members": [
+        "sa-puma-1214"
+      ],
+      "latest": "2026-12-14"
+    },
+    {
       "id": "story-8ccfeb1d5954eab86445",
       "race_id": "national",
       "lead": "8ccfeb1d5954eab86445",
@@ -1906,21 +2006,21 @@
       "latest": "2026-12-13"
     },
     {
+      "id": "story-34de7e1f771fb0365af8",
+      "race_id": "pegasus",
+      "lead": "34de7e1f771fb0365af8",
+      "members": [
+        "34de7e1f771fb0365af8"
+      ],
+      "latest": "2026-12-13"
+    },
+    {
       "id": "story-bbb94a95ab694ec7ee2b",
       "race_id": "cheltenham",
       "lead": "bbb94a95ab694ec7ee2b",
       "members": [
         "bbb94a95ab694ec7ee2b",
         "77987fd4b1aa3c3ef491"
-      ],
-      "latest": "2026-12-13"
-    },
-    {
-      "id": "story-34de7e1f771fb0365af8",
-      "race_id": "pegasus",
-      "lead": "34de7e1f771fb0365af8",
-      "members": [
-        "34de7e1f771fb0365af8"
       ],
       "latest": "2026-12-13"
     },
@@ -2122,25 +2222,25 @@
     "fcdo-saudi": {
       "key": "2026-12-15T12:36:19+00:00",
       "note": "Updated information about regional tensions (\u2018Warnings and insurance\u2019 page)",
-      "checked_at": "2026-12-18T13:03:13+00:00",
+      "checked_at": "2026-12-18T13:32:56+00:00",
       "ok": true
     },
     "fcdo-uae": {
       "key": "2026-11-18T16:33:03+00:00",
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
-      "checked_at": "2026-12-18T13:03:13+00:00",
+      "checked_at": "2026-12-18T13:32:56+00:00",
       "ok": true
     },
     "fcdo-hk": {
       "key": "2026-04-01T16:59:28+01:00",
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
-      "checked_at": "2026-12-18T13:03:14+00:00",
+      "checked_at": "2026-12-18T13:32:57+00:00",
       "ok": true
     },
     "fcdo-usa": {
       "key": "2026-11-20T19:57:12+00:00",
       "note": "Removal of information about air traffic disruptions across the US",
-      "checked_at": "2026-12-18T13:03:15+00:00",
+      "checked_at": "2026-12-18T13:32:57+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -2315,7 +2415,7 @@
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising",
         "\u2018It\u2019s very, very special\u2019 - James McDonald achieves a major career ambition in winning a first LONGINES International Jockeys\u2019 Championship"
       ],
-      "checked_at": "2026-12-18T13:03:15+00:00",
+      "checked_at": "2026-12-18T13:32:57+00:00",
       "ok": true,
       "count": 20
     },
@@ -2338,7 +2438,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2026-12-18T13:03:18+00:00",
+      "checked_at": "2026-12-18T13:33:00+00:00",
       "ok": true,
       "count": 12
     },
@@ -2377,7 +2477,7 @@
         "World Cup Performers Return for Competitive Dubai Creek Mile",
         "World Cup Performers Return for Competitive Dubai Creek Mile Read More \u00bb"
       ],
-      "checked_at": "2026-12-18T13:03:19+00:00",
+      "checked_at": "2026-12-18T13:33:00+00:00",
       "ok": false,
       "count": 20,
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2546,7 +2646,7 @@
         "November 4, 2021 Florida Attracts More Buyers in Search of Better Deals Read more \u2192",
         "October 14, 2021 Hold Your Horses, The Pegasus World Cup Invitational Tickets Go On Sale Soon Read more \u2192"
       ],
-      "checked_at": "2026-12-18T13:03:19+00:00",
+      "checked_at": "2026-12-18T13:33:01+00:00",
       "ok": true,
       "count": 161
     },
@@ -2571,7 +2671,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2026-12-18T13:03:20+00:00",
+      "checked_at": "2026-12-18T13:33:02+00:00",
       "ok": true,
       "count": 14
     },
@@ -2597,7 +2697,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2026-12-18T13:03:20+00:00",
+      "checked_at": "2026-12-18T13:33:02+00:00",
       "ok": true,
       "count": 12
     },
@@ -2763,7 +2863,7 @@
         "Tulip Sho (Japanese 1000 Guineas Trial) (G2)",
         "Yushun Himba (Japanese Oaks) (G1)"
       ],
-      "checked_at": "2026-12-18T13:03:21+00:00",
+      "checked_at": "2026-12-18T13:33:03+00:00",
       "ok": true,
       "count": 125
     },
@@ -2868,6 +2968,16 @@
     }
   ],
   "lead": [
+    {
+      "date": "2026-12-18",
+      "race_id": "saudi",
+      "title": "Ortiz and Murphy booked for Riyadh's Kings' Weekend",
+      "summary": "Jose Ortiz and Oisin Murphy are named to ride at King Abdulaziz Racecourse during the two-day domestic fixture on 18 and 19 December, with Murphy's rides including the King Saud Cup on the second day. Unbeaten Saudi Derby winner Al Haram heads the 14 runners in that race.",
+      "why": "The fixture is the nearest test of whether overseas riders will work at the Saudi Cup venue during the current attacks; two more drones aimed at the Riyadh region were shot down on 17 December. If both cards run on time, the organiser has a stronger case to put to overseas stables.",
+      "source": "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en",
+      "publisher": "Turf Diario",
+      "evidence_id": "sa-kings-1217"
+    },
     {
       "date": "2026-12-16",
       "race_id": "saudi",
@@ -3254,9 +3364,14 @@
       "disrupted": [],
       "older": "First run in 2017.",
       "older_source": "",
-      "favourite": null,
+      "favourite": {
+        "race": "Pegasus World Cup",
+        "won": 5,
+        "of": 10,
+        "period": "all runnings, 2017 to 2026",
+        "source": "https://www.olbg.com/blogs/pegasus-world-cup-preview-trends-analysis"
+      },
       "gaps": [
-        "Favourite record for the Pegasus not yet compiled.",
         "Edition-by-edition check for disruptions not yet sourced."
       ]
     },
@@ -3987,19 +4102,19 @@
       {
         "race_id": "national",
         "race": "Grand National",
-        "latest": "2026-12-16",
+        "latest": "2026-12-17",
         "rows": [
           {
             "horse": "I Am Maximus",
-            "price": "9/1",
-            "pct": 10.0,
-            "date": "2026-11-12",
-            "source": "https://www.johnnybet.com/grand-national-betting-odds-2",
-            "publisher": "JohnnyBet",
-            "bookmaker": "bet365",
-            "change": 2.3,
-            "prev_price": "12/1",
-            "prev_date": "2026-04-12",
+            "price": "8/1",
+            "pct": 11.1,
+            "date": "2026-12-17",
+            "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+            "publisher": "GrandNational.org.uk",
+            "bookmaker": null,
+            "change": 1.1,
+            "prev_price": "9/1",
+            "prev_date": "2026-11-12",
             "history": [
               {
                 "date": "2026-04-12",
@@ -4010,6 +4125,11 @@
                 "date": "2026-11-12",
                 "pct": 10.0,
                 "price": "9/1"
+              },
+              {
+                "date": "2026-12-17",
+                "pct": 11.1,
+                "price": "8/1"
               }
             ]
           },
@@ -4017,13 +4137,13 @@
             "horse": "Soldier In Milan",
             "price": "12/1",
             "pct": 7.7,
-            "date": "2026-12-16",
-            "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485",
-            "publisher": "Express & Star",
+            "date": "2026-12-17",
+            "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+            "publisher": "GrandNational.org.uk",
             "bookmaker": null,
-            "change": 1.0,
-            "prev_price": "14/1",
-            "prev_date": "2026-11-12",
+            "change": 0.0,
+            "prev_price": "12/1",
+            "prev_date": "2026-12-16",
             "history": [
               {
                 "date": "2026-04-12",
@@ -4039,6 +4159,11 @@
                 "date": "2026-12-16",
                 "pct": 7.7,
                 "price": "12/1"
+              },
+              {
+                "date": "2026-12-17",
+                "pct": 7.7,
+                "price": "12/1"
               }
             ]
           },
@@ -4046,29 +4171,10 @@
             "horse": "Jordans",
             "price": "16/1",
             "pct": 5.9,
-            "date": "2026-04-12",
-            "source": "https://readhorseracing.com/2026/04/12/grand-national-betting-odds-2027-aintree",
-            "publisher": "Read Horse Racing",
+            "date": "2026-12-17",
+            "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+            "publisher": "GrandNational.org.uk",
             "bookmaker": null,
-            "change": null,
-            "prev_price": null,
-            "prev_date": null,
-            "history": [
-              {
-                "date": "2026-04-12",
-                "pct": 5.9,
-                "price": "16/1"
-              }
-            ]
-          },
-          {
-            "horse": "Iroko",
-            "price": "16/1",
-            "pct": 5.9,
-            "date": "2026-11-12",
-            "source": "https://www.johnnybet.com/grand-national-betting-odds-2",
-            "publisher": "JohnnyBet",
-            "bookmaker": "bet365",
             "change": 0.0,
             "prev_price": "16/1",
             "prev_date": "2026-04-12",
@@ -4079,9 +4185,76 @@
                 "price": "16/1"
               },
               {
+                "date": "2026-12-17",
+                "pct": 5.9,
+                "price": "16/1"
+              }
+            ]
+          },
+          {
+            "horse": "Iroko",
+            "price": "16/1",
+            "pct": 5.9,
+            "date": "2026-12-17",
+            "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+            "publisher": "GrandNational.org.uk",
+            "bookmaker": null,
+            "change": 0.0,
+            "prev_price": "16/1",
+            "prev_date": "2026-11-12",
+            "history": [
+              {
+                "date": "2026-04-12",
+                "pct": 5.9,
+                "price": "16/1"
+              },
+              {
                 "date": "2026-11-12",
                 "pct": 5.9,
                 "price": "16/1"
+              },
+              {
+                "date": "2026-12-17",
+                "pct": 5.9,
+                "price": "16/1"
+              }
+            ]
+          },
+          {
+            "horse": "Johnnywho",
+            "price": "20/1",
+            "pct": 4.8,
+            "date": "2026-12-17",
+            "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+            "publisher": "GrandNational.org.uk",
+            "bookmaker": null,
+            "change": null,
+            "prev_price": null,
+            "prev_date": null,
+            "history": [
+              {
+                "date": "2026-12-17",
+                "pct": 4.8,
+                "price": "20/1"
+              }
+            ]
+          },
+          {
+            "horse": "Montregard",
+            "price": "20/1",
+            "pct": 4.8,
+            "date": "2026-12-17",
+            "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+            "publisher": "GrandNational.org.uk",
+            "bookmaker": null,
+            "change": null,
+            "prev_price": null,
+            "prev_date": null,
+            "history": [
+              {
+                "date": "2026-12-17",
+                "pct": 4.8,
+                "price": "20/1"
               }
             ]
           }
@@ -4352,32 +4525,6 @@
         ]
       },
       {
-        "race_id": "national",
-        "race": "Grand National",
-        "horse": "I Am Maximus",
-        "price": "9/1",
-        "pct": 10.0,
-        "date": "2026-11-12",
-        "source": "https://www.johnnybet.com/grand-national-betting-odds-2",
-        "publisher": "JohnnyBet",
-        "bookmaker": "bet365",
-        "change": 2.3,
-        "prev_price": "12/1",
-        "prev_date": "2026-04-12",
-        "history": [
-          {
-            "date": "2026-04-12",
-            "pct": 7.7,
-            "price": "12/1"
-          },
-          {
-            "date": "2026-11-12",
-            "pct": 10.0,
-            "price": "9/1"
-          }
-        ]
-      },
-      {
         "race_id": "cheltenham",
         "race": "Cheltenham Gold Cup",
         "horse": "Gaelic Warrior",
@@ -4418,21 +4565,21 @@
       {
         "race_id": "pegasus",
         "race": "Pegasus World Cup",
-        "checked": "2026-12-17",
-        "note": "No dated 2027 futures prices found in a search on 17 December; on 16 December the US Racing 2027 odds page marked its odds TBA.",
-        "source": "https://usracing.com/pegasus-world-cup/odds"
+        "checked": "2026-12-18",
+        "note": "No futures prices found. US Racing's guide of 9 December says no 2027 odds or early favourite had been posted.",
+        "source": "https://usracing.com/news/pegasus-world-cup-odds-2027-gulfstream-championship-meet-betting-guide"
       },
       {
         "race_id": "saudi",
         "race": "Saudi Cup",
-        "checked": "2026-12-17",
+        "checked": "2026-12-18",
         "note": "No current ante-post prices found. There is no betting in Saudi Arabia, so the market forms overseas, usually once the field takes shape. US Racing's 2027 page shows undated prices with no bookmaker named, so they are not used.",
         "source": "https://usracing.com/saudi-cup/odds"
       },
       {
         "race_id": "dubai",
         "race": "Dubai World Cup",
-        "checked": "2026-12-17",
+        "checked": "2026-12-18",
         "note": "No current ante-post prices found. Betting is restricted in the UAE, so prices come from overseas bookmakers."
       }
     ]
@@ -4768,8 +4915,8 @@
         "race_id": "pegasus",
         "year": 2017,
         "date": "2017-01-28",
-        "date_checked": false,
-        "date_source": null,
+        "date_checked": true,
+        "date_source": "https://www.nbcsports.com/horse-racing/news/pegasus-world-cup-history-past-results-winners-list-most-wins-by-a-jockey-records",
         "feature": "Pegasus World Cup Invitational",
         "status": "ran",
         "winner": "Arrogate",
@@ -4937,11 +5084,11 @@
         "winner": "Skippylongstocking",
         "jockey": "Tyler Gaffalione",
         "trainer": "Saffie A. Joseph Jr.",
-        "sp": null,
-        "favourite_won": null,
+        "sp": "216/10",
+        "favourite_won": false,
         "result_source": "https://en.wikipedia.org/wiki/Pegasus_World_Cup",
         "result_tier": 2,
-        "note": null
+        "note": "Starting price and the beaten favourite are from OLBG (https://www.olbg.com/blogs/pegasus-world-cup-preview-trends-analysis)."
       },
       {
         "id": "hkir-2016",
@@ -14345,11 +14492,6 @@
         "note": null
       },
       {
-        "edition_id": "pegasus-2017",
-        "dataset": "date",
-        "note": "Date not yet confirmed against a cited source"
-      },
-      {
         "edition_id": "pegasus-2018",
         "dataset": "broadcast",
         "note": null
@@ -14907,7 +15049,7 @@
     ],
     "problems": [],
     "collect": {
-      "run": "2026-12-18T13:00:09+00:00",
+      "run": "2026-12-18T13:31:25+00:00",
       "weather": 59,
       "football": 59,
       "errors": []
@@ -15225,6 +15367,36 @@
         "Confirmed without change: FCDO pages (gov.uk update feeds show 15 December for Saudi Arabia and 18 November for the UAE), the US Mission alert, the 17 December missiles and Jazan power station attack, Harlan's Holiday nominations, Magnitude's retirement, Patrick Mullins on the Savills Chase, Soldier In Milan at a general 12-1 (report dated 16 December), 57 Group 1 winners from 22 countries at 2026 nominations, Cheltenham's 226,223 attendance. No changes to outcomes, racecards, snapshots or notes.",
         "Direct page reading was not available in this run; every page was read through the fetcher or the review's saved extracts."
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "branch": "review/2026-12-18",
+      "verdict": "approved with changes",
+      "checked": 18,
+      "fetched_by_audit": [
+        "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en",
+        "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100",
+        "https://www.grandnational.org.uk/grand-national-favourites.php",
+        "https://www.olbg.com/blogs/pegasus-world-cup-preview-trends-analysis",
+        "https://www.gulftoday.ae/sport/2026/12/17/strong-international-field-assembles-for-festive-friday-card-at-meydan-racecourse",
+        "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+        "https://www.gov.uk/foreign-travel-advice/saudi-arabia.atom",
+        "https://www.gov.uk/foreign-travel-advice/united-arab-emirates.atom",
+        "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-riyadh/4163085",
+        "https://usracing.com/news/pegasus-world-cup-odds-2027-gulfstream-championship-meet-betting-guide",
+        "https://www.racinginsider.com/racing-news/willie-mullins-stable-tour-2026-27-20261117-0002/",
+        "https://www.sportinglife.com/racing/news/what-the-john-durkan-taught-us/235612"
+      ],
+      "issues": [
+        "I Am Maximus (racingpost.com, 8 December): last in the John Durkan confirmed, but the trainer's quoted route is the Savills Chase, then the Bobbyjo Chase, then Aintree. The review left out the Savills and called the Bobbyjo the next check. The quote also opens with the John Durkan still to come, so it appears to predate the defeat, and 'the defeat has not changed the plan' was not supported. Seed item, factor, signal to watch, horse entry and change log corrected. Racing Insider's stable tour of 17 November gives the same route.",
+        "Kings' Weekend and lead story (turfdiario.com, 17 December): Ortiz on both days, Al Haram unbeaten and the King Saud Cup over 2000 metres confirmed. The preview gives Oisin Murphy no ride on 18 December, so the claim that he rides on both days was reworded. 'Before the Saudi Cup trials' is not in the preview and was removed. The figure of 14 runners sits in the King Saud Cup paragraph and is kept.",
+        "Lead story: recent, verified after the rewording and matched to sa-kings-1217. The 17 December drones are a reasonable alternative, but they continue a daily pattern and moved no rating, so the choice stands.",
+        "For the next review: confirm from results whether Ortiz and Murphy rode and whether both Riyadh cards ran on time; no result could be found when this check ran. Check the Savills Chase declarations for I Am Maximus.",
+        "For the next review: the fetcher got only a bot-check page from the Racing Post for the I Am Maximus report, and its Grand National extracts did not pair horses with prices. Both claims were confirmed here by opening the pages, but the review's saved extracts did not support them. Say how a page was read when the extract is empty.",
+        "Confirmed without change: two drones aimed at the Riyadh region on 17 December (Xinhua, Middle East Eye, Anadolu); The Puma's priority for Riyadh, reported by Meridiano only and attributed as such; all six Grand National prices and the 17 December update date, with four horses at 20/1 and no bookmaker named; five winning favourites in ten runnings of the Pegasus (OLBG lists 1, 1, 3, 10, 1, 1, 6, 1, 2, 8) and the 2026 winner at 216/10; the 2017 date (NBC Sports); the Festive Friday card; no 2027 Pegasus odds as of 9 December; FCDO advice for Saudi Arabia, read again at 13:28 UTC with the level unchanged.",
+        "No rating or forecast changes; risk scores identical on both versions (hkir 24, pegasus 30, saudi 98, cheltenham 42, dubai 53, national 39). Forecasts, outcomes, racecards, the track record, snapshots and notes untouched.",
+        "The Racing Post, Grand National and Turf Diario pages were opened directly; everything else was read through the fetcher or the review's saved extracts."
+      ]
     }
   ],
   "tiers": {
@@ -15440,7 +15612,7 @@
     }
   ],
   "analysis": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
     "races": {
       "hkir": {
@@ -15623,7 +15795,7 @@
             "type": "opportunity",
             "category": "Field",
             "title": "Saudi uncertainty could strengthen the field",
-            "detail": "If US connections skip Riyadh, the Pegasus becomes the main winter target for older dirt horses. Preakness winner Napoleon Solo is a named case: the Saudi Cup is his target, but his trainer doubts it will be run and says the Pegasus remains possible. The Puma, runner-up in the Breeders' Cup Classic, is also choosing between the two races. No switch has been announced. Napoleon Solo, Forged Steel and Leading Change are nominated for the Harlan's Holiday, the local prep on 26 December.",
+            "detail": "If US connections skip Riyadh, the Pegasus becomes the main winter target for older dirt horses. Preakness winner Napoleon Solo is a named case: the Saudi Cup is his target, but his trainer doubts it will be run and says the Pegasus remains possible. The Puma, runner-up in the Breeders' Cup Classic, is also choosing between the two races, and one report says Riyadh comes first. No switch has been announced. Napoleon Solo, Forged Steel and Leading Change are nominated for the Harlan's Holiday, the local prep on 26 December.",
             "likelihood": 3,
             "impact": 3,
             "trend": "rising",
@@ -15632,7 +15804,8 @@
               "sa-fcdo",
               "sa-napoleon-1214",
               "peg-puma-1111",
-              "peg-harlans-1216"
+              "peg-harlans-1216",
+              "sa-puma-1214"
             ]
           },
           {
@@ -15710,7 +15883,7 @@
           "Watch invitations in early January for horses that would normally go to Riyadh",
           "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
         ],
-        "reviewed": "2026-12-17",
+        "reviewed": "2026-12-18",
         "scores": {
           "risk": 30,
           "opportunity": 47,
@@ -15723,12 +15896,12 @@
       },
       "saudi": {
         "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-        "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. On 14 December it said a drone attack on a civilian landmark in Riyadh had been thwarted, after a blast and smoke near Al Faisaliah Tower, and a missile and three more drones aimed at the capital were intercepted on 15 December, followed by a cruise missile on 16 December. On 17 December two ballistic missiles were aimed at the east of the country. The US requires its own staff to get special authorisation before using any Saudi airport. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+        "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. On 14 December it said a drone attack on a civilian landmark in Riyadh had been thwarted, after a blast and smoke near Al Faisaliah Tower, and a missile and three more drones aimed at the capital were intercepted on 15 December, followed by a cruise missile on 16 December. On 17 December two ballistic missiles were aimed at the east of the country and two drones at the Riyadh region. The US requires its own staff to get special authorisation before using any Saudi airport. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
         "confidence": "Low",
         "storylines": [
           "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
           "Preakness winner Napoleon Solo is pointed at Riyadh, though his trainer doubts the race will be run and is keeping the Pegasus open",
-          "Whether international stables travel: American sprinter Viking is being aimed at the Riyadh Dirt Sprint, and Breeders' Cup Classic runner-up The Puma is choosing between Riyadh and the Pegasus",
+          "Whether international stables travel: American sprinter Viking is being aimed at the Riyadh Dirt Sprint, and Breeders' Cup Classic runner-up The Puma is reported to have Riyadh as his main target, with the Pegasus as the fallback",
           "Saudi Derby upgraded to Group 2",
           "How much of the broadcast can be produced remotely"
         ],
@@ -15737,7 +15910,7 @@
             "type": "risk",
             "category": "Security",
             "title": "Active threat to Riyadh and its airport",
-            "detail": "FCDO advises against all but essential travel to Riyadh and says the main airport continues to be targeted. On 15 December it added landmarks and tower blocks to the places facing a heightened threat and named the Kingdom Tower attack. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and on 6 December a drone struck another office tower, causing limited damage and no injuries. The coalition reported a ballistic missile aimed at Riyadh intercepted late on 7 December. On 9 December a projectile hit the Kingdom Tower, injuring 13 people, a day after the Houthis publicly named the building as a target. On 14 December the coalition said it thwarted a drone attack on an unnamed civilian landmark in the capital. Coalition statements reported attacks aimed at the capital on every day from 11 to 16 December, the latest a cruise missile. On 17 December the target was the Eastern region instead, with two ballistic missiles intercepted.",
+            "detail": "FCDO advises against all but essential travel to Riyadh and says the main airport continues to be targeted. On 15 December it added landmarks and tower blocks to the places facing a heightened threat and named the Kingdom Tower attack. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and on 6 December a drone struck another office tower, causing limited damage and no injuries. The coalition reported a ballistic missile aimed at Riyadh intercepted late on 7 December. On 9 December a projectile hit the Kingdom Tower, injuring 13 people, a day after the Houthis publicly named the building as a target. On 14 December the coalition said it thwarted a drone attack on an unnamed civilian landmark in the capital. Coalition statements reported attacks aimed at the capital or its region on every day from 11 to 17 December, the latest two drones on 17 December, when two ballistic missiles were also aimed at the Eastern region.",
             "likelihood": 5,
             "impact": 5,
             "trend": "rising",
@@ -15762,14 +15935,15 @@
               "sa-riyadh-1216",
               "sa-pipeline-1213",
               "sa-us-embassy-1216",
-              "sa-eastern-1217"
+              "sa-eastern-1217",
+              "sa-riyadh-1217"
             ]
           },
           {
             "type": "risk",
             "category": "Field",
             "title": "International runners stay away",
-            "detail": "Forever Young's trainer ruled out a third Saudi Cup as too risky. Other Japanese and American connections face the same calculation, and the 2026 Dubai precedent saw US and Japanese withdrawals. Napoleon Solo's American owner still leans towards Riyadh, but his trainer doubts the race will go ahead and has the Pegasus as an alternative. Against that, American sprinter Viking is being pointed at the Riyadh Dirt Sprint, and jockey Jose Ortiz is booked to ride in Riyadh on 18 and 19 December.",
+            "detail": "Forever Young's trainer ruled out a third Saudi Cup as too risky. Other Japanese and American connections face the same calculation, and the 2026 Dubai precedent saw US and Japanese withdrawals. Napoleon Solo's American owner still leans towards Riyadh, but his trainer doubts the race will go ahead and has the Pegasus as an alternative. Against that, American sprinter Viking is being pointed at the Riyadh Dirt Sprint, The Puma is reported to be aimed at the Saudi Cup first, and jockeys Jose Ortiz and Oisin Murphy are booked for the Kings' Weekend in Riyadh on 18 and 19 December.",
             "likelihood": 4,
             "impact": 4,
             "trend": "rising",
@@ -15779,7 +15953,9 @@
               "sa-napoleon-1214",
               "sa-viking-1213",
               "sa-ortiz-1215",
-              "peg-puma-1111"
+              "peg-puma-1111",
+              "sa-puma-1214",
+              "sa-kings-1217"
             ]
           },
           {
@@ -15875,7 +16051,8 @@
               "du-crowd",
               "sa-season",
               "sa-boudot",
-              "sa-road-kentucky"
+              "sa-road-kentucky",
+              "sa-kings-1217"
             ]
           }
         ],
@@ -15903,13 +16080,13 @@
           "A major Japanese or American stable confirms or rules out travelling"
         ],
         "prepare": [
-          "Draw up three production plans by 18 December: full, remote-heavy, postponed",
+          "Have three production plans ready before the 8 January checkpoint: full, remote-heavy, postponed",
           "Review force majeure and make-good terms with broadcast and betting partners",
           "Confirm crew insurance and duty-of-care position under the current FCDO advice",
           "Set go and no-go checkpoints at 8 January and 22 January",
           "Prepare a schedule-swap offer for partners in case the meeting moves"
         ],
-        "reviewed": "2026-12-17",
+        "reviewed": "2026-12-18",
         "scores": {
           "risk": 98,
           "opportunity": 23,
@@ -16059,7 +16236,7 @@
           "Begin weather screening on 1 March",
           "Keep race-by-race broadcast and betting schedules provisional until Cheltenham confirms the course plan"
         ],
-        "reviewed": "2026-12-17",
+        "reviewed": "2026-12-18",
         "scores": {
           "risk": 42,
           "opportunity": 50,
@@ -16099,13 +16276,14 @@
             "type": "opportunity",
             "category": "Field",
             "title": "Record international Carnival",
-            "detail": "The 2025/26 Carnival drew 130 overseas horses and 47 international trainers, its most international season. The 2026/27 Carnival already has 111 overseas horses from 13 countries, with more expected until the end of February.",
+            "detail": "The 2025/26 Carnival drew 130 overseas horses and 47 international trainers, its most international season. The 2026/27 Carnival already has 111 overseas horses from 13 countries, with more expected until the end of February. Horses from nine countries were on the card for Festive Friday on 18 December.",
             "likelihood": 4,
             "impact": 2,
             "trend": "stable",
             "evidence": [
               "du-intl",
-              "du-carnival-1216"
+              "du-carnival-1216",
+              "du-festive-1217"
             ]
           },
           {
@@ -16186,7 +16364,7 @@
           "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
           "Track overseas entries after Super Saturday on 27 February"
         ],
-        "reviewed": "2026-12-17",
+        "reviewed": "2026-12-18",
         "scores": {
           "risk": 53,
           "opportunity": 44,
@@ -16225,13 +16403,15 @@
             "type": "opportunity",
             "category": "Audience",
             "title": "Treble attempt by I Am Maximus",
-            "detail": "A two-time winner going for a third is the National's strongest storyline since Tiger Roll. Ante-post at 12/1 in autumn 2026.",
+            "detail": "A two-time winner going for a third is the National's strongest storyline since Tiger Roll. He was beaten on his return in November, but Aintree remains the aim, with the Savills Chase and the Bobbyjo Chase as his trainer's likely route. He was 8/1 favourite on 17 December, from 12/1 in April.",
             "likelihood": 3,
             "impact": 4,
             "trend": "stable",
             "evidence": [
               "gn-maximus",
-              "gn-townend-ambassador"
+              "gn-townend-ambassador",
+              "gn-odds-1217",
+              "gn-maximus-plan-1208"
             ]
           },
           {
@@ -16289,6 +16469,7 @@
           }
         ],
         "triggers": [
+          "Whether I Am Maximus runs in the Savills Chase on 28 December and then the Bobbyjo Chase, his likely route to Aintree",
           "I Am Maximus confirmed in the weights in February",
           "Bookmaker marketing plans for April announced",
           "Augusta weather forcing a Saturday schedule change"
@@ -16299,7 +16480,7 @@
           "Build an I Am Maximus treble trailer once he is entered",
           "Use the bonus trials at Warwick on 16 January and Haydock on 20 February as build-up content"
         ],
-        "reviewed": "2026-12-17",
+        "reviewed": "2026-12-18",
         "scores": {
           "risk": 39,
           "opportunity": 47,
@@ -16627,16 +16808,16 @@
       "date": "2026-12-18",
       "title": "Festive Friday at Meydan",
       "race_id": "dubai",
-      "note": "First of three Dubai Racing Carnival feature days on the road to the World Cup.",
-      "source": "https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-and-31st-edition-of-dubai-world-cup"
+      "note": "First of three Dubai Racing Carnival feature days on the road to the World Cup. Horses from nine countries, with Imperial Emperor back in the Al Maktoum Mile.",
+      "source": "https://www.gulftoday.ae/sport/2026/12/17/strong-international-field-assembles-for-festive-friday-card-at-meydan-racecourse"
     },
     {
       "date": "2026-12-18",
       "end": "2026-12-19",
       "title": "Kings' Weekend in Riyadh",
       "race_id": "saudi",
-      "note": "Major domestic fixture at King Abdulaziz Racecourse, with US-based jockey Jose Ortiz booked for 12 rides. A useful read on whether Riyadh racing carries on as normal.",
-      "source": "https://sports.yahoo.com/horse-racing/articles/jose-ortiz-scheduled-ride-saudi-212922552.html"
+      "note": "Major domestic fixture at King Abdulaziz Racecourse, with Jose Ortiz and Oisin Murphy booked to ride. A useful read on whether Riyadh racing carries on as normal.",
+      "source": "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en"
     },
     {
       "date": "2026-12-26",
@@ -16783,9 +16964,9 @@
     {
       "name": "The Puma",
       "race_id": "pegasus",
-      "target": "Pegasus, 30 Jan, or Saudi Cup, 6 Feb",
-      "note": "Breeders' Cup Classic runner-up. Goes straight to one of the two without a prep race; no choice announced in the November report.",
-      "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html"
+      "target": "Saudi Cup, 6 Feb, or Pegasus, 30 Jan",
+      "note": "Breeders' Cup Classic runner-up. Worked at Gulfstream in mid-December. One report says Riyadh is the priority and the Pegasus the fallback; the choice has not been announced.",
+      "source": "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100"
     },
     {
       "name": "Gaelic Warrior",
@@ -16798,8 +16979,8 @@
       "name": "I Am Maximus",
       "race_id": "national",
       "target": "Grand National, 10 Apr",
-      "note": "Dual National winner. A third win would match Red Rum.",
-      "source": "https://en.wikipedia.org/wiki/2026_Grand_National"
+      "note": "Dual National winner and 8/1 favourite on 17 December. Last in the John Durkan on his return; the Savills Chase and Bobbyjo Chase are his likely route to Aintree. A third win would match Red Rum.",
+      "source": "https://www.racingpost.com/news/people/trainers/gaelic-warrior-kitzbuhel-lossiemouth-where-willie-mullins-stars-now-stand-and-their-likely-routes-to-the-cheltenham-festival-aqQCt6C9nrUW/"
     },
     {
       "name": "Soldier In Milan",
@@ -17945,6 +18126,21 @@
   },
   "alerts": [
     {
+      "id": "sa-riyadh-1217",
+      "race_id": "saudi",
+      "category": "Security",
+      "priority": "Review",
+      "title": "Two drones heading for the Riyadh region shot down on 17 December",
+      "fact": "The Saudi-led coalition said on the evening of 17 December that its air defences had destroyed two Houthi drones launched towards the Riyadh region. Its statement mentioned no casualties or damage.",
+      "implication": "It came hours after two ballistic missiles were aimed at the east of the country, so coalition statements have now reported attacks aimed at the capital or its region on every day from 11 to 17 December.",
+      "source": "https://english.news.cn/20261218/3ec334f9b9674d60a55926c7506b2fe4/c.html",
+      "publisher": "Xinhua",
+      "date": "2026-12-18",
+      "evidence": "State news agency report of a coalition statement, dated 18 December for an attack on 17 December; matched by Middle East Eye (https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-0)",
+      "origin": "Research snapshot",
+      "tier": 3
+    },
+    {
       "id": "3368333b8f6f18898d00",
       "race_id": "dubai",
       "category": "Race news",
@@ -17975,7 +18171,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -17992,7 +18188,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -18009,24 +18205,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
-      "tier": 4
-    },
-    {
-      "id": "f7bfa2c7d1dddab0c323",
-      "race_id": "national",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Save 10% off Grand National VIP trips and Xmas gift vouchers to racing trips",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl9KeHpkTTN5LVp5ZlFWR2JqZUhmaVc5VEdabkhGZVFScjZ4aTRiVU9pWGdoZmxEbG5EdXF4RUZQbUVuTlByczZiSHluQkZ6aXI4bDg0VkVnWG9YWnVyOEgtNmNIZjRqakJ5RWtVYlNQNW5vdUpwRE1BSENjOEIwMFd2bU5vUjRxZTV0RGF2UU9ueExxWU5tMXdnclViQmoyb0w3ODlkOWJ6clZkMWc?oc=5",
-      "source_domain": "www.thesun.co.uk",
-      "publisher": "The Sun",
-      "date": "2026-12-18",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -18166,20 +18345,18 @@
       "tier": 4
     },
     {
-      "id": "bc7a9258e5ba3cfcff21",
-      "race_id": "cheltenham",
-      "category": "Race news",
+      "id": "sa-kings-1217",
+      "race_id": "saudi",
+      "category": "Race operations",
       "priority": "Info",
-      "title": "Hugh Taylor | Cheltenham Festival | At The Races & Sky Sports Racing",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaXNuTjdLVjJTeHJGWWd3YnVGRTUwWlpyQ3BMcWZUS0hMdk5tU2RHRnhieGRQVDFxMnUxSDNiU1lLSy1wS3NiVjFUbXN0endwRURFakhmYWRpLTk1WHFQT2ZXYkRuZml5UzJZRzlseHJIZUg3NlZSLVMzWnFlcEhiQUoxeUh1RU9ZQnh5TU5XTEVlaHFQV3c?oc=5",
-      "source_domain": "www.attheraces.com",
-      "publisher": "At The Races",
+      "title": "Ortiz and Murphy named for Riyadh's Kings' Weekend",
+      "fact": "Turf Diario's preview of the 18 and 19 December meeting at King Abdulaziz Racecourse has Jose Ortiz riding on both days and Oisin Murphy in the King Saud Cup on 19 December and in the King Faisal Cup. It gives no mount for Murphy on 18 December. The unbeaten Saudi Derby winner Al Haram heads a field of 14 for the King Saud Cup over 2000 metres on 19 December.",
+      "implication": "Two of the best-known riders based in the US and Britain are booked at the Saudi Cup venue while attacks on the capital continue. Whether both ride, and whether the two cards run on time, is the nearest test of how the racecourse copes.",
+      "source": "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en",
+      "publisher": "Turf Diario",
       "date": "2026-12-17",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:14+00:00",
+      "evidence": "Racing press preview; the organiser lists racing on both days (https://jcsa.sa/en/venues/our-racecourses-riyadh/)",
+      "origin": "Research snapshot",
       "tier": 2
     },
     {
@@ -18196,7 +18373,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:12+00:00",
+      "collected_at": "2026-12-18T13:31:28+00:00",
       "tier": 2
     },
     {
@@ -18213,7 +18390,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
       "tier": 2
     },
     {
@@ -18230,7 +18407,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
       "tier": 2
     },
     {
@@ -18247,7 +18424,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
       "tier": 2
     },
     {
@@ -18264,7 +18441,24 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T10:51:38+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
+      "tier": 2
+    },
+    {
+      "id": "bc7a9258e5ba3cfcff21",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Hugh Taylor | Cheltenham Festival | At The Races & Sky Sports Racing",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaXNuTjdLVjJTeHJGWWd3YnVGRTUwWlpyQ3BMcWZUS0hMdk5tU2RHRnhieGRQVDFxMnUxSDNiU1lLSy1wS3NiVjFUbXN0endwRURFakhmYWRpLTk1WHFQT2ZXYkRuZml5UzJZRzlseHJIZUg3NlZSLVMzWnFlcEhiQUoxeUh1RU9ZQnh5TU5XTEVlaHFQV3c?oc=5",
+      "source_domain": "www.attheraces.com",
+      "publisher": "At The Races",
+      "date": "2026-12-17",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:00:14+00:00",
       "tier": 2
     },
     {
@@ -18291,7 +18485,7 @@
       "priority": "Review",
       "title": "Two ballistic missiles aimed at eastern Saudi Arabia intercepted on 17 December",
       "fact": "The coalition said its air defences destroyed two Houthi ballistic missiles fired towards the kingdom's Eastern region on 17 December. The Energy Ministry said an attack on a power station in Jazan, in the south, on 16 December caused no casualties.",
-      "implication": "The attacks are reaching beyond the capital to the east and south, so Dammam is not a safe assumption as a fallback airport for Riyadh travel.",
+      "implication": "The attacks are reaching beyond the capital to the east and south, so Dammam is not a safe assumption as a fallback airport for Riyadh travel. Two drones were also aimed at the Riyadh region later the same day.",
       "source": "https://tribune.com.pk/story/2646003/saudi-led-coalition-air-defences-destroy-two-houthi-ballistic-missiles-launched-towards-east",
       "publisher": "The Express Tribune",
       "date": "2026-12-17",
@@ -18311,6 +18505,21 @@
       "publisher": "Express & Star",
       "date": "2026-12-17",
       "evidence": "Press agency report quoting the assistant trainer",
+      "origin": "Research snapshot",
+      "tier": 3
+    },
+    {
+      "id": "du-festive-1217",
+      "race_id": "dubai",
+      "category": "Field",
+      "priority": "Info",
+      "title": "Nine countries represented on the Festive Friday card at Meydan",
+      "fact": "Gulf Today reports that horses from nine countries are due to run at Meydan on 18 December. Imperial Emperor, the defending champion, makes his seasonal debut in the Al Maktoum Mile, one of five runners in the race for Bhupat Seemar. The Entisar, over 1900 metres, is described as an early pointer to the Dubai World Cup.",
+      "implication": "International stables are still racing in Dubai during the regional conflict, and the card gives the first look at some local World Cup hopes.",
+      "source": "https://www.gulftoday.ae/sport/2026/12/17/strong-international-field-assembles-for-festive-friday-card-at-meydan-racecourse",
+      "publisher": "Gulf Today",
+      "date": "2026-12-17",
+      "evidence": "Newspaper preview of the racecard",
       "origin": "Research snapshot",
       "tier": 3
     },
@@ -18349,6 +18558,21 @@
       "tier": 3
     },
     {
+      "id": "gn-odds-1217",
+      "race_id": "national",
+      "category": "Field",
+      "priority": "Info",
+      "title": "I Am Maximus 8/1 favourite for the Grand National",
+      "fact": "GrandNational.org.uk's table, updated on 17 December, has I Am Maximus at 8/1, Soldier In Milan at 12/1 and Iroko and Jordans at 16/1. Becher Chase winner Montregard is one of four horses at 20/1. The site does not name a bookmaker.",
+      "implication": "The treble story is also the market leader. He was 12/1 in April and 9/1 with bet365 in November, though those prices came from other sources.",
+      "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+      "publisher": "GrandNational.org.uk",
+      "date": "2026-12-17",
+      "evidence": "Betting information site; the table states its update date",
+      "origin": "Research snapshot",
+      "tier": 4
+    },
+    {
       "id": "28828eb04f0ae0f95805",
       "race_id": "saudi",
       "category": "Geopolitical",
@@ -18361,7 +18585,7 @@
       "date": "2026-12-17",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-18T13:02:52+00:00",
+      "collected_at": "2026-12-18T13:32:36+00:00",
       "tier": 4
     },
     {
@@ -18378,7 +18602,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -18395,7 +18619,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -18412,7 +18636,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -18550,23 +18774,6 @@
       "tier": 1
     },
     {
-      "id": "acdb1d339d9ac1ffc93c",
-      "race_id": "dubai",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Forever Young Secures Overall Lead In Longines Breeders\u2019 Cup Classic Rankings",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mUWw4djdPTEhUaTVKbTJfUkRlT05jMGZ6MHk1WVV0UzNsT0VOcGUyN2tHbW9yUU1EQVpoR29jTnJnbDdhbUo4VUtaUWpiX3Vja3g3Tl9fQkg2MFZmbmdNRXN3?oc=5",
-      "source_domain": "breederscup.com",
-      "publisher": "2026 Breeders' Cup",
-      "date": "2026-12-16",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:17+00:00",
-      "tier": 1
-    },
-    {
       "id": "9285e555f183b8b9eb55",
       "race_id": "saudi",
       "category": "Race news",
@@ -18580,7 +18787,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:12+00:00",
+      "collected_at": "2026-12-18T13:31:28+00:00",
       "tier": 1
     },
     {
@@ -18597,7 +18804,24 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:12+00:00",
+      "collected_at": "2026-12-18T13:31:28+00:00",
+      "tier": 1
+    },
+    {
+      "id": "acdb1d339d9ac1ffc93c",
+      "race_id": "dubai",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Forever Young Secures Overall Lead In Longines Breeders\u2019 Cup Classic Rankings",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mUWw4djdPTEhUaTVKbTJfUkRlT05jMGZ6MHk1WVV0UzNsT0VOcGUyN2tHbW9yUU1EQVpoR29jTnJnbDdhbUo4VUtaUWpiX3Vja3g3Tl9fQkg2MFZmbmdNRXN3?oc=5",
+      "source_domain": "breederscup.com",
+      "publisher": "2026 Breeders' Cup",
+      "date": "2026-12-16",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:00:17+00:00",
       "tier": 1
     },
     {
@@ -18650,6 +18874,74 @@
       "tier": 2
     },
     {
+      "id": "9ac818bffac3ba9214af",
+      "race_id": "saudi",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "The Puma gets back to work, sets sights on Saudi Cup",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yUk1KYjYtMzZoel9kSFFTeWY3SDJTUG93LWxHcUt3Wm9rQWw2TkN4aGNQcTdGSTZrc2g2V2cwMk1wWUxrbld0MHpIaU5kNW9zRDU5NHhsZUFlT0hsQm13YjEtd3VrU1o3aXpiTmU3MEpKd213?oc=5",
+      "source_domain": "www.drf.com",
+      "publisher": "Daily Racing Form",
+      "date": "2026-12-16",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:31:28+00:00",
+      "tier": 2
+    },
+    {
+      "id": "b7475be924427caaf45c",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Forged Steel, Leading Change, Napoleon Solo Lead Nominees for Pegasus World Cup Preview Day",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVGZiZXdYcVhfQnI2ZEhIb3dfTkRPMHpqdGotX1g4THFaY0FRN21BeXdFZl9nSVdEYjNVMzFCZ3hXaFV4ZUJIR0lXUEJGemJPQm1zdUpwRmgzWWtWeGxRQUdkbDB4TlRldm1ZY3FMSmZ3TE1BMUlxYXZSNV8xeUhkWlRRZWkwTGoyZ3pMMlRvZHlHRElRR0M3eVF0VE5SNWRYSTNqUnVkaG00eFpwRFdYYUQwbWlVaGhMeGR5Mm1naENwR2wzN3hPR3AxV3R4bnhiSGxoSXoxQQ?oc=5",
+      "source_domain": "paulickreport.com",
+      "publisher": "Paulick Report",
+      "date": "2026-12-16",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:31:26+00:00",
+      "tier": 2
+    },
+    {
+      "id": "8e6fb7ac22b0ce6ef041",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Harlan's Holiday nominations include 3 Grade 1 winners",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYV83aVduZlRSUVp5QnlJaERxdGdhRkdvX1RxdmVHN1ZFaU9DdHNxMjNnZFZmWkZVM2ZpQUdhNGtURS01VDBvakpVN1dBeXRaUUFwdl9rejVhVDBhc3VoN1BST2Fmc3RGZ3F3blRtZ1hqbzVRNk9pR2RveE1BX3ExSmUybkRTZ0dNZ0FEZDgwaVN5OFFvRjNSR1QtaGE0QdIBngFBVV95cUxPanFCSzlUOExDMVRWYUs4UmQySHJsY2luQ2hQdHp4V21yeHQ5bFZNR0lNQWh1a1ZleHVQR0wxMGdCUXl4ZDMyNm9oUHZnZ0swcUZEX2tEMWNIMllya3JsbTh1dy1BNkFfbEJCMHlCVzdwOGp5SEJ1SVhaS0dkZ1Z3Wld5TFNla3NXNl9IdTlsYjVnZXdnTkpnTGxCenZaZw?oc=5",
+      "source_domain": "www.horseracingnation.com",
+      "publisher": "Horse Racing Nation",
+      "date": "2026-12-16",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:31:26+00:00",
+      "tier": 2
+    },
+    {
+      "id": "e702f6729f46a6352db5",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Horse Racing News: Eclipse Award or Not, a Career Year for Mark Casse",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ2xCdjVYNi01QTJtb1o3OGR0djdXVVJqaEVOdS1TeW9QOXpxeG5oaFZFRE9UUVNnY3MtM3RNRzhnRnVGbjJ5QVR4QzBiLXFfQXo1cnlwakNTaG52aW9oY1pybnhkZjgtZ1c2bnZHZWpmb2dBZHpzalFyaHJmQVBxNVhyMXJ3U2NpSXdvNWlR?oc=5",
+      "source_domain": "usracing.com",
+      "publisher": "US Racing",
+      "date": "2026-12-16",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:31:26+00:00",
+      "tier": 2
+    },
+    {
       "id": "585ad347b5474754bc94",
       "race_id": "dubai",
       "category": "Race news",
@@ -18698,74 +18990,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-18T13:00:14+00:00",
-      "tier": 2
-    },
-    {
-      "id": "9ac818bffac3ba9214af",
-      "race_id": "saudi",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "The Puma gets back to work, sets sights on Saudi Cup",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yUk1KYjYtMzZoel9kSFFTeWY3SDJTUG93LWxHcUt3Wm9rQWw2TkN4aGNQcTdGSTZrc2g2V2cwMk1wWUxrbld0MHpIaU5kNW9zRDU5NHhsZUFlT0hsQm13YjEtd3VrU1o3aXpiTmU3MEpKd213?oc=5",
-      "source_domain": "www.drf.com",
-      "publisher": "Daily Racing Form",
-      "date": "2026-12-16",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:12+00:00",
-      "tier": 2
-    },
-    {
-      "id": "b7475be924427caaf45c",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Forged Steel, Leading Change, Napoleon Solo Lead Nominees for Pegasus World Cup Preview Day",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVGZiZXdYcVhfQnI2ZEhIb3dfTkRPMHpqdGotX1g4THFaY0FRN21BeXdFZl9nSVdEYjNVMzFCZ3hXaFV4ZUJIR0lXUEJGemJPQm1zdUpwRmgzWWtWeGxRQUdkbDB4TlRldm1ZY3FMSmZ3TE1BMUlxYXZSNV8xeUhkWlRRZWkwTGoyZ3pMMlRvZHlHRElRR0M3eVF0VE5SNWRYSTNqUnVkaG00eFpwRFdYYUQwbWlVaGhMeGR5Mm1naENwR2wzN3hPR3AxV3R4bnhiSGxoSXoxQQ?oc=5",
-      "source_domain": "paulickreport.com",
-      "publisher": "Paulick Report",
-      "date": "2026-12-16",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
-      "tier": 2
-    },
-    {
-      "id": "8e6fb7ac22b0ce6ef041",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Harlan's Holiday nominations include 3 Grade 1 winners",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYV83aVduZlRSUVp5QnlJaERxdGdhRkdvX1RxdmVHN1ZFaU9DdHNxMjNnZFZmWkZVM2ZpQUdhNGtURS01VDBvakpVN1dBeXRaUUFwdl9rejVhVDBhc3VoN1BST2Fmc3RGZ3F3blRtZ1hqbzVRNk9pR2RveE1BX3ExSmUybkRTZ0dNZ0FEZDgwaVN5OFFvRjNSR1QtaGE0QdIBngFBVV95cUxPanFCSzlUOExDMVRWYUs4UmQySHJsY2luQ2hQdHp4V21yeHQ5bFZNR0lNQWh1a1ZleHVQR0wxMGdCUXl4ZDMyNm9oUHZnZ0swcUZEX2tEMWNIMllya3JsbTh1dy1BNkFfbEJCMHlCVzdwOGp5SEJ1SVhaS0dkZ1Z3Wld5TFNla3NXNl9IdTlsYjVnZXdnTkpnTGxCenZaZw?oc=5",
-      "source_domain": "www.horseracingnation.com",
-      "publisher": "Horse Racing Nation",
-      "date": "2026-12-16",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
-      "tier": 2
-    },
-    {
-      "id": "e702f6729f46a6352db5",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Horse Racing News: Eclipse Award or Not, a Career Year for Mark Casse",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ2xCdjVYNi01QTJtb1o3OGR0djdXVVJqaEVOdS1TeW9QOXpxeG5oaFZFRE9UUVNnY3MtM3RNRzhnRnVGbjJ5QVR4QzBiLXFfQXo1cnlwakNTaG52aW9oY1pybnhkZjgtZ1c2bnZHZWpmb2dBZHpzalFyaHJmQVBxNVhyMXJ3U2NpSXdvNWlR?oc=5",
-      "source_domain": "usracing.com",
-      "publisher": "US Racing",
-      "date": "2026-12-16",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
       "tier": 2
     },
     {
@@ -18942,7 +19166,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -18959,7 +19183,24 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
+      "tier": 4
+    },
+    {
+      "id": "db6db833f8d97bc1c240",
+      "race_id": "saudi",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Jose Ortiz Scheduled To Ride In Saudi Arabia On Royals Festival Cups Weekend",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd2FsX2xUUkJvU1ZaemZOel92WFVoazVRaUhyQkNvOHY3MFkxajhfQ1pNb0hEWDBsbjUwcTZFU3pzRFVwZW1hUlZoMm9nMG9LYmpzUmJxYk5oWG0wamVFUXB3SkRLTW9Sc1JBU3ctR2RBcmRfc3JDMUd5MHZ6NURrazhVOVZjWE1ER3F2TVJDLXVRQ0NEYVZMTA?oc=5",
+      "source_domain": "sports.yahoo.com",
+      "publisher": "Yahoo Sports",
+      "date": "2026-12-16",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:31:28+00:00",
       "tier": 4
     },
     {
@@ -18997,23 +19238,6 @@
       "tier": 4
     },
     {
-      "id": "db6db833f8d97bc1c240",
-      "race_id": "saudi",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Jose Ortiz Scheduled To Ride In Saudi Arabia On Royals Festival Cups Weekend",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd2FsX2xUUkJvU1ZaemZOel92WFVoazVRaUhyQkNvOHY3MFkxajhfQ1pNb0hEWDBsbjUwcTZFU3pzRFVwZW1hUlZoMm9nMG9LYmpzUmJxYk5oWG0wamVFUXB3SkRLTW9Sc1JBU3ctR2RBcmRfc3JDMUd5MHZ6NURrazhVOVZjWE1ER3F2TVJDLXVRQ0NEYVZMTA?oc=5",
-      "source_domain": "sports.yahoo.com",
-      "publisher": "Yahoo Sports",
-      "date": "2026-12-16",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:12+00:00",
-      "tier": 4
-    },
-    {
       "id": "sa-fcdo",
       "race_id": "saudi",
       "category": "Geopolitical",
@@ -19024,11 +19248,11 @@
       "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
       "publisher": "FCDO",
       "date": "2026-12-15",
-      "evidence": "Official travel advice; page text read on 15, 16 and 17 December, with no change in the level of advice",
+      "evidence": "Official travel advice; page text read on 15, 16, 17 and 18 December, with no change in the level of advice",
       "check": {
         "result": "confirmed",
-        "date": "2026-12-17",
-        "note": "Read again on 17 December: the airport, Kingdom Tower and landmark warnings from the 15 December revision are in place, and no later update is recorded.",
+        "date": "2026-12-18",
+        "note": "Read again on 18 December: the airport, Kingdom Tower and landmark warnings are in place, and the official feed still shows 15 December as the latest update.",
         "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
       },
       "origin": "Research snapshot",
@@ -19126,7 +19350,7 @@
       "date": "2026-12-15",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-18T13:02:52+00:00",
+      "collected_at": "2026-12-18T13:32:36+00:00",
       "tier": 4
     },
     {
@@ -19142,7 +19366,7 @@
       "date": "2026-12-15",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-18T13:02:52+00:00",
+      "collected_at": "2026-12-18T13:32:36+00:00",
       "tier": 4
     },
     {
@@ -19158,7 +19382,7 @@
       "date": "2026-12-15",
       "evidence": "GDELT index date; headline only, unverified",
       "origin": "GDELT",
-      "collected_at": "2026-12-18T13:02:52+00:00",
+      "collected_at": "2026-12-18T13:32:36+00:00",
       "tier": 4
     },
     {
@@ -19175,7 +19399,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -19241,7 +19465,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:12+00:00",
+      "collected_at": "2026-12-18T13:31:28+00:00",
       "tier": 2
     },
     {
@@ -19258,7 +19482,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
       "tier": 2
     },
     {
@@ -19275,7 +19499,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
       "tier": 2
     },
     {
@@ -19362,6 +19586,21 @@
       "tier": 3
     },
     {
+      "id": "sa-puma-1214",
+      "race_id": "saudi",
+      "category": "Field",
+      "priority": "Review",
+      "title": "The Puma back at work, with Riyadh reported as his main target",
+      "fact": "Venezuelan daily Meridiano reported on 14 December that The Puma, runner-up in the Breeders' Cup Classic, worked half a mile in 49.99 seconds at Gulfstream Park under Javier Castellano. It says his camp treats the Saudi Cup as the priority and the Pegasus World Cup as the fallback. Daily Racing Form's Spanish edition, a day later, still listed both races without a preference.",
+      "implication": "If it holds, two leading American dirt horses lean towards Riyadh and not Florida, which helps the Saudi Cup field and weakens the Pegasus. The race choice has not been announced.",
+      "source": "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100",
+      "publisher": "Meridiano",
+      "date": "2026-12-14",
+      "evidence": "General press report without a direct quote on the preference; Daily Racing Form's Spanish edition (https://drfenespanol.com/the-puma-y-napoleon-solo-con-objetivos-proximos-similares/) confirms the work but not the preference",
+      "origin": "Research snapshot",
+      "tier": 3
+    },
+    {
       "id": "8ccfeb1d5954eab86445",
       "race_id": "national",
       "category": "Race news",
@@ -19375,7 +19614,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -19588,6 +19827,23 @@
       "tier": 2
     },
     {
+      "id": "34de7e1f771fb0365af8",
+      "race_id": "pegasus",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Skippylongstocking Still Aiming to Defend Pegasus Title",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaDV0Z1d1N3NJejhqako3QUdDYW5hYTZqLVM5NGhXb201R19VMTRjMVZGamhRUERUd3RwYnFid201TWFkZHY1YWQ5bzNFUjExTk1JRkdIdlVSamZDUThDNWhrSXUwREczMEp1ODlxQ0lMd3dHNE9BZzN3ZjBMdWhyZjE2b0VvbU1RYXE0MFJlTndSb01qa0ZTM053?oc=5",
+      "source_domain": "www.thoroughbreddailynews.com",
+      "publisher": "Thoroughbred Daily News",
+      "date": "2026-12-13",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:31:26+00:00",
+      "tier": 2
+    },
+    {
       "id": "bbb94a95ab694ec7ee2b",
       "race_id": "cheltenham",
       "category": "Race news",
@@ -19602,23 +19858,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
       "collected_at": "2026-12-18T13:00:14+00:00",
-      "tier": 2
-    },
-    {
-      "id": "34de7e1f771fb0365af8",
-      "race_id": "pegasus",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Skippylongstocking Still Aiming to Defend Pegasus Title",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaDV0Z1d1N3NJejhqako3QUdDYW5hYTZqLVM5NGhXb201R19VMTRjMVZGamhRUERUd3RwYnFid201TWFkZHY1YWQ5bzNFUjExTk1JRkdIdlVSamZDUThDNWhrSXUwREczMEp1ODlxQ0lMd3dHNE9BZzN3ZjBMdWhyZjE2b0VvbU1RYXE0MFJlTndSb01qa0ZTM053?oc=5",
-      "source_domain": "www.thoroughbreddailynews.com",
-      "publisher": "Thoroughbred Daily News",
-      "date": "2026-12-13",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
       "tier": 2
     },
     {
@@ -19969,7 +20208,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -19986,7 +20225,7 @@
       "date": "2026-12-13",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
       "tier": 4
     },
     {
@@ -20106,23 +20345,6 @@
       "tier": 2
     },
     {
-      "id": "eb665dc7764d1ee9e602",
-      "race_id": "cheltenham",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Skelton responds to Ruby's strong words as Pullin reveals more about potential Cheltenham Festival track and race changes",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSmhvQW1IbDNIODdqMTBZRmM3Q2h0ME03dVIycHNpQlpFbUhMQ1pEZEUwRGhpell2YmhsdmVHUURfMENGeHppVmtYTmMzcGhYOGRpZjFJOFcwMzZIV1k2S21yUERNWVhKaUpQSzZVSEhDd2JGMURSbk8wNWN0OXlBVFZMS0ZkclQ1SjNTY1JZUDZBajhTWk1CUzMzY3FLMklGM3BwaHZZV0cxUGNGOWhVR3ROSjlIWFRZam9lbjlpMDlGMEgtSmc0YXUyOUNxMmVyLTRobWptdGRCT2dwejdSbEpxV3EwZ0E3d2hlZ0E1eU9TaG8xdWtnR2RqMmd1ejFZMTduMA?oc=5",
-      "source_domain": "www.racingpost.com",
-      "publisher": "Racing Post",
-      "date": "2026-12-12",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:14+00:00",
-      "tier": 2
-    },
-    {
       "id": "8fc110143c2a26bc5605",
       "race_id": "pegasus",
       "category": "Race news",
@@ -20136,7 +20358,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
       "tier": 2
     },
     {
@@ -20153,7 +20375,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
       "tier": 2
     },
     {
@@ -20170,7 +20392,7 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
       "tier": 2
     },
     {
@@ -20187,7 +20409,24 @@
       "date": "2026-12-12",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:10+00:00",
+      "collected_at": "2026-12-18T13:31:26+00:00",
+      "tier": 2
+    },
+    {
+      "id": "eb665dc7764d1ee9e602",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Skelton responds to Ruby's strong words as Pullin reveals more about potential Cheltenham Festival track and race changes",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSmhvQW1IbDNIODdqMTBZRmM3Q2h0ME03dVIycHNpQlpFbUhMQ1pEZEUwRGhpell2YmhsdmVHUURfMENGeHppVmtYTmMzcGhYOGRpZjFJOFcwMzZIV1k2S21yUERNWVhKaUpQSzZVSEhDd2JGMURSbk8wNWN0OXlBVFZMS0ZkclQ1SjNTY1JZUDZBajhTWk1CUzMzY3FLMklGM3BwaHZZV0cxUGNGOWhVR3ROSjlIWFRZam9lbjlpMDlGMEgtSmc0YXUyOUNxMmVyLTRobWptdGRCT2dwejdSbEpxV3EwZ0E3d2hlZ0E1eU9TaG8xdWtnR2RqMmd1ejFZMTduMA?oc=5",
+      "source_domain": "www.racingpost.com",
+      "publisher": "Racing Post",
+      "date": "2026-12-12",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:00:14+00:00",
       "tier": 2
     },
     {
@@ -20459,6 +20698,23 @@
       "origin": "Google News",
       "collected_at": "2026-12-13T15:19:09+00:00",
       "tier": 3
+    },
+    {
+      "id": "f7bfa2c7d1dddab0c323",
+      "race_id": "national",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Save 10% off Grand National VIP trips and Xmas gift vouchers to racing trips",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVVTM2ZnNGpBX1lqZGFSMWpUeVN2c2w5WGIzaDA4YUQ4cnBqNUVmZnVPeWFJMjRFVnUwU191S3doUi1WNFZxdGROYndBZ2hWaGcyOTBMQjYya2x5aEhJYUF4cG00U1pOY0RuWklqdnU1ejJGYUZCRDN4WDhSLU5YUkxCRzYzTGM4V01SVEMwRHRRZDE0b3dnRzRLVTZ1OVM0TkZDTlJjMUdEQQ?oc=5",
+      "source_domain": "www.thesun.ie",
+      "publisher": "The Irish Sun",
+      "date": "2026-12-12",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2026-12-18T13:31:36+00:00",
+      "tier": 4
     },
     {
       "id": "1bfacaef64385a4b24a0",
@@ -20975,7 +21231,7 @@
       "date": "2026-12-11",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-18T13:00:19+00:00",
+      "collected_at": "2026-12-18T13:31:36+00:00",
       "tier": 4
     },
     {
@@ -21846,6 +22102,21 @@
       "origin": "Google News",
       "collected_at": "2026-12-09T13:30:25+00:00",
       "tier": 1
+    },
+    {
+      "id": "gn-maximus-plan-1208",
+      "race_id": "national",
+      "category": "Field",
+      "priority": "Review",
+      "title": "I Am Maximus beaten on his return, with Aintree still the aim",
+      "fact": "The Racing Post reported on 8 December that I Am Maximus finished last in the John Durkan Memorial Punchestown Chase. It quotes Willie Mullins describing a likely route through the Savills Chase and the Bobbyjo Chase, then back to the Grand National.",
+      "implication": "Aintree remains the aim. The Savills Chase on 28 December is the next possible check on the treble, if he runs, and the Bobbyjo follows.",
+      "source": "https://www.racingpost.com/news/people/trainers/gaelic-warrior-kitzbuhel-lossiemouth-where-willie-mullins-stars-now-stand-and-their-likely-routes-to-the-cheltenham-festival-aqQCt6C9nrUW/",
+      "publisher": "Racing Post",
+      "date": "2026-12-08",
+      "evidence": "Racing press report quoting the trainer; the quote appears to predate the John Durkan, and a stable tour of 17 November gives the same route (https://www.racinginsider.com/racing-news/willie-mullins-stable-tour-2026-27-20261117-0002/)",
+      "origin": "Research snapshot",
+      "tier": 2
     },
     {
       "id": "e9ec7d73286baeebede4",
@@ -25657,8 +25928,8 @@
       "evidence": "Official organiser; checked date",
       "check": {
         "result": "confirmed",
-        "date": "2026-12-17",
-        "note": "The organiser's page still lists the Saudi Cup on 5 and 6 February 2027 and racing on 18 and 19 December.",
+        "date": "2026-12-18",
+        "note": "The organiser's page still lists the Saudi Cup on 5 and 6 February 2027 and the Kings' Weekend on 18 and 19 December.",
         "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/"
       },
       "origin": "Research snapshot",
@@ -28191,162 +28462,162 @@
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-18T13:00:09+00:00",
+      "checked_at": "2026-12-18T13:31:26+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-18T13:00:09+00:00",
+      "checked_at": "2026-12-18T13:31:26+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-18T13:00:09+00:00",
+      "checked_at": "2026-12-18T13:31:26+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-18T13:00:09+00:00",
+      "checked_at": "2026-12-18T13:31:26+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-18T13:00:09+00:00",
+      "checked_at": "2026-12-18T13:31:26+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-18T13:00:10+00:00",
+      "checked_at": "2026-12-18T13:31:26+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
       "state": "OK \u00b7 6 headlines",
-      "checked_at": "2026-12-18T13:00:12+00:00",
+      "checked_at": "2026-12-18T13:31:28+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
-      "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-18T13:00:14+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-18T13:31:31+00:00",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": "dubai",
       "feed": "news",
-      "state": "OK \u00b7 13 headlines",
-      "checked_at": "2026-12-18T13:00:17+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-18T13:31:33+00:00",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": "national",
       "feed": "news",
       "state": "OK \u00b7 14 headlines",
-      "checked_at": "2026-12-18T13:00:19+00:00",
+      "checked_at": "2026-12-18T13:31:36+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "regional",
       "state": "OK \u00b7 4 headlines",
-      "checked_at": "2026-12-18T13:02:52+00:00",
+      "checked_at": "2026-12-18T13:32:36+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:13+00:00",
+      "checked_at": "2026-12-18T13:32:56+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:13+00:00",
+      "checked_at": "2026-12-18T13:32:56+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:14+00:00",
+      "checked_at": "2026-12-18T13:32:57+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:15+00:00",
+      "checked_at": "2026-12-18T13:32:57+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:15+00:00",
+      "checked_at": "2026-12-18T13:32:57+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:18+00:00",
+      "checked_at": "2026-12-18T13:33:00+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:Dubai Racing Club press releases",
       "state": "Error",
-      "checked_at": "2026-12-18T13:03:19+00:00",
+      "checked_at": "2026-12-18T13:33:00+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:19+00:00",
+      "checked_at": "2026-12-18T13:33:01+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:20+00:00",
+      "checked_at": "2026-12-18T13:33:02+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:20+00:00",
+      "checked_at": "2026-12-18T13:33:02+00:00",
       "error": null
     },
     {
       "race_id": "global",
       "feed": "watch:Japan Racing Association overseas news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-18T13:03:21+00:00",
+      "checked_at": "2026-12-18T13:33:03+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
-      "state": "OK",
-      "checked_at": "2026-12-18T13:03:21+00:00",
-      "error": null
+      "state": "Error",
+      "checked_at": "2026-12-18T13:33:23+00:00",
+      "error": "TimeoutError: The read operation timed out"
     }
   ],
   "config": {
