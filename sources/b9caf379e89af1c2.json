@@ -1,12 +1,14 @@
 {
  "url": "https://www.pegasusworldcup.com/news",
- "fetched": "2026-12-16T11:44:17+00:00",
+ "fetched": "2026-12-18T11:44:41+00:00",
  "check": [
+  "2027",
   "December",
   "Nitrogen",
   "Pegasus",
   "Skippylongstocking",
-  "invit"
+  "invit",
+  "invitation"
  ],
  "http_status": 200,
  "final_url": "https://www.pegasusworldcup.com/news",
@@ -16,6 +18,10 @@
  "words": 2898,
  "content_hash": "37330b72382823df",
  "extracts": [
+  {
+   "term": "2027",
+   "text": "2027 Pegasus World Cup Announces $4.5 Million on the Line for South Florida’s Premier Winter Showcase"
+  },
   {
    "term": "December",
    "text": null
@@ -30,7 +36,7 @@
   },
   {
    "term": "Pegasus",
-   "text": "2027 Pegasus World Cup Announces $4.5 Million on the Line for South Florida’s Premier Winter Showcase"
+   "text": "(same sentence as an earlier extract) 2027 Pegasus World Cup Announces $4.5 Million on the Line for South Florida’s Premier Winter Showcase"
   },
   {
    "term": "Pegasus",
@@ -51,6 +57,14 @@
   {
    "term": "invit",
    "text": "All-Star CastInvited to Pegasus Filly & Mare Turf (G2)"
+  },
+  {
+   "term": "invitation",
+   "text": "(same sentence as an earlier extract) Seven Millionaires Top $1M Pegasus Turf (G1) Invitations"
+  },
+  {
+   "term": "invitation",
+   "text": "Louis cruises to victory in the $1M Pegasus World Cup Turf Invitational (G1)"
   }
  ]
 }

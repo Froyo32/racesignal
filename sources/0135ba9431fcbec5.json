@@ -1,18 +1,32 @@
 {
  "url": "https://www.thejockeyclub.co.uk/aintree/",
- "fetched": "2026-12-16T11:44:15+00:00",
+ "fetched": "2026-12-18T11:44:36+00:00",
  "check": [
+  "Boxing Day",
   "December",
-  "Grand National"
+  "Grand National",
+  "weights"
  ],
  "http_status": 200,
  "final_url": "https://www.thejockeyclub.co.uk/aintree/",
  "ok": true,
  "title": "Aintree Racecourse",
  "published": null,
- "words": 852,
- "content_hash": "d0274bc2280d5e23",
+ "words": 876,
+ "content_hash": "740705da916f1076",
  "extracts": [
+  {
+   "term": "Boxing Day",
+   "text": "William Hill Boxing Day Racing"
+  },
+  {
+   "term": "Boxing Day",
+   "text": "(same sentence as an earlier extract) William Hill Boxing Day Racing"
+  },
+  {
+   "term": "Boxing Day",
+   "text": "(same sentence as an earlier extract) William Hill Boxing Day Racing"
+  },
   {
    "term": "December",
    "text": "Saturday 26 December 2026"
@@ -28,6 +42,10 @@
   {
    "term": "Grand National",
    "text": "(same sentence as an earlier extract) The Randox Grand National"
+  },
+  {
+   "term": "weights",
+   "text": null
   }
  ]
 }

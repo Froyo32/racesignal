@@ -1,10 +1,14 @@
 {
  "url": "https://jcsa.sa/en/venues/our-racecourses-riyadh/",
- "fetched": "2026-12-17T11:43:54+00:00",
+ "fetched": "2026-12-18T11:43:53+00:00",
  "check": [
+  "18",
   "18 December",
   "5 February",
   "6 February",
+  "Custodian",
+  "December",
+  "February",
   "Saudi Cup"
  ],
  "http_status": 200,
@@ -16,6 +20,14 @@
  "content_hash": "e244cd5b6fbef561",
  "extracts": [
   {
+   "term": "18",
+   "text": "Key highlights include the Crown Prince Cup on 27 November 2026, the Kings’ Weekend on 18 and 19 December 2026, the Custodian of the Two Holy Mosques Cup on 8 January 2027, and The Saudi Cup on 5 and 6 February 2027, one of the world’s leading international racing events."
+  },
+  {
+   "term": "18",
+   "text": "Friday, 18th December 2026"
+  },
+  {
    "term": "18 December",
    "text": null
   },
@@ -25,7 +37,27 @@
   },
   {
    "term": "6 February",
-   "text": "Key highlights include the Crown Prince Cup on 27 November 2026, the Kings’ Weekend on 18 and 19 December 2026, the Custodian of the Two Holy Mosques Cup on 8 January 2027, and The Saudi Cup on 5 and 6 February 2027, one of the world’s leading international racing events."
+   "text": "(same sentence as an earlier extract) Key highlights include the Crown Prince Cup on 27 November 2026, the Kings’ Weekend on 18 and 19 December 2026, the Cust"
+  },
+  {
+   "term": "Custodian",
+   "text": "(same sentence as an earlier extract) Key highlights include the Crown Prince Cup on 27 November 2026, the Kings’ Weekend on 18 and 19 December 2026, the Cust"
+  },
+  {
+   "term": "December",
+   "text": "(same sentence as an earlier extract) Key highlights include the Crown Prince Cup on 27 November 2026, the Kings’ Weekend on 18 and 19 December 2026, the Cust"
+  },
+  {
+   "term": "December",
+   "text": "(same sentence as an earlier extract) Friday, 18th December 2026"
+  },
+  {
+   "term": "December",
+   "text": "Saturday, 19th December 2026"
+  },
+  {
+   "term": "February",
+   "text": "(same sentence as an earlier extract) Key highlights include the Crown Prince Cup on 27 November 2026, the Kings’ Weekend on 18 and 19 December 2026, the Cust"
   },
   {
    "term": "Saudi Cup",

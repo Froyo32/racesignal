@@ -283,11 +283,11 @@
     "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
     "publisher": "FCDO",
     "date": "2026-12-15",
-    "evidence": "Official travel advice; page text read on 15, 16 and 17 December, with no change in the level of advice",
+    "evidence": "Official travel advice; page text read on 15, 16, 17 and 18 December, with no change in the level of advice",
     "check": {
       "result": "confirmed",
-      "date": "2026-12-17",
-      "note": "Read again on 17 December: the airport, Kingdom Tower and landmark warnings from the 15 December revision are in place, and no later update is recorded.",
+      "date": "2026-12-18",
+      "note": "Read again on 18 December: the airport, Kingdom Tower and landmark warnings are in place, and the official feed still shows 15 December as the latest update.",
       "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
     }
   },
@@ -344,8 +344,8 @@
     "evidence": "Official organiser; checked date",
     "check": {
       "result": "confirmed",
-      "date": "2026-12-17",
-      "note": "The organiser's page still lists the Saudi Cup on 5 and 6 February 2027 and racing on 18 and 19 December.",
+      "date": "2026-12-18",
+      "note": "The organiser's page still lists the Saudi Cup on 5 and 6 February 2027 and the Kings' Weekend on 18 and 19 December.",
       "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/"
     }
   },
@@ -1356,7 +1356,7 @@
     "priority": "Review",
     "title": "Two ballistic missiles aimed at eastern Saudi Arabia intercepted on 17 December",
     "fact": "The coalition said its air defences destroyed two Houthi ballistic missiles fired towards the kingdom's Eastern region on 17 December. The Energy Ministry said an attack on a power station in Jazan, in the south, on 16 December caused no casualties.",
-    "implication": "The attacks are reaching beyond the capital to the east and south, so Dammam is not a safe assumption as a fallback airport for Riyadh travel.",
+    "implication": "The attacks are reaching beyond the capital to the east and south, so Dammam is not a safe assumption as a fallback airport for Riyadh travel. Two drones were also aimed at the Riyadh region later the same day.",
     "source": "https://tribune.com.pk/story/2646003/saudi-led-coalition-air-defences-destroy-two-houthi-ballistic-missiles-launched-towards-east",
     "publisher": "The Express Tribune",
     "date": "2026-12-17",
@@ -1439,5 +1439,83 @@
     "publisher": "The Jockey Club",
     "date": "2026-11-26",
     "evidence": "Organiser press release; the Becher Chase result is from a second Jockey Club release (https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/12/montregard-chasing-huge-bonus-after-victory-over-the-grand-national-fences-in-todays-william-hill-half-a-mill-becher-chase/); the announcement date is confirmed by https://www.gambling.com/uk/news/william-hill-brings-back-500-000-grand-national-bonus-for-a-second-season"
+  },
+  {
+    "id": "sa-riyadh-1217",
+    "race_id": "saudi",
+    "category": "Security",
+    "priority": "Review",
+    "title": "Two drones heading for the Riyadh region shot down on 17 December",
+    "fact": "The Saudi-led coalition said on the evening of 17 December that its air defences had destroyed two Houthi drones launched towards the Riyadh region. Its statement mentioned no casualties or damage.",
+    "implication": "It came hours after two ballistic missiles were aimed at the east of the country, so coalition statements have now reported attacks aimed at the capital or its region on every day from 11 to 17 December.",
+    "source": "https://english.news.cn/20261218/3ec334f9b9674d60a55926c7506b2fe4/c.html",
+    "publisher": "Xinhua",
+    "date": "2026-12-18",
+    "evidence": "State news agency report of a coalition statement, dated 18 December for an attack on 17 December; matched by Middle East Eye (https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-0)"
+  },
+  {
+    "id": "sa-kings-1217",
+    "race_id": "saudi",
+    "category": "Race operations",
+    "priority": "Info",
+    "title": "Ortiz and Murphy named for Riyadh's Kings' Weekend",
+    "fact": "Turf Diario's preview of the 18 and 19 December meeting at King Abdulaziz Racecourse has Jose Ortiz riding on both days and Oisin Murphy in the King Saud Cup on 19 December and in the King Faisal Cup. It gives no mount for Murphy on 18 December. The unbeaten Saudi Derby winner Al Haram heads a field of 14 for the King Saud Cup over 2000 metres on 19 December.",
+    "implication": "Two of the best-known riders based in the US and Britain are booked at the Saudi Cup venue while attacks on the capital continue. Whether both ride, and whether the two cards run on time, is the nearest test of how the racecourse copes.",
+    "source": "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en",
+    "publisher": "Turf Diario",
+    "date": "2026-12-17",
+    "evidence": "Racing press preview; the organiser lists racing on both days (https://jcsa.sa/en/venues/our-racecourses-riyadh/)"
+  },
+  {
+    "id": "sa-puma-1214",
+    "race_id": "saudi",
+    "category": "Field",
+    "priority": "Review",
+    "title": "The Puma back at work, with Riyadh reported as his main target",
+    "fact": "Venezuelan daily Meridiano reported on 14 December that The Puma, runner-up in the Breeders' Cup Classic, worked half a mile in 49.99 seconds at Gulfstream Park under Javier Castellano. It says his camp treats the Saudi Cup as the priority and the Pegasus World Cup as the fallback. Daily Racing Form's Spanish edition, a day later, still listed both races without a preference.",
+    "implication": "If it holds, two leading American dirt horses lean towards Riyadh and not Florida, which helps the Saudi Cup field and weakens the Pegasus. The race choice has not been announced.",
+    "source": "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100",
+    "publisher": "Meridiano",
+    "date": "2026-12-14",
+    "evidence": "General press report without a direct quote on the preference; Daily Racing Form's Spanish edition (https://drfenespanol.com/the-puma-y-napoleon-solo-con-objetivos-proximos-similares/) confirms the work but not the preference"
+  },
+  {
+    "id": "du-festive-1217",
+    "race_id": "dubai",
+    "category": "Field",
+    "priority": "Info",
+    "title": "Nine countries represented on the Festive Friday card at Meydan",
+    "fact": "Gulf Today reports that horses from nine countries are due to run at Meydan on 18 December. Imperial Emperor, the defending champion, makes his seasonal debut in the Al Maktoum Mile, one of five runners in the race for Bhupat Seemar. The Entisar, over 1900 metres, is described as an early pointer to the Dubai World Cup.",
+    "implication": "International stables are still racing in Dubai during the regional conflict, and the card gives the first look at some local World Cup hopes.",
+    "source": "https://www.gulftoday.ae/sport/2026/12/17/strong-international-field-assembles-for-festive-friday-card-at-meydan-racecourse",
+    "publisher": "Gulf Today",
+    "date": "2026-12-17",
+    "evidence": "Newspaper preview of the racecard"
+  },
+  {
+    "id": "gn-odds-1217",
+    "race_id": "national",
+    "category": "Field",
+    "priority": "Info",
+    "title": "I Am Maximus 8/1 favourite for the Grand National",
+    "fact": "GrandNational.org.uk's table, updated on 17 December, has I Am Maximus at 8/1, Soldier In Milan at 12/1 and Iroko and Jordans at 16/1. Becher Chase winner Montregard is one of four horses at 20/1. The site does not name a bookmaker.",
+    "implication": "The treble story is also the market leader. He was 12/1 in April and 9/1 with bet365 in November, though those prices came from other sources.",
+    "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+    "publisher": "GrandNational.org.uk",
+    "date": "2026-12-17",
+    "evidence": "Betting information site; the table states its update date"
+  },
+  {
+    "id": "gn-maximus-plan-1208",
+    "race_id": "national",
+    "category": "Field",
+    "priority": "Review",
+    "title": "I Am Maximus beaten on his return, with Aintree still the aim",
+    "fact": "The Racing Post reported on 8 December that I Am Maximus finished last in the John Durkan Memorial Punchestown Chase. It quotes Willie Mullins describing a likely route through the Savills Chase and the Bobbyjo Chase, then back to the Grand National.",
+    "implication": "Aintree remains the aim. The Savills Chase on 28 December is the next possible check on the treble, if he runs, and the Bobbyjo follows.",
+    "source": "https://www.racingpost.com/news/people/trainers/gaelic-warrior-kitzbuhel-lossiemouth-where-willie-mullins-stars-now-stand-and-their-likely-routes-to-the-cheltenham-festival-aqQCt6C9nrUW/",
+    "publisher": "Racing Post",
+    "date": "2026-12-08",
+    "evidence": "Racing press report quoting the trainer; the quote appears to predate the John Durkan, and a stable tour of 17 November gives the same route (https://www.racinginsider.com/racing-news/willie-mullins-stable-tour-2026-27-20261117-0002/)"
   }
 ]
