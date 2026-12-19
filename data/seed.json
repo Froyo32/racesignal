@@ -283,11 +283,11 @@
     "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
     "publisher": "FCDO",
     "date": "2026-12-15",
-    "evidence": "Official travel advice; page text read on 15, 16, 17 and 18 December, with no change in the level of advice",
+    "evidence": "Official travel advice; page text read on 15, 16, 17, 18 and 19 December, with no change in the level of advice",
     "check": {
       "result": "confirmed",
-      "date": "2026-12-18",
-      "note": "Read again on 18 December: the airport, Kingdom Tower and landmark warnings are in place, and the official feed still shows 15 December as the latest update.",
+      "date": "2026-12-19",
+      "note": "Read again on 19 December: the airport, Kingdom Tower and landmark warnings are in place, and the official feed still shows 15 December as the latest update.",
       "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
     }
   },
@@ -535,7 +535,7 @@
     "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
     "publisher": "FCDO",
     "date": "2026-11-18",
-    "evidence": "Official travel advice; page read again on 17 December with no advice against travel found and no update since 18 November"
+    "evidence": "Official travel advice; page read again on 19 December with no advice against travel found and no update since 18 November"
   },
   {
     "id": "du-flights",
@@ -1490,7 +1490,13 @@
     "source": "https://www.gulftoday.ae/sport/2026/12/17/strong-international-field-assembles-for-festive-friday-card-at-meydan-racecourse",
     "publisher": "Gulf Today",
     "date": "2026-12-17",
-    "evidence": "Newspaper preview of the racecard"
+    "evidence": "Newspaper preview of the racecard",
+    "check": {
+      "result": "confirmed",
+      "date": "2026-12-19",
+      "note": "The card ran on 18 December; Imperial Emperor was second in the Al Maktoum Mile.",
+      "source": "https://www.thoroughbreddailynews.com/al-zanati-loughnane-in-dubai-world-cup-contention-after-explosive-victory/"
+    }
   },
   {
     "id": "gn-odds-1217",
@@ -1517,5 +1523,70 @@
     "publisher": "Racing Post",
     "date": "2026-12-08",
     "evidence": "Racing press report quoting the trainer; the quote appears to predate the John Durkan, and a stable tour of 17 November gives the same route (https://www.racinginsider.com/racing-news/willie-mullins-stable-tour-2026-27-20261117-0002/)"
+  },
+  {
+    "id": "sa-energy-1218",
+    "race_id": "saudi",
+    "category": "Security",
+    "priority": "Critical",
+    "title": "Houthis claim strikes on Riyadh energy sites; Saudi side confirms only Jazan",
+    "fact": "The Houthis said on 18 December that they had attacked two refineries and two power stations in Riyadh and Jazan, and a gas facility in the Eastern Province. The coalition confirmed an attack on an electricity distribution station in Jazan, in the south. The fire there was brought under control, nobody was hurt and power was restored.",
+    "implication": "Riyadh's power and fuel supply is now a claimed target, which matters for a live broadcast as well as for travel. No Saudi confirmation of a hit in the capital on 18 December was found, so the Riyadh part is a claim and does not move a rating.",
+    "source": "https://www.yahoo.com/news/world/articles/yemens-houthis-targeted-energy-facilities-191539071.html",
+    "publisher": "Reuters via Yahoo News",
+    "date": "2026-12-18",
+    "evidence": "Wire report of a Houthi claim and a coalition statement; the Jazan attack is confirmed by the Energy Ministry in the Saudi Gazette (https://saudigazette.com.sa/article/667073/saudi-arabia/houthis-attack-second-power-station-in-jazan), which says it was the second power site hit there in two days"
+  },
+  {
+    "id": "du-tankers-1216",
+    "race_id": "dubai",
+    "category": "Security",
+    "priority": "Review",
+    "title": "Tanker attacks reach a wartime high, including off Fujairah",
+    "fact": "Riviera reports that attacks on ships in the Gulf reached their highest level since the war began, with more than a dozen vessels struck between 13 and 16 December. The tanker Ocean Loyalty was reportedly hit by four drones while anchored off Fujairah on 16 December. A separate report citing Marisks puts the ships about 12 nautical miles offshore and says one crew member was injured.",
+    "implication": "The threat at sea near the UAE has grown since early December. These were ships at anchor, not Dubai or its airports, and UK advice for the UAE has not been updated since 18 November, so the rating holds.",
+    "source": "https://www.rivieramm.com/news-content-hub/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf-90907",
+    "publisher": "Riviera Maritime Media",
+    "date": "2026-12-17",
+    "evidence": "Maritime trade press; the Marisks account is in Daily Ittehad (https://dailyittehad.com.pk/news/2026/12/17/drones-attack-three-tankers-near-uaes-fujairah-port), and Reuters' count of eight tankers in 24 hours is in The Defense Post (https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/)"
+  },
+  {
+    "id": "du-alzanati-1218",
+    "race_id": "dubai",
+    "category": "Field",
+    "priority": "Review",
+    "title": "Al Zanati wins on dirt debut and enters the World Cup picture",
+    "fact": "Charlie Appleby's Al Zanati won the Listed Entisar at Meydan on 18 December by 11 3/4 lengths under Billy Loughnane, his first start on dirt. Hypnus led throughout to win the Group 2 Al Maktoum Mile, with 2025 winner Imperial Emperor three lengths back in second.",
+    "implication": "The race over 1900 metres is an early guide to the World Cup, and Godolphin now has a possible home contender. The report calls him one to watch; no World Cup target was announced. Festive Friday ran with no disruption reported.",
+    "source": "https://www.thoroughbreddailynews.com/al-zanati-loughnane-in-dubai-world-cup-contention-after-explosive-victory/",
+    "publisher": "Thoroughbred Daily News",
+    "date": "2026-12-18",
+    "evidence": "Racing press report of the results; both results are confirmed by the state news agency WAM (https://www.wam.ae/en/article/17kzo1d-hypnus-wins-maktoum-mile-festive-friday-meydan)"
+  },
+  {
+    "id": "peg-tracker-1217",
+    "race_id": "pegasus",
+    "category": "Field",
+    "priority": "Info",
+    "title": "Skippylongstocking reported to go straight to the Pegasus",
+    "fact": "In The Money's stakes tracker lists Skippylongstocking as out of the Harlan's Holiday on 26 December and aimed straight at the Pegasus. It lists Forged Steel as aimed at the Pegasus too, and says the Dubai World Cup is still the main target for Leading Change, who is only possible for Florida.",
+    "implication": "The defending champion would arrive at Gulfstream without a run since August. Leading Change's Harlan's Holiday nomination should not be read as a Pegasus commitment.",
+    "source": "https://inthemoneypodcast.com/stakes-tracker/",
+    "publisher": "In The Money",
+    "date": "2026-12-17",
+    "evidence": "Racing site's compiled tracker, marked as updated on 8 December with page data showing a change on 17 December; the Leading Change line cites Daily Racing Form of 30 November, not opened here. Horse Racing Nation's user-submitted tracker still lists Skippylongstocking as probable for the Harlan's Holiday, so the skip is reported, not confirmed"
+  },
+  {
+    "id": "gn-savills-1217",
+    "race_id": "national",
+    "category": "Field",
+    "priority": "Info",
+    "title": "I Am Maximus holds a Savills Chase entry",
+    "fact": "William Hill's preview of 17 December lists I Am Maximus among the early entries for the Savills Chase at Leopardstown on 28 December, alongside Gaelic Warrior, Fact To File and Final Demand. He was second in the race in 2025.",
+    "implication": "The entry fits the route his trainer described. An entry is not a declaration, so whether he runs is still open.",
+    "source": "https://news.williamhill.com/horse-racing/how-to-bet-on-the-2026-savills-chase/",
+    "publisher": "William Hill News",
+    "date": "2026-12-17",
+    "evidence": "Bookmaker's editorial preview; the entry is also reported by Racing Insider on 9 December (https://www.racinginsider.com/irish-racing/leopardstown-christmas-festival/savills-chase-2026-odds-and-entries-20261209-0004/)"
   }
 ]
