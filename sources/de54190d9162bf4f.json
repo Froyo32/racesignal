@@ -1,9 +1,14 @@
 {
  "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
- "fetched": "2026-12-20T11:50:10+00:00",
+ "fetched": "2026-12-20T13:22:46+00:00",
  "check": [
   "Jeddah",
+  "airport",
+  "casualties",
+  "damage",
+  "fire",
   "hours after",
+  "injur",
   "ports"
  ],
  "http_status": 200,
@@ -23,8 +28,28 @@
    "text": "“The Khazeen gas company in Jeddah was attacked by a drone launched by the Houthi terrorist militia."
   },
   {
+   "term": "airport",
+   "text": "They also have launched regular strikes on Saudi tankers, energy facilities and airports and have hit skyscrapers in the capital, Riyadh."
+  },
+  {
+   "term": "casualties",
+   "text": null
+  },
+  {
+   "term": "damage",
+   "text": "Damage to the facade of Kingdom Tower after a Houthi attack in Riyadh, Saudi Arabia, on December 9, 2026 [Reuters]"
+  },
+  {
+   "term": "fire",
+   "text": "On Friday, Saudi Arabia said a Houthi attack ⁠on an electricity distribution station in Jazan province, which sits on Yemen’s northwestern border, caused a fire and briefly disrupted power supplies."
+  },
+  {
    "term": "hours after",
    "text": "The attack on Sunday came hours after the Iran-aligned Houthis warned they would target Saudi Red Sea ports in response to coalition strikes on Ras Isa port, the main entry point for fuel into Houthi-controlled areas of Yemen."
+  },
+  {
+   "term": "injur",
+   "text": "Taiz’s Siege Affairs Office separately reported four civilians, including children, were killed and seven injured by Houthi shelling and sniping in villages near Jabal Sabr mountain and some neighbourhoods of Taiz."
   },
   {
    "term": "ports",
@@ -32,7 +57,7 @@
   },
   {
    "term": "ports",
-   "text": "They also have launched regular strikes on Saudi tankers, energy facilities and airports and have hit skyscrapers in the capital, Riyadh."
+   "text": "(same sentence as an earlier extract) They also have launched regular strikes on Saudi tankers, energy facilities and airports and have hit skyscrapers in the"
   }
  ]
 }

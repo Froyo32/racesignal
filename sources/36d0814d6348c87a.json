@@ -1,10 +1,14 @@
 {
  "url": "https://tribune.com.pk/story/2646500/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region",
- "fetched": "2026-12-20T11:44:39+00:00",
+ "fetched": "2026-12-20T13:22:50+00:00",
  "check": [
   "Jeddah",
   "Saturday",
-  "cruise missile"
+  "casualties",
+  "cruise missile",
+  "damage",
+  "details",
+  "injur"
  ],
  "http_status": 200,
  "final_url": "https://tribune.com.pk/story/2646500/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region",
@@ -12,7 +16,7 @@
  "title": "Saudi-led coalition intercepts Houthi cruise missile, drone targeting Riyadh region | The Express Tribune",
  "published": "2026-12-20T08:47:00+00:00",
  "words": 1247,
- "content_hash": "5658d8afb0e44352",
+ "content_hash": "28ac3cbbc9de0752",
  "extracts": [
   {
    "term": "Jeddah",
@@ -37,6 +41,18 @@
   {
    "term": "Saturday",
    "text": "Earlier, the Saudi-led coalition in Yemen said on Saturday that it had targeted vital Houthi resources at the western Port of Ras Isa and taken action against three vessels accused of smuggling supplies to the group."
+  },
+  {
+   "term": "casualties",
+   "text": "The coalition did not provide details on possible casualties or the extent of the damage."
+  },
+  {
+   "term": "casualties",
+   "text": "The statements did not give further details on possible casualties or damage."
+  },
+  {
+   "term": "casualties",
+   "text": "The spokesperson did not identify the three vessels, specify the nature of the action taken against them, or give details on possible casualties or damage."
   },
   {
    "term": "cruise missile",

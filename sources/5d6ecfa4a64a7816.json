@@ -1,9 +1,15 @@
 {
  "url": "https://saudigazette.com.sa/article/667094/saudi-arabia/saudi-air-defenses-intercept-houthi-missile-and-drone-launched-toward-riyadh",
- "fetched": "2026-12-20T11:53:20+00:00",
+ "fetched": "2026-12-20T13:22:48+00:00",
  "check": [
+  "Maliki",
   "Riyadh region",
-  "cruise missile"
+  "Saturday",
+  "Sunday",
+  "casualties",
+  "cruise missile",
+  "damage",
+  "said"
  ],
  "http_status": 200,
  "final_url": "https://saudigazette.com.sa/article/667094/saudi-arabia/saudi-air-defenses-intercept-houthi-missile-and-drone-launched-toward-riyadh",
@@ -14,12 +20,36 @@
  "content_hash": "0ec3cfe7b9f6aa8e",
  "extracts": [
   {
+   "term": "Maliki",
+   "text": "Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen."
+  },
+  {
    "term": "Riyadh region",
    "text": "RIYADH — Saudi air defenses intercepted and destroyed a cruise missile and a drone launched by the terrorist Houthi militia toward the Riyadh region."
   },
   {
+   "term": "Saturday",
+   "text": null
+  },
+  {
+   "term": "Sunday",
+   "text": null
+  },
+  {
+   "term": "casualties",
+   "text": null
+  },
+  {
    "term": "cruise missile",
    "text": "(same sentence as an earlier extract) RIYADH — Saudi air defenses intercepted and destroyed a cruise missile and a drone launched by the terrorist Houthi mili"
+  },
+  {
+   "term": "damage",
+   "text": null
+  },
+  {
+   "term": "said",
+   "text": null
   }
  ]
 }
