@@ -398,5 +398,52 @@
    "No rating or forecast changes; risk scores identical on both versions (hkir 24, pegasus 30, saudi 98, cheltenham 42, dubai 53, national 39). Forecasts, outcomes, racecards, the track record, snapshots and notes untouched.",
    "Direct page reading was not available in this run; every page was read through the fetcher or the review's saved extracts."
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "branch": "review/2026-12-20",
+  "verdict": "approved with changes",
+  "checked": 19,
+  "fetched_by_audit": [
+   "https://www.turfdiario.com/post/al-haram-returned-in-full-force-and-set-his-saudi-cup-dream-in-motion?lang=en",
+   "https://www.turfdiario.com/post/al-haram-won-by-demolition-again-and-is-already-striking-fear-ahead-of-the-saudi-cup?lang=en",
+   "https://www.arabnews.pk/sport/king-saud-cup-to-feature-unbeaten-al-haram-3010424",
+   "https://www.arabnews.pk/saudi-arabia/houthi-drone-attacks-jeddah-gas-company-3010538",
+   "https://www.yahoo.com/news/world/articles/saudi-led-coalition-says-houthi-070023720.html",
+   "https://www.jpost.com/middle-east/article-918747",
+   "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+   "https://saudigazette.com.sa/article/667094/saudi-arabia/saudi-air-defenses-intercept-houthi-missile-and-drone-launched-toward-riyadh",
+   "https://tribune.com.pk/story/2646500/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region",
+   "https://www.americasbestracing.net/the-sport/2023-longshot-art-collector-dominates-pegasus-world-cup-atones-time-finally-comes-turf",
+   "https://en.wikipedia.org/wiki/Pegasus_World_Cup",
+   "https://en.wikipedia.org/wiki/Art_Collector_(horse)",
+   "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5354685-%D8%A7%D9%84%D8%B3%D8%A7%D8%B7%D9%8A-%D9%88%D8%A5%D9%83%D8%B3%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D8%B3%D8%AA%D8%A7%D8%B1-%D8%A3%D9%88%D9%81-%D9%88%D9%86%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85-%D9%8A%D8%AA%D9%82%D8%A7%D8%B3%D9%85%D9%88%D9%86-%D9%83%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
+   "https://sabq.org/article/wroji21",
+   "https://www.cityam.com/kitzbuhel-king-george-bid-depends-on-heavens-above/",
+   "https://www.gov.uk/foreign-travel-advice/saudi-arabia.atom",
+   "https://www.gov.uk/foreign-travel-advice/united-arab-emirates.atom",
+   "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+   "https://www.gulfstreampark.com/news/art-collector-feeling-good-about-himself-after-g1-pegasus-win/",
+   "https://pastthewire.com/art-collector-adds-masterpiece-with-g1-pegasus/",
+   "https://ca.news.yahoo.com/art-collector-rolls-pegasus-world-231826422.html",
+   "https://www.americasbestracing.net/races/2023-pegasus-world-cup-invitational-s-presented-baccarat?replay=1",
+   "https://www.news.cn/gangao/20251214/8213681e38cc425ea24f9797a3891fe5/c.html",
+   "https://www.sportinglife.com/racing/news/hong-kong-international-races-review/229232",
+   "https://focusgn.com/asia-pacific/hkjc-sets-new-commingling-turnover-record-at-2026-hong-kong-international-races",
+   "https://www.arabnews.pk/sport/crown-prince-cup-lures-star-international-jockeys-to-king-abdulaziz-racecourse-3008238",
+   "https://www.turfdiario.com/post/mickael-barzalona-sweeps-international-jockeys-challenge-in-riyadh?lang=en"
+  ],
+  "issues": [
+   "Jeddah drone strike (Reuters via jpost.com, 20 December): the strike, the coalition statement, the missing Houthi claim and the port threat are confirmed. 'No casualties or damage were reported' read as an all-clear; the Express Tribune says the coalition gave no details of either. Reworded. 'The main Saudi alternative to Riyadh' had no source, so Jeddah's airport is now called a possible fallback.",
+   "Lead story (aawsat.com, 19 December): both race days, the Murphy and Ortiz winners and Al Haram's King Saud Cup are confirmed. 'The clearest sign so far' was removed: Arab News reported on 27 November that Oisin Murphy, Silvestre de Sousa and Pierre-Charles Boudot were booked at the same course for the Crown Prince Cup, after attacks on Riyadh had begun.",
+   "Lead story choice: recent, verified and matched to sa-kings-result-1219. The Jeddah strike is a close alternative, but it moved no rating, no airport effect was found, and it is described in the lead's own text, so the choice stands.",
+   "Kings' Weekend seed item (sabq.org): 8.3 million riyals is the total prize money for the meeting, not a figure for the ten feature races; reworded. Al Haram's five earlier wins were not in the cited pages and are now sourced to Arab News (18 December).",
+   "Savills Chase (cityam.com, 17 December): the assistant trainer's quote opens with 'I think', so the seed item and change log now state an expectation.",
+   "2023 Pegasus World Cup date (americasbestracing.net/node/55062): the saved extract cuts off after 'Jan.', the same fault as the 2024 date on 19 December. The AP report on Yahoo shows 28 January 2023 and is now the date source.",
+   "2025 Hong Kong turnover (thestandard.com.hk): the page says 'over HK$1.66 billion', so the archived 1,660 million is a rounded figure, as its note says. The 13,300 visitors are also confirmed by Xinhua. Total 2025 attendance is still missing.",
+   "For the next review: Turf Diario (20 December) gives Al Haram's King Saud Cup margin as seven lengths and repeats the 6 February target. Houthi claims of hits on three Jazan power stations (Reuters, 19 December) remain unconfirmed by Saudi Arabia and were rightly left out.",
+   "Confirmed without change: the 19 December cruise missile and drone aimed at the Riyadh region; Al Haram's defeat of Obliteration and the 8 January qualifier; FCDO feeds showing 15 December for Saudi Arabia and 18 November for the UAE, read again at 13:23 UTC; the Pegasus date of 30 January 2027; the Grand National price table still dated 17 December.",
+   "No rating or probability changes; risk scores identical on both versions (hkir 24, pegasus 30, saudi 98, cheltenham 42, dubai 53, national 39). The only forecast edit links an existing driver of the Saudi Cup forecast to new evidence, with its effect unchanged. No new market quotes, racecards or outcomes; snapshots and notes untouched."
+  ]
  }
 ]
