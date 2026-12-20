@@ -283,11 +283,11 @@
     "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
     "publisher": "FCDO",
     "date": "2026-12-15",
-    "evidence": "Official travel advice; page text read on 15, 16, 17, 18 and 19 December, with no change in the level of advice",
+    "evidence": "Official travel advice; page text read on 15, 16, 17, 18, 19 and 20 December, with no change in the level of advice",
     "check": {
       "result": "confirmed",
-      "date": "2026-12-19",
-      "note": "Read again on 19 December: the airport, Kingdom Tower and landmark warnings are in place, and the official feed still shows 15 December as the latest update.",
+      "date": "2026-12-20",
+      "note": "Read again on 20 December: the airport, Kingdom Tower and heightened-threat warnings are in place, and the official feed still shows 15 December as the latest update.",
       "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
     }
   },
@@ -1269,7 +1269,13 @@
     "source": "https://sports.yahoo.com/horse-racing/articles/jose-ortiz-scheduled-ride-saudi-212922552.html",
     "publisher": "Paulick Report (via Yahoo Sports)",
     "date": "2026-12-15",
-    "evidence": "Racing press report citing the Jockey Club of Saudi Arabia; the organiser lists racing on 18 and 19 December (https://jcsa.sa/en/)"
+    "evidence": "Racing press report citing the Jockey Club of Saudi Arabia; the organiser lists racing on 18 and 19 December (https://jcsa.sa/en/)",
+    "check": {
+      "result": "confirmed",
+      "date": "2026-12-20",
+      "note": "Ortiz rode in Riyadh and won the King Fahd Cup on 19 December for Prince Faisal bin Khalid. The number of rides he took was not checked.",
+      "source": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5354685-%D8%A7%D9%84%D8%B3%D8%A7%D8%B7%D9%8A-%D9%88%D8%A5%D9%83%D8%B3%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D8%B3%D8%AA%D8%A7%D8%B1-%D8%A3%D9%88%D9%81-%D9%88%D9%86%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85-%D9%8A%D8%AA%D9%82%D8%A7%D8%B3%D9%85%D9%88%D9%86-%D9%83%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
+    }
   },
   {
     "id": "sa-viking-1213",
@@ -1464,7 +1470,13 @@
     "source": "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en",
     "publisher": "Turf Diario",
     "date": "2026-12-17",
-    "evidence": "Racing press preview; the organiser lists racing on both days (https://jcsa.sa/en/venues/our-racecourses-riyadh/)"
+    "evidence": "Racing press preview; the organiser lists racing on both days (https://jcsa.sa/en/venues/our-racecourses-riyadh/)",
+    "check": {
+      "result": "confirmed",
+      "date": "2026-12-20",
+      "note": "Both days were run. Murphy and Ortiz each rode a winner on 19 December, and Al Haram won the King Saud Cup.",
+      "source": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5354685-%D8%A7%D9%84%D8%B3%D8%A7%D8%B7%D9%8A-%D9%88%D8%A5%D9%83%D8%B3%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D8%B3%D8%AA%D8%A7%D8%B1-%D8%A3%D9%88%D9%81-%D9%88%D9%86%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85-%D9%8A%D8%AA%D9%82%D8%A7%D8%B3%D9%85%D9%88%D9%86-%D9%83%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
+    }
   },
   {
     "id": "sa-puma-1214",
@@ -1588,5 +1600,70 @@
     "publisher": "William Hill News",
     "date": "2026-12-17",
     "evidence": "Bookmaker's editorial preview; the entry is also reported by Racing Insider on 9 December (https://www.racinginsider.com/irish-racing/leopardstown-christmas-festival/savills-chase-2026-odds-and-entries-20261209-0004/)"
+  },
+  {
+    "id": "sa-kings-result-1219",
+    "race_id": "saudi",
+    "category": "Race operations",
+    "priority": "Critical",
+    "title": "Riyadh's Kings' Weekend is completed, with wins for Murphy and Ortiz",
+    "fact": "Both days of the 18 and 19 December meeting at King Abdulaziz Racecourse were run, with ten feature titles and total prize money of 8.3 million riyals. On the second day Oisin Murphy won the King Faisal Cup on Star of Wonder and Jose Ortiz the King Fahd Cup on Excited Lady. Al Haram, unbeaten in five earlier starts, won the 2000-metre King Saud Cup under Ricardo Ferreira for trainer Abdullah Alsidrani.",
+    "implication": "Two leading overseas-based riders travelled and rode at the Saudi Cup venue during the attacks. That helps the organiser's case, but riders flying in for a short visit is an easier decision than shipping horses, so it does not yet show that overseas stables will come.",
+    "source": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5354685-%D8%A7%D9%84%D8%B3%D8%A7%D8%B7%D9%8A-%D9%88%D8%A5%D9%83%D8%B3%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D8%B3%D8%AA%D8%A7%D8%B1-%D8%A3%D9%88%D9%81-%D9%88%D9%86%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85-%D9%8A%D8%AA%D9%82%D8%A7%D8%B3%D9%85%D9%88%D9%86-%D9%83%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
+    "publisher": "Asharq Al-Awsat",
+    "date": "2026-12-19",
+    "evidence": "Newspaper report in Arabic naming winners, trainers and jockeys for the second day; completion of both days and the prize money are from Sabq (https://sabq.org/article/wroji21), and Al Haram's five earlier wins from Arab News (https://www.arabnews.pk/sport/king-saud-cup-to-feature-unbeaten-al-haram-3010424). Neither report mentions an interruption, a crowd figure or the conflict"
+  },
+  {
+    "id": "sa-jeddah-1220",
+    "race_id": "saudi",
+    "category": "Security",
+    "priority": "Critical",
+    "title": "Houthi drone hits a gas company in Jeddah, coalition says",
+    "fact": "The Saudi-led coalition said on 20 December that a Houthi drone had struck the Khazeen liquefied petroleum gas company in Jeddah. The reports checked gave no details of casualties or damage, and the Houthis had not claimed it when they were published. A day earlier the group had threatened Saudi Arabia's Red Sea ports and told workers and ships to leave.",
+    "implication": "Jeddah's airport is a possible fallback if Riyadh's is restricted. If it were drawn in, that route for horses, riders and crews would weaken too. No effect on flights has been reported.",
+    "source": "https://www.jpost.com/middle-east/article-918747",
+    "publisher": "Reuters via The Jerusalem Post",
+    "date": "2026-12-20",
+    "evidence": "Wire report of a coalition statement; matched by Al Jazeera (https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility). The port threat is from Reuters in the Irish Times (https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/)"
+  },
+  {
+    "id": "sa-riyadh-1219",
+    "race_id": "saudi",
+    "category": "Security",
+    "priority": "Review",
+    "title": "Cruise missile and drone aimed at the Riyadh region shot down on 19 December",
+    "fact": "The coalition said on 19 December, the second day of Riyadh's Kings' Weekend, that it had destroyed a cruise missile and a drone launched towards the Riyadh region. It gave no details of casualties or damage.",
+    "implication": "Racing and attacks on the capital's region now happen on the same day, so organisers need a tested plan for holding racegoers, riders and horses safely during an alert.",
+    "source": "https://tribune.com.pk/story/2646500/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region",
+    "publisher": "The Express Tribune",
+    "date": "2026-12-20",
+    "evidence": "Press report of a coalition statement made on 19 December; the timing relative to the racing is not stated. Matched by the Saudi Gazette (https://saudigazette.com.sa/article/667094/saudi-arabia/saudi-air-defenses-intercept-houthi-missile-and-drone-launched-toward-riyadh)"
+  },
+  {
+    "id": "sa-alharam-1128",
+    "race_id": "saudi",
+    "category": "Field",
+    "priority": "Info",
+    "title": "Unbeaten Saudi Derby winner Al Haram is being prepared for the Saudi Cup",
+    "fact": "Turf Diario reported on 28 November that Al Haram's winning return was the first step in his preparation for the Saudi Cup on 6 February. It names the Custodian of the Two Holy Mosques Cup on 8 January as a qualifier but does not say he will run in it. He beat the American runner Obliteration in the Saudi Derby in February 2026.",
+    "implication": "He gives the race a strong local contender whatever overseas stables decide, which matters most if the field ends up largely Saudi and Middle Eastern.",
+    "source": "https://www.turfdiario.com/post/al-haram-returned-in-full-force-and-set-his-saudi-cup-dream-in-motion?lang=en",
+    "publisher": "Turf Diario",
+    "date": "2026-11-28",
+    "evidence": "Racing press report; the target is the writer's statement, with no direct quote from the owner or trainer. Turf Diario repeated the 6 February target on 20 December, after the King Saud Cup (https://www.turfdiario.com/post/al-haram-won-by-demolition-again-and-is-already-striking-fear-ahead-of-the-saudi-cup?lang=en)"
+  },
+  {
+    "id": "ch-savills-casey-1217",
+    "race_id": "cheltenham",
+    "category": "Field",
+    "priority": "Review",
+    "title": "Mullins team expects Final Demand, Fact To File and Gaelic Warrior at Leopardstown",
+    "fact": "David Casey, assistant to Willie Mullins, said he thinks Final Demand and Fact To File, first and second in the John Durkan, will definitely line up in the Savills Chase on 28 December. The same report has Gaelic Warrior heading to Leopardstown too. Kitzbuhel's run in the King George on 26 December depends on the ground at Kempton.",
+    "implication": "Three leading Gold Cup contenders in one race would make the Savills Chase the strongest pointer before the Festival.",
+    "source": "https://www.cityam.com/kitzbuhel-king-george-bid-depends-on-heavens-above/",
+    "publisher": "City AM",
+    "date": "2026-12-17",
+    "evidence": "Newspaper report quoting the assistant trainer; final declarations have not been published"
   }
 ]

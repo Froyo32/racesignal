@@ -1,10 +1,13 @@
 {
  "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
- "fetched": "2026-12-19T13:28:37+00:00",
+ "fetched": "2026-12-20T13:23:37+00:00",
  "check": [
+  "10km",
   "15 December",
   "18 November",
+  "Al Ula",
   "December",
+  "FCDO",
   "Jeddah",
   "King Khalid",
   "Kingdom Tower",
@@ -20,11 +23,14 @@
   "airspace",
   "all but essential",
   "all but essential travel",
+  "essential travel",
+  "except",
   "landmark",
   "landmarks",
   "latest update",
   "missile",
   "regional tensions",
+  "rest of Saudi",
   "tower",
   "tower blocks",
   "very likely"
@@ -35,8 +41,12 @@
  "title": "Saudi Arabia travel advice",
  "published": "2013-02-15T00:00:00+00:00",
  "words": 887,
- "content_hash": "49f0fdd49fc422b5",
+ "content_hash": "1dca79afbbc2dd84",
  "extracts": [
+  {
+   "term": "10km",
+   "text": "all travel to within 10km of the border with Yemen"
+  },
   {
    "term": "15 December",
    "text": null
@@ -46,8 +56,24 @@
    "text": null
   },
   {
+   "term": "Al Ula",
+   "text": null
+  },
+  {
    "term": "December",
    "text": null
+  },
+  {
+   "term": "FCDO",
+   "text": "FCDO advises against all travel to parts of Saudi Arabia."
+  },
+  {
+   "term": "FCDO",
+   "text": "FCDO advises against all but essential travel to parts of Saudi Arabia."
+  },
+  {
+   "term": "FCDO",
+   "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO)."
   },
   {
    "term": "Jeddah",
@@ -63,26 +89,6 @@
   },
   {
    "term": "Latest update",
-   "text": null
-  },
-  {
-   "term": "November",
-   "text": null
-  },
-  {
-   "term": "Riyadh",
-   "text": "(same sentence as an earlier extract) There is a heightened threat across Saudi Arabia, including Riyadh, Jeddah and Damman against:"
-  },
-  {
-   "term": "Riyadh",
-   "text": "(same sentence as an earlier extract) The Houthis have attacked high profile locations such as Kingdom Tower in Riyadh, and the King Abdullah Financial Distri"
-  },
-  {
-   "term": "Still current",
-   "text": null
-  },
-  {
-   "term": "Still current at",
    "text": null
   }
  ]
