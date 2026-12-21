@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:12:46+00:00",
+  "generated_at": "2026-12-21T13:31:06+00:00",
   "score_history": {
     "2026-12-01": {
       "hkir": {
@@ -1376,9 +1376,66 @@
       "kind": "review",
       "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
       "audit": "approved"
+    },
+    {
+      "date": "2026-12-21",
+      "race_id": "saudi",
+      "summary": "Added Saudi reports that a projectile struck a wharf at Jazan's industrial port on 20 December, killing one worker and wounding two, the second Red Sea coast site hit that day after a Jeddah gas company. Ratings and the 75% forecast are unchanged: the threat factors are already at their maximum and UK advice still dates from 15 December.",
+      "kind": "evidence",
+      "source": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+      "audit": "amended: the Jazan attack was on 20 December and killed one worker and wounded two (SPA via the source); 'early on 21 December', 'marine terminal', 'no details of damage' and the Anadolu attribution are not on the page and were corrected; lead title no longer calls the Jeddah gas company a port site"
+    },
+    {
+      "date": "2026-12-21",
+      "race_id": "pegasus",
+      "summary": "Nitrogen had her second work for the Pegasus, four furlongs in 47.85 seconds at Palm Meadows on 20 December. Ratings unchanged; no futures prices found.",
+      "kind": "field",
+      "source": "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-21",
+      "race_id": "cheltenham",
+      "summary": "Checked with no material change; no newly dated Gold Cup prices were found.",
+      "kind": "review",
+      "source": "https://www.racingahead.net/columnists/andy-newton/389421/king-george-vi-chase-2026-betting-tips-kempton/",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-21",
+      "race_id": "dubai",
+      "summary": "Checked with no material change. UK advice for the UAE still dates from 18 November.",
+      "kind": "review",
+      "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-21",
+      "race_id": "national",
+      "summary": "Checked with no material change; no newer dated prices were found.",
+      "kind": "review",
+      "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-21",
+      "race_id": "cheltenham",
+      "summary": "History archive: confirmed the 2024 Gold Cup date (15 March) from the organiser's race-day press release.",
+      "kind": "evidence",
+      "source": "https://www.thejockeyclub.co.uk/cheltenham/media/press-releases/2024/03/cheltenham-festival-news-record-equalling-fourth-boodles-cheltenham-gold-cup-for-jockey-paul-townend-as-galopin-des-champs-scores-repeat-victory/",
+      "audit": "reverted: the press release carries no date and does not name the day; 15 March 2024 is not shown on the page"
     }
   ],
   "stories": [
+    {
+      "id": "story-sa-jazan-port-1221",
+      "race_id": "saudi",
+      "lead": "sa-jazan-port-1221",
+      "members": [
+        "sa-jazan-port-1221"
+      ],
+      "latest": "2026-12-21"
+    },
     {
       "id": "story-f7bfa2c7d1dddab0c323",
       "race_id": "national",
@@ -1414,6 +1471,15 @@
         "8e3c8ea356a038c3aadb"
       ],
       "latest": "2026-12-21"
+    },
+    {
+      "id": "story-peg-nitrogen-1220",
+      "race_id": "pegasus",
+      "lead": "peg-nitrogen-1220",
+      "members": [
+        "peg-nitrogen-1220"
+      ],
+      "latest": "2026-12-20"
     },
     {
       "id": "story-7a0dc3907fd280473f7f",
@@ -2284,25 +2350,25 @@
     "fcdo-saudi": {
       "key": "2026-12-15T12:36:19+00:00",
       "note": "Updated information about regional tensions (\u2018Warnings and insurance\u2019 page)",
-      "checked_at": "2026-12-21T13:12:39+00:00",
+      "checked_at": "2026-12-21T13:30:58+00:00",
       "ok": true
     },
     "fcdo-uae": {
       "key": "2026-11-18T16:33:03+00:00",
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
-      "checked_at": "2026-12-21T13:12:39+00:00",
+      "checked_at": "2026-12-21T13:30:58+00:00",
       "ok": true
     },
     "fcdo-hk": {
       "key": "2026-04-01T16:59:28+01:00",
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
-      "checked_at": "2026-12-21T13:12:40+00:00",
+      "checked_at": "2026-12-21T13:30:59+00:00",
       "ok": true
     },
     "fcdo-usa": {
       "key": "2026-11-20T19:57:12+00:00",
       "note": "Removal of information about air traffic disruptions across the US",
-      "checked_at": "2026-12-21T13:12:40+00:00",
+      "checked_at": "2026-12-21T13:30:59+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -2492,7 +2558,7 @@
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising",
         "\u2018It\u2019s very, very special\u2019 - James McDonald achieves a major career ambition in winning a first LONGINES International Jockeys\u2019 Championship"
       ],
-      "checked_at": "2026-12-21T13:12:40+00:00",
+      "checked_at": "2026-12-21T13:31:00+00:00",
       "ok": true,
       "count": 17
     },
@@ -2515,7 +2581,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2026-12-21T13:12:43+00:00",
+      "checked_at": "2026-12-21T13:31:04+00:00",
       "ok": true,
       "count": 12
     },
@@ -2556,7 +2622,7 @@
         "World Cup Performers Return for Competitive Dubai Creek Mile",
         "World Cup Performers Return for Competitive Dubai Creek Mile Read More \u00bb"
       ],
-      "checked_at": "2026-12-21T13:12:43+00:00",
+      "checked_at": "2026-12-21T13:31:04+00:00",
       "ok": true,
       "count": 20
     },
@@ -2724,7 +2790,7 @@
         "November 4, 2021 Florida Attracts More Buyers in Search of Better Deals Read more \u2192",
         "October 14, 2021 Hold Your Horses, The Pegasus World Cup Invitational Tickets Go On Sale Soon Read more \u2192"
       ],
-      "checked_at": "2026-12-21T13:12:44+00:00",
+      "checked_at": "2026-12-21T13:31:05+00:00",
       "ok": true,
       "count": 161
     },
@@ -2749,7 +2815,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2026-12-21T13:12:44+00:00",
+      "checked_at": "2026-12-21T13:31:05+00:00",
       "ok": true,
       "count": 12
     },
@@ -2775,7 +2841,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2026-12-21T13:12:45+00:00",
+      "checked_at": "2026-12-21T13:31:05+00:00",
       "ok": true,
       "count": 12
     },
@@ -2950,7 +3016,7 @@
         "Tulip Sho (Japanese 1000 Guineas Trial) (G2)",
         "Yushun Himba (Japanese Oaks) (G1)"
       ],
-      "checked_at": "2026-12-21T13:12:46+00:00",
+      "checked_at": "2026-12-21T13:31:06+00:00",
       "ok": true,
       "count": 121
     },
@@ -3055,6 +3121,16 @@
     }
   ],
   "lead": [
+    {
+      "date": "2026-12-21",
+      "race_id": "saudi",
+      "title": "Attack on Jazan port kills a worker as strikes reach the Red Sea coast",
+      "summary": "Saudi Arabia said on 21 December that a projectile had struck a jetty at Jazan's industrial port on 20 December, killing one worker and wounding two; the coalition blamed the Houthis. On 20 December the coalition also said a drone had struck a gas company in Jeddah, a day after the Houthis threatened Saudi Red Sea ports.",
+      "why": "The attacks now reach the Red Sea coast as well as Riyadh, so Jeddah is a less certain fallback route for horses and crews if the capital's airport is restricted. No flights have been reported affected, and no rating moves: the threat factors are already at their maximum.",
+      "source": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+      "publisher": "The Express Tribune",
+      "evidence_id": "sa-jazan-port-1221"
+    },
     {
       "date": "2026-12-20",
       "race_id": "saudi",
@@ -4672,21 +4748,21 @@
       {
         "race_id": "pegasus",
         "race": "Pegasus World Cup",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "note": "No futures prices found. US Racing's guide of 9 December says no 2027 odds or early favourite had been posted.",
         "source": "https://usracing.com/news/pegasus-world-cup-odds-2027-gulfstream-championship-meet-betting-guide"
       },
       {
         "race_id": "saudi",
         "race": "Saudi Cup",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "note": "No current ante-post prices found. There is no betting in Saudi Arabia, so the market forms overseas, usually once the field takes shape. US Racing's 2027 page shows undated prices with no bookmaker named, so they are not used.",
         "source": "https://usracing.com/saudi-cup/odds"
       },
       {
         "race_id": "dubai",
         "race": "Dubai World Cup",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "note": "No current ante-post prices found. Betting is restricted in the UAE, so prices come from overseas bookmakers."
       }
     ]
@@ -15158,7 +15234,7 @@
     ],
     "problems": [],
     "collect": {
-      "run": "2026-12-21T13:09:40+00:00",
+      "run": "2026-12-21T13:28:10+00:00",
       "weather": 59,
       "football": 59,
       "errors": []
@@ -15611,6 +15687,27 @@
         "Confirmed without change: the 19 December cruise missile and drone aimed at the Riyadh region; Al Haram's defeat of Obliteration and the 8 January qualifier; FCDO feeds showing 15 December for Saudi Arabia and 18 November for the UAE, read again at 13:23 UTC; the Pegasus date of 30 January 2027; the Grand National price table still dated 17 December.",
         "No rating or probability changes; risk scores identical on both versions (hkir 24, pegasus 30, saudi 98, cheltenham 42, dubai 53, national 39). The only forecast edit links an existing driver of the Saudi Cup forecast to new evidence, with its effect unchanged. No new market quotes, racecards or outcomes; snapshots and notes untouched."
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "branch": "review/2026-12-21",
+      "verdict": "approved with changes",
+      "checked": 14,
+      "fetched_by_audit": [
+        "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+        "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123",
+        "https://www.thejockeyclub.co.uk/cheltenham/media/press-releases/2024/03/cheltenham-festival-news-record-equalling-fourth-boodles-cheltenham-gold-cup-for-jockey-paul-townend-as-galopin-des-champs-scores-repeat-victory/",
+        "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+        "https://www.racingahead.net/columnists/andy-newton/389421/king-george-vi-chase-2026-betting-tips-kempton/"
+      ],
+      "issues": [
+        "Jazan port (tribune.com.pk, 21 December): the page says, citing SPA and an energy ministry official, that a projectile struck a marine jetty on Sunday 20 December, killing one worker and wounding two. The review said the coalition reported it 'early on 21 December' with 'no details of casualties or damage'; corrected in seed, lead, summary and factor detail.",
+        "Jazan port (tribune.com.pk): 'marine terminal' and the Anadolu Agency attribution are not on the page; changed to 'wharf'/'jetty' and publisher The Express Tribune.",
+        "Lead title called the Jeddah strike a 'Red Sea port site'; the source and the 20 December seed describe a gas company (Khazeen). Title rewritten.",
+        "Cheltenham 2024 Gold Cup date (thejockeyclub.co.uk press release): the page has no publication date and says only 'today'; 15 March is not shown. date_checked reverted to false.",
+        "Nitrogen (horseracingnation.com, 20 December): 47.85 for four furlongs, fifth of 113, Palm Meadows and the lone-filly-or-mare fact (Power Squeeze, 2025) confirmed; trainer quote paraphrase tightened to 'made her gallop out stronger'.",
+        "UAE advice date of 18 November supported by the gov.uk atom extract of 20 December; the live page fetched on 21 December shows the same update summary but no date."
+      ]
     }
   ],
   "tiers": {
@@ -15826,7 +15923,7 @@
     }
   ],
   "analysis": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
     "races": {
       "hkir": {
@@ -15987,7 +16084,7 @@
         "confidence": "Medium",
         "storylines": [
           "Breeders' Cup Classic 'Win and You're In' for the second year",
-          "Breeders' Cup Distaff winner Nitrogen is back in work for a race against males; 2026 winner Skippylongstocking is being prepared to defend, without a run since August, and his trainer is reported to be aiming him straight at the race",
+          "Breeders' Cup Distaff winner Nitrogen has had two works at Palm Meadows for a race against males; 2026 winner Skippylongstocking is being prepared to defend, without a run since August, and his trainer is reported to be aiming him straight at the race",
           "Whether Saudi uncertainty keeps America's best older dirt horses at home",
           "Gulfstream's owner is exploring a sale of its tracks"
         ],
@@ -16098,7 +16195,7 @@
           "Watch invitations in early January for horses that would normally go to Riyadh",
           "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
         ],
-        "reviewed": "2026-12-20",
+        "reviewed": "2026-12-21",
         "scores": {
           "risk": 30,
           "opportunity": 47,
@@ -16111,7 +16208,7 @@
       },
       "saudi": {
         "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
-        "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. On 14 December it said a drone attack on a civilian landmark in Riyadh had been thwarted, after a blast and smoke near Al Faisaliah Tower, and a missile and three more drones aimed at the capital were intercepted on 15 December, followed by a cruise missile on 16 December. On 17 December two ballistic missiles were aimed at the east of the country and two drones at the Riyadh region. On 18 December the Houthis claimed attacks on refineries and power stations in Riyadh and Jazan; the Saudi side confirmed only a Jazan power site. On 19 December a cruise missile and a drone aimed at the Riyadh region were shot down, on the day the racecourse completed its Kings' Weekend with wins for Oisin Murphy and Jose Ortiz. On 20 December the coalition said a drone had struck a gas company in Jeddah. The US requires its own staff to get special authorisation before using any Saudi airport. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
+        "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture has deteriorated: FCDO advises against all but essential travel to Riyadh, the main airport has been hit, several airlines have kept Riyadh routes suspended into January or later, and comparable international events have moved or postponed. Debris from an intercepted missile injured four people at a Riyadh office tower on 3 December, the coalition has reported missiles or drones aimed at Riyadh shot down on each day from 4 to 6 December, and on 6 December a drone struck another Riyadh office tower without causing injuries. On 5 December the Houthis told airlines Saudi airspace was unsafe, and on 9 December a projectile struck Riyadh's Kingdom Tower, injuring 13 people, after the Houthis had publicly named it as a target. On 11 December the coalition reported two more drones aimed at the Riyadh region and the south destroyed, giving no further details. On 14 December it said a drone attack on a civilian landmark in Riyadh had been thwarted, after a blast and smoke near Al Faisaliah Tower, and a missile and three more drones aimed at the capital were intercepted on 15 December, followed by a cruise missile on 16 December. On 17 December two ballistic missiles were aimed at the east of the country and two drones at the Riyadh region. On 18 December the Houthis claimed attacks on refineries and power stations in Riyadh and Jazan; the Saudi side confirmed only a Jazan power site. On 19 December a cruise missile and a drone aimed at the Riyadh region were shot down, on the day the racecourse completed its Kings' Weekend with wins for Oisin Murphy and Jose Ortiz. On 20 December the coalition said a drone had struck a gas company in Jeddah, and an attack on a wharf at Jazan's industrial port on 20 December killed a worker and wounded two, Saudi authorities said on 21 December. The US requires its own staff to get special authorisation before using any Saudi airport. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
         "confidence": "Low",
         "storylines": [
           "Forever Young, the two-time winner, will not defend: his trainer judged Riyadh too risky",
@@ -16126,7 +16223,7 @@
             "type": "risk",
             "category": "Security",
             "title": "Active threat to Riyadh and its airport",
-            "detail": "FCDO advises against all but essential travel to Riyadh and says the main airport continues to be targeted. On 15 December it added landmarks and tower blocks to the places facing a heightened threat and named the Kingdom Tower attack. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and on 6 December a drone struck another office tower, causing limited damage and no injuries. The coalition reported a ballistic missile aimed at Riyadh intercepted late on 7 December. On 9 December a projectile hit the Kingdom Tower, injuring 13 people, a day after the Houthis publicly named the building as a target. On 14 December the coalition said it thwarted a drone attack on an unnamed civilian landmark in the capital. Coalition statements reported attacks aimed at the capital or its region on every day from 11 to 17 December, the latest two drones on 17 December, when two ballistic missiles were also aimed at the Eastern region. On 18 December the Houthis claimed strikes on refineries and power stations in Riyadh and Jazan; only the Jazan power site was confirmed. A cruise missile and a drone aimed at the Riyadh region were shot down on 19 December, and on 20 December the coalition said a drone had hit a gas company in Jeddah, a day after the Houthis threatened the Red Sea ports.",
+            "detail": "FCDO advises against all but essential travel to Riyadh and says the main airport continues to be targeted. On 15 December it added landmarks and tower blocks to the places facing a heightened threat and named the Kingdom Tower attack. King Khalid International was struck by a missile on 10 October and a drone hit the financial district on 24 November. Debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower, and on 6 December a drone struck another office tower, causing limited damage and no injuries. The coalition reported a ballistic missile aimed at Riyadh intercepted late on 7 December. On 9 December a projectile hit the Kingdom Tower, injuring 13 people, a day after the Houthis publicly named the building as a target. On 14 December the coalition said it thwarted a drone attack on an unnamed civilian landmark in the capital. Coalition statements reported attacks aimed at the capital or its region on every day from 11 to 17 December, the latest two drones on 17 December, when two ballistic missiles were also aimed at the Eastern region. On 18 December the Houthis claimed strikes on refineries and power stations in Riyadh and Jazan; only the Jazan power site was confirmed. A cruise missile and a drone aimed at the Riyadh region were shot down on 19 December, on 20 December the coalition said a drone had hit a gas company in Jeddah, a day after the Houthis threatened the Red Sea ports, and Saudi authorities said on 21 December that a projectile had struck a jetty at Jazan's industrial port on 20 December, killing one worker and wounding two.",
             "likelihood": 5,
             "impact": 5,
             "trend": "rising",
@@ -16155,7 +16252,8 @@
               "sa-riyadh-1217",
               "sa-energy-1218",
               "sa-riyadh-1219",
-              "sa-jeddah-1220"
+              "sa-jeddah-1220",
+              "sa-jazan-port-1221"
             ]
           },
           {
@@ -16311,7 +16409,7 @@
           "Prepare a schedule-swap offer for partners in case the meeting moves",
           "Check that the racecourse and broadcast compound have backup power, since the Houthis claimed on 15 and 18 December to have hit power stations in the city"
         ],
-        "reviewed": "2026-12-20",
+        "reviewed": "2026-12-21",
         "scores": {
           "risk": 98,
           "opportunity": 23,
@@ -16461,7 +16559,7 @@
           "Begin weather screening on 1 March",
           "Keep race-by-race broadcast and betting schedules provisional until Cheltenham confirms the course plan"
         ],
-        "reviewed": "2026-12-20",
+        "reviewed": "2026-12-21",
         "scores": {
           "risk": 42,
           "opportunity": 50,
@@ -16593,7 +16691,7 @@
           "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
           "Track overseas entries after Super Saturday on 27 February"
         ],
-        "reviewed": "2026-12-20",
+        "reviewed": "2026-12-21",
         "scores": {
           "risk": 53,
           "opportunity": 44,
@@ -16710,7 +16808,7 @@
           "Build an I Am Maximus treble trailer once he is entered",
           "Use the bonus trials at Warwick on 16 January and Haydock on 20 February as build-up content"
         ],
-        "reviewed": "2026-12-20",
+        "reviewed": "2026-12-21",
         "scores": {
           "risk": 39,
           "opportunity": 47,
@@ -17202,8 +17300,8 @@
       "name": "Nitrogen",
       "race_id": "pegasus",
       "target": "Pegasus World Cup, 30 Jan",
-      "note": "Breeders' Cup Distaff winner, set to face males. Breezed at Palm Meadows on 12 December, her first work since the Breeders' Cup.",
-      "source": "https://www.thoroughbreddailynews.com/nitrogen-puts-in-perfect-first-work-ahead-of-pegasus-world-cup/"
+      "note": "Breeders' Cup Distaff winner, set to face males. Has breezed twice at Palm Meadows since the Breeders' Cup, the second time on 20 December, a little faster than the first.",
+      "source": "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123"
     },
     {
       "name": "The Puma",
@@ -17244,11 +17342,11 @@
   "outlook": {
     "hkir": {
       "current": {
-        "time": "2026-12-21T21:00",
+        "time": "2026-12-21T21:30",
         "interval": 900,
-        "temperature_2m": 10.0,
+        "temperature_2m": 9.8,
         "weather_code": 0,
-        "wind_speed_10m": 4.4
+        "wind_speed_10m": 3.3
       },
       "daily": {
         "time": [
@@ -17427,15 +17525,15 @@
           10
         ]
       },
-      "checked_at": "2026-12-21T13:12:46+00:00"
+      "checked_at": "2026-12-21T13:31:06+00:00"
     },
     "pegasus": {
       "current": {
-        "time": "2026-12-21T08:00",
+        "time": "2026-12-21T08:30",
         "interval": 900,
-        "temperature_2m": 18.0,
+        "temperature_2m": 19.0,
         "weather_code": 3,
-        "wind_speed_10m": 9.2
+        "wind_speed_10m": 8.9
       },
       "daily": {
         "time": [
@@ -17471,7 +17569,7 @@
           61,
           55,
           3,
-          61,
+          51,
           65,
           51,
           55,
@@ -17496,7 +17594,7 @@
           23.3,
           22.2,
           21.8,
-          22.5,
+          23.6,
           23.5,
           26.4,
           27.6,
@@ -17522,7 +17620,7 @@
           11.9,
           10.7,
           17.2,
-          20.2,
+          20.4,
           23.9,
           20.1,
           14.8,
@@ -17546,8 +17644,8 @@
           7.5,
           2.3,
           0.0,
-          3.55,
-          25.75,
+          0.48,
+          17.18,
           1.2,
           5.2,
           0.2,
@@ -17596,8 +17694,8 @@
           39,
           24,
           2,
-          15,
-          44,
+          11,
+          43,
           28,
           48,
           71,
@@ -17607,22 +17705,22 @@
           10,
           18,
           30,
-          31,
+          29,
           30,
           23,
           26,
           27
         ]
       },
-      "checked_at": "2026-12-21T13:12:46+00:00"
+      "checked_at": "2026-12-21T13:31:06+00:00"
     },
     "saudi": {
       "current": {
-        "time": "2026-12-21T16:00",
+        "time": "2026-12-21T16:30",
         "interval": 900,
-        "temperature_2m": 15.6,
+        "temperature_2m": 15.4,
         "weather_code": 0,
-        "wind_speed_10m": 7.5
+        "wind_speed_10m": 7.7
       },
       "daily": {
         "time": [
@@ -17801,15 +17899,15 @@
           8
         ]
       },
-      "checked_at": "2026-12-21T13:12:46+00:00"
+      "checked_at": "2026-12-21T13:31:06+00:00"
     },
     "cheltenham": {
       "current": {
-        "time": "2026-12-21T13:00",
+        "time": "2026-12-21T13:30",
         "interval": 900,
-        "temperature_2m": 7.7,
-        "weather_code": 51,
-        "wind_speed_10m": 29.9
+        "temperature_2m": 8.0,
+        "weather_code": 53,
+        "wind_speed_10m": 27.0
       },
       "daily": {
         "time": [
@@ -17988,15 +18086,15 @@
           null
         ]
       },
-      "checked_at": "2026-12-21T13:12:46+00:00"
+      "checked_at": "2026-12-21T13:31:06+00:00"
     },
     "dubai": {
       "current": {
-        "time": "2026-12-21T17:00",
+        "time": "2026-12-21T17:30",
         "interval": 900,
-        "temperature_2m": 22.4,
+        "temperature_2m": 21.7,
         "weather_code": 0,
-        "wind_speed_10m": 15.0
+        "wind_speed_10m": 13.9
       },
       "daily": {
         "time": [
@@ -18175,15 +18273,15 @@
           2
         ]
       },
-      "checked_at": "2026-12-21T13:12:46+00:00"
+      "checked_at": "2026-12-21T13:31:06+00:00"
     },
     "national": {
       "current": {
-        "time": "2026-12-21T13:00",
+        "time": "2026-12-21T13:30",
         "interval": 900,
-        "temperature_2m": 6.0,
-        "weather_code": 63,
-        "wind_speed_10m": 19.4
+        "temperature_2m": 6.1,
+        "weather_code": 61,
+        "wind_speed_10m": 14.4
       },
       "daily": {
         "time": [
@@ -18246,7 +18344,7 @@
           8.7,
           8.0,
           8.0,
-          11.6,
+          12.2,
           14.1,
           13.7,
           10.2,
@@ -18362,7 +18460,7 @@
           null
         ]
       },
-      "checked_at": "2026-12-21T13:12:46+00:00"
+      "checked_at": "2026-12-21T13:31:06+00:00"
     }
   },
   "market_tz": {
@@ -18377,6 +18475,21 @@
   },
   "alerts": [
     {
+      "id": "sa-jazan-port-1221",
+      "race_id": "saudi",
+      "category": "Security",
+      "priority": "Critical",
+      "title": "Attack on a wharf at Jazan's industrial port kills a worker",
+      "fact": "The Saudi-led coalition said the Houthis had attacked a wharf at the port of Jazan City for Primary and Downstream Industries. On 21 December the state news agency SPA, citing an energy ministry official, said a projectile had struck part of a marine jetty there on 20 December, killing one worker and wounding two. On 20 December the coalition had also reported a drone strike on a Jeddah gas company.",
+      "implication": "Attacks on two Red Sea coast sites, Jeddah and Jazan, on 20 December carry out the Houthis' 19 December threat against Saudi ports. Jazan is far from Riyadh and handles no Saudi Cup traffic, so no rating moves; the pattern widens the area where attacks are landing.",
+      "source": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+      "publisher": "The Express Tribune",
+      "date": "2026-12-21",
+      "evidence": "Newspaper report of a coalition statement on X and an energy ministry statement carried by SPA",
+      "origin": "Research snapshot",
+      "tier": 3
+    },
+    {
       "id": "f7bfa2c7d1dddab0c323",
       "race_id": "national",
       "category": "Race news",
@@ -18390,7 +18503,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -18407,7 +18520,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 4
     },
     {
@@ -18418,13 +18531,13 @@
       "title": "Cheltenham Festival 2024 LIVE RESULTS: Templegate\u2019s Tips, racecards & free bets",
       "fact": "",
       "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeXZ3ZVM0R1NFSUhnY0FUTkhuV2gyYWhkWUpZX25zVDdQOEYwbThJNmFnbEM2VWtSLTZtc1FtZjcxQndqQVpQQ2hrN1dYYlYxUktQQ1RVUHlPVXJ1WlR3b1ZKcE9JX2R5MW9oQTM0cVFwQ040VGI5YjFiajVpVmstVnVlTzhKSUZlcUU5TFU5QjRGZkswejVScHFvakVkc0s0bzFJUV9Fa3VOODJRQllXVmdfOGNRNDBnaXV1bnlDVQ?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdUxNcENMcE94Z0VGa1RyY255Ti00TEJWX3FuQktPTWIzeC1nc1dMdzdlcGlVUkVBaURUeUt2bFZVS21kdnJlRnl5V1VnSHNCTWtlNDBUdENYUXh3YWFfZVlmZF9CZXItQVg2RFl6dDZET3BTem1qSE1OVkxzUnpHbFRRdFhZT0dVeUJGZFBTaVhPRWcyRUJTZkRNalNnZkhnREVhTkw4X19hV0VKNERIVW5HeE0yYWh2TEFlN3hSNA?oc=5",
       "source_domain": "www.thesun.co.uk",
       "publisher": "The Sun",
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 4
     },
     {
@@ -18441,8 +18554,23 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 4
+    },
+    {
+      "id": "peg-nitrogen-1220",
+      "race_id": "pegasus",
+      "category": "Field",
+      "priority": "Info",
+      "title": "Nitrogen steps up with a second Pegasus work",
+      "fact": "Nitrogen breezed four furlongs in 47.85 seconds at Palm Meadows on 20 December, her second work since winning the Breeders' Cup Distaff and fifth fastest of 113 at the distance that morning. Trainer Mark Casse said the work was a little faster than her first and that she was made to gallop out stronger.",
+      "implication": "The champion mare remains on schedule for the race against males. Only one filly or mare has run in the Pegasus since 2017, so a start would be the meeting's main crossover story.",
+      "source": "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123",
+      "publisher": "Horse Racing Nation",
+      "date": "2026-12-20",
+      "evidence": "Racing press quoting the trainer",
+      "origin": "Research snapshot",
+      "tier": 2
     },
     {
       "id": "7a0dc3907fd280473f7f",
@@ -18458,7 +18586,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 2
     },
     {
@@ -18475,7 +18603,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 2
     },
     {
@@ -18492,7 +18620,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 2
     },
     {
@@ -18509,7 +18637,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:43+00:00",
+      "collected_at": "2026-12-21T13:28:21+00:00",
       "tier": 2
     },
     {
@@ -18526,7 +18654,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:43+00:00",
+      "collected_at": "2026-12-21T13:28:21+00:00",
       "tier": 2
     },
     {
@@ -18543,7 +18671,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -18560,7 +18688,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -18607,7 +18735,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 3
     },
     {
@@ -18624,7 +18752,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 3
     },
     {
@@ -18641,7 +18769,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 4
     },
     {
@@ -18658,7 +18786,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 2
     },
     {
@@ -18675,7 +18803,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -18692,7 +18820,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -18772,7 +18900,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -18789,7 +18917,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -18806,7 +18934,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 4
     },
     {
@@ -18840,7 +18968,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 1
     },
     {
@@ -18872,7 +19000,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 2
     },
     {
@@ -18889,7 +19017,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 2
     },
     {
@@ -18906,7 +19034,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 2
     },
     {
@@ -18923,7 +19051,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -18940,7 +19068,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -19006,7 +19134,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 3
     },
     {
@@ -19038,7 +19166,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -19055,7 +19183,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -19072,7 +19200,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -19089,7 +19217,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 4
     },
     {
@@ -19106,7 +19234,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 4
     },
     {
@@ -19123,7 +19251,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 4
     },
     {
@@ -19140,7 +19268,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 4
     },
     {
@@ -19157,7 +19285,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 4
     },
     {
@@ -19174,7 +19302,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 4
     },
     {
@@ -19278,7 +19406,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:43+00:00",
+      "collected_at": "2026-12-21T13:28:21+00:00",
       "tier": 2
     },
     {
@@ -19295,7 +19423,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -19312,7 +19440,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -19329,7 +19457,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -19346,7 +19474,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -19563,7 +19691,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 3
     },
     {
@@ -19612,7 +19740,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -19629,7 +19757,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -19646,7 +19774,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -19663,7 +19791,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -19680,7 +19808,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -19697,7 +19825,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -19714,7 +19842,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 4
     },
     {
@@ -19731,7 +19859,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 4
     },
     {
@@ -19748,7 +19876,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:43+00:00",
+      "collected_at": "2026-12-21T13:28:21+00:00",
       "tier": 4
     },
     {
@@ -19830,7 +19958,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 1
     },
     {
@@ -19847,7 +19975,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:43+00:00",
+      "collected_at": "2026-12-21T13:28:21+00:00",
       "tier": 1
     },
     {
@@ -19864,7 +19992,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:43+00:00",
+      "collected_at": "2026-12-21T13:28:21+00:00",
       "tier": 1
     },
     {
@@ -19981,7 +20109,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 2
     },
     {
@@ -19998,7 +20126,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 2
     },
     {
@@ -20015,7 +20143,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:43+00:00",
+      "collected_at": "2026-12-21T13:28:21+00:00",
       "tier": 2
     },
     {
@@ -20211,7 +20339,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 3
     },
     {
@@ -20228,7 +20356,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:48+00:00",
+      "collected_at": "2026-12-21T13:28:26+00:00",
       "tier": 3
     },
     {
@@ -20260,7 +20388,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -20277,7 +20405,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 4
     },
     {
@@ -20366,7 +20494,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 2
     },
     {
@@ -20383,7 +20511,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:43+00:00",
+      "collected_at": "2026-12-21T13:28:21+00:00",
       "tier": 2
     },
     {
@@ -20468,7 +20596,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -20485,7 +20613,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:45+00:00",
+      "collected_at": "2026-12-21T13:28:24+00:00",
       "tier": 4
     },
     {
@@ -20582,7 +20710,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -20599,7 +20727,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:41+00:00",
+      "collected_at": "2026-12-21T13:28:19+00:00",
       "tier": 2
     },
     {
@@ -20731,7 +20859,7 @@
       "date": "2026-12-14",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-21T13:09:50+00:00",
+      "collected_at": "2026-12-21T13:28:28+00:00",
       "tier": 4
     },
     {
@@ -28902,161 +29030,161 @@
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-21T13:09:40+00:00",
+      "checked_at": "2026-12-21T13:28:19+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-21T13:09:40+00:00",
+      "checked_at": "2026-12-21T13:28:19+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-21T13:09:40+00:00",
+      "checked_at": "2026-12-21T13:28:19+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-21T13:09:40+00:00",
+      "checked_at": "2026-12-21T13:28:19+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-21T13:09:40+00:00",
+      "checked_at": "2026-12-21T13:28:19+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-21T13:09:41+00:00",
+      "checked_at": "2026-12-21T13:28:19+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
       "state": "OK \u00b7 8 headlines",
-      "checked_at": "2026-12-21T13:09:43+00:00",
+      "checked_at": "2026-12-21T13:28:21+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-21T13:09:45+00:00",
+      "checked_at": "2026-12-21T13:28:24+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-21T13:09:48+00:00",
+      "checked_at": "2026-12-21T13:28:26+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-21T13:09:50+00:00",
+      "checked_at": "2026-12-21T13:28:28+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "regional",
       "state": "Error",
-      "checked_at": "2026-12-21T13:12:19+00:00",
-      "error": "TimeoutError: The read operation timed out"
+      "checked_at": "2026-12-21T13:30:37+00:00",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:39+00:00",
+      "checked_at": "2026-12-21T13:30:58+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:39+00:00",
+      "checked_at": "2026-12-21T13:30:58+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:40+00:00",
+      "checked_at": "2026-12-21T13:30:59+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:40+00:00",
+      "checked_at": "2026-12-21T13:30:59+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
-      "state": "OK \u00b7 1 changes",
-      "checked_at": "2026-12-21T13:12:40+00:00",
+      "state": "OK \u00b7 0 changes",
+      "checked_at": "2026-12-21T13:31:00+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:43+00:00",
+      "checked_at": "2026-12-21T13:31:04+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:Dubai Racing Club press releases",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:43+00:00",
+      "checked_at": "2026-12-21T13:31:04+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:44+00:00",
+      "checked_at": "2026-12-21T13:31:05+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:44+00:00",
+      "checked_at": "2026-12-21T13:31:05+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:45+00:00",
+      "checked_at": "2026-12-21T13:31:05+00:00",
       "error": null
     },
     {
       "race_id": "global",
       "feed": "watch:Japan Racing Association overseas news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-21T13:12:46+00:00",
+      "checked_at": "2026-12-21T13:31:06+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-21T13:12:46+00:00",
+      "checked_at": "2026-12-21T13:31:06+00:00",
       "error": null
     }
   ],
