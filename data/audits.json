@@ -445,5 +445,26 @@
    "Confirmed without change: the 19 December cruise missile and drone aimed at the Riyadh region; Al Haram's defeat of Obliteration and the 8 January qualifier; FCDO feeds showing 15 December for Saudi Arabia and 18 November for the UAE, read again at 13:23 UTC; the Pegasus date of 30 January 2027; the Grand National price table still dated 17 December.",
    "No rating or probability changes; risk scores identical on both versions (hkir 24, pegasus 30, saudi 98, cheltenham 42, dubai 53, national 39). The only forecast edit links an existing driver of the Saudi Cup forecast to new evidence, with its effect unchanged. No new market quotes, racecards or outcomes; snapshots and notes untouched."
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "branch": "review/2026-12-21",
+  "verdict": "approved with changes",
+  "checked": 14,
+  "fetched_by_audit": [
+   "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+   "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123",
+   "https://www.thejockeyclub.co.uk/cheltenham/media/press-releases/2024/03/cheltenham-festival-news-record-equalling-fourth-boodles-cheltenham-gold-cup-for-jockey-paul-townend-as-galopin-des-champs-scores-repeat-victory/",
+   "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+   "https://www.racingahead.net/columnists/andy-newton/389421/king-george-vi-chase-2026-betting-tips-kempton/"
+  ],
+  "issues": [
+   "Jazan port (tribune.com.pk, 21 December): the page says, citing SPA and an energy ministry official, that a projectile struck a marine jetty on Sunday 20 December, killing one worker and wounding two. The review said the coalition reported it 'early on 21 December' with 'no details of casualties or damage'; corrected in seed, lead, summary and factor detail.",
+   "Jazan port (tribune.com.pk): 'marine terminal' and the Anadolu Agency attribution are not on the page; changed to 'wharf'/'jetty' and publisher The Express Tribune.",
+   "Lead title called the Jeddah strike a 'Red Sea port site'; the source and the 20 December seed describe a gas company (Khazeen). Title rewritten.",
+   "Cheltenham 2024 Gold Cup date (thejockeyclub.co.uk press release): the page has no publication date and says only 'today'; 15 March is not shown. date_checked reverted to false.",
+   "Nitrogen (horseracingnation.com, 20 December): 47.85 for four furlongs, fifth of 113, Palm Meadows and the lone-filly-or-mare fact (Power Squeeze, 2025) confirmed; trainer quote paraphrase tightened to 'made her gallop out stronger'.",
+   "UAE advice date of 18 November supported by the gov.uk atom extract of 20 December; the live page fetched on 21 December shows the same update summary but no date."
+  ]
  }
 ]

@@ -826,5 +826,53 @@
     "kind": "review",
     "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
     "audit": "approved"
+  },
+  {
+    "date": "2026-12-21",
+    "race_id": "saudi",
+    "summary": "Added Saudi reports that a projectile struck a wharf at Jazan's industrial port on 20 December, killing one worker and wounding two, the second Red Sea coast site hit that day after a Jeddah gas company. Ratings and the 75% forecast are unchanged: the threat factors are already at their maximum and UK advice still dates from 15 December.",
+    "kind": "evidence",
+    "source": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+    "audit": "amended: the Jazan attack was on 20 December and killed one worker and wounded two (SPA via the source); 'early on 21 December', 'marine terminal', 'no details of damage' and the Anadolu attribution are not on the page and were corrected; lead title no longer calls the Jeddah gas company a port site"
+  },
+  {
+    "date": "2026-12-21",
+    "race_id": "pegasus",
+    "summary": "Nitrogen had her second work for the Pegasus, four furlongs in 47.85 seconds at Palm Meadows on 20 December. Ratings unchanged; no futures prices found.",
+    "kind": "field",
+    "source": "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-21",
+    "race_id": "cheltenham",
+    "summary": "Checked with no material change; no newly dated Gold Cup prices were found.",
+    "kind": "review",
+    "source": "https://www.racingahead.net/columnists/andy-newton/389421/king-george-vi-chase-2026-betting-tips-kempton/",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-21",
+    "race_id": "dubai",
+    "summary": "Checked with no material change. UK advice for the UAE still dates from 18 November.",
+    "kind": "review",
+    "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-21",
+    "race_id": "national",
+    "summary": "Checked with no material change; no newer dated prices were found.",
+    "kind": "review",
+    "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+    "audit": "approved"
+  },
+  {
+    "date": "2026-12-21",
+    "race_id": "cheltenham",
+    "summary": "History archive: confirmed the 2024 Gold Cup date (15 March) from the organiser's race-day press release.",
+    "kind": "evidence",
+    "source": "https://www.thejockeyclub.co.uk/cheltenham/media/press-releases/2024/03/cheltenham-festival-news-record-equalling-fourth-boodles-cheltenham-gold-cup-for-jockey-paul-townend-as-galopin-des-champs-scores-repeat-victory/",
+    "audit": "reverted: the press release carries no date and does not name the day; 15 March 2024 is not shown on the page"
   }
 ]
