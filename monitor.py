@@ -732,6 +732,7 @@ def run(offline=False):
     history = {k: a for k, a in history.items() if a.get('origin') != 'Google News' or racing_headline(a['title'])}
     cutoff = (now.date() - dt.timedelta(days=30)).isoformat()
     history = {k: a for k, a in history.items() if a.get('date', '') >= cutoff or a.get('date') == 'Unknown'}
+    history = {k: a for k, a in history.items() if a.get('origin') != 'Page watch' or not PROMO.search(a.get('title', ''))}
     # Old stories that news search has re-dated, confirmed by hand in data/resurfaced.json.
     for k in [k for k, a in history.items() if resurfaced(a.get('title', ''))]: del history[k]
     # Keep the page light: the newest 60 automated headlines per meeting are plenty.
