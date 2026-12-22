@@ -370,6 +370,30 @@ def check_watch(w, prev, today):
     return state, alerts
 
 
+def advice_alerts(prev, cur, today):
+    """Raise an alert when any government moves its level, or an airspace warning appears, changes date or ends."""
+    out = []
+    def add(rid, key, title, fact, url, publisher):
+        out.append(dict(id=f'watch-{key}-{today}', watch_id=key, race_id=rid, category='Geopolitical', priority='Critical', title=title, fact=fact,
+                        implication='Official advice changed. Check who it affects: horses, staff and guests travel under their own government\'s advice.',
+                        source=url, publisher=publisher, date=today, evidence='Official page change detected automatically', origin='Page watch', tier=1))
+    for rid, m in (cur.get('meetings') or {}).items():
+        was = ((prev.get('meetings') or {}).get(rid) or {}).get('governments') or {}
+        for k, g in m['governments'].items():
+            o = was.get(k)
+            if o and o.get('level') and g.get('level') and o['level'] != g['level']:
+                add(rid, f'advice-{k}-{rid}', f"{g['name']} {'raises' if g['level'] > o['level'] else 'lowers'} its advice for {m['country']}", f"Now level {g['level']} of 4: {g['text']}. It was level {o['level']}: {o['text']}.", g['url'], g['name'] + ' government')
+    if prev.get('airspace') and cur.get('airspace'):
+        for rid, bs in cur['airspace'].items():
+            old = {b['subject']: b for b in prev['airspace'].get(rid, [])}; new = {b['subject']: b for b in bs}
+            for n, b in new.items():
+                if n not in old: add(rid, f'easa-{rid}-new', f'New European airspace warning: {n}', f"{b['number']}, valid until {b['until']}.", b['url'], 'EASA')
+                elif old[n]['until'] != b['until']: add(rid, f'easa-{rid}-dates', f'European airspace warning extended or changed: {n}', f"Now valid until {b['until']}. It was {old[n]['until']}.", b['url'], 'EASA')
+            for n, b in old.items():
+                if n not in new: add(rid, f'easa-{rid}-ended', f'European airspace warning no longer listed: {n}', f"{b['number']} has left the active list.", b['url'], 'EASA')
+    return out
+
+
 # ---------------------------------------------------------------- history
 def history_view():
     """Everything the Archive tab needs, read from data/history. Validation lives in scripts/build_db.py."""
@@ -379,7 +403,7 @@ def history_view():
     wx = bd.load('weather.json', {}); fb = bd.load('clashes_auto.json', {})
     return dict(editions=eds, audiences=au, broadcasts=bc, clashes=bd.load('clashes.json'), disruptions=bd.load('disruptions.json'), indicators=ind,
                 weather=wx, fixtures={k: v.get('matches', []) for k, v in fb.items()}, gaps=bd.gaps(eds, wx, bc, au, fb, ind),
-                problems=bd.validate(), collect=bd.load('collect_log.json', {}))
+                interest=bd.load('interest.json', {}), japan=bd.load('japan_betting.json', {}), problems=bd.validate(), collect=bd.load('collect_log.json', {}))
 
 
 # ---------------------------------------------------------------- forecasts, fields, value map, exports
@@ -660,6 +684,8 @@ def run(offline=False):
         except Exception as e:
             watch_state[w['id']] = dict(prev, ok=False, error=f'{type(e).__name__}: {str(e)[:160]}', checked_at=iso())
             status.append(dict(race_id=w['race_id'], feed='watch:' + w['name'], state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:160]}'))
+    advice = read('advice.json') if (ROOT / 'data' / 'advice.json').exists() else {}
+    for a in advice_alerts(previous.get('advice') or {}, advice, now.date().isoformat()): history[a['id']] = a
     watch_state = {k: v for k, v in watch_state.items() if k in {w['id'] for w in read('watch.json')}}
     for r in races:  # the banner follows the official page, not a date typed in weeks ago
         live = watch_state.get({'saudi': 'fcdo-saudi', 'dubai': 'fcdo-uae'}.get(r['id']), {})
@@ -692,7 +718,7 @@ def run(offline=False):
     score_history = dict(sorted(score_history.items()))
     if not offline: hp.write_text(json.dumps(score_history, indent=1) + '\n')
     snapshot = dict(generated_at=iso(), score_history=score_history, changelog=read('changelog.json'), stories=stories, watch_state=watch_state, watch=read('watch.json'),
-                    lead=read('lead.json'), predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), outcomes=read('outcomes.json'), market=market_view(read('markets.json'), now.date()), history=history_view(), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
+                    lead=read('lead.json'), advice=advice, predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), outcomes=read('outcomes.json'), market=market_view(read('markets.json'), now.date()), history=history_view(), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
                     fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'), outlook=venue_outlook, market_tz=MARKET_TZ, alerts=alerts, weather=forecasts, clashes=clashes(races, fixtures), feed_status=status, config=cfg)
     fc_items = read('forecasts.json'); flds = read('fields.json')
     snapshot.update(forecasts=forecast_view(fc_items, now.date()), fields=flds, valuemap=value_map(races, flds, snapshot['history'], fixtures),

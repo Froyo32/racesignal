@@ -560,6 +560,10 @@ select,input[type=search],input[type=text]{border-radius:12px!important;border:v
 .panes button:hover{color:var(--royal-deep)}
 .panes button[aria-selected="true"]{background:var(--surface);color:var(--royal-deep);box-shadow:var(--e2)}
 @media (max-width:560px){.panes{flex-wrap:nowrap;overflow-x:auto}.panes button{padding:9px 12px;white-space:nowrap;font-size:14px}.sandbox{grid-template-columns:minmax(0,1fr)}}
+.lvl{display:inline-flex;gap:3px;vertical-align:middle}.lvl i{width:18px;height:7px;border-radius:3px;display:block}
+.airw{margin:14px 0 6px;padding:12px 16px;border-left:4px solid var(--caution);background:var(--caution-tint);border-radius:0 10px 10px 0}
+.cmp-n{display:flex;gap:10px;align-items:center;text-decoration:none}.cmp td{vertical-align:middle}
+@media (max-width:560px){.agenda li>div{min-width:0}}
 details.more>summary{cursor:pointer;font-weight:600;color:var(--royal);padding:12px 0;list-style-position:inside}
 details.more[open]>summary{color:var(--ink-2)}
 .winners{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:14px}
@@ -690,6 +694,59 @@ function valueMapHTML(r){const rows=(D.valuemap||{})[r.id]||[];if(!rows.length)r
    <td>${m.audience?`<b>${esc(fmtVal(m.audience.value,'viewers'))}</b><div class="small muted">${m.audience.edition}, ${esc(m.audience.metric.toLowerCase())}</div>`:'<span class="muted small">Not published</span>'}</td>
    <td>${m.clashes.length?m.clashes.map(c=>`<div class="small">${link(c.source,c.name)}<span class="muted"> · ${esc(c.sport||'')}</span></div>`).join(''):'<span class="muted small">None found</span>'}</td></tr>`).join('')}</tbody></table></div>
   <p class="small muted">Prime means a weekend daytime or evening slot, or a weekday evening. Home runners count horses trained in that country once the field is recorded. Broadcaster and audience come from the Archive.</p></section>`}
+
+/* ---------- what each government says ---------- */
+const ADV=D.advice||{};
+const LV={1:'var(--royal)',2:'var(--royal-mid)',3:'var(--caution)',4:'var(--risk)'};
+const lvl=n=>n?`<span class="lvl" role="img" aria-label="Level ${n} of 4">${[1,2,3,4].map(i=>`<i style="background:${i<=n?LV[n]:'var(--line)'}"></i>`).join('')}</span>`:'';
+function govs(r){const g=Object.values(ADV.meetings?.[r.id]?.governments||{}).slice();
+  // The UK has no numbered levels. Use its own wording, and a comparable level only for its three standard phrases.
+  const wid={saudi:'fcdo-saudi',dubai:'fcdo-uae',hkir:'fcdo-hk',pegasus:'fcdo-usa'}[r.id],w=wid&&watchFor(wid);
+  if(w?.key){const a=w.advice||[],rest=a.find(x=>/the rest of/i.test(x));const st=w.alert_status||[];const whole=st.includes('avoid_all_travel_to_whole_country')?4:st.includes('avoid_all_but_essential_travel_to_whole_country')||(rest&&/but essential/i.test(rest))?3:null;
+    g.unshift({name:'United Kingdom',level:whole,text:rest?rest[0].toUpperCase()+rest.slice(1):a.length?a.map(x=>x[0].toUpperCase()+x.slice(1)).join('; '):'No advice against travel',updated:w.key.slice(0,10),url:(D.watch||[]).find(x=>x.id===wid)?.page})}
+  return g}
+function adviceHTML(r){const g=govs(r),air=ADV.airspace?.[r.id]||[];if(!g.length&&!air.length)return '';
+  const ls=g.map(x=>x.level).filter(Boolean),hi=Math.max(...ls),lo=Math.min(...ls);const top=g.filter(x=>x.level===hi).map(x=>x.name);
+  const say=!ls.length?'':hi===lo?`Every government with a set level puts ${esc(ADV.meetings?.[r.id]?.country||r.country)} at level ${hi} of 4.`:`They disagree. The strongest advice is from ${esc(top.join(' and '))}, so check the flag on the passport, not the host country.`;
+  return `<section class="sec"><div class="sec-head"><h2>What each government says</h2><p>Horses, staff and guests travel under their own government's advice. ${say}</p></div>
+  ${g.length?`<div class="scroll"><table class="tbl"><thead><tr><th>Government</th><th>Advice</th><th>Level</th><th>Last updated</th></tr></thead><tbody>${g.map(x=>`<tr><td><b>${esc(x.name)}</b></td><td>${link(x.url,x.text)}${x.regional?'<div class="small muted">Stronger advice for some regions</div>':''}</td><td>${lvl(x.level)||'<span class="muted small">No set level</span>'}</td><td>${x.updated?esc(fmtDate(x.updated)):'–'}</td></tr>`).join('')}</tbody></table></div>`:''}
+  ${air.map(b=>{const gap=diffDays(r.start,b.until);return `<p class="airw"><b>${link(b.url,'European airspace warning')}:</b> ${esc(b.subject)} (${esc(b.number)}), valid until ${esc(fmtDate(b.until))}. ${gap>0&&!isPast(r)?`That's ${gap} day${gap===1?'':'s'} before the meeting, so airlines will know by then whether it's extended.`:'It covers the meeting dates.'}</p>`}).join('')}
+  <p class="small muted">Read straight from each government's own feed several times a day. Governments use different scales; levels here run from 1 (normal precautions) to 4 (do not travel).</p></section>`}
+function decideHTML(r){const t=todayStr();const xs=(D.key_dates||[]).filter(k=>k.race_id===r.id&&k.date>=t&&k.date<=r.end).map(k=>({date:k.date,t:k.title,d:k.note,url:k.source}));
+  (ADV.airspace?.[r.id]||[]).forEach(b=>{if(b.until>=t&&b.until<=r.end)xs.push({date:b.until,t:'European airspace warning runs out or is extended',d:`${b.number}. An extension would cover the meeting itself.`,url:b.url})});
+  if(!xs.length)return '';xs.sort((a,b)=>a.date.localeCompare(b.date));
+  return `<section class="sec"><div class="sec-head"><h2>Dates that will decide it</h2><p>What to wait for before committing</p></div><ul class="agenda">${xs.slice(0,6).map(k=>`<li><div class="dt"><span>${esc(fmtDate(k.date,{weekday:'short'}))}</span><b>${esc(fmtDate(k.date,{day:'numeric'}))}</b><span>${esc(fmtDate(k.date,{month:'short'}))}</span></div><div><div class="what">${esc(k.t)}</div><div class="why">${esc(k.d||'')} ${k.url?link(k.url,'Source'):''}</div></div></li>`).join('')}</ul></section>`}
+
+/* ---------- public interest, measured ---------- */
+const INT=HX0().interest||{},JPN=HX0().japan||{};function HX0(){return D.history||{}}
+const LANG={en:'English (worldwide)',ja:'Japanese',ar:'Arabic',fr:'French',zh:'Chinese'};
+const num=n=>Number(n).toLocaleString('en-GB');
+const yen=v=>`¥${(v/1e9).toFixed(1)}bn`;
+const jpRows=id=>(JPN.rows||[]).filter(x=>x.race_id===id).sort((a,b)=>a.year-b.year);
+const weekOf=(l,y)=>l.editions.find(e=>e.year===y)?.race_week??null;
+function lastWeek(id){const ls=INT.meetings?.[id]?.langs||{};const yrs=[...new Set(Object.values(ls).flatMap(l=>l.editions.filter(e=>e.race_week!=null).map(e=>e.year)))].sort((a,b)=>a-b);const y=yrs[yrs.length-1];if(!y)return null;
+  const by=Object.entries(ls).map(([k,l])=>[k,weekOf(l,y)]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);return {y,yrs,by,total:by.reduce((s,x)=>s+x[1],0)}}
+function paceOf(id){const ls=Object.values(INT.meetings?.[id]?.langs||{}).filter(l=>l.pace);const now=ls.reduce((s,l)=>s+l.pace.now,0),then=ls.reduce((s,l)=>s+l.pace.then,0);return then>=200?{now,then,change:Math.round(100*(now/then-1)),days:ls[0].pace.days_out}:null}
+function interestHTML(r){const L=INT.meetings?.[r.id]?.langs,w=lastWeek(r.id),jp=jpRows(r.id);if(!w&&!jp.length)return '';
+  const yrs=w?w.yrs.slice(-5):[],mx=w?w.by[0][1]:1,p=paceOf(r.id);const [a,b]=w?w.by:[];
+  const line=w&&a?(b&&a[1]/b[1]>=1.2?`In ${w.y}, ${LANG[a[0]].replace(' (worldwide)','')} page views outnumbered ${LANG[b[0]].replace(' (worldwide)','')} ones ${(a[1]/b[1]).toFixed(1)} to 1.`:`Interest is spread most evenly between ${LANG[a[0]].replace(' (worldwide)','')} and ${b?LANG[b[0]].replace(' (worldwide)',''):'other'} pages.`):'';
+  return `<section class="sec"><div class="sec-head"><h2>Who is paying attention</h2><p>${esc(line)}</p></div>
+  ${w?`<div class="scroll"><table class="tbl"><thead><tr><th>Wikipedia page views in race week</th>${yrs.map(y=>`<th>${y}</th>`).join('')}<th></th></tr></thead><tbody>${w.by.map(([k,v])=>`<tr><td><b>${link(L[k].url,LANG[k])}</b></td>${yrs.map(y=>`<td>${weekOf(L[k],y)!=null?num(weekOf(L[k],y)):'<span class="muted">–</span>'}</td>`).join('')}<td style="min-width:110px"><div class="bar" style="width:100px"><i style="width:${Math.max(2,100*v/mx)}%"></i></div></td></tr>`).join('')}</tbody></table></div>`:''}
+  ${p&&!isPast(r)?`<p><b>Build-up so far:</b> ${num(p.now)} page views in the last seven days, against ${num(p.then)} with the same ${p.days} days to go last time (${p.change>0?'+':''}${p.change}%). ${paceNote()}</p>`:''}
+  ${jp.length?`<p><b>Japanese money:</b> bettors in Japan staked ${jp.map(x=>`${yen(x.value)} in ${x.year} (${link(x.source,'JRA')})`).join(', ')}.</p>`:''}
+  <p class="small muted">These are Wikipedia's own daily page-view counts, with bots removed, for the three days either side of the feature race. They measure curiosity, not TV viewing. A dash means no article or incomplete data that year.${jp.length?' Japanese betting covers only the races sold in Japan that day.':''}</p></section>`}
+function paceNote(){const c=upcoming().map(r=>paceOf(r.id)?.change).filter(x=>x!=null).sort((a,b)=>a-b);if(c.length<3)return '';const m=c[Math.floor(c.length/2)];return Math.abs(m)>=10?`Reading is ${m<0?'down':'up'} for most meetings this season (middle figure ${m>0?'+':''}${m}%), so read each change against that.`:''}
+function compare(){const rs=R.slice().sort((a,b)=>a.start.localeCompare(b.start));const T=Object.fromEntries(rs.map(r=>[r.id,lastWeek(r.id)])),mx=Math.max(1,...rs.map(r=>T[r.id]?.total||0));
+  return `<h1 class="page-h">Compare the meetings</h1><p class="page-sub">The same measures for all six, so you can weigh one against another. ${link(INT.source,'Wikipedia page views')} and betting are counts, not estimates.</p>
+  <section class="sec"><div class="scroll"><table class="tbl cmp"><thead><tr><th>Meeting</th><th>Chance it runs as planned</th><th>Strongest travel advice</th><th>Page views, last race week</th><th>Most interested language</th><th>Build-up vs last time</th><th>Betting from Japan</th></tr></thead><tbody>
+  ${rs.map(r=>{const f=fcFor(r.id).find(x=>/-c1$/.test(x.id)),g=govs(r).filter(x=>x.level).sort((a,b)=>b.level-a.level),t=T[r.id],p=paceOf(r.id),j=jpRows(r.id).slice(-1)[0];const same=g.filter(x=>x.level===g[0]?.level);
+   return `<tr><td><a href="#meetings/${esc(r.id)}" data-go="${esc(r.id)}" class="cmp-n">${raceSilks(r,30)}<b>${esc(r.name)}</b></a></td><td>${isPast(r)?esc(status(r.id)[0]):f?`<b>${pctTxt(f.p)}</b>`:'–'}</td>
+   <td>${g[0]?`${lvl(g[0].level)}<div class="small">${esc(same.map(x=>x.name).join(', '))}</div>`:'<span class="muted">–</span>'}</td>
+   <td>${t?`<b>${num(t.total)}</b> <span class="small muted">${t.y}</span><div class="bar" style="width:100px;margin-top:5px"><i style="width:${Math.max(2,100*t.total/mx)}%"></i></div>`:'–'}</td>
+   <td>${t?`${esc(LANG[t.by[0][0]].replace(' (worldwide)',''))} <span class="small muted">${Math.round(100*t.by[0][1]/t.total)}%</span>`:'–'}</td>
+   <td>${isPast(r)?'<span class="muted">Finished</span>':p?`${p.change>0?'+':''}${p.change}%<div class="small muted">${p.days} days out</div>`:'<span class="muted small">Too few views</span>'}</td>
+   <td>${j?`${link(j.source,yen(j.value))} <span class="small muted">${j.year}</span>`:'<span class="muted small">Not listed</span>'}</td></tr>`}).join('')}</tbody></table></div>
+  <p class="small muted">Page views add the English, Japanese, Arabic, French and Chinese editions of Wikipedia where an article exists. ${esc(paceNote())} Japanese betting is the JRA's own total for the race day. ${esc(JPN.note||'')}</p></section>${themes().replace('<h1 class="page-h">Five forces across the portfolio</h1>','<h2 class="page-h" style="margin-top:44px">Five forces across the season</h2>')}`}
 
 /* ---------- analyst's note ---------- */
 function notesHTML(rid){const ns=(D.notes||[]).filter(n=>rid?n.race_id===rid:true).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,1);
@@ -831,8 +888,8 @@ function newsPool(){
 }
 
 let state={pane:'outlook',arch:null,ed:null,tierf:0,evs:'All',view:'today',race:(upcoming()[0]||R[0]).id,q:'',cat:'All',evf:'All',pri:'All'};
-const tabs=[['today','Today'],['meetings','Meetings'],['racecard','Calendar'],['news','News'],['record','Track record'],['archive','Archive'],['about','About']];
-const VIEWS=[...tabs.map(t=>t[0]),'going','themes'],PARENT={going:'today',themes:'news'};
+const tabs=[['today','Today'],['meetings','Meetings'],['racecard','Calendar'],['compare','Compare'],['news','News'],['record','Track record'],['archive','Archive'],['about','About']];
+const VIEWS=[...tabs.map(t=>t[0]),'going','themes'],PARENT={going:'today',themes:'compare'};
 const PANES=[['outlook','Outlook'],['field','Field and market'],['broadcast','Broadcast'],['history','History'],['evidence','News and evidence']];
 
 /* ---------- masthead ---------- */
@@ -989,7 +1046,7 @@ function meetings(){
   const cl=D.clashes.filter(c=>c.race_id===r.id);const w=r.window;
   const home={'United Kingdom':'UK','United States':'US','United Arab Emirates':'UAE'}[r.country]||r.country;
   const past=isPast(r),o=outcomeOf(r.id);const log=CHANGES.filter(c=>c.race_id===r.id);const items=x=>`<ul class="agenda">${x}</ul>`;
-  const outlook=()=>`${notesHTML(r.id)}${forecastsHTML(r)}
+  const outlook=()=>`${notesHTML(r.id)}${forecastsHTML(r)}${adviceHTML(r)}${decideHTML(r)}
     ${raceWeekOn(r)?raceWeekHTML(r):''}
     <div class="verdict"><h2>${esc(a.verdict)}</h2>${folded(a.summary)}</div>
     <div class="scorebar">
@@ -1048,7 +1105,7 @@ function meetings(){
    field:()=>`${fieldHTML(r)}<section class="sec"><div class="sec-head"><h2>Betting market</h2><p>What the market thinks, from prices reported in the racing and betting press</p></div>${marketHTML(r.id)}</section>
     <section class="sec"><div class="sec-head"><h2>Official racecard</h2></div>${racecardHTML(r.id)}</section>
 ${past?'':`<section class="sec"><div class="sec-head"><h2>Going and weather</h2></div><div class="venues" style="grid-template-columns:minmax(0,1fr)">${venueCard(r)}</div></section>`}`,
-   broadcast:()=>`${valueMapHTML(r)||`<section class="sec"><div class="sec-head"><h2>When it airs</h2><p>${esc(w.basis)}</p></div>
+   broadcast:()=>`${interestHTML(r)}${valueMapHTML(r)||`<section class="sec"><div class="sec-head"><h2>When it airs</h2><p>${esc(w.basis)}</p></div>
       <div class="scroll"><table><thead><tr><th>Market</th><th>Local window</th><th>Day</th><th></th></tr></thead><tbody>
       ${[...new Set([home,...r.markets])].filter(m=>D.market_tz[m]).map(m=>{const tz=D.market_tz[m];const h=+new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour:'2-digit',hour12:false}).format(new Date(w.start));return `<tr><td><b>${esc(m)}</b></td><td>${tFmt(w.start,tz)} to ${tFmt(w.end,tz)}</td><td>${esc(dFmt(w.start,tz))}</td><td class="muted">${h<7?'Overnight':h<12?'Morning':h<17?'Afternoon':h<21?'Evening':'Late evening'}</td></tr>`}).join('')}
       <tr><td><b>You</b> <span class="small muted">${esc(userTz)}</span></td><td>${tFmt(w.start,userTz)} to ${tFmt(w.end,userTz)}</td><td>${esc(dFmt(w.start,userTz))}</td><td></td></tr>
@@ -1070,7 +1127,7 @@ ${past?'':`<section class="sec"><div class="sec-head"><h2>Going and weather</h2>
         <div class="org">Organiser: ${esc(r.organiser)} · ${link(r.source,'Official page')}</div></div>
       <div class="countdown">${isPast(r)?'<b>Run</b>':d<=0?'<b>Live</b>':`<b>${d}</b><span>days to go</span>`}</div>
     </div>
-    ${r.travel&&!past?`<div class="travel ${esc(r.travel.tone)}"><b>Travel advice:</b> ${esc(r.travel.level)}. ${(r.travel.areas||[]).length?`The official page lists ${esc(r.travel.areas.join('; '))}. `:''}Official page last updated ${esc(fmtDate(r.travel.updated))}. ${link(r.travel.source,'Check the live FCDO page')}</div>`:''}
+    ${r.travel&&!past?`<div class="travel ${esc(r.travel.tone)}"><b>Travel advice:</b> ${esc(r.travel.level)}. Official page last updated ${esc(fmtDate(r.travel.updated))}. ${link(r.travel.source,'Check the live FCDO page')}</div>`:''}
     <div class="panes" role="tablist" aria-label="Sections of this meeting">${PANES.map(([k,l])=>`<button role="tab" data-pane="${k}" aria-selected="${state.pane===k}">${k==='outlook'&&past?'Result':l}</button>`).join('')}</div>
     <div role="tabpanel">${pane[state.pane]()}</div>
   </article></div>`;
@@ -1145,7 +1202,7 @@ function alertHTML(a){
 function news(){
   const cats=['All',...new Set(D.alerts.map(a=>a.category))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
   const live=LIVE.news||[];
-  return `<h1 class="page-h">News and evidence</h1><p class="page-sub">Live headlines, then the checked research behind every meeting. <a href="#" data-tab="themes">See the five themes that cut across meetings</a>.</p>
+  return `<h1 class="page-h">News and evidence</h1><p class="page-sub">Live headlines, then the checked research behind every meeting.</p>
   <section class="sec"><div class="sec-head"><h2>Stories from the last five days</h2><p>${STORIES.length} stories from ${D.alerts.filter(a=>isAuto(a)||isWatch(a)).length} automated items, official page checks and research. Automated headlines are unverified.</p></div>
   <div class="toolbar"><select id="tierf" aria-label="Source tier"><option value="0">All sources</option>${[1,2,3,4].map(n=>`<option value="${n}" ${state.tierf==n?'selected':''}>${esc(TIERS[n])} only</option>`).join('')}</select><select id="evs" aria-label="Meeting"><option value="All">All meetings</option>${R.map(r=>`<option value="${esc(r.id)}" ${state.evs===r.id?'selected':''}>${esc(r.name)}</option>`).join('')}</select></div>
   <div class="news" id="storylist"></div></section>
@@ -1325,7 +1382,7 @@ function briefText(){
 function render(){
   $('tabs').innerHTML='<span class="tab-ind" id="tabInd" aria-hidden="true"></span>'+tabs.map(([k,l])=>`<button class="tab" data-tab="${k}" ${(PARENT[state.view]||state.view)===k?'aria-current="page"':''}>${l}</button>`).join('');
   document.body.dataset.view=state.view;
-  const views={today,meetings,racecard,going,news,record,archive,themes,about};
+  const views={today,meetings,racecard,going,news,record,archive,themes,about,compare};
   try{$('view').innerHTML=views[state.view]()}catch(e){console.error(e);$('view').innerHTML=`<p class="empty">This view failed to load (${esc(e.message)}). <a href="#" data-tab="today">Back to Today</a></p>`}
   $('view').insertAdjacentHTML('beforeend',`<footer>${silks('hoops',26)}<span>RaceSignal is an independent project built from public sources. Not affiliated with any racecourse, broadcaster or betting operator.</span></footer>`);
   bind();initStadium();initTilt();placeTabInd();

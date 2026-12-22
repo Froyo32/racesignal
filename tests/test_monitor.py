@@ -425,5 +425,16 @@ class Collectors(unittest.TestCase):
         p = c.pace(days, eds, '2026-12-20'); self.assertEqual((p['days_out'], p['now'], p['then'], p['change']), (21, 140, 70, 100))
         self.assertIsNone(c.total({'2026-01-01': 5}, dt.date(2026, 1, 2), 2))
 
+    def test_a_government_moving_its_level_raises_an_alert(self):
+        g = lambda n: {'meetings': {'dubai': {'country': 'United Arab Emirates', 'governments': {'us': dict(name='United States', level=n, text='x', url='https://x')}}}, 'airspace': {'saudi': [dict(subject='Airspace of Saudi Arabia', number='A', until='2027-01-31' if n == 3 else '2027-04-30', url='https://x')]}}
+        self.assertEqual(m.advice_alerts({}, g(3), '2026-12-22'), [])
+        self.assertEqual(m.advice_alerts(g(3), g(3), '2026-12-22'), [])
+        self.assertEqual([a['race_id'] for a in m.advice_alerts(g(3), g(4), '2026-12-23')], ['dubai', 'saudi'])
+
+    def test_japanese_betting_rows_are_sourced_and_within_the_printed_totals(self):
+        j = json.loads((pathlib.Path(m.ROOT) / 'data/history/japan_betting.json').read_text())
+        for y, t in j['totals'].items(): self.assertLess(sum(r['value'] for r in j['rows'] if str(r['year']) == y), t)
+        self.assertTrue(all(r['source'].startswith('https://japanracing.jp/') for r in j['rows']))
+
 
 if __name__ == '__main__': unittest.main()

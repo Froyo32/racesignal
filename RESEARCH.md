@@ -61,6 +61,8 @@ Travel advice: `travel.level` in `data/races.json` must match the areas the offi
 
 Security headlines can be old stories with a new date. Before using one, find the date of the event itself. If it's old, add it to `data/resurfaced.json` with the event date and a source, and the site drops it.
 
+Other governments' advice and European airspace warnings are collected into `data/advice.json` (don't edit it). Read it first each morning. A government raising its level is evidence for that meeting even if UK advice hasn't moved, because horses, staff and guests travel under their own government's advice. Public interest is in `data/history/interest.json` (collected daily, don't edit). `data/history/japan_betting.json` holds the JRA's yearly table of betting on overseas races: add the 2026 figures when the JRA publishes its 2026 statistics PDF, and check that the rows add up to the printed total.
+
 ## Logging
 
 For every material change, append an entry to `data/changelog.json`:

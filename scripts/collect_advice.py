@@ -30,9 +30,13 @@ CA = {0: (1, 'Take normal security precautions'), 1: (2, 'Exercise a high degree
 MIN_HOURS = 5
 
 
-def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=45) as r:
-        return r.read().decode('utf-8', 'replace')
+def get(url, tries=2):
+    for n in range(tries):  # the Australian export is large and slow
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=100) as r:
+                return r.read().decode('utf-8', 'replace')
+        except TimeoutError:
+            if n == tries - 1: raise
 
 
 def norm(name):

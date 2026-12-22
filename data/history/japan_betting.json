@@ -1,0 +1,63 @@
+{
+ "title": "Japanese betting on each meeting",
+ "publisher": "Japan Racing Association",
+ "measure": "JRA turnover from overseas races, race-day total",
+ "unit": "yen",
+ "read": "2026-12-22",
+ "note": "Covers only the races the JRA sold in Japan that day. The JRA tables for 2023 to 2025 list no sales on the Pegasus World Cup, Cheltenham or the Grand National, and none on the Saudi Cup in 2023.",
+ "totals": {
+  "2023": 20941732500,
+  "2024": 29312194700,
+  "2025": 32539713200
+ },
+ "rows": [
+  {
+   "race_id": "saudi",
+   "year": 2024,
+   "value": 2751485400,
+   "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2024.pdf"
+  },
+  {
+   "race_id": "saudi",
+   "year": 2025,
+   "value": 2287636000,
+   "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2025.pdf"
+  },
+  {
+   "race_id": "dubai",
+   "year": 2023,
+   "value": 6101004900,
+   "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2023.pdf"
+  },
+  {
+   "race_id": "dubai",
+   "year": 2024,
+   "value": 7121024000,
+   "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2024.pdf"
+  },
+  {
+   "race_id": "dubai",
+   "year": 2025,
+   "value": 6280095600,
+   "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2025.pdf"
+  },
+  {
+   "race_id": "hkir",
+   "year": 2023,
+   "value": 4884287800,
+   "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2023.pdf"
+  },
+  {
+   "race_id": "hkir",
+   "year": 2024,
+   "value": 4914198900,
+   "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2024.pdf"
+  },
+  {
+   "race_id": "hkir",
+   "year": 2025,
+   "value": 5145652500,
+   "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2025.pdf"
+  }
+ ]
+}
