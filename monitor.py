@@ -236,7 +236,7 @@ REGION_TERMS = {'saudi': 'Riyadh missile OR drone OR airspace', 'dubai': 'Dubai 
 def regional_news(race, days=3):
     """Security and travel headlines near a venue. Kept apart from racing news and always marked unverified."""
     return [dict(a, category='Geopolitical', priority='Review', origin='Regional news', implication=classify(a['title'], True)[2])
-            for a in google_news(race, days, REGION_TERMS[race['id']], lambda t: bool(re.search(REGION_MATCH[race['id']], t, re.I)) and not stale_year(t))][:12]
+            for a in google_news(race, days, REGION_TERMS[race['id']], lambda t: bool(re.search(REGION_MATCH[race['id']], t, re.I)) and not stale_year(t) and not re.search(r'drone shows?\b|fireworks|shopping', t, re.I))][:12]
 
 
 def google_news(race, days=7, terms=None, keep=None):
