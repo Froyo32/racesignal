@@ -436,5 +436,11 @@ class Collectors(unittest.TestCase):
         for y, t in j['totals'].items(): self.assertLess(sum(r['value'] for r in j['rows'] if str(r['year']) == y), t)
         self.assertTrue(all(r['source'].startswith('https://japanracing.jp/') for r in j['rows']))
 
+    def test_hand_read_advice_is_complete(self):
+        j = json.loads((pathlib.Path(m.ROOT) / 'data/advice_manual.json').read_text())
+        for g in j.values():
+            for rid, x in g['meetings'].items():
+                self.assertIn(x['level'], (1, 2, 3, 4)); self.assertTrue(x['url'].startswith('https://')); dt.date.fromisoformat(x['read']); dt.date.fromisoformat(x['updated'])
+
 
 if __name__ == '__main__': unittest.main()

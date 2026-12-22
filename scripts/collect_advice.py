@@ -4,7 +4,7 @@ Why: teams, crews and guests travel under their own government's advice, and gov
 Official, free, keyless feeds:
 - United States: State Department Consular Affairs data API
 - Canada: Global Affairs Canada open data
-- Australia: Smartraveller destinations export
+- Australia: Smartraveller, read by the daily review into data/advice_manual.json (its server ignores GitHub)
 - Europe: EASA Conflict Zone Information Bulletins (advice to airlines, not travellers)
 UK advice is read separately by the page watcher in monitor.py.
 
@@ -31,9 +31,9 @@ MIN_HOURS = 5
 
 
 def get(url, tries=2):
-    for n in range(tries):  # the Australian export is large and slow
+    for n in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=100) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=45) as r:
                 return r.read().decode('utf-8', 'replace')
         except TimeoutError:
             if n == tries - 1: raise
@@ -93,14 +93,15 @@ def parse_easa(raw):
 
 
 FEEDS = {'us': ('United States', 'https://cadataapi.state.gov/api/TravelAdvisories', parse_us),
-         'ca': ('Canada', 'https://data.international.gc.ca/travel-voyage/index-alpha-eng.json', parse_ca),
-         'au': ('Australia', 'https://www.smartraveller.gov.au/destinations-export', parse_au)}
+         'ca': ('Canada', 'https://data.international.gc.ca/travel-voyage/index-alpha-eng.json', parse_ca)}
 
 
 def main():
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0); old = json.loads(OUT.read_text()) if OUT.exists() else {}
     if old.get('collected') and '--force' not in sys.argv and not old.get('errors') and now - dt.datetime.fromisoformat(old['collected']) < dt.timedelta(hours=MIN_HOURS):
-        print('Advice is recent'); return 0
+        manual = json.loads((ROOT / 'data' / 'advice_manual.json').read_text())
+        if all(old['meetings'][r]['governments'].get(k, {}).get('read') == x['read'] and old['meetings'][r]['governments'][k]['level'] == x['level'] for k, m in manual.items() for r, x in m['meetings'].items()):
+            print('Advice is recent'); return 0
     res = dict(collected=now.isoformat(), meetings={k: dict(country=v[0], governments={}) for k, v in HOSTS.items()}, airspace={}, errors=[])
     for key, (gov, url, parse) in FEEDS.items():
         try:
@@ -116,6 +117,9 @@ def main():
                 prev = ((old.get('meetings') or {}).get(rid, {}).get('governments') or {}).get(key)
                 if prev: res['meetings'][rid]['governments'][key] = prev
                 if rows is not None: res['errors'].append(f'{gov}: nothing found for {country}')
+    manual = json.loads((ROOT / 'data' / 'advice_manual.json').read_text())
+    for key, m in manual.items():
+        for rid, x in m['meetings'].items(): res['meetings'][rid]['governments'][key] = dict(x, name=m['name'], by_hand=True)
     try:
         bulletins = parse_easa(get('https://www.easa.europa.eu/en/domains/air-operations/czibs'))
         if not bulletins: raise ValueError('no active bulletins read')
