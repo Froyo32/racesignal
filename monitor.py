@@ -5,7 +5,7 @@ Standard library only: no API keys, no paid services. Run `python3 monitor.py`
 to collect headlines and forecasts, or `python3 monitor.py --offline` to rebuild
 the site from the research files without network calls.
 """
-import email.utils, xml.etree.ElementTree as ET, urllib.error, argparse, datetime as dt, hashlib, json, math, pathlib, re, time, urllib.request, urllib.parse, concurrent.futures
+import html as html_lib, email.utils, xml.etree.ElementTree as ET, urllib.error, argparse, datetime as dt, hashlib, json, math, pathlib, re, time, urllib.request, urllib.parse, concurrent.futures
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -208,7 +208,15 @@ RACING_WORDS = re.compile(r'\b(rac\w*|horse\w*|jockey\w*|trainer\w*|stakes|derby
 
 RACING_PLACES = re.compile(r'\b(gulfstream|hkir|sha tin|happy valley|ballydoyle|aintree|cheltenham|meydan|pegasus|riyadh racing|king abdulaziz|longines|g[123]|gi{1,3}|grade [123]|group [123])\b', re.I)
 OFF_TOPIC = re.compile(r'\b(premier league|arsenal|man city|manchester|football|soccer|league round|free zone|cricket|boxing|orchestra|benidorm|film|actor)\b', re.I)
+# Old results pages, index pages and promos that news search re-surfaces with a fresh date.
+JUNK = re.compile(r'(live results|previous winners|race history|racecards? (?:&|and) free bets|free bets|sweepstake kit|news, tips, results|pictures and news|\bpage \d+\b|^save on )', re.I)
 HORSE_NAMES = None
+
+
+def stale_year(title, today=None):
+    """True when a headline is about a past season only, e.g. 'Gold Cup 2023 LIVE RESULTS'."""
+    y = (today or dt.date.today()).year; ys = [int(x) for x in re.findall(r'\b(20[0-3]\d)\b', title)]
+    return bool(ys) and max(ys) < y
 
 
 def racing_headline(title):
@@ -216,13 +224,23 @@ def racing_headline(title):
     if HORSE_NAMES is None:
         names = [h['name'] for h in read('horses.json')]
         HORSE_NAMES = re.compile('|'.join(re.escape(n) for n in names), re.I) if names else re.compile('$^')
-    if len(title.split()) < 4 or OFF_TOPIC.search(title): return False
+    if len(title.split()) < 4 or OFF_TOPIC.search(title) or JUNK.search(title) or stale_year(title): return False
     return bool(RACING_WORDS.search(title) or RACING_PLACES.search(title) or HORSE_NAMES.search(title))
 
 
-def google_news(race, days=7):
+REGION_TERMS = {'saudi': '(Riyadh OR Jeddah OR "Saudi Arabia") (missile OR drone OR Houthi OR airspace OR "flights suspended")',
+                'dubai': '(Dubai OR UAE) (missile OR drone OR airspace OR "flights suspended" OR flooding)'}
+
+
+def regional_news(race, days=3):
+    """Security and travel headlines near a venue. Kept apart from racing news and always marked unverified."""
+    return [dict(a, category='Geopolitical', priority='Review', origin='Regional news', implication=classify(a['title'], True)[2])
+            for a in google_news(race, days, REGION_TERMS[race['id']], lambda t: bool(re.search(REGION_MATCH[race['id']], t, re.I)) and not stale_year(t))][:12]
+
+
+def google_news(race, days=7, terms=None, keep=None):
     """Recent headlines for one meeting from the Google News RSS search feed (no key needed)."""
-    q = f"({NEWS_TERMS.get(race['id'], race['name'])}) when:{days}d"
+    q = f"({terms or NEWS_TERMS.get(race['id'], race['name'])}) when:{days}d"
     url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode(dict(q=q, hl='en-GB', gl='GB', ceid='GB:en'))
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 RaceSignalPrototype/2.1'})
     with urllib.request.urlopen(req, timeout=20) as r: root = ET.fromstring(r.read(3_000_000))
@@ -232,7 +250,7 @@ def google_news(race, days=7):
         src = item.find('source'); publisher = (src.text if src is not None and src.text else '').strip()
         src_url = src.get('url', '') if src is not None else ''
         if publisher and title.endswith(' - ' + publisher): title = title[: -len(publisher) - 3].strip()
-        if not title or not url_ok(link) or not racing_headline(title): continue
+        if not title or not url_ok(link) or not (keep or racing_headline)(title): continue
         try: stamp = email.utils.parsedate_to_datetime(item.findtext('pubDate')).date().isoformat()
         except Exception: stamp = 'Unknown'
         cat, p, imp = classify(title)
@@ -306,6 +324,18 @@ def page_links(html, base):
     return out
 
 
+def advice_lines(data):
+    """The exact 'all travel to ...' and 'all but essential travel to ...' lines from a GOV.UK travel advice page."""
+    out = []
+    for part in (data.get('details') or {}).get('parts') or []:
+        body = part.get('body') or ''
+        if not isinstance(body, str): body = ' '.join(b.get('content', '') for b in body if isinstance(b, dict))
+        for li in re.findall(r'<li[^>]*>(.*?)</li>', body, re.S):
+            t = re.sub(r'\s+', ' ', html_lib.unescape(re.sub(r'<[^>]+>', '', li))).strip()
+            if re.match(r'all (but essential )?travel to ', t, re.I) and t not in out and len(t) < 220: out.append(t)
+    return out[:8]
+
+
 def check_watch(w, prev, today):
     """Return (new_state, alerts). The first successful check only records a baseline."""
     alerts = []
@@ -313,7 +343,12 @@ def check_watch(w, prev, today):
         data = json.loads(fetch_text(w['url']))
         stamp = data.get('public_updated_at') or data.get('updated_at')
         note = (data.get('details') or {}).get('change_description') or data.get('change_note') or 'Page updated.'
-        state = dict(key=stamp, note=note.strip(), checked_at=iso(), ok=True)
+        lines = advice_lines(data)
+        state = dict(key=stamp, note=note.strip(), advice=lines, alert_status=(data.get('details') or {}).get('alert_status') or [], checked_at=iso(), ok=True)
+        if 'advice' in prev and (lines != prev['advice'] or state['alert_status'] != prev.get('alert_status')):
+            alerts.append(dict(id=f"watch-{w['id']}-level-{today}", watch_id=w['id'], race_id=w['race_id'], category='Geopolitical', priority='Critical',
+                               title=f"{w['name']}: the areas covered have changed", fact='Now: ' + ('; '.join(lines) or 'no areas listed') + '.', implication='The areas listed on the official page changed. Read it, then apply any matching forecast trigger today.',
+                               source=w['page'], publisher='FCDO', date=today, evidence='Official page change detected automatically', origin='Page watch', tier=1))
         if prev.get('key') and stamp and stamp != prev.get('key'):
             alerts.append(dict(id=f"watch-{w['id']}-{stamp[:19]}", watch_id=w['id'], race_id=w['race_id'], category='Geopolitical', priority=w['priority'],
                                title=f"{w['name']} changed", fact=f"Updated {stamp[:10]}: {note.strip()}", implication='Official advice changed. Read the full page and recheck the travel factor in the dossier.',
@@ -547,7 +582,7 @@ def run(offline=False):
     analysis = read('analysis.json'); themes = read('themes.json')
     for rid, entry in analysis['races'].items(): entry['scores'] = assess(entry)
     path = ROOT / 'site' / 'snapshot.json'; previous = json.loads(path.read_text()) if path.exists() else {}
-    history = {a['id']: a for a in previous.get('alerts', []) if a.get('origin') in ('GDELT', 'Google News', 'Page watch')}
+    history = {a['id']: a for a in previous.get('alerts', []) if a.get('origin') in ('GDELT', 'Google News', 'Regional news', 'Page watch')}
     status = []; forecasts = {}; alerts = [dict(a, origin='Research snapshot') for a in read('seed.json')]; old_weather = previous.get('weather', {})
     jobs = []
     for r in races:
@@ -589,7 +624,16 @@ def run(offline=False):
         except Exception as e:
             status.append(dict(race_id=r['id'], feed='news', state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:180]}'))
         time.sleep(2)
-    for kind, regional in (('regional', True),):
+    regional_failed = []
+    for r in ([] if offline else [r for r in watched if r['id'] in REGION_TERMS]):
+        try:
+            found = regional_news(r)
+            for a in found: history[a['id']] = a
+            status.append(dict(race_id=r['id'], feed='regional', state=f'OK · {len(found)} headlines', checked_at=iso(), error=None))
+        except Exception: regional_failed.append(r['id'])
+        time.sleep(2)
+    # GDELT rate-limits shared servers heavily, so it is only the fallback.
+    for kind, regional in ((('regional', True),) if regional_failed or offline else ()):
         if offline or not watched: status.append(dict(race_id=None, feed=kind, state='Not run (offline build)' if offline else 'Nothing in horizon', checked_at=None)); continue
         try:
             found = headlines(watched, regional)
@@ -610,6 +654,10 @@ def run(offline=False):
         except Exception as e:
             watch_state[w['id']] = dict(prev, ok=False, error=f'{type(e).__name__}: {str(e)[:160]}', checked_at=iso())
             status.append(dict(race_id=w['race_id'], feed='watch:' + w['name'], state='Error', checked_at=iso(), error=f'{type(e).__name__}: {str(e)[:160]}'))
+    watch_state = {k: v for k, v in watch_state.items() if k in {w['id'] for w in read('watch.json')}}
+    for r in races:  # the banner follows the official page, not a date typed in weeks ago
+        live = watch_state.get({'saudi': 'fcdo-saudi', 'dubai': 'fcdo-uae'}.get(r['id']), {})
+        if r.get('travel') and live.get('key'): r['travel'].update(updated=live['key'][:10], areas=live.get('advice') or [], checked=(live.get('checked_at') or '')[:10])
     venue_outlook = previous.get('outlook', {})
     if not offline:
         try:
@@ -619,7 +667,11 @@ def run(offline=False):
     history = {k: a for k, a in history.items() if a.get('origin') != 'Google News' or racing_headline(a['title'])}
     cutoff = (now.date() - dt.timedelta(days=30)).isoformat()
     history = {k: a for k, a in history.items() if a.get('date', '') >= cutoff or a.get('date') == 'Unknown'}
-    alerts += sorted(history.values(), key=lambda a: a.get('collected_at', ''), reverse=True)[:500]
+    # Keep the page light: the newest 60 automated headlines per meeting are plenty.
+    per = {}
+    for a in sorted(history.values(), key=lambda a: a.get('date', ''), reverse=True):
+        if a.get('origin') != 'Page watch' and len(per.setdefault(a.get('race_id'), [])) >= 60: continue
+        per.setdefault(a.get('race_id'), []).append(a); alerts.append(a)
     src_cfg = read('sources.json')
     for a in alerts: a['tier'] = a.get('tier') or tier_of(a, src_cfg)
     alerts.sort(key=lambda a: (a.get('date', ''), -a['tier']), reverse=True)

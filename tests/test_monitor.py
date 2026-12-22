@@ -360,4 +360,32 @@ class TestFeeds(unittest.TestCase):
             a = m.articles(r)[0]; self.assertEqual(a['priority'], 'Review'); self.assertIn('unverified', a['evidence']); self.assertEqual(a['date'], '2026-12-01')
 
 
+class SiteQuality(unittest.TestCase):
+    def test_old_results_and_index_pages_are_not_news(self):
+        for t in ('Grand National 2022 LIVE RESULTS as Noble Yeats wins', 'Cheltenham Festival latest news and results - Page 7',
+                  'Grand National previous winners through the years', 'Gold Cup 2025 LIVE RESULTS from Cheltenham today'):
+            self.assertFalse(m.racing_headline(t), t)
+
+    def test_stale_year(self):
+        d = dt.date(2026, 12, 22)
+        self.assertTrue(m.stale_year('Gold Cup 2025 results in full', d))
+        self.assertFalse(m.stale_year('Gold Cup 2025 winner aims for 2027 repeat', d))
+        self.assertFalse(m.stale_year('Saudi Cup invitations go out', d))
+
+    def test_advice_lines_come_from_the_official_page(self):
+        page = {'details': {'parts': [{'body': [{'content_type': 'text/html', 'content': '<ul><li>all travel to within 10km of the border with Yemen</li><li>all but essential travel to the <a href="#">rest of Saudi Arabia</a></li><li>keep your passport safe</li></ul>'}]}]}}
+        self.assertEqual(m.advice_lines(page), ['all travel to within 10km of the border with Yemen', 'all but essential travel to the rest of Saudi Arabia'])
+        page['details']['parts'][0]['body'] = '<li>all but essential travel to Riyadh</li>'
+        self.assertEqual(m.advice_lines(page), ['all but essential travel to Riyadh'])
+
+    def test_changed_advice_areas_raise_a_critical_alert(self):
+        import unittest.mock as mock
+        w = dict(id='x', kind='govuk', name='Advice', url='https://e.test', page='https://e.test', race_id='saudi')
+        page = lambda area: json.dumps({'public_updated_at': '2026-12-20T00:00:00Z', 'details': {'alert_status': ['a'], 'parts': [{'body': f'<li>all but essential travel to {area}</li>'}]}})
+        with mock.patch.object(m, 'fetch_text', return_value=page('Riyadh')): st, al = m.check_watch(w, {}, '2026-12-22')
+        self.assertFalse([a for a in al if a['id'].startswith('watch-x-level')])
+        with mock.patch.object(m, 'fetch_text', return_value=page('the whole country')): st, al = m.check_watch(w, st, '2026-12-22')
+        self.assertEqual([a['priority'] for a in al if a['id'].startswith('watch-x-level')], ['Critical'])
+
+
 if __name__ == '__main__': unittest.main()

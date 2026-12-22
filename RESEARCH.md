@@ -55,6 +55,10 @@ The fetcher stores short extracts only, never whole articles. Paraphrase in your
 - Set `as_of` at the top of `data/analysis.json` to today's date.
 - Write without relative time phrases such as "twelve days out" or "this week"; the site computes countdowns itself.
 
+Keep each meeting summary to about six sentences: what's true now first, the most likely outcome last. The page shows the first two sentences and the last one, and folds the rest. Replace older incidents rather than adding one more; the full list lives in the evidence. The same goes for factor details.
+
+Travel advice: `travel.level` in `data/races.json` must match the areas the official page lists (the watcher stores them under `advice` in `site/snapshot.json`). A forecast trigger that is already true can't fire, so reword or apply it. On 22 December the FCDO page covered all of Saudi Arabia, so check the Saudi Cup trigger about advice being "extended to Jeddah or all of Saudi Arabia": find out when the wording widened, then apply it or replace it.
+
 ## Logging
 
 For every material change, append an entry to `data/changelog.json`:
