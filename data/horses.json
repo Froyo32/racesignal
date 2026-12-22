@@ -1,72 +1,541 @@
 [
  {
-  "name": "Forever Young",
+  "name": "Al Haram",
   "race_id": "saudi",
-  "target": "Tokyo Daishoten, 29 Dec, then stud",
-  "note": "Two-time Saudi Cup winner. Will not defend: his trainer judged Riyadh too risky this winter.",
-  "source": "https://www.americasbestracing.net/node/73290"
+  "target": "Saudi Cup, 6 Feb",
+  "note": "Unbeaten Saudi Derby winner. Won the King Saud Cup over 2000 metres on 19 December and is reported to be on the path to the Saudi Cup.",
+  "source": "https://www.turfdiario.com/post/al-haram-returned-in-full-force-and-set-his-saudi-cup-dream-in-motion?lang=en",
+  "from": "Saudi Arabia",
+  "plans": [
+   {
+    "race_id": "saudi",
+    "status": "aiming"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-11-28",
+    "race_id": "saudi",
+    "status": "aiming",
+    "note": "Being prepared for the Saudi Cup.",
+    "source": "https://www.turfdiario.com/post/al-haram-returned-in-full-force-and-set-his-saudi-cup-dream-in-motion?lang=en"
+   }
+  ]
+ },
+ {
+  "name": "Viking",
+  "target": "Riyadh Dirt Sprint, 6 Feb",
+  "note": "Won the Ring the Bell Stakes at Oaklawn on 12 December. The plan is one more work there, then Miami and a flight to Saudi Arabia.",
+  "source": "https://www.thoroughbreddailynews.com/oaklawns-ring-the-bell-winner-viking-pointing-to-riyadh-dirt-sprint/",
+  "from": "United States",
+  "plans": [
+   {
+    "race_id": "saudi",
+    "status": "aiming"
+   }
+  ],
+  "race_id": "saudi",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "race_id": "saudi",
+    "status": "aiming",
+    "note": "Pointed at the Riyadh Dirt Sprint after winning at Oaklawn.",
+    "source": "https://www.thoroughbreddailynews.com/oaklawns-ring-the-bell-winner-viking-pointing-to-riyadh-dirt-sprint/"
+   }
+  ]
  },
  {
   "name": "Napoleon Solo",
   "race_id": "saudi",
   "target": "Saudi Cup, 6 Feb, or Pegasus, 30 Jan",
   "note": "Preakness winner. Owner leans towards Riyadh; trainer doubts the race will be run. Also nominated for the Harlan's Holiday on 26 December.",
-  "source": "https://www.thoroughbreddailynews.com/napoleon-solo-possible-for-saudi-cup-pegasus-also-remains-an-option/"
- },
- {
-  "name": "Al Haram",
-  "race_id": "saudi",
-  "target": "Saudi Cup, 6 Feb",
-  "note": "Unbeaten Saudi Derby winner. Won the King Saud Cup over 2000 metres on 19 December and is reported to be on the path to the Saudi Cup.",
-  "source": "https://www.turfdiario.com/post/al-haram-returned-in-full-force-and-set-his-saudi-cup-dream-in-motion?lang=en"
- },
- {
-  "name": "Skippylongstocking",
-  "race_id": "pegasus",
-  "target": "Pegasus World Cup, 30 Jan",
-  "note": "2026 Pegasus winner, aiming to defend before going to stud. No race since August; reported to be aimed straight at the Pegasus, with no prep race named.",
-  "source": "https://inthemoneypodcast.com/stakes-tracker/"
- },
- {
-  "name": "Nitrogen",
-  "race_id": "pegasus",
-  "target": "Pegasus World Cup, 30 Jan",
-  "note": "Breeders' Cup Distaff winner, set to face males. Has breezed twice at Palm Meadows since the Breeders' Cup, the second time on 20 December, a little faster than the first.",
-  "source": "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123"
+  "source": "https://www.thoroughbreddailynews.com/napoleon-solo-possible-for-saudi-cup-pegasus-also-remains-an-option/",
+  "from": "United States",
+  "plans": [
+   {
+    "race_id": "saudi",
+    "status": "undecided"
+   },
+   {
+    "race_id": "pegasus",
+    "status": "undecided"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "race_id": "saudi",
+    "status": "undecided",
+    "note": "Owner prefers Riyadh; trainer doubts the race will be run.",
+    "source": "https://www.thoroughbreddailynews.com/napoleon-solo-possible-for-saudi-cup-pegasus-also-remains-an-option/"
+   },
+   {
+    "date": "2026-12-13",
+    "race_id": "pegasus",
+    "status": "undecided",
+    "note": "The alternative if Riyadh is off.",
+    "source": "https://www.thoroughbreddailynews.com/napoleon-solo-possible-for-saudi-cup-pegasus-also-remains-an-option/"
+   }
+  ]
  },
  {
   "name": "The Puma",
-  "race_id": "pegasus",
+  "race_id": "saudi",
   "target": "Saudi Cup, 6 Feb, or Pegasus, 30 Jan",
   "note": "Breeders' Cup Classic runner-up. Worked at Gulfstream in mid-December. One report says Riyadh is the priority and the Pegasus the fallback; the choice has not been announced.",
-  "source": "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100"
+  "source": "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100",
+  "from": "United States",
+  "plans": [
+   {
+    "race_id": "saudi",
+    "status": "undecided"
+   },
+   {
+    "race_id": "pegasus",
+    "status": "undecided"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-11-11",
+    "race_id": "saudi",
+    "status": "undecided",
+    "note": "Pegasus or Saudi Cup, with no choice announced.",
+    "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html"
+   },
+   {
+    "date": "2026-11-11",
+    "race_id": "pegasus",
+    "status": "undecided",
+    "note": "Pegasus or Saudi Cup, with no choice announced.",
+    "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html"
+   }
+  ]
+ },
+ {
+  "name": "Mikki Fight",
+  "name_local": "ミッキーファイト",
+  "target": "Saudi Arabia or Dubai, race not chosen",
+  "note": "Champions Cup winner. On 10 December his trainer hoped to try the Middle East, depending on the situation there. Ten days later the JRA strongly urged Japanese stables not to travel.",
+  "source": "https://www.daily.co.jp/umaya/news/2026/12/11/0021125031.shtml",
+  "from": "Japan",
+  "plans": [
+   {
+    "race_id": "saudi",
+    "status": "doubtful"
+   },
+   {
+    "race_id": "dubai",
+    "status": "doubtful"
+   }
+  ],
+  "race_id": "saudi",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "race_id": "saudi",
+    "status": "undecided",
+    "note": "Rested, with a Middle East trip in view.",
+    "source": "https://www.daily.co.jp/umaya/news/2026/12/11/0021125031.shtml"
+   },
+   {
+    "date": "2026-12-11",
+    "race_id": "dubai",
+    "status": "undecided",
+    "note": "Rested, with a Middle East trip in view.",
+    "source": "https://www.daily.co.jp/umaya/news/2026/12/11/0021125031.shtml"
+   },
+   {
+    "date": "2026-12-20",
+    "race_id": "saudi",
+    "status": "doubtful",
+    "note": "JRA strongly urged Japanese stables not to travel.",
+    "source": "https://www.jra.go.jp/news/202612/122003.html"
+   },
+   {
+    "date": "2026-12-20",
+    "race_id": "dubai",
+    "status": "doubtful",
+    "note": "JRA strongly urged Japanese stables not to travel.",
+    "source": "https://www.jra.go.jp/news/202612/122003.html"
+   }
+  ]
+ },
+ {
+  "name": "Silver Ratio",
+  "name_local": "シルバーレシオ",
+  "target": "Saudi Cup, 6 Feb",
+  "note": "Nominated for the Saudi Cup on 7 December with no decision on running. The JRA has since strongly urged Japanese stables not to travel.",
+  "source": "https://umanity.jp/racedata/race_newsdet.php?nid=11883761",
+  "from": "Japan",
+  "plans": [
+   {
+    "race_id": "saudi",
+    "status": "doubtful"
+   }
+  ],
+  "race_id": "saudi",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "race_id": "saudi",
+    "status": "undecided",
+    "note": "Nominated for the Saudi Cup, participation undecided.",
+    "source": "https://umanity.jp/racedata/race_newsdet.php?nid=11883761"
+   },
+   {
+    "date": "2026-12-20",
+    "race_id": "saudi",
+    "status": "doubtful",
+    "note": "JRA strongly urged Japanese stables not to travel.",
+    "source": "https://www.jra.go.jp/news/202612/122003.html"
+   }
+  ]
+ },
+ {
+  "name": "Forever Young",
+  "race_id": "saudi",
+  "target": "Tokyo Daishoten, 29 Dec, then stud",
+  "note": "Two-time Saudi Cup winner. Will not defend: his trainer judged Riyadh too risky this winter.",
+  "source": "https://www.americasbestracing.net/node/73290",
+  "from": "Japan",
+  "plans": [
+   {
+    "race_id": "saudi",
+    "status": "out"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-11-09",
+    "race_id": "saudi",
+    "status": "out",
+    "note": "Trainer Yoshito Yahagi judged Riyadh too risky this winter.",
+    "source": "https://www.americasbestracing.net/node/73290"
+   }
+  ]
+ },
+ {
+  "name": "Leading Change",
+  "target": "Dubai World Cup, 27 Mar",
+  "note": "Grade 1 winner. The Dubai World Cup is reported as his main target, with the Pegasus only a possibility. Nominated for the Harlan's Holiday on 26 December.",
+  "source": "https://inthemoneypodcast.com/stakes-tracker/",
+  "from": "United States",
+  "plans": [
+   {
+    "race_id": "dubai",
+    "status": "aiming"
+   },
+   {
+    "race_id": "pegasus",
+    "status": "undecided"
+   }
+  ],
+  "race_id": "dubai",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "race_id": "dubai",
+    "status": "aiming",
+    "note": "Dubai World Cup reported as the main target.",
+    "source": "https://inthemoneypodcast.com/stakes-tracker/"
+   },
+   {
+    "date": "2026-12-17",
+    "race_id": "pegasus",
+    "status": "undecided",
+    "note": "Only possible for Florida.",
+    "source": "https://inthemoneypodcast.com/stakes-tracker/"
+   }
+  ]
  },
  {
   "name": "Al Zanati",
   "race_id": "dubai",
   "target": "Dubai World Cup, 27 Mar, possible",
   "note": "Charlie Appleby's gelding won the Entisar at Meydan by 11 3/4 lengths on 18 December, his first run on dirt. One to watch; no target announced.",
-  "source": "https://www.thoroughbreddailynews.com/al-zanati-loughnane-in-dubai-world-cup-contention-after-explosive-victory/"
+  "source": "https://www.thoroughbreddailynews.com/al-zanati-loughnane-in-dubai-world-cup-contention-after-explosive-victory/",
+  "from": "Britain and the UAE",
+  "plans": [
+   {
+    "race_id": "dubai",
+    "status": "undecided"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-18",
+    "race_id": "dubai",
+    "status": "undecided",
+    "note": "Won the Entisar on dirt debut; no target announced.",
+    "source": "https://www.thoroughbreddailynews.com/al-zanati-loughnane-in-dubai-world-cup-contention-after-explosive-victory/"
+   }
+  ]
+ },
+ {
+  "name": "Monroe Walk",
+  "name_local": "モンローウォーク",
+  "target": "Dubai Turf, 27 Mar",
+  "note": "Unbeaten Shuka Sho winner, sent for a break in October with the Dubai Turf as her next race. The JRA has since strongly urged Japanese stables not to travel.",
+  "source": "https://news.netkeiba.com/?no=347160&pid=news_view",
+  "from": "Japan",
+  "plans": [
+   {
+    "race_id": "dubai",
+    "status": "doubtful"
+   }
+  ],
+  "race_id": "dubai",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-10-29",
+    "race_id": "dubai",
+    "status": "aiming",
+    "note": "Trainer said she would go straight to the Dubai Turf.",
+    "source": "https://news.netkeiba.com/?no=347160&pid=news_view"
+   },
+   {
+    "date": "2026-12-20",
+    "race_id": "dubai",
+    "status": "doubtful",
+    "note": "JRA strongly urged Japanese stables not to travel.",
+    "source": "https://www.jra.go.jp/news/202612/122003.html"
+   }
+  ]
+ },
+ {
+  "name": "Nebra Disk",
+  "name_local": "ネブラディスク",
+  "target": "Dubai Turf, 27 Mar",
+  "note": "Second in the autumn Tenno Sho. His trainer picked the Dubai Turf in November, before the JRA strongly urged Japanese stables not to travel.",
+  "source": "https://news.netkeiba.com/?pid=news_view&no=347766",
+  "from": "Japan",
+  "plans": [
+   {
+    "race_id": "dubai",
+    "status": "doubtful"
+   }
+  ],
+  "race_id": "dubai",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-11-04",
+    "race_id": "dubai",
+    "status": "aiming",
+    "note": "Trainer Yuichi Fukunaga named the Dubai Turf as next.",
+    "source": "https://news.netkeiba.com/?pid=news_view&no=347766"
+   },
+   {
+    "date": "2026-12-20",
+    "race_id": "dubai",
+    "status": "doubtful",
+    "note": "JRA strongly urged Japanese stables not to travel.",
+    "source": "https://www.jra.go.jp/news/202612/122003.html"
+   }
+  ]
+ },
+ {
+  "name": "Magnitude",
+  "target": "Retired to stud",
+  "note": "The 2026 Dubai World Cup winner was retired in October, so there is no defending champion.",
+  "source": "https://www.thoroughbreddailynews.com/magnitude-and-paladin-retired-plan-to-take-up-stud-duty-at-ashford-stud/",
+  "from": "United States",
+  "plans": [
+   {
+    "race_id": "dubai",
+    "status": "out"
+   }
+  ],
+  "race_id": "dubai",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-10-29",
+    "race_id": "dubai",
+    "status": "out",
+    "note": "Retired to stud.",
+    "source": "https://www.thoroughbreddailynews.com/magnitude-and-paladin-retired-plan-to-take-up-stud-duty-at-ashford-stud/"
+   }
+  ]
+ },
+ {
+  "name": "Nitrogen",
+  "race_id": "pegasus",
+  "target": "Pegasus World Cup, 30 Jan",
+  "note": "Breeders' Cup Distaff winner, set to face males. Has breezed twice at Palm Meadows since the Breeders' Cup, the second time on 20 December, a little faster than the first.",
+  "source": "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123",
+  "from": "United States",
+  "plans": [
+   {
+    "race_id": "pegasus",
+    "status": "aiming"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "race_id": "pegasus",
+    "status": "aiming",
+    "note": "Trainer Mark Casse named the Pegasus as the target.",
+    "source": "https://www.pegasusworldcup.com/news/trainer-mark-casse-target-is-pegasus-world-cup-for-nitrogen"
+   }
+  ]
+ },
+ {
+  "name": "Skippylongstocking",
+  "race_id": "pegasus",
+  "target": "Pegasus World Cup, 30 Jan",
+  "note": "2026 Pegasus winner, aiming to defend before going to stud. No race since August; reported to be aimed straight at the Pegasus, with no prep race named.",
+  "source": "https://inthemoneypodcast.com/stakes-tracker/",
+  "from": "United States",
+  "plans": [
+   {
+    "race_id": "pegasus",
+    "status": "aiming"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "race_id": "pegasus",
+    "status": "aiming",
+    "note": "Trainer still aiming to defend.",
+    "source": "https://www.thoroughbreddailynews.com/skippylongstocking-still-aiming-to-defend-pegasus-title/"
+   }
+  ]
  },
  {
   "name": "Gaelic Warrior",
   "race_id": "cheltenham",
   "target": "Cheltenham Gold Cup, 19 Mar",
   "note": "Defending Gold Cup winner and still favourite. Eased to 5-2 with Paddy Power after defeat in the John Durkan on 22 November. The Savills Chase on 28 December is his expected next race, against Final Demand and Fact To File.",
-  "source": "https://www.expressandstar.com/uk-sports/final-demand-battles-back-to-win-thrilling-john-durkan-9366559"
+  "source": "https://www.expressandstar.com/uk-sports/final-demand-battles-back-to-win-thrilling-john-durkan-9366559",
+  "from": "Ireland",
+  "plans": [
+   {
+    "race_id": "cheltenham",
+    "status": "aiming"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "race_id": "cheltenham",
+    "status": "aiming",
+    "note": "Savills Chase likely next, on the way to the Gold Cup.",
+    "source": "https://www.expressandstar.com/uk-sports/kitzbuhel-on-track-to-fly-mullins-flag-in-king-george-9511814"
+   }
+  ]
+ },
+ {
+  "name": "Jango Baie",
+  "target": "Out for the season",
+  "note": "The 2026 Gold Cup runner-up has been ruled out for the season.",
+  "source": "https://www.racingpost.com/news/people/trainers/blow-for-nicky-henderson-with-gold-cup-runner-up-and-cheltenham-festival-winner-both-ruled-out-for-the-season-a2VYV0d5B9sI/",
+  "from": "Britain",
+  "plans": [
+   {
+    "race_id": "cheltenham",
+    "status": "out"
+   }
+  ],
+  "race_id": "cheltenham",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "race_id": "cheltenham",
+    "status": "out",
+    "note": "Ruled out for the season.",
+    "source": "https://www.racingpost.com/news/people/trainers/blow-for-nicky-henderson-with-gold-cup-runner-up-and-cheltenham-festival-winner-both-ruled-out-for-the-season-a2VYV0d5B9sI/"
+   }
+  ]
  },
  {
   "name": "I Am Maximus",
   "race_id": "national",
   "target": "Grand National, 10 Apr",
   "note": "Dual National winner and 8/1 favourite on 17 December. Last in the John Durkan on his return; the Savills Chase (entered, 28 December) and Bobbyjo Chase are his likely route to Aintree. A third win would match Red Rum.",
-  "source": "https://www.racingpost.com/news/people/trainers/gaelic-warrior-kitzbuhel-lossiemouth-where-willie-mullins-stars-now-stand-and-their-likely-routes-to-the-cheltenham-festival-aqQCt6C9nrUW/"
+  "source": "https://www.racingpost.com/news/people/trainers/gaelic-warrior-kitzbuhel-lossiemouth-where-willie-mullins-stars-now-stand-and-their-likely-routes-to-the-cheltenham-festival-aqQCt6C9nrUW/",
+  "from": "Ireland",
+  "plans": [
+   {
+    "race_id": "national",
+    "status": "aiming"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-11-20",
+    "race_id": "national",
+    "status": "aiming",
+    "note": "Targeted at the National again.",
+    "source": "https://www.sportinglife.com/racing/news/paul-townend-unveiled-as-ambassador-for-2027-grand-national/235565"
+   }
+  ]
+ },
+ {
+  "name": "Iroko",
+  "target": "Grand National, 10 Apr",
+  "note": "A third run in the National is the aim. The Fleur de Lys Chase at Windsor in January is his likely next race, though not a firm plan.",
+  "source": "https://www.sportinglife.com/racing/news/iroko-team-work-out-route-back-to-randox-grand-national/236039",
+  "from": "Britain",
+  "plans": [
+   {
+    "race_id": "national",
+    "status": "aiming"
+   }
+  ],
+  "race_id": "national",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "race_id": "national",
+    "status": "aiming",
+    "note": "A third Grand National is the aim.",
+    "source": "https://www.sportinglife.com/racing/news/iroko-team-work-out-route-back-to-randox-grand-national/236039"
+   }
+  ]
  },
  {
   "name": "Soldier In Milan",
   "race_id": "national",
   "target": "Grand National, 10 Apr",
   "note": "Irish Grand National winner and second favourite. Due back on 24 January; needs one more run over fences to qualify.",
-  "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485"
+  "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485",
+  "from": "Ireland",
+  "plans": [
+   {
+    "race_id": "national",
+    "status": "aiming"
+   }
+  ],
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-16",
+    "race_id": "national",
+    "status": "aiming",
+    "note": "Needs one more run over fences to qualify.",
+    "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485"
+   }
+  ]
  }
 ]

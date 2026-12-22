@@ -442,5 +442,33 @@ class Collectors(unittest.TestCase):
             for rid, x in g['meetings'].items():
                 self.assertIn(x['level'], (1, 2, 3, 4)); self.assertTrue(x['url'].startswith('https://')); dt.date.fromisoformat(x['read']); dt.date.fromisoformat(x['updated'])
 
+    def test_horse_tracker(self):
+        ids = {r['id'] for r in m.read('races.json')}; names = set()
+        for h in m.read('horses.json'):
+            self.assertNotIn(h['name'], names); names.add(h['name']); self.assertTrue(h['from'] and h['note'] and h['target'] and m.url_ok(h['source']))
+            self.assertEqual(h['race_id'], h['plans'][0]['race_id'])
+            for p in h['plans']:
+                self.assertIn(p['race_id'], ids); self.assertIn(p['status'], m.HORSE_WORDS)
+                past = sorted((x for x in h['history'] if x['race_id'] == p['race_id']), key=lambda x: x['date'])
+                self.assertEqual(past[-1]['status'], p['status'], h['name'])  # the published status is the latest sourced one
+            for x in h['history']: m.day(x['date']); self.assertTrue(m.url_ok(x['source']) and x['note'])
+
+    def test_answer_changes_and_feed(self):
+        import xml.etree.ElementTree as ET
+        races = [dict(id='saudi', name='Saudi Cup')]
+        f = dict(id='saudi-c1', race_id='saudi', question='It runs.', outcome=None, drivers=[], history=[dict(date='2026-12-02', p=80), dict(date='2026-12-09', p=75, note='why')])
+        h = dict(name='A & B', history=[dict(date='2026-12-01', race_id='saudi', status='aiming', note='n', source='https://x'), dict(date='2026-12-20', race_id='saudi', status='out', note='n', source='https://x')])
+        c = m.answer_changes([f], [h], [], races)
+        self.assertEqual([x['title'] for x in c], ['A & B is out of Saudi Cup', 'It runs: 80% to 75%'])
+        self.assertEqual(len(ET.fromstring(m.atom(c).encode()).findall('{http://www.w3.org/2005/Atom}entry')), 2)
+
+    def test_japanese_advice(self):
+        import collect_advice as c
+        t = '●リヤド州、東部州（イエメンとの国境地帯を除く）\nレベル3：渡航は止めてください。\n●カシーム州\nレベル2：不要不急の渡航は止めてください。'
+        x = f'<name>サウジアラビア</name><riskLevel4>N</riskLevel4><riskLevel3>Y</riskLevel3><riskLevel2>Y</riskLevel2><riskLevel1>N</riskLevel1><riskLeaveDate>2026/10/22 10:00:00</riskLeaveDate><riskSubText>{t}</riskSubText>'
+        a = c.parse_jp(x, 'サウジアラビア', 'リヤド州'); self.assertEqual((a['level'], a['own_level'], a['updated']), (4, 3, '2026-10-22'))
+        self.assertEqual(c.area_level(t, 'カシーム州'), 2)
+        with self.assertRaises(ValueError): c.parse_jp(x, 'アラブ首長国連邦')
+
 
 if __name__ == '__main__': unittest.main()

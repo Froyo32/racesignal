@@ -227,7 +227,7 @@ def stale_year(title, today=None):
 def racing_headline(title):
     global HORSE_NAMES
     if HORSE_NAMES is None:
-        names = [h['name'] for h in read('horses.json')]
+        names = [h['name'] for h in read('horses.json') if any(p['status'] != 'out' for p in h.get('plans', []))]  # 'Magnitude' matched earthquakes
         HORSE_NAMES = re.compile('|'.join(re.escape(n) for n in names), re.I) if names else re.compile('$^')
     if len(title.split()) < 4 or OFF_TOPIC.search(title) or JUNK.search(title) or stale_year(title): return False
     return bool(RACING_WORDS.search(title) or RACING_PLACES.search(title) or HORSE_NAMES.search(title))
@@ -501,6 +501,39 @@ def ics(races, key_dates):
     return '\r\n'.join(lines + ['END:VCALENDAR']) + '\r\n'
 
 
+HORSE_WORDS = {'going': 'is confirmed for', 'aiming': 'is aimed at', 'undecided': 'is undecided about', 'doubtful': 'is now doubtful for', 'out': 'is out of'}
+
+
+def answer_changes(forecasts, horses, alerts, races):
+    """Every time one of the three answers moved: will it run, who will turn up, when to decide. Newest first."""
+    names = {r['id']: r['name'] for r in races}; out = []
+    for f in forecasts:
+        if f.get('outcome') is not None or not (f['id'].endswith('-c1') or f.get('about') == 'field'): continue
+        h = sorted(f['history'], key=lambda x: x['date'])
+        for a, b in zip(h, h[1:]):
+            if a['p'] != b['p']:
+                ev = next((d['evidence_id'] for d in reversed(f['drivers']) if d.get('evidence_id')), None)
+                out.append(dict(date=b['date'], race_id=f['race_id'], kind='run' if f['id'].endswith('-c1') else 'who', title=f"{f['question'].rstrip('.')}: {a['p']}% to {b['p']}%", detail=b.get('note') or '', evidence_id=ev, source=None))
+    for h in horses:
+        for rid in dict.fromkeys(x['race_id'] for x in h.get('history', [])):
+            hs = sorted((x for x in h['history'] if x['race_id'] == rid), key=lambda x: x['date'])
+            for i, x in enumerate(hs):
+                if (i and hs[i - 1]['status'] != x['status']) or (not i and x['status'] in ('out', 'going')):
+                    out.append(dict(date=x['date'], race_id=rid, kind='who', title=f"{h['name']} {HORSE_WORDS[x['status']]} {names[rid]}", detail=x['note'], source=x['source']))
+    for a in alerts:
+        if str(a.get('id', '')).startswith(('watch-advice-', 'watch-easa-')) or '-level-' in str(a.get('id', '')):
+            out.append(dict(date=a['date'], race_id=a['race_id'], kind='run', title=a['title'], detail=a['fact'], source=a['source']))
+    return sorted(out, key=lambda x: (x['date'], x['title']), reverse=True)[:60]
+
+
+def atom(changes, base='https://froyo32.github.io/racesignal/'):
+    """A feed of answer changes for any feed reader, or a service that turns feeds into email."""
+    e = html_lib.escape; last = changes[0]['date'] if changes else dt.date.today().isoformat()
+    items = ''.join(f"<entry><id>tag:racesignal,2026:{hashlib.sha1((c['date'] + c['title']).encode()).hexdigest()[:16]}</id><title>{e(c['title'])}</title><updated>{c['date']}T12:00:00Z</updated>"
+                    f"<link href=\"{e(base)}#meetings/{e(c['race_id'])}\"/><summary>{e(c['detail'])}</summary></entry>" for c in changes[:30])
+    return f'<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><id>{base}changes.xml</id><title>RaceSignal: answers that changed</title><updated>{last}T12:00:00Z</updated><author><name>RaceSignal</name></author><link href="{base}"/><link rel="self" href="{base}changes.xml"/>{items}</feed>\n'
+
+
 def source_record(seed, changelog):
     """How often each publisher's claims held up, from checks recorded on evidence items and audit verdicts."""
     rec = {}
@@ -727,9 +760,11 @@ def run(offline=False):
     snapdir = ROOT / 'data' / 'snapshots'; snapdir.mkdir(exist_ok=True)
     if not offline: (snapdir / f"{now.date().isoformat()}.json").write_text(json.dumps(compact(snapshot), ensure_ascii=False) + '\n')
     snapshot['snapshot_days'] = sorted(f.stem for f in snapdir.glob('*.json'))
+    snapshot['answer_changes'] = answer_changes(snapshot['forecasts']['items'], snapshot['horses'], alerts, races)
     build(snapshot)
     out = ROOT / 'site'; (out / 'snapshots').mkdir(exist_ok=True); (out / 'data').mkdir(exist_ok=True)
     for f in snapdir.glob('*.json'): (out / 'snapshots' / f.name).write_text(f.read_text())
+    (out / 'changes.xml').write_text(atom(snapshot['answer_changes']))
     (out / 'racesignal.ics').write_text(ics(races, snapshot['key_dates']))
     for r in races:
         a = analysis['races'].get(r['id'], {})

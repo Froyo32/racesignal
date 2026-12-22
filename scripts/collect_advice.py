@@ -5,6 +5,7 @@ Official, free, keyless feeds:
 - United States: State Department Consular Affairs data API
 - Canada: Global Affairs Canada open data
 - Australia: Smartraveller, read by the daily review into data/advice_manual.json (its server ignores GitHub)
+- Japan: Ministry of Foreign Affairs overseas safety open data
 - Europe: EASA Conflict Zone Information Bulletins (advice to airlines, not travellers)
 UK advice is read separately by the page watcher in monitor.py.
 
@@ -28,6 +29,12 @@ AIRSPACE = {'saudi': r'saudi', 'dubai': r'persian gulf|emirates'}
 AU = {'exercise normal safety precautions': 1, 'exercise a high degree of caution': 2, 'reconsider your need to travel': 3, 'do not travel': 4}
 CA = {0: (1, 'Take normal security precautions'), 1: (2, 'Exercise a high degree of caution'), 2: (3, 'Avoid non-essential travel'), 3: (4, 'Avoid all travel')}
 MIN_HOURS = 5
+# Japan: 4-digit country code, Japanese name (checked against the file) and the name of the area the course is in.
+JP = {'hkir': ('0852', '香港', None), 'pegasus': ('1000', 'アメリカ', None), 'saudi': ('0966', 'サウジアラビア', 'リヤド州'),
+      'cheltenham': ('0044', '英国', None), 'dubai': ('0971', 'アラブ首長国連邦', None), 'national': ('0044', '英国', None)}
+# Japan's four steps against the shared scale here: its Level 3 already means stop all travel.
+JP_LEVEL = {0: (1, 'No travel warning in force'), 1: (2, 'Level 1 of 4: exercise caution'), 2: (3, 'Level 2 of 4: avoid non-essential travel'),
+            3: (4, 'Level 3 of 4: do not travel'), 4: (4, 'Level 4 of 4: evacuate, do not travel')}
 
 
 def get(url, tries=2):
@@ -74,6 +81,36 @@ def parse_ca(raw):
     return out
 
 
+def tag(raw, name):
+    m = re.search(rf'<{name}>(.*?)</{name}>', raw, re.S)
+    return html.unescape(re.sub(r'<!\[CDATA\[|\]\]>', '', m[1])).strip() if m else ''
+
+
+def area_level(text, area):
+    """Level Japan gives one area. The notice lists areas on one line and their level on the next."""
+    names = ''
+    for part in re.split(r'(レベル\s*[1-4１-４])', text):
+        m = re.match(r'レベル\s*([1-4１-４])', part)
+        if m:
+            if area in names: return int(m[1])
+            names = ''
+        else: names = part.rsplit('。', 1)[-1] if '●' not in part else part[part.index('●'):]
+    return None
+
+
+def parse_jp(raw, country, area=None):
+    head = raw[:raw.find('<wideareaSpot>')] if '<wideareaSpot>' in raw else raw
+    if country not in head: raise ValueError(f'file is not for {country}')
+    if 'riskLevel1' not in head: raise ValueError('no risk levels in file')
+    flags = [n for n in (4, 3, 2, 1) if tag(head, f'riskLevel{n}') in ('1', 'Y')]
+    here = area_level(tag(head, 'riskSubText') or tag(head, 'riskLead'), area) if area and flags else None
+    own = here or (flags[0] if flags else 0); level, text = JP_LEVEL[own]
+    if here: text += ' (Riyadh province)'
+    d = re.match(r'(\d{4})/(\d\d)/(\d\d)', tag(head, 'riskLeaveDate'))
+    return dict(level=level, text=text, own_level=own, regional=not here and len(flags) > 1, updated='-'.join(d.groups()) if d else None,
+                url=(tag(head, 'riskUrl') or 'https://www.anzen.mofa.go.jp/').replace('http://', 'https://'))
+
+
 def iso(d):
     return '-'.join(reversed(d.split('/')))
 
@@ -98,7 +135,7 @@ FEEDS = {'us': ('United States', 'https://cadataapi.state.gov/api/TravelAdvisori
 
 def main():
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0); old = json.loads(OUT.read_text()) if OUT.exists() else {}
-    if old.get('collected') and '--force' not in sys.argv and not old.get('errors') and now - dt.datetime.fromisoformat(old['collected']) < dt.timedelta(hours=MIN_HOURS):
+    if old.get('collected') and all('jp' in m['governments'] for m in old['meetings'].values()) and '--force' not in sys.argv and not old.get('errors') and now - dt.datetime.fromisoformat(old['collected']) < dt.timedelta(hours=MIN_HOURS):
         manual = json.loads((ROOT / 'data' / 'advice_manual.json').read_text())
         if all(old['meetings'][r]['governments'].get(k, {}).get('read') == x['read'] and old['meetings'][r]['governments'][k]['level'] == x['level'] for k, m in manual.items() for r, x in m['meetings'].items()):
             print('Advice is recent'); return 0
@@ -117,6 +154,12 @@ def main():
                 prev = ((old.get('meetings') or {}).get(rid, {}).get('governments') or {}).get(key)
                 if prev: res['meetings'][rid]['governments'][key] = prev
                 if rows is not None: res['errors'].append(f'{gov}: nothing found for {country}')
+    for rid, (code, country, area) in JP.items():
+        try: res['meetings'][rid]['governments']['jp'] = dict(parse_jp(get(f'https://www.ezairyu.mofa.go.jp/opendata/country/{code}A.xml'), country, area), name='Japan', read=now.date().isoformat())
+        except Exception as e:
+            res['errors'].append(f'Japan {rid}: {type(e).__name__}: {e}'[:200])
+            prev = ((old.get('meetings') or {}).get(rid, {}).get('governments') or {}).get('jp')
+            if prev: res['meetings'][rid]['governments']['jp'] = prev
     manual = json.loads((ROOT / 'data' / 'advice_manual.json').read_text())
     for key, m in manual.items():
         for rid, x in m['meetings'].items(): res['meetings'][rid]['governments'][key] = dict(x, name=m['name'], by_hand=True)

@@ -60,3 +60,7 @@ git push origin --delete review/YYYY-MM-DD
 ```
 
 Never push failing tests to `main`. Do not change `template.html`, `monitor.py`, the workflow, the tests, `RESEARCH.md` or this file.
+
+## Horse statuses and decision dates
+
+For every changed status in `data/horses.json`, open the source in the new `history` entry and confirm it supports that status for that meeting. `plans` must match the latest `history` entry for each meeting. "Doubtful" needs a named obstacle, not a hunch. For every new `"decision": true` date, confirm the date on the organiser's or authority's own page where one exists.

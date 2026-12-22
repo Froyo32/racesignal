@@ -178,7 +178,10 @@ If a source that appears often is unrated, add its domain to the right list in `
 ## Housekeeping
 
 - Add newly announced key dates to `data/key_dates.json` and remove ones more than 14 days in the past.
-- Update `data/horses.json` when a listed horse's target changes, or when a new horse becomes central to a meeting. Remove horses whose meeting has run.
+- The site answers three questions for each meeting: will it run, who will turn up, and when to decide. Everything else is background, so spend the time on these first.
+- Who will turn up: `data/horses.json`. Each horse has `from` (country trained in), `plans` (`race_id` and `status`) and `history` (one dated, sourced entry per status change, for each meeting). Status is `going` (entered or accepted), `aiming` (trainer or a report names this meeting as the target), `undecided` (one option), `doubtful` (there was a plan and something now stands in the way) or `out`. When a status changes, update `plans`, add a `history` entry and set `updated`; the site and its feed announce the change. Never set a status without a source. Check horses from Japan, Ireland, Britain, France, Hong Kong, Australia and the United States, and search in Japanese as well as English: Japanese plans rarely reach the English press. Aim for five to ten horses per Gulf meeting, and remove horses once their meeting has run.
+- When to decide: set `"decision": true` on an entry in `data/key_dates.json` only when its result could change whether someone travels, such as an official ruling, an entry or invitation deadline, or a key prep race. EASA expiry dates are added automatically. Forecasts about who runs carry `"about": "field"`.
+- The JRA decides on Japanese betting for Saudi Cup day on 5 January and Dubai World Cup day on 26 February (https://www.jra.go.jp/news/202612/122003.html). Check both on the day.
 - When official race times or broadcast windows are published, update `window` in `data/races.json` and set `confirmed` to true.
 - When a meeting has run, change its verdict to a one-line result summary with a source and stop rating it.
 - Do not change `template.html`, `monitor.py`, the workflow, the tests, `RESEARCH.md` or `AUDIT.md`.

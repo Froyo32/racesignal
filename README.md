@@ -1,6 +1,6 @@
 # RaceSignal v2
 
-A morning brief for international big-race racing this winter: Hong Kong International Races, Pegasus World Cup, Saudi Cup, Cheltenham Festival, Dubai World Cup and the Grand National. It shows what could change each meeting, how much it matters, and what is coming up, for anyone who works in or follows the sport.
+Will it run, who's coming, and when to decide, for this winter's international meetings: Hong Kong International Races, Pegasus World Cup, Saudi Cup, Cheltenham Festival, Dubai World Cup and the Grand National. It shows what could change each meeting, how much it matters, and what is coming up, for anyone who works in or follows the sport.
 
 Independent project built from public sources.
 
