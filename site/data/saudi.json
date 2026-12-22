@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:57:02+00:00",
+ "generated_at": "2026-12-22T11:59:14+00:00",
  "meeting": {
   "id": "saudi",
   "name": "Saudi Cup",
@@ -33,10 +33,15 @@
   "climate": "Riyadh in early February is dry and mild by day, cool after dark when the feature runs, often near 15 °C.",
   "silks": "quartered",
   "travel": {
-   "level": "FCDO advises against all but essential travel to Riyadh",
+   "level": "FCDO advises against all travel within 10km of the Yemen border and all but essential travel to the rest of Saudi Arabia, including Riyadh",
    "tone": "risk",
-   "updated": "2026-11-18",
-   "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+   "updated": "2026-12-15",
+   "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+   "areas": [
+    "all travel to within 10km of the border with Yemen",
+    "all but essential travel to the rest of Saudi Arabia"
+   ],
+   "checked": "2026-12-22"
   }
  },
  "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
