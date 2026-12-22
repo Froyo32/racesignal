@@ -102,11 +102,12 @@ def parse_jp(raw, country, area=None):
     head = raw[:raw.find('<wideareaSpot>')] if '<wideareaSpot>' in raw else raw
     if country not in head: raise ValueError(f'file is not for {country}')
     if 'riskLevel1' not in head: raise ValueError('no risk levels in file')
+    if not re.search(r'<risk\w*date>', head, re.I): print('Japan fields:', sorted(set(re.findall(r'<(\w+)>', head)))[:40])
     flags = [n for n in (4, 3, 2, 1) if tag(head, f'riskLevel{n}') in ('1', 'Y')]
     here = area_level(tag(head, 'riskSubText') or tag(head, 'riskLead'), area) if area and flags else None
     own = here or (flags[0] if flags else 0); level, text = JP_LEVEL[own]
     if here: text += ' (Riyadh province)'
-    d = re.match(r'(\d{4})/(\d\d)/(\d\d)', tag(head, 'riskLeaveDate'))
+    d = re.match(r'(\d{4})[/-](\d\d)[/-](\d\d)', next(iter(re.findall(r'<risk\w*date>\s*([^<]+)', head, re.I)), '').strip())
     return dict(level=level, text=text, own_level=own, regional=not here and len(flags) > 1, updated='-'.join(d.groups()) if d else None,
                 url=(tag(head, 'riskUrl') or 'https://www.anzen.mofa.go.jp/').replace('http://', 'https://'))
 
@@ -135,7 +136,7 @@ FEEDS = {'us': ('United States', 'https://cadataapi.state.gov/api/TravelAdvisori
 
 def main():
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0); old = json.loads(OUT.read_text()) if OUT.exists() else {}
-    if old.get('collected') and all('jp' in m['governments'] for m in old['meetings'].values()) and '--force' not in sys.argv and not old.get('errors') and now - dt.datetime.fromisoformat(old['collected']) < dt.timedelta(hours=MIN_HOURS):
+    if old.get('collected') and all('jp' in m['governments'] and (m['governments']['jp'].get('updated') or m['governments']['jp'].get('own_level') == 0) for m in old['meetings'].values()) and '--force' not in sys.argv and not old.get('errors') and now - dt.datetime.fromisoformat(old['collected']) < dt.timedelta(hours=MIN_HOURS):
         manual = json.loads((ROOT / 'data' / 'advice_manual.json').read_text())
         if all(old['meetings'][r]['governments'].get(k, {}).get('read') == x['read'] and old['meetings'][r]['governments'][k]['level'] == x['level'] for k, m in manual.items() for r, x in m['meetings'].items()):
             print('Advice is recent'); return 0

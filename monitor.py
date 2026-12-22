@@ -519,7 +519,7 @@ def answer_changes(forecasts, horses, alerts, races):
             hs = sorted((x for x in h['history'] if x['race_id'] == rid), key=lambda x: x['date'])
             for i, x in enumerate(hs):
                 if (i and hs[i - 1]['status'] != x['status']) or (not i and x['status'] in ('out', 'going')):
-                    out.append(dict(date=x['date'], race_id=rid, kind='who', title=f"{h['name']} {HORSE_WORDS[x['status']]} {names[rid]}", detail=x['note'], source=x['source']))
+                    out.append(dict(date=x['date'], race_id=rid, kind='who', title=f"{h['name']} {HORSE_WORDS[x['status']]} the {names[rid]}", detail=x['note'], source=x['source']))
     for a in alerts:
         if str(a.get('id', '')).startswith(('watch-advice-', 'watch-easa-')) or '-level-' in str(a.get('id', '')):
             out.append(dict(date=a['date'], race_id=a['race_id'], kind='run', title=a['title'], detail=a['fact'], source=a['source']))

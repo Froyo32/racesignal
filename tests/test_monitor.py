@@ -459,7 +459,7 @@ class Collectors(unittest.TestCase):
         f = dict(id='saudi-c1', race_id='saudi', question='It runs.', outcome=None, drivers=[], history=[dict(date='2026-12-02', p=80), dict(date='2026-12-09', p=75, note='why')])
         h = dict(name='A & B', history=[dict(date='2026-12-01', race_id='saudi', status='aiming', note='n', source='https://x'), dict(date='2026-12-20', race_id='saudi', status='out', note='n', source='https://x')])
         c = m.answer_changes([f], [h], [], races)
-        self.assertEqual([x['title'] for x in c], ['A & B is out of Saudi Cup', 'It runs: 80% to 75%'])
+        self.assertEqual([x['title'] for x in c], ['A & B is out of the Saudi Cup', 'It runs: 80% to 75%'])
         self.assertEqual(len(ET.fromstring(m.atom(c).encode()).findall('{http://www.w3.org/2005/Atom}entry')), 2)
 
     def test_japanese_advice(self):
