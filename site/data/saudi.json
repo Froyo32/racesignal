@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:30:00+00:00",
+ "generated_at": "2026-12-22T13:52:36+00:00",
  "meeting": {
   "id": "saudi",
   "name": "Saudi Cup",
@@ -70,7 +70,7 @@
    },
    "drivers": [
     {
-     "label": "Missiles aimed at the Riyadh region intercepted on 1 December, the latest of several attacks",
+     "label": "Repeated missile and drone attacks aimed at Riyadh throughout December",
      "effect": -12,
      "evidence_id": "sa-riyadh-missiles-1201"
     },
@@ -156,6 +156,11 @@
      "label": "Security situation and airline suspensions deter overseas stables",
      "effect": 25,
      "evidence_id": null
+    },
+    {
+     "label": "Japanese runners now unlikely after the JRA notice of 20 December",
+     "effect": 5,
+     "evidence_id": "sa-jra-1220"
     }
    ],
    "triggers": [],
@@ -164,15 +169,21 @@
      "date": "2026-12-04",
      "p": 55,
      "note": "Probability first published."
+    },
+    {
+     "date": "2026-12-22",
+     "p": 60,
+     "note": "Fewer likely overseas runners once Japan is taken out."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 55,
+   "about": "field",
+   "p": 60,
    "first": 55,
-   "change_7d": 0,
+   "change_7d": 5,
    "brier": null,
    "base_brier": null
   },
@@ -193,23 +204,40 @@
      "label": "Japanese stables tend to follow their government travel advice when it hardens",
      "effect": 30,
      "evidence_id": null
+    },
+    {
+     "label": "JRA strongly urged Japanese stables on 20 December not to travel",
+     "effect": 45,
+     "evidence_id": "sa-jra-1220"
     }
    ],
-   "triggers": [],
+   "triggers": [
+    {
+     "watch": null,
+     "condition": "Japan lowers Riyadh to Level 1",
+     "effect": -40
+    }
+   ],
    "history": [
     {
      "date": "2026-12-04",
      "p": 40,
      "note": "Probability first published."
+    },
+    {
+     "date": "2026-12-22",
+     "p": 85,
+     "note": "The JRA told Japanese stables to stay away and tied betting to the travel warning."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 40,
+   "about": "field",
+   "p": 85,
    "first": 40,
-   "change_7d": 0,
+   "change_7d": 45,
    "brier": null,
    "base_brier": null
   }
