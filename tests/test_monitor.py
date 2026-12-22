@@ -387,5 +387,12 @@ class SiteQuality(unittest.TestCase):
         with mock.patch.object(m, 'fetch_text', return_value=page('the whole country')): st, al = m.check_watch(w, st, '2026-12-22')
         self.assertEqual([a['priority'] for a in al if a['id'].startswith('watch-x-level')], ['Critical'])
 
+    def test_regional_query_has_no_nested_brackets(self):
+        for q in m.REGION_TERMS.values(): self.assertNotIn('(', q)
+
+    def test_venue_hospitality_is_not_news(self):
+        self.assertTrue(m.PROMO.search('C2S Business Breakfast at Cheltenham Racecourse'))
+        self.assertFalse(m.PROMO.search('Cheltenham Gold Cup entries revealed'))
+
 
 if __name__ == '__main__': unittest.main()

@@ -210,6 +210,7 @@ RACING_PLACES = re.compile(r'\b(gulfstream|hkir|sha tin|happy valley|ballydoyle|
 OFF_TOPIC = re.compile(r'\b(premier league|arsenal|man city|manchester|football|soccer|league round|free zone|cricket|boxing|orchestra|benidorm|film|actor)\b', re.I)
 # Old results pages, index pages and promos that news search re-surfaces with a fresh date.
 JUNK = re.compile(r'(live results|previous winners|race history|racecards? (?:&|and) free bets|free bets|sweepstake kit|news, tips, results|pictures and news|\bpage \d+\b|^save on )', re.I)
+PROMO = re.compile(r'(breakfast|hospitality|networking|afternoon tea|conference|exhibition|wedding|christmas part|supper|book now|gift)', re.I)
 HORSE_NAMES = None
 
 
@@ -228,8 +229,8 @@ def racing_headline(title):
     return bool(RACING_WORDS.search(title) or RACING_PLACES.search(title) or HORSE_NAMES.search(title))
 
 
-REGION_TERMS = {'saudi': '(Riyadh OR Jeddah OR "Saudi Arabia") (missile OR drone OR Houthi OR airspace OR "flights suspended")',
-                'dubai': '(Dubai OR UAE) (missile OR drone OR airspace OR "flights suspended" OR flooding)'}
+# Plain search words: Google's feed silently returns nothing for nested brackets.
+REGION_TERMS = {'saudi': 'Riyadh missile OR drone OR airspace', 'dubai': 'Dubai missile OR drone OR airspace OR flooding'}
 
 
 def regional_news(race, days=3):
@@ -240,7 +241,7 @@ def regional_news(race, days=3):
 
 def google_news(race, days=7, terms=None, keep=None):
     """Recent headlines for one meeting from the Google News RSS search feed (no key needed)."""
-    q = f"({terms or NEWS_TERMS.get(race['id'], race['name'])}) when:{days}d"
+    q = f"{terms} when:{days}d" if terms else f"({NEWS_TERMS.get(race['id'], race['name'])}) when:{days}d"
     url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode(dict(q=q, hl='en-GB', gl='GB', ceid='GB:en'))
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 RaceSignalPrototype/2.1'})
     with urllib.request.urlopen(req, timeout=20) as r: root = ET.fromstring(r.read(3_000_000))
@@ -358,7 +359,7 @@ def check_watch(w, prev, today):
     seen = set(prev.get('items', []))
     state = dict(items=sorted(set(links) | seen)[-400:], checked_at=iso(), ok=True, count=len(links))
     if prev.get('items'):
-        for text in [t for t in links if t not in seen][:6]:
+        for text in [t for t in links if t not in seen and not PROMO.search(t)][:6]:
             alerts.append(dict(id='watch-' + hashlib.sha256((w['id'] + text).encode()).hexdigest()[:18], watch_id=w['id'], race_id=w['race_id'], category='Organiser', priority=w['priority'],
                                title=text, fact=f"New on {w['name']}.", implication='New item on an official page. Open it to see whether it changes fields, times or the meeting itself.',
                                source=links[text], publisher=w['name'], date=today, evidence='Official page change detected automatically', origin='Page watch', tier=1))
@@ -619,6 +620,7 @@ def run(offline=False):
     for r in ([] if offline else watched):
         try:
             found = google_news(r)
+            if not found: raise ValueError('no headlines returned')  # an empty answer is a fault to fall back from, not good news
             for a in found: history[a['id']] = a
             status.append(dict(race_id=r['id'], feed='news', state=f'OK · {len(found)} headlines', checked_at=iso(), error=None))
         except Exception as e:
