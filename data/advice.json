@@ -1,0 +1,156 @@
+{
+ "collected": "2026-12-22T12:21:23+00:00",
+ "meetings": {
+  "hkir": {
+   "country": "Hong Kong",
+   "governments": {
+    "us": {
+     "level": 2,
+     "text": "Exercise Increased Caution",
+     "updated": "2026-09-03",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hkg.html",
+     "name": "United States",
+     "read": "2026-12-22"
+    },
+    "ca": {
+     "level": 2,
+     "text": "Exercise a high degree of caution",
+     "regional": false,
+     "updated": "2026-10-14",
+     "url": "https://travel.gc.ca/destinations/hong-kong",
+     "name": "Canada",
+     "read": "2026-12-22"
+    }
+   }
+  },
+  "pegasus": {
+   "country": "United States",
+   "governments": {
+    "ca": {
+     "level": 1,
+     "text": "Take normal security precautions",
+     "regional": false,
+     "updated": "2026-12-02",
+     "url": "https://travel.gc.ca/destinations/united-states",
+     "name": "Canada",
+     "read": "2026-12-22"
+    }
+   }
+  },
+  "saudi": {
+   "country": "Saudi Arabia",
+   "governments": {
+    "us": {
+     "level": 3,
+     "text": "Reconsider Travel",
+     "updated": "2026-10-22",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
+     "name": "United States",
+     "read": "2026-12-22"
+    },
+    "ca": {
+     "level": 3,
+     "text": "Avoid non-essential travel",
+     "regional": true,
+     "updated": "2026-12-07",
+     "url": "https://travel.gc.ca/destinations/saudi-arabia",
+     "name": "Canada",
+     "read": "2026-12-22"
+    }
+   }
+  },
+  "cheltenham": {
+   "country": "United Kingdom",
+   "governments": {
+    "us": {
+     "level": 2,
+     "text": "Exercise Increased Caution",
+     "updated": "2026-09-08",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
+     "name": "United States",
+     "read": "2026-12-22"
+    },
+    "ca": {
+     "level": 2,
+     "text": "Exercise a high degree of caution",
+     "regional": false,
+     "updated": "2026-12-01",
+     "url": "https://travel.gc.ca/destinations/united-kingdom",
+     "name": "Canada",
+     "read": "2026-12-22"
+    }
+   }
+  },
+  "dubai": {
+   "country": "United Arab Emirates",
+   "governments": {
+    "us": {
+     "level": 3,
+     "text": "Reconsider Travel",
+     "updated": "2026-12-20",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html",
+     "name": "United States",
+     "read": "2026-12-22"
+    },
+    "ca": {
+     "level": 2,
+     "text": "Exercise a high degree of caution",
+     "regional": true,
+     "updated": "2026-12-01",
+     "url": "https://travel.gc.ca/destinations/united-arab-emirates",
+     "name": "Canada",
+     "read": "2026-12-22"
+    }
+   }
+  },
+  "national": {
+   "country": "United Kingdom",
+   "governments": {
+    "us": {
+     "level": 2,
+     "text": "Exercise Increased Caution",
+     "updated": "2026-09-08",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
+     "name": "United States",
+     "read": "2026-12-22"
+    },
+    "ca": {
+     "level": 2,
+     "text": "Exercise a high degree of caution",
+     "regional": false,
+     "updated": "2026-12-01",
+     "url": "https://travel.gc.ca/destinations/united-kingdom",
+     "name": "Canada",
+     "read": "2026-12-22"
+    }
+   }
+  }
+ },
+ "airspace": {
+  "saudi": [
+   {
+    "subject": "Airspace of Saudi Arabia",
+    "number": "CZIB-2026-09-R2",
+    "issued": "2026-09-30",
+    "revised": "2026-11-16",
+    "until": "2027-01-31",
+    "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-09-r2",
+    "read": "2026-12-22"
+   }
+  ],
+  "dubai": [
+   {
+    "subject": "Airspace of the Persian Gulf and Gulf of Oman",
+    "number": "CZIB-2026-07R4",
+    "issued": "2026-07-14",
+    "revised": "2026-11-16",
+    "until": "2027-01-31",
+    "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-07r4",
+    "read": "2026-12-22"
+   }
+  ]
+ },
+ "errors": [
+  "Australia: TimeoutError: The read operation timed out"
+ ]
+}
