@@ -250,7 +250,7 @@
     "evidence_id": "sa-airspace-warning"
    },
    {
-    "label": "UK advises against all but essential travel to Riyadh",
+    "label": "UK advises against all but essential travel to the whole country, nationwide since 16 October",
     "effect": -6,
     "evidence_id": null
    },
@@ -268,7 +268,7 @@
   "triggers": [
    {
     "watch": "fcdo-saudi",
-    "condition": "UK travel advice extended to Jeddah or all of Saudi Arabia",
+    "condition": "UK advises against all travel to Riyadh or to all of Saudi Arabia",
     "effect": -10
    },
    {

@@ -57,7 +57,9 @@ The fetcher stores short extracts only, never whole articles. Paraphrase in your
 
 Keep each meeting summary to about six sentences: what's true now first, the most likely outcome last. The page shows the first two sentences and the last one, and folds the rest. Replace older incidents rather than adding one more; the full list lives in the evidence. The same goes for factor details.
 
-Travel advice: `travel.level` in `data/races.json` must match the areas the official page lists (the watcher stores them under `advice` in `site/snapshot.json`). A forecast trigger that is already true can't fire, so reword or apply it. On 22 December the FCDO page covered all of Saudi Arabia, so check the Saudi Cup trigger about advice being "extended to Jeddah or all of Saudi Arabia": find out when the wording widened, then apply it or replace it.
+Travel advice: `travel.level` in `data/races.json` must match the areas the official page lists (the watcher stores them under `advice` in `site/snapshot.json`). A forecast trigger that is already true can't fire, so reword or apply it. The Saudi advice has been nationwide since 16 October 2026.
+
+Security headlines can be old stories with a new date. Before using one, find the date of the event itself. If it's old, add it to `data/resurfaced.json` with the event date and a source, and the site drops it.
 
 ## Logging
 

@@ -214,6 +214,10 @@ PROMO = re.compile(r'(breakfast|hospitality|networking|afternoon tea|conference|
 HORSE_NAMES = None
 
 
+def resurfaced(title):
+    return any(x['match'] in title.lower() for x in read('resurfaced.json'))
+
+
 def stale_year(title, today=None):
     """True when a headline is about a past season only, e.g. 'Gold Cup 2023 LIVE RESULTS'."""
     y = (today or dt.date.today()).year; ys = [int(x) for x in re.findall(r'\b(20[0-3]\d)\b', title)]
@@ -669,6 +673,8 @@ def run(offline=False):
     history = {k: a for k, a in history.items() if a.get('origin') != 'Google News' or racing_headline(a['title'])}
     cutoff = (now.date() - dt.timedelta(days=30)).isoformat()
     history = {k: a for k, a in history.items() if a.get('date', '') >= cutoff or a.get('date') == 'Unknown'}
+    # Old stories that news search has re-dated, confirmed by hand in data/resurfaced.json.
+    for k in [k for k, a in history.items() if resurfaced(a.get('title', ''))]: del history[k]
     # Keep the page light: the newest 60 automated headlines per meeting are plenty.
     per = {}
     for a in sorted(history.values(), key=lambda a: a.get('date', ''), reverse=True):
