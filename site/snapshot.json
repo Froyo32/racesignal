@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:30:57+00:00",
+  "generated_at": "2026-12-22T12:32:54+00:00",
   "score_history": {
     "2026-12-01": {
       "hkir": {
@@ -2038,6 +2038,15 @@
       "latest": "2026-12-19"
     },
     {
+      "id": "story-d1a0b92ff8f8ac0eae05",
+      "race_id": "dubai",
+      "lead": "d1a0b92ff8f8ac0eae05",
+      "members": [
+        "d1a0b92ff8f8ac0eae05"
+      ],
+      "latest": "2026-12-19"
+    },
+    {
       "id": "story-450b4465cb1cf90ddd58",
       "race_id": "dubai",
       "lead": "450b4465cb1cf90ddd58",
@@ -2431,7 +2440,7 @@
         "avoid_all_travel_to_parts",
         "avoid_all_but_essential_travel_to_parts"
       ],
-      "checked_at": "2026-12-22T12:30:49+00:00",
+      "checked_at": "2026-12-22T12:32:45+00:00",
       "ok": true
     },
     "fcdo-uae": {
@@ -2439,7 +2448,7 @@
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2026-12-22T12:30:49+00:00",
+      "checked_at": "2026-12-22T12:32:46+00:00",
       "ok": true
     },
     "fcdo-hk": {
@@ -2447,7 +2456,7 @@
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2026-12-22T12:30:50+00:00",
+      "checked_at": "2026-12-22T12:32:46+00:00",
       "ok": true
     },
     "fcdo-usa": {
@@ -2455,7 +2464,7 @@
       "note": "Removal of information about air traffic disruptions across the US",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2026-12-22T12:30:51+00:00",
+      "checked_at": "2026-12-22T12:32:46+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -2646,7 +2655,7 @@
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising",
         "\u2018It\u2019s very, very special\u2019 - James McDonald achieves a major career ambition in winning a first LONGINES International Jockeys\u2019 Championship"
       ],
-      "checked_at": "2026-12-22T12:30:51+00:00",
+      "checked_at": "2026-12-22T12:32:47+00:00",
       "ok": true,
       "count": 17
     },
@@ -2669,7 +2678,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2026-12-22T12:30:54+00:00",
+      "checked_at": "2026-12-22T12:32:51+00:00",
       "ok": true,
       "count": 12
     },
@@ -2837,7 +2846,7 @@
         "November 4, 2021 Florida Attracts More Buyers in Search of Better Deals Read more \u2192",
         "October 14, 2021 Hold Your Horses, The Pegasus World Cup Invitational Tickets Go On Sale Soon Read more \u2192"
       ],
-      "checked_at": "2026-12-22T12:30:55+00:00",
+      "checked_at": "2026-12-22T12:32:51+00:00",
       "ok": true,
       "count": 161
     },
@@ -2864,7 +2873,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2026-12-22T12:30:55+00:00",
+      "checked_at": "2026-12-22T12:32:51+00:00",
       "ok": true,
       "count": 15
     },
@@ -2890,7 +2899,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2026-12-22T12:30:55+00:00",
+      "checked_at": "2026-12-22T12:32:51+00:00",
       "ok": true,
       "count": 12
     },
@@ -3058,7 +3067,7 @@
         "Tulip Sho (Japanese 1000 Guineas Trial) (G2)",
         "Yushun Himba (Japanese Oaks) (G1)"
       ],
-      "checked_at": "2026-12-22T12:30:57+00:00",
+      "checked_at": "2026-12-22T12:32:53+00:00",
       "ok": true,
       "count": 122
     }
@@ -3322,7 +3331,7 @@
     }
   ],
   "advice": {
-    "collected": "2026-12-22T12:26:57+00:00",
+    "collected": "2026-12-22T12:32:23+00:00",
     "meetings": {
       "hkir": {
         "country": "Hong Kong",
@@ -3343,6 +3352,15 @@
             "url": "https://travel.gc.ca/destinations/hong-kong",
             "name": "Canada",
             "read": "2026-12-22"
+          },
+          "au": {
+            "level": 2,
+            "text": "Exercise a high degree of caution",
+            "updated": "2026-12-03",
+            "url": "https://www.smartraveller.gov.au/destinations/asia/hong-kong",
+            "read": "2026-12-17",
+            "name": "Australia",
+            "by_hand": true
           }
         }
       },
@@ -3357,6 +3375,15 @@
             "url": "https://travel.gc.ca/destinations/united-states",
             "name": "Canada",
             "read": "2026-12-22"
+          },
+          "au": {
+            "level": 1,
+            "text": "Exercise normal safety precautions",
+            "updated": "2026-12-11",
+            "url": "https://www.smartraveller.gov.au/destinations/americas/united-states-america",
+            "read": "2026-12-17",
+            "name": "Australia",
+            "by_hand": true
           }
         }
       },
@@ -3379,6 +3406,15 @@
             "url": "https://travel.gc.ca/destinations/saudi-arabia",
             "name": "Canada",
             "read": "2026-12-22"
+          },
+          "au": {
+            "level": 4,
+            "text": "Do not travel",
+            "updated": "2026-12-09",
+            "url": "https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia",
+            "read": "2026-12-22",
+            "name": "Australia",
+            "by_hand": true
           }
         }
       },
@@ -3401,6 +3437,15 @@
             "url": "https://travel.gc.ca/destinations/united-kingdom",
             "name": "Canada",
             "read": "2026-12-22"
+          },
+          "au": {
+            "level": 2,
+            "text": "Exercise a high degree of caution",
+            "updated": "2026-12-04",
+            "url": "https://www.smartraveller.gov.au/destinations/europe/united-kingdom",
+            "read": "2026-12-17",
+            "name": "Australia",
+            "by_hand": true
           }
         }
       },
@@ -3423,6 +3468,15 @@
             "url": "https://travel.gc.ca/destinations/united-arab-emirates",
             "name": "Canada",
             "read": "2026-12-22"
+          },
+          "au": {
+            "level": 2,
+            "text": "Exercise a high degree of caution",
+            "updated": "2026-12-03",
+            "url": "https://www.smartraveller.gov.au/destinations/middle-east/united-arab-emirates",
+            "read": "2026-12-22",
+            "name": "Australia",
+            "by_hand": true
           }
         }
       },
@@ -3445,6 +3499,15 @@
             "url": "https://travel.gc.ca/destinations/united-kingdom",
             "name": "Canada",
             "read": "2026-12-22"
+          },
+          "au": {
+            "level": 2,
+            "text": "Exercise a high degree of caution",
+            "updated": "2026-12-04",
+            "url": "https://www.smartraveller.gov.au/destinations/europe/united-kingdom",
+            "read": "2026-12-17",
+            "name": "Australia",
+            "by_hand": true
           }
         }
       }
@@ -3473,9 +3536,7 @@
         }
       ]
     },
-    "errors": [
-      "Australia: TimeoutError: The read operation timed out"
-    ]
+    "errors": []
   },
   "predictions": [
     {
@@ -17029,7 +17090,7 @@
     },
     "problems": [],
     "collect": {
-      "run": "2026-12-22T12:26:57+00:00",
+      "run": "2026-12-22T12:32:23+00:00",
       "weather": 59,
       "football": 59,
       "errors": []
@@ -19327,15 +19388,15 @@
           10
         ]
       },
-      "checked_at": "2026-12-22T12:30:57+00:00"
+      "checked_at": "2026-12-22T12:32:54+00:00"
     },
     "pegasus": {
       "current": {
         "time": "2026-12-22T07:30",
         "interval": 900,
-        "temperature_2m": 22.2,
+        "temperature_2m": 22.5,
         "weather_code": 1,
-        "wind_speed_10m": 20.9
+        "wind_speed_10m": 16.0
       },
       "daily": {
         "time": [
@@ -19396,7 +19457,7 @@
           22.2,
           21.8,
           24.9,
-          26.8,
+          26.4,
           25.8,
           27.9,
           20.0,
@@ -19446,7 +19507,7 @@
           2.3,
           0.0,
           0.0,
-          0.2,
+          0.65,
           0.03,
           4.6,
           0.4,
@@ -19514,7 +19575,7 @@
           39
         ]
       },
-      "checked_at": "2026-12-22T12:30:57+00:00"
+      "checked_at": "2026-12-22T12:32:54+00:00"
     },
     "saudi": {
       "current": {
@@ -19701,7 +19762,7 @@
           10
         ]
       },
-      "checked_at": "2026-12-22T12:30:57+00:00"
+      "checked_at": "2026-12-22T12:32:54+00:00"
     },
     "cheltenham": {
       "current": {
@@ -19888,7 +19949,7 @@
           null
         ]
       },
-      "checked_at": "2026-12-22T12:30:57+00:00"
+      "checked_at": "2026-12-22T12:32:54+00:00"
     },
     "dubai": {
       "current": {
@@ -20075,7 +20136,7 @@
           2
         ]
       },
-      "checked_at": "2026-12-22T12:30:57+00:00"
+      "checked_at": "2026-12-22T12:32:54+00:00"
     },
     "national": {
       "current": {
@@ -20262,7 +20323,7 @@
           null
         ]
       },
-      "checked_at": "2026-12-22T12:30:57+00:00"
+      "checked_at": "2026-12-22T12:32:54+00:00"
     }
   },
   "market_tz": {
@@ -20306,7 +20367,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -20323,7 +20384,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 3
     },
     {
@@ -20340,7 +20401,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 3
     },
     {
@@ -20357,7 +20418,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 3
     },
     {
@@ -20374,7 +20435,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 3
     },
     {
@@ -20408,7 +20469,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 3
     },
     {
@@ -20419,13 +20480,13 @@
       "title": "Iroko takes Windsor route to Grand National",
       "fact": "",
       "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdUJPTVlqTHhrSWJIT2RnbVNCWmlnM2dPZG4xMFpZVlJQV29OS0dkQUlGTmQ3YkVJdlJISWI3MVM2Zmo3UmE0YjJKWGYwT1Q3TmdVOTc0MVdiSmJuMlZhMkE5V0N1VThNUDlkRC1mMjNwV3pJLVJUcGdGUjRWbUIzdHFXdGJ6WGVPNGFVUnhSbWtUa3lMRDg4d0tjcw?oc=5",
-      "source_domain": "www.ipswichstar.co.uk",
-      "publisher": "Ipswich Star",
+      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUhwZ2diU3h0Q1VuN25lcXV0TEszZURTZGhIN1BpbHJwTnZTMWRaS21hNG9CLWNLLXdQVTZRai1nVTE0ZEVIMUNKSTQ4c1Jub25HeV95UHRwT0ZjcTFsV0N1SWJ2Zjk4dkRQUHZQUHRDcnhSOFRnWlI0STFLQ3dRYWVEbmxzSHFWQzh3WUpqdW05dURhY1NWeg?oc=5",
+      "source_domain": "www.irvinetimes.com",
+      "publisher": "Irvine Times",
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:42+00:00",
+      "collected_at": "2026-12-22T12:32:38+00:00",
       "tier": 4
     },
     {
@@ -20458,7 +20519,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 4
     },
     {
@@ -20475,7 +20536,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 4
     },
     {
@@ -20492,7 +20553,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 4
     },
     {
@@ -20509,7 +20570,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 4
     },
     {
@@ -20543,7 +20604,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 4
     },
     {
@@ -20560,7 +20621,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -20577,7 +20638,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -20594,7 +20655,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -20611,7 +20672,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -20628,7 +20689,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -20662,7 +20723,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -20679,7 +20740,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -20711,7 +20772,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 3
     },
     {
@@ -20728,7 +20789,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 3
     },
     {
@@ -20779,7 +20840,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 3
     },
     {
@@ -20796,7 +20857,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:42+00:00",
+      "collected_at": "2026-12-22T12:32:38+00:00",
       "tier": 4
     },
     {
@@ -20846,7 +20907,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 4
     },
     {
@@ -20863,7 +20924,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 4
     },
     {
@@ -20880,7 +20941,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 4
     },
     {
@@ -20897,7 +20958,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 4
     },
     {
@@ -20914,7 +20975,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 4
     },
     {
@@ -20965,7 +21026,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 4
     },
     {
@@ -20999,7 +21060,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:01:22+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 1
     },
     {
@@ -21031,7 +21092,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 2
     },
     {
@@ -21048,7 +21109,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -21065,7 +21126,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:35+00:00",
+      "collected_at": "2026-12-22T12:32:31+00:00",
       "tier": 2
     },
     {
@@ -21082,7 +21143,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:35+00:00",
+      "collected_at": "2026-12-22T12:32:31+00:00",
       "tier": 2
     },
     {
@@ -21099,7 +21160,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -21116,7 +21177,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -21180,7 +21241,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 3
     },
     {
@@ -21248,7 +21309,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 3
     },
     {
@@ -21265,7 +21326,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 4
     },
     {
@@ -21282,7 +21343,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:47+00:00",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 4
     },
     {
@@ -21299,7 +21360,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 2
     },
     {
@@ -21316,7 +21377,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -21333,7 +21394,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -21350,7 +21411,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -21367,7 +21428,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -21415,7 +21476,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
       "tier": 3
     },
     {
@@ -21481,7 +21542,24 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:30:44+00:00",
+      "collected_at": "2026-12-22T12:32:40+00:00",
+      "tier": 4
+    },
+    {
+      "id": "d1a0b92ff8f8ac0eae05",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Dubai Is Investing Billions in the Construction of the World's Largest Airport: What We Know About This Ambitious Project",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0RZUm40aEp0OXlEanpBRFdxQnpWRUNPTDZWUFhuN0toMF9HLVJKODdZT3lidzVHTnIzcE1SR2dhZUtjWjRDZGUydl9CSGI3TTFHWlpMbnFxSVdyVUJKMHFlSzJPLU1aYmc1aTl4OC1vNUwwa2l0NkhIZG5kcEdObmdjLUFkX1lCb29LTmpSbTBuRHlBMEdzU09nVEZRaGVx?oc=5",
+      "source_domain": "www.unian.info",
+      "publisher": "www.unian.info",
+      "date": "2026-12-19",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2026-12-22T12:32:43+00:00",
       "tier": 4
     },
     {
@@ -21498,7 +21576,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 1
     },
     {
@@ -21530,7 +21608,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 2
     },
     {
@@ -21547,7 +21625,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 2
     },
     {
@@ -21564,7 +21642,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -21581,7 +21659,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -21647,7 +21725,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 3
     },
     {
@@ -21679,7 +21757,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 4
     },
     {
@@ -21749,7 +21827,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -21766,7 +21844,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:35+00:00",
+      "collected_at": "2026-12-22T12:32:31+00:00",
       "tier": 2
     },
     {
@@ -21834,7 +21912,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -22051,7 +22129,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 3
     },
     {
@@ -22117,7 +22195,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:42+00:00",
+      "collected_at": "2026-12-22T12:32:38+00:00",
       "tier": 4
     },
     {
@@ -22168,7 +22246,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 4
     },
     {
@@ -22185,7 +22263,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 4
     },
     {
@@ -22252,7 +22330,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 4
     },
     {
@@ -22284,7 +22362,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 1
     },
     {
@@ -22452,7 +22530,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 2
     },
     {
@@ -22469,7 +22547,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -22503,7 +22581,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 2
     },
     {
@@ -22588,7 +22666,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 2
     },
     {
@@ -22682,7 +22760,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 3
     },
     {
@@ -22699,7 +22777,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:39+00:00",
+      "collected_at": "2026-12-22T12:32:36+00:00",
       "tier": 3
     },
     {
@@ -22716,7 +22794,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:32+00:00",
+      "collected_at": "2026-12-22T12:32:28+00:00",
       "tier": 3
     },
     {
@@ -22837,7 +22915,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:35+00:00",
+      "collected_at": "2026-12-22T12:32:31+00:00",
       "tier": 2
     },
     {
@@ -23055,7 +23133,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:30:37+00:00",
+      "collected_at": "2026-12-22T12:32:33+00:00",
       "tier": 4
     },
     {
@@ -26403,23 +26481,6 @@
       "tier": 3
     },
     {
-      "id": "6b301d5dfde37d5a6443",
-      "race_id": "dubai",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Guerrero Manso Ends Triathlon Season in Style with Dubai World Cup Victory",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3RCZ1F6a3oxMmhLbHdDbmR0ZEJQTllldkVMRVRIWGVfblItNEtkbGJmYnJyZ0VqT3BFUGNwOEdaOWdaQk5kdGtqMjhiX0xHN3FiTGlwYUl3Y3pfNlNqamlSdTFEdVVBR29PMGhYa2RYd1Z4blNPd3c1TUZaeURXVnJTYkhOQ1lpLUM0T3VORWVpOEVzTmMxMGxCaUlzMkhPS3FJd29DY3psaWFKbXZGU245UQ?oc=5",
-      "source_domain": "www.sportzhub.com",
-      "publisher": "Sportzhub",
-      "date": "2026-12-06",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-13T21:09:26+00:00",
-      "tier": 4
-    },
-    {
       "id": "d688937153d0d256a76b",
       "race_id": "national",
       "category": "Field",
@@ -28452,161 +28513,161 @@
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:30:32+00:00",
+      "checked_at": "2026-12-22T12:32:28+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:30:32+00:00",
+      "checked_at": "2026-12-22T12:32:28+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:30:32+00:00",
+      "checked_at": "2026-12-22T12:32:28+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:30:32+00:00",
+      "checked_at": "2026-12-22T12:32:28+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:30:32+00:00",
+      "checked_at": "2026-12-22T12:32:28+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-22T12:30:32+00:00",
+      "checked_at": "2026-12-22T12:32:28+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
-      "state": "OK \u00b7 5 headlines",
-      "checked_at": "2026-12-22T12:30:35+00:00",
+      "state": "OK \u00b7 4 headlines",
+      "checked_at": "2026-12-22T12:32:31+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
       "state": "OK \u00b7 14 headlines",
-      "checked_at": "2026-12-22T12:30:37+00:00",
+      "checked_at": "2026-12-22T12:32:33+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-22T12:30:39+00:00",
+      "checked_at": "2026-12-22T12:32:36+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "news",
       "state": "OK \u00b7 4 headlines",
-      "checked_at": "2026-12-22T12:30:42+00:00",
+      "checked_at": "2026-12-22T12:32:38+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "regional",
       "state": "OK \u00b7 12 headlines",
-      "checked_at": "2026-12-22T12:30:44+00:00",
+      "checked_at": "2026-12-22T12:32:40+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "regional",
       "state": "OK \u00b7 12 headlines",
-      "checked_at": "2026-12-22T12:30:47+00:00",
+      "checked_at": "2026-12-22T12:32:43+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:49+00:00",
+      "checked_at": "2026-12-22T12:32:45+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:49+00:00",
+      "checked_at": "2026-12-22T12:32:46+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:50+00:00",
+      "checked_at": "2026-12-22T12:32:46+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:51+00:00",
+      "checked_at": "2026-12-22T12:32:46+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:51+00:00",
+      "checked_at": "2026-12-22T12:32:47+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:54+00:00",
+      "checked_at": "2026-12-22T12:32:51+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:55+00:00",
+      "checked_at": "2026-12-22T12:32:51+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:55+00:00",
+      "checked_at": "2026-12-22T12:32:51+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:55+00:00",
+      "checked_at": "2026-12-22T12:32:51+00:00",
       "error": null
     },
     {
       "race_id": "global",
       "feed": "watch:Japan Racing Association overseas news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:30:57+00:00",
+      "checked_at": "2026-12-22T12:32:53+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-22T12:30:57+00:00",
+      "checked_at": "2026-12-22T12:32:54+00:00",
       "error": null
     }
   ],
