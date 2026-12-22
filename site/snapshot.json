@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:22:35+00:00",
+  "generated_at": "2026-12-22T12:30:57+00:00",
   "score_history": {
     "2026-12-01": {
       "hkir": {
@@ -2431,7 +2431,7 @@
         "avoid_all_travel_to_parts",
         "avoid_all_but_essential_travel_to_parts"
       ],
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:49+00:00",
       "ok": true
     },
     "fcdo-uae": {
@@ -2439,7 +2439,7 @@
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:49+00:00",
       "ok": true
     },
     "fcdo-hk": {
@@ -2447,7 +2447,7 @@
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:50+00:00",
       "ok": true
     },
     "fcdo-usa": {
@@ -2455,7 +2455,7 @@
       "note": "Removal of information about air traffic disruptions across the US",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:51+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -2646,7 +2646,7 @@
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising",
         "\u2018It\u2019s very, very special\u2019 - James McDonald achieves a major career ambition in winning a first LONGINES International Jockeys\u2019 Championship"
       ],
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:51+00:00",
       "ok": true,
       "count": 17
     },
@@ -2669,7 +2669,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2026-12-22T12:22:33+00:00",
+      "checked_at": "2026-12-22T12:30:54+00:00",
       "ok": true,
       "count": 12
     },
@@ -2837,7 +2837,7 @@
         "November 4, 2021 Florida Attracts More Buyers in Search of Better Deals Read more \u2192",
         "October 14, 2021 Hold Your Horses, The Pegasus World Cup Invitational Tickets Go On Sale Soon Read more \u2192"
       ],
-      "checked_at": "2026-12-22T12:22:33+00:00",
+      "checked_at": "2026-12-22T12:30:55+00:00",
       "ok": true,
       "count": 161
     },
@@ -2864,7 +2864,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2026-12-22T12:22:33+00:00",
+      "checked_at": "2026-12-22T12:30:55+00:00",
       "ok": true,
       "count": 15
     },
@@ -2890,7 +2890,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2026-12-22T12:22:33+00:00",
+      "checked_at": "2026-12-22T12:30:55+00:00",
       "ok": true,
       "count": 12
     },
@@ -3058,7 +3058,7 @@
         "Tulip Sho (Japanese 1000 Guineas Trial) (G2)",
         "Yushun Himba (Japanese Oaks) (G1)"
       ],
-      "checked_at": "2026-12-22T12:22:35+00:00",
+      "checked_at": "2026-12-22T12:30:57+00:00",
       "ok": true,
       "count": 122
     }
@@ -3321,6 +3321,162 @@
       "evidence_id": "sa-riyadh-missiles-1201"
     }
   ],
+  "advice": {
+    "collected": "2026-12-22T12:26:57+00:00",
+    "meetings": {
+      "hkir": {
+        "country": "Hong Kong",
+        "governments": {
+          "us": {
+            "level": 2,
+            "text": "Exercise Increased Caution",
+            "updated": "2026-09-03",
+            "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hkg.html",
+            "name": "United States",
+            "read": "2026-12-22"
+          },
+          "ca": {
+            "level": 2,
+            "text": "Exercise a high degree of caution",
+            "regional": false,
+            "updated": "2026-10-14",
+            "url": "https://travel.gc.ca/destinations/hong-kong",
+            "name": "Canada",
+            "read": "2026-12-22"
+          }
+        }
+      },
+      "pegasus": {
+        "country": "United States",
+        "governments": {
+          "ca": {
+            "level": 1,
+            "text": "Take normal security precautions",
+            "regional": false,
+            "updated": "2026-12-02",
+            "url": "https://travel.gc.ca/destinations/united-states",
+            "name": "Canada",
+            "read": "2026-12-22"
+          }
+        }
+      },
+      "saudi": {
+        "country": "Saudi Arabia",
+        "governments": {
+          "us": {
+            "level": 3,
+            "text": "Reconsider Travel",
+            "updated": "2026-10-22",
+            "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
+            "name": "United States",
+            "read": "2026-12-22"
+          },
+          "ca": {
+            "level": 3,
+            "text": "Avoid non-essential travel",
+            "regional": true,
+            "updated": "2026-12-07",
+            "url": "https://travel.gc.ca/destinations/saudi-arabia",
+            "name": "Canada",
+            "read": "2026-12-22"
+          }
+        }
+      },
+      "cheltenham": {
+        "country": "United Kingdom",
+        "governments": {
+          "us": {
+            "level": 2,
+            "text": "Exercise Increased Caution",
+            "updated": "2026-09-08",
+            "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
+            "name": "United States",
+            "read": "2026-12-22"
+          },
+          "ca": {
+            "level": 2,
+            "text": "Exercise a high degree of caution",
+            "regional": false,
+            "updated": "2026-12-01",
+            "url": "https://travel.gc.ca/destinations/united-kingdom",
+            "name": "Canada",
+            "read": "2026-12-22"
+          }
+        }
+      },
+      "dubai": {
+        "country": "United Arab Emirates",
+        "governments": {
+          "us": {
+            "level": 3,
+            "text": "Reconsider Travel",
+            "updated": "2026-12-20",
+            "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html",
+            "name": "United States",
+            "read": "2026-12-22"
+          },
+          "ca": {
+            "level": 2,
+            "text": "Exercise a high degree of caution",
+            "regional": true,
+            "updated": "2026-12-01",
+            "url": "https://travel.gc.ca/destinations/united-arab-emirates",
+            "name": "Canada",
+            "read": "2026-12-22"
+          }
+        }
+      },
+      "national": {
+        "country": "United Kingdom",
+        "governments": {
+          "us": {
+            "level": 2,
+            "text": "Exercise Increased Caution",
+            "updated": "2026-09-08",
+            "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
+            "name": "United States",
+            "read": "2026-12-22"
+          },
+          "ca": {
+            "level": 2,
+            "text": "Exercise a high degree of caution",
+            "regional": false,
+            "updated": "2026-12-01",
+            "url": "https://travel.gc.ca/destinations/united-kingdom",
+            "name": "Canada",
+            "read": "2026-12-22"
+          }
+        }
+      }
+    },
+    "airspace": {
+      "saudi": [
+        {
+          "subject": "Airspace of Saudi Arabia",
+          "number": "CZIB-2026-09-R2",
+          "issued": "2026-09-30",
+          "revised": "2026-11-16",
+          "until": "2027-01-31",
+          "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-09-r2",
+          "read": "2026-12-22"
+        }
+      ],
+      "dubai": [
+        {
+          "subject": "Airspace of the Persian Gulf and Gulf of Oman",
+          "number": "CZIB-2026-07R4",
+          "issued": "2026-07-14",
+          "revised": "2026-11-16",
+          "until": "2027-01-31",
+          "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-07r4",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    "errors": [
+      "Australia: TimeoutError: The read operation timed out"
+    ]
+  },
   "predictions": [
     {
       "id": "hkir-2027",
@@ -15261,9 +15417,1619 @@
         "note": null
       }
     ],
+    "interest": {
+      "collected": "2026-12-22",
+      "source": "https://pageviews.wmcloud.org/",
+      "method": "Wikipedia daily readership, people only (bots excluded)",
+      "meetings": {
+        "hkir": {
+          "langs": {
+            "en": {
+              "title": "Hong Kong International Races",
+              "url": "https://en.wikipedia.org/wiki/Hong_Kong_International_Races",
+              "latest": "2026-12-21",
+              "pace": null,
+              "last7": 119,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-12-11",
+                  "race_week": 299
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-12-10",
+                  "race_week": 264
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-12-09",
+                  "race_week": 260
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-12-08",
+                  "race_week": 226
+                },
+                {
+                  "year": 2020,
+                  "date": "2020-12-13",
+                  "race_week": 246
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-12-12",
+                  "race_week": 238
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-12-11",
+                  "race_week": 282
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-12-10",
+                  "race_week": 340
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-12-08",
+                  "race_week": 311
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-12-14",
+                  "race_week": 665
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-12-13",
+                  "race_week": 402
+                }
+              ]
+            },
+            "ja": {
+              "title": "\u9999\u6e2f\u56fd\u969b\u7af6\u8d70",
+              "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9B%BD%E9%9A%9B%E7%AB%B6%E8%B5%B0",
+              "latest": "2026-12-21",
+              "pace": null,
+              "last7": 192,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-12-11",
+                  "race_week": 4576
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-12-10",
+                  "race_week": 1809
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-12-09",
+                  "race_week": 1592
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-12-08",
+                  "race_week": 3377
+                },
+                {
+                  "year": 2020,
+                  "date": "2020-12-13",
+                  "race_week": 1583
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-12-12",
+                  "race_week": 3999
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-12-11",
+                  "race_week": 4054
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-12-10",
+                  "race_week": 2314
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-12-08",
+                  "race_week": 1372
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-12-14",
+                  "race_week": 2054
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-12-13",
+                  "race_week": 1680
+                }
+              ]
+            },
+            "zh": {
+              "title": "\u9999\u6e2f\u570b\u969b\u8cfd\u4e8b",
+              "url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E8%B3%BD%E4%BA%8B",
+              "latest": "2026-12-21",
+              "pace": null,
+              "last7": 240,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-12-11",
+                  "race_week": 661
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-12-10",
+                  "race_week": 581
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-12-09",
+                  "race_week": 793
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-12-08",
+                  "race_week": 552
+                },
+                {
+                  "year": 2020,
+                  "date": "2020-12-13",
+                  "race_week": 826
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-12-12",
+                  "race_week": 1036
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-12-11",
+                  "race_week": 757
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-12-10",
+                  "race_week": 1266
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-12-08",
+                  "race_week": 1099
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-12-14",
+                  "race_week": 1257
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-12-13",
+                  "race_week": 1089
+                }
+              ]
+            }
+          }
+        },
+        "pegasus": {
+          "langs": {
+            "en": {
+              "title": "Pegasus World Cup Invitational Stakes",
+              "url": "https://en.wikipedia.org/wiki/Pegasus_World_Cup_Invitational_Stakes",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 40,
+                "now": 131,
+                "then": 125,
+                "previous": "2026",
+                "change": 5
+              },
+              "last7": 131,
+              "editions": [
+                {
+                  "year": 2017,
+                  "date": "2017-01-28",
+                  "race_week": null
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-01-27",
+                  "race_week": null
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-01-26",
+                  "race_week": null
+                },
+                {
+                  "year": 2020,
+                  "date": "2020-01-25",
+                  "race_week": null
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-01-23",
+                  "race_week": 4370
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-01-29",
+                  "race_week": 4852
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-01-28",
+                  "race_week": 5747
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-01-27",
+                  "race_week": 4382
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-01-25",
+                  "race_week": 5751
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-01-24",
+                  "race_week": 5502
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-01-30",
+                  "race_week": null
+                }
+              ]
+            },
+            "fr": {
+              "title": "Pegasus World Cup",
+              "url": "https://fr.wikipedia.org/wiki/Pegasus_World_Cup",
+              "latest": "2026-12-21",
+              "pace": null,
+              "last7": 3,
+              "editions": [
+                {
+                  "year": 2017,
+                  "date": "2017-01-28",
+                  "race_week": null
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-01-27",
+                  "race_week": 218
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-01-26",
+                  "race_week": 147
+                },
+                {
+                  "year": 2020,
+                  "date": "2020-01-25",
+                  "race_week": 71
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-01-23",
+                  "race_week": 61
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-01-29",
+                  "race_week": 67
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-01-28",
+                  "race_week": 48
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-01-27",
+                  "race_week": 54
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-01-25",
+                  "race_week": 42
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-01-24",
+                  "race_week": null
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-01-30",
+                  "race_week": null
+                }
+              ]
+            },
+            "ja": {
+              "title": "\u30da\u30ac\u30b5\u30b9\u30ef\u30fc\u30eb\u30c9\u30ab\u30c3\u30d7",
+              "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AB%E3%83%83%E3%83%97",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 40,
+                "now": 148,
+                "then": 330,
+                "previous": "2026",
+                "change": -55
+              },
+              "last7": 148,
+              "editions": [
+                {
+                  "year": 2017,
+                  "date": "2017-01-28",
+                  "race_week": 8416
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-01-27",
+                  "race_week": 2323
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-01-26",
+                  "race_week": 2755
+                },
+                {
+                  "year": 2020,
+                  "date": "2020-01-25",
+                  "race_week": 1037
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-01-23",
+                  "race_week": 1187
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-01-29",
+                  "race_week": 2081
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-01-28",
+                  "race_week": 852
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-01-27",
+                  "race_week": 1071
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-01-25",
+                  "race_week": 935
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-01-24",
+                  "race_week": 1753
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-01-30",
+                  "race_week": null
+                }
+              ]
+            }
+          }
+        },
+        "saudi": {
+          "langs": {
+            "en": {
+              "title": "Saudi Cup",
+              "url": "https://en.wikipedia.org/wiki/Saudi_Cup",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 47,
+                "now": 359,
+                "then": 692,
+                "previous": "2026",
+                "change": -48
+              },
+              "last7": 359,
+              "editions": [
+                {
+                  "year": 2020,
+                  "date": "2020-02-29",
+                  "race_week": 2229
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-02-20",
+                  "race_week": 7513
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-02-26",
+                  "race_week": 4637
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-02-25",
+                  "race_week": 5035
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-02-24",
+                  "race_week": 4440
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-02-22",
+                  "race_week": 7421
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-02-14",
+                  "race_week": 7853
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-02-06",
+                  "race_week": null
+                }
+              ]
+            },
+            "ar": {
+              "title": "\u0643\u0623\u0633 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
+              "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 47,
+                "now": 46,
+                "then": 124,
+                "previous": "2026",
+                "change": -63
+              },
+              "last7": 46,
+              "editions": [
+                {
+                  "year": 2020,
+                  "date": "2020-02-29",
+                  "race_week": 334
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-02-20",
+                  "race_week": 5825
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-02-26",
+                  "race_week": 3845
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-02-25",
+                  "race_week": 2372
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-02-24",
+                  "race_week": 5499
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-02-22",
+                  "race_week": 1821
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-02-14",
+                  "race_week": 708
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-02-06",
+                  "race_week": null
+                }
+              ]
+            },
+            "fr": {
+              "title": "Saudi Cup",
+              "url": "https://fr.wikipedia.org/wiki/Saudi_Cup",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 47,
+                "now": 9,
+                "then": 5,
+                "previous": "2026",
+                "change": 80
+              },
+              "last7": 9,
+              "editions": [
+                {
+                  "year": 2020,
+                  "date": "2020-02-29",
+                  "race_week": null
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-02-20",
+                  "race_week": null
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-02-26",
+                  "race_week": 166
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-02-25",
+                  "race_week": 169
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-02-24",
+                  "race_week": 128
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-02-22",
+                  "race_week": 185
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-02-14",
+                  "race_week": 155
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-02-06",
+                  "race_week": null
+                }
+              ]
+            },
+            "ja": {
+              "title": "\u30b5\u30a6\u30b8\u30ab\u30c3\u30d7",
+              "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%82%B8%E3%82%AB%E3%83%83%E3%83%97",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 47,
+                "now": 642,
+                "then": 1747,
+                "previous": "2026",
+                "change": -63
+              },
+              "last7": 642,
+              "editions": [
+                {
+                  "year": 2020,
+                  "date": "2020-02-29",
+                  "race_week": 8582
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-02-20",
+                  "race_week": 11533
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-02-26",
+                  "race_week": 21298
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-02-25",
+                  "race_week": 41369
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-02-24",
+                  "race_week": 15177
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-02-22",
+                  "race_week": 25852
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-02-14",
+                  "race_week": 19614
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-02-06",
+                  "race_week": null
+                }
+              ]
+            },
+            "zh": {
+              "title": "\u6c99\u7279\u76c3",
+              "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E7%89%B9%E7%9B%83",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 47,
+                "now": 42,
+                "then": 200,
+                "previous": "2026",
+                "change": -79
+              },
+              "last7": 42,
+              "editions": [
+                {
+                  "year": 2020,
+                  "date": "2020-02-29",
+                  "race_week": null
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-02-20",
+                  "race_week": null
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-02-26",
+                  "race_week": null
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-02-25",
+                  "race_week": null
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-02-24",
+                  "race_week": 39
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-02-22",
+                  "race_week": 568
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-02-14",
+                  "race_week": 1518
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-02-06",
+                  "race_week": null
+                }
+              ]
+            }
+          }
+        },
+        "cheltenham": {
+          "langs": {
+            "en": {
+              "title": "Cheltenham Festival",
+              "url": "https://en.wikipedia.org/wiki/Cheltenham_Festival",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 88,
+                "now": 275,
+                "then": 365,
+                "previous": "2026",
+                "change": -25
+              },
+              "last7": 275,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-03-18",
+                  "race_week": 15042
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-03-17",
+                  "race_week": 14903
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-03-16",
+                  "race_week": 15782
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-03-15",
+                  "race_week": 29249
+                },
+                {
+                  "year": 2020,
+                  "date": "2020-03-13",
+                  "race_week": 24005
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-03-19",
+                  "race_week": 20018
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-03-18",
+                  "race_week": 14734
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-03-17",
+                  "race_week": 13896
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-03-15",
+                  "race_week": 13846
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-03-14",
+                  "race_week": 14975
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-03-13",
+                  "race_week": 14759
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-03-19",
+                  "race_week": null
+                }
+              ]
+            },
+            "ja": {
+              "title": "\u30c1\u30a7\u30eb\u30c8\u30ca\u30e0\u30d5\u30a7\u30b9\u30c6\u30a3\u30d0\u30eb",
+              "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%AB%E3%83%88%E3%83%8A%E3%83%A0%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 88,
+                "now": 17,
+                "then": 33,
+                "previous": "2026",
+                "change": -48
+              },
+              "last7": 17,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-03-18",
+                  "race_week": 384
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-03-17",
+                  "race_week": 283
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-03-16",
+                  "race_week": 242
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-03-15",
+                  "race_week": 196
+                },
+                {
+                  "year": 2020,
+                  "date": "2020-03-13",
+                  "race_week": 456
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-03-19",
+                  "race_week": 272
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-03-18",
+                  "race_week": 382
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-03-17",
+                  "race_week": 381
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-03-15",
+                  "race_week": 842
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-03-14",
+                  "race_week": 455
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-03-13",
+                  "race_week": 266
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-03-19",
+                  "race_week": null
+                }
+              ]
+            }
+          }
+        },
+        "dubai": {
+          "langs": {
+            "en": {
+              "title": "Dubai World Cup",
+              "url": "https://en.wikipedia.org/wiki/Dubai_World_Cup",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 96,
+                "now": 506,
+                "then": 940,
+                "previous": "2026",
+                "change": -46
+              },
+              "last7": 506,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-03-26",
+                  "race_week": 11850
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-03-25",
+                  "race_week": 13568
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-03-31",
+                  "race_week": 8622
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-03-30",
+                  "race_week": 7317
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-03-27",
+                  "race_week": 5941
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-03-26",
+                  "race_week": 7775
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-03-25",
+                  "race_week": 7279
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-03-30",
+                  "race_week": 7751
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": 6052
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-03-28",
+                  "race_week": 13269
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-03-27",
+                  "race_week": null
+                }
+              ]
+            },
+            "ar": {
+              "title": "\u0643\u0623\u0633 \u062f\u0628\u064a \u0627\u0644\u0639\u0627\u0644\u0645\u064a",
+              "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 96,
+                "now": 23,
+                "then": 52,
+                "previous": "2026",
+                "change": -56
+              },
+              "last7": 23,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-03-26",
+                  "race_week": 1811
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-03-25",
+                  "race_week": 2943
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-03-31",
+                  "race_week": 1805
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-03-30",
+                  "race_week": 1946
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-03-27",
+                  "race_week": 1283
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-03-26",
+                  "race_week": 1050
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-03-25",
+                  "race_week": 1092
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-03-30",
+                  "race_week": 1234
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": 1277
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-03-28",
+                  "race_week": 455
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-03-27",
+                  "race_week": null
+                }
+              ]
+            },
+            "fr": {
+              "title": "Duba\u00ef World Cup",
+              "url": "https://fr.wikipedia.org/wiki/Duba%C3%AF_World_Cup",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 96,
+                "now": 8,
+                "then": 19,
+                "previous": "2026",
+                "change": -58
+              },
+              "last7": 8,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-03-26",
+                  "race_week": 368
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-03-25",
+                  "race_week": 347
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-03-31",
+                  "race_week": 341
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-03-30",
+                  "race_week": 339
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-03-27",
+                  "race_week": 240
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-03-26",
+                  "race_week": 206
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-03-25",
+                  "race_week": 169
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-03-30",
+                  "race_week": 155
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": 153
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-03-28",
+                  "race_week": 116
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-03-27",
+                  "race_week": null
+                }
+              ]
+            },
+            "ja": {
+              "title": "\u30c9\u30d0\u30a4\u30ef\u30fc\u30eb\u30c9\u30ab\u30c3\u30d7",
+              "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%90%E3%82%A4%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AB%E3%83%83%E3%83%97",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 96,
+                "now": 672,
+                "then": 1415,
+                "previous": "2026",
+                "change": -53
+              },
+              "last7": 672,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-03-26",
+                  "race_week": 15536
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-03-25",
+                  "race_week": 13540
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-03-31",
+                  "race_week": 6602
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-03-30",
+                  "race_week": 10841
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-03-27",
+                  "race_week": 14060
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-03-26",
+                  "race_week": 14873
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-03-25",
+                  "race_week": 24683
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-03-30",
+                  "race_week": 9445
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": 8479
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-03-28",
+                  "race_week": 9573
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-03-27",
+                  "race_week": null
+                }
+              ]
+            },
+            "zh": {
+              "title": "\u675c\u62dc\u4e16\u754c\u76c3",
+              "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%8B%9C%E4%B8%96%E7%95%8C%E7%9B%83",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 96,
+                "now": 70,
+                "then": 230,
+                "previous": "2026",
+                "change": -70
+              },
+              "last7": 70,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-03-26",
+                  "race_week": 688
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-03-25",
+                  "race_week": 745
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-03-31",
+                  "race_week": 550
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-03-30",
+                  "race_week": 615
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-03-27",
+                  "race_week": 1245
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-03-26",
+                  "race_week": 1763
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-03-25",
+                  "race_week": 1131
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-03-30",
+                  "race_week": 2047
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": 2438
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-03-28",
+                  "race_week": 1794
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-03-27",
+                  "race_week": null
+                }
+              ]
+            }
+          }
+        },
+        "national": {
+          "langs": {
+            "en": {
+              "title": "Grand National",
+              "url": "https://en.wikipedia.org/wiki/Grand_National",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 110,
+                "now": 1014,
+                "then": 1332,
+                "previous": "2026",
+                "change": -24
+              },
+              "last7": 1014,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-04-09",
+                  "race_week": 99650
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-04-08",
+                  "race_week": 81018
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-04-14",
+                  "race_week": 201320
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-04-06",
+                  "race_week": 98917
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-04-10",
+                  "race_week": 74913
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-04-09",
+                  "race_week": 53673
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-04-15",
+                  "race_week": 104074
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-04-13",
+                  "race_week": 43506
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": 48414
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-04-11",
+                  "race_week": 51457
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-04-10",
+                  "race_week": null
+                }
+              ]
+            },
+            "ar": {
+              "title": "\u0627\u0644\u0633\u0628\u0627\u0642 \u0627\u0644\u0648\u0637\u0646\u064a \u0627\u0644\u0643\u0628\u064a\u0631",
+              "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D9%82_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1",
+              "latest": "2026-12-20",
+              "pace": null,
+              "last7": 2,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-04-09",
+                  "race_week": null
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-04-08",
+                  "race_week": null
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-04-14",
+                  "race_week": null
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-04-06",
+                  "race_week": null
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-04-10",
+                  "race_week": null
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-04-09",
+                  "race_week": 9
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-04-15",
+                  "race_week": null
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-04-13",
+                  "race_week": null
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": null
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-04-11",
+                  "race_week": null
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-04-10",
+                  "race_week": null
+                }
+              ]
+            },
+            "fr": {
+              "title": "Grand National (course hippique)",
+              "url": "https://fr.wikipedia.org/wiki/Grand_National_%28course_hippique%29",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 110,
+                "now": 8,
+                "then": 31,
+                "previous": "2026",
+                "change": -74
+              },
+              "last7": 8,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-04-09",
+                  "race_week": 848
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-04-08",
+                  "race_week": 545
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-04-14",
+                  "race_week": 521
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-04-06",
+                  "race_week": 492
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-04-10",
+                  "race_week": 855
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-04-09",
+                  "race_week": 524
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-04-15",
+                  "race_week": 809
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-04-13",
+                  "race_week": 366
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": 358
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-04-11",
+                  "race_week": 459
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-04-10",
+                  "race_week": null
+                }
+              ]
+            },
+            "ja": {
+              "title": "\u30b0\u30e9\u30f3\u30c9\u30ca\u30b7\u30e7\u30ca\u30eb",
+              "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 110,
+                "now": 261,
+                "then": 369,
+                "previous": "2026",
+                "change": -29
+              },
+              "last7": 261,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-04-09",
+                  "race_week": 1268
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-04-08",
+                  "race_week": 1413
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-04-14",
+                  "race_week": 4399
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-04-06",
+                  "race_week": 4171
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-04-10",
+                  "race_week": 3368
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-04-09",
+                  "race_week": 3448
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-04-15",
+                  "race_week": 4601
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-04-13",
+                  "race_week": 2107
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": 1139
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-04-11",
+                  "race_week": 2179
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-04-10",
+                  "race_week": null
+                }
+              ]
+            },
+            "zh": {
+              "title": "\u82f1\u56fd\u56fd\u5bb6\u969c\u788d\u8d5b\u9a6c\u5927\u8d5b",
+              "url": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E5%9B%BD%E5%AE%B6%E9%9A%9C%E7%A2%8D%E8%B5%9B%E9%A9%AC%E5%A4%A7%E8%B5%9B",
+              "latest": "2026-12-21",
+              "pace": {
+                "days_out": 110,
+                "now": 9,
+                "then": 13,
+                "previous": "2026",
+                "change": -31
+              },
+              "last7": 9,
+              "editions": [
+                {
+                  "year": 2016,
+                  "date": "2016-04-09",
+                  "race_week": null
+                },
+                {
+                  "year": 2017,
+                  "date": "2017-04-08",
+                  "race_week": null
+                },
+                {
+                  "year": 2018,
+                  "date": "2018-04-14",
+                  "race_week": null
+                },
+                {
+                  "year": 2019,
+                  "date": "2019-04-06",
+                  "race_week": null
+                },
+                {
+                  "year": 2021,
+                  "date": "2021-04-10",
+                  "race_week": null
+                },
+                {
+                  "year": 2022,
+                  "date": "2022-04-09",
+                  "race_week": 254
+                },
+                {
+                  "year": 2023,
+                  "date": "2023-04-15",
+                  "race_week": 192
+                },
+                {
+                  "year": 2024,
+                  "date": "2024-04-13",
+                  "race_week": 224
+                },
+                {
+                  "year": 2025,
+                  "date": "2025-04-05",
+                  "race_week": 181
+                },
+                {
+                  "year": 2026,
+                  "date": "2026-04-11",
+                  "race_week": 96
+                },
+                {
+                  "year": 2027,
+                  "date": "2027-04-10",
+                  "race_week": null
+                }
+              ]
+            }
+          }
+        }
+      },
+      "errors": []
+    },
+    "japan": {
+      "title": "Japanese betting on each meeting",
+      "publisher": "Japan Racing Association",
+      "measure": "JRA turnover from overseas races, race-day total",
+      "unit": "yen",
+      "read": "2026-12-22",
+      "note": "Covers only the races the JRA sold in Japan that day. The JRA tables for 2023 to 2025 list no sales on the Pegasus World Cup, Cheltenham or the Grand National, and none on the Saudi Cup in 2023.",
+      "totals": {
+        "2023": 20941732500,
+        "2024": 29312194700,
+        "2025": 32539713200
+      },
+      "rows": [
+        {
+          "race_id": "saudi",
+          "year": 2024,
+          "value": 2751485400,
+          "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2024.pdf"
+        },
+        {
+          "race_id": "saudi",
+          "year": 2025,
+          "value": 2287636000,
+          "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2025.pdf"
+        },
+        {
+          "race_id": "dubai",
+          "year": 2023,
+          "value": 6101004900,
+          "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2023.pdf"
+        },
+        {
+          "race_id": "dubai",
+          "year": 2024,
+          "value": 7121024000,
+          "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2024.pdf"
+        },
+        {
+          "race_id": "dubai",
+          "year": 2025,
+          "value": 6280095600,
+          "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2025.pdf"
+        },
+        {
+          "race_id": "hkir",
+          "year": 2023,
+          "value": 4884287800,
+          "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2023.pdf"
+        },
+        {
+          "race_id": "hkir",
+          "year": 2024,
+          "value": 4914198900,
+          "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2024.pdf"
+        },
+        {
+          "race_id": "hkir",
+          "year": 2025,
+          "value": 5145652500,
+          "source": "https://japanracing.jp/_pdf/jpn-racing/jra_and_nar_statistics2025.pdf"
+        }
+      ]
+    },
     "problems": [],
     "collect": {
-      "run": "2026-12-22T12:21:07+00:00",
+      "run": "2026-12-22T12:26:57+00:00",
       "weather": 59,
       "football": 59,
       "errors": []
@@ -17378,11 +19144,11 @@
   "outlook": {
     "hkir": {
       "current": {
-        "time": "2026-12-22T20:15",
+        "time": "2026-12-22T20:30",
         "interval": 900,
-        "temperature_2m": 17.5,
+        "temperature_2m": 17.6,
         "weather_code": 3,
-        "wind_speed_10m": 8.3
+        "wind_speed_10m": 8.5
       },
       "daily": {
         "time": [
@@ -17561,15 +19327,15 @@
           10
         ]
       },
-      "checked_at": "2026-12-22T12:22:35+00:00"
+      "checked_at": "2026-12-22T12:30:57+00:00"
     },
     "pegasus": {
       "current": {
-        "time": "2026-12-22T07:15",
+        "time": "2026-12-22T07:30",
         "interval": 900,
-        "temperature_2m": 22.1,
-        "weather_code": 2,
-        "wind_speed_10m": 20.5
+        "temperature_2m": 22.2,
+        "weather_code": 1,
+        "wind_speed_10m": 20.9
       },
       "daily": {
         "time": [
@@ -17748,15 +19514,15 @@
           39
         ]
       },
-      "checked_at": "2026-12-22T12:22:35+00:00"
+      "checked_at": "2026-12-22T12:30:57+00:00"
     },
     "saudi": {
       "current": {
-        "time": "2026-12-22T15:15",
+        "time": "2026-12-22T15:30",
         "interval": 900,
         "temperature_2m": 17.5,
         "weather_code": 0,
-        "wind_speed_10m": 11.6
+        "wind_speed_10m": 12.3
       },
       "daily": {
         "time": [
@@ -17935,14 +19701,14 @@
           10
         ]
       },
-      "checked_at": "2026-12-22T12:22:35+00:00"
+      "checked_at": "2026-12-22T12:30:57+00:00"
     },
     "cheltenham": {
       "current": {
-        "time": "2026-12-22T12:15",
+        "time": "2026-12-22T12:30",
         "interval": 900,
-        "temperature_2m": 7.2,
-        "weather_code": 0,
+        "temperature_2m": 7.3,
+        "weather_code": 1,
         "wind_speed_10m": 13.7
       },
       "daily": {
@@ -18122,15 +19888,15 @@
           null
         ]
       },
-      "checked_at": "2026-12-22T12:22:35+00:00"
+      "checked_at": "2026-12-22T12:30:57+00:00"
     },
     "dubai": {
       "current": {
-        "time": "2026-12-22T16:15",
+        "time": "2026-12-22T16:30",
         "interval": 900,
-        "temperature_2m": 23.0,
+        "temperature_2m": 22.8,
         "weather_code": 0,
-        "wind_speed_10m": 13.7
+        "wind_speed_10m": 14.4
       },
       "daily": {
         "time": [
@@ -18309,14 +20075,14 @@
           2
         ]
       },
-      "checked_at": "2026-12-22T12:22:35+00:00"
+      "checked_at": "2026-12-22T12:30:57+00:00"
     },
     "national": {
       "current": {
-        "time": "2026-12-22T12:15",
+        "time": "2026-12-22T12:30",
         "interval": 900,
         "temperature_2m": 8.4,
-        "weather_code": 2,
+        "weather_code": 1,
         "wind_speed_10m": 14.4
       },
       "daily": {
@@ -18496,7 +20262,7 @@
           null
         ]
       },
-      "checked_at": "2026-12-22T12:22:35+00:00"
+      "checked_at": "2026-12-22T12:30:57+00:00"
     }
   },
   "market_tz": {
@@ -18540,7 +20306,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -18557,7 +20323,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 3
     },
     {
@@ -18574,7 +20340,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 3
     },
     {
@@ -18591,7 +20357,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 3
     },
     {
@@ -18608,7 +20374,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 3
     },
     {
@@ -18642,7 +20408,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 3
     },
     {
@@ -18653,13 +20419,13 @@
       "title": "Iroko takes Windsor route to Grand National",
       "fact": "",
       "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTkJneHV3V3lXQjdHRV83SFZ2TERDc0N3YnZOcTkyUG9yYTZfdDF6V21DMklTRWZsLVZ0d2J2Vjh6MFdmYTlhanoxc2FhNDhqQ0Y2VHpSWmpwY29ESllGODF4MHlpMWxuX3RoX2h3QUpGT293OU5vdWRTdkYxRFNGdDVzcmhNa280N2JaU1VR?oc=5",
-      "source_domain": "www.ireland-live.ie",
-      "publisher": "Ireland Live News",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdUJPTVlqTHhrSWJIT2RnbVNCWmlnM2dPZG4xMFpZVlJQV29OS0dkQUlGTmQ3YkVJdlJISWI3MVM2Zmo3UmE0YjJKWGYwT1Q3TmdVOTc0MVdiSmJuMlZhMkE5V0N1VThNUDlkRC1mMjNwV3pJLVJUcGdGUjRWbUIzdHFXdGJ6WGVPNGFVUnhSbWtUa3lMRDg4d0tjcw?oc=5",
+      "source_domain": "www.ipswichstar.co.uk",
+      "publisher": "Ipswich Star",
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:22+00:00",
+      "collected_at": "2026-12-22T12:30:42+00:00",
       "tier": 4
     },
     {
@@ -18692,7 +20458,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 4
     },
     {
@@ -18709,7 +20475,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 4
     },
     {
@@ -18726,7 +20492,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 4
     },
     {
@@ -18743,7 +20509,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 4
     },
     {
@@ -18777,7 +20543,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 4
     },
     {
@@ -18794,7 +20560,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -18811,7 +20577,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -18828,7 +20594,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -18845,7 +20611,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -18862,7 +20628,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -18896,7 +20662,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -18913,7 +20679,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -18945,7 +20711,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 3
     },
     {
@@ -18962,7 +20728,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 3
     },
     {
@@ -19013,7 +20779,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 3
     },
     {
@@ -19030,7 +20796,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:22+00:00",
+      "collected_at": "2026-12-22T12:30:42+00:00",
       "tier": 4
     },
     {
@@ -19080,7 +20846,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 4
     },
     {
@@ -19097,7 +20863,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:16:52+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 4
     },
     {
@@ -19114,7 +20880,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 4
     },
     {
@@ -19131,7 +20897,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 4
     },
     {
@@ -19148,7 +20914,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 4
     },
     {
@@ -19165,7 +20931,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 4
     },
     {
@@ -19199,7 +20965,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 4
     },
     {
@@ -19265,7 +21031,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 2
     },
     {
@@ -19282,7 +21048,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -19299,7 +21065,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:15+00:00",
+      "collected_at": "2026-12-22T12:30:35+00:00",
       "tier": 2
     },
     {
@@ -19316,7 +21082,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:15+00:00",
+      "collected_at": "2026-12-22T12:30:35+00:00",
       "tier": 2
     },
     {
@@ -19333,7 +21099,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -19350,7 +21116,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -19414,7 +21180,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 3
     },
     {
@@ -19465,7 +21231,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 3
     },
     {
@@ -19482,7 +21248,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 3
     },
     {
@@ -19499,7 +21265,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 4
     },
     {
@@ -19516,7 +21282,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:27+00:00",
+      "collected_at": "2026-12-22T12:30:47+00:00",
       "tier": 4
     },
     {
@@ -19533,7 +21299,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 2
     },
     {
@@ -19550,7 +21316,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -19567,7 +21333,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -19584,7 +21350,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -19601,7 +21367,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -19649,7 +21415,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 3
     },
     {
@@ -19715,7 +21481,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-22T12:22:24+00:00",
+      "collected_at": "2026-12-22T12:30:44+00:00",
       "tier": 4
     },
     {
@@ -19732,7 +21498,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 1
     },
     {
@@ -19764,7 +21530,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 2
     },
     {
@@ -19781,7 +21547,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 2
     },
     {
@@ -19798,7 +21564,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -19815,7 +21581,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -19881,7 +21647,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 3
     },
     {
@@ -19913,7 +21679,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 4
     },
     {
@@ -19983,7 +21749,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -20000,7 +21766,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:15+00:00",
+      "collected_at": "2026-12-22T12:30:35+00:00",
       "tier": 2
     },
     {
@@ -20068,7 +21834,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -20285,7 +22051,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 3
     },
     {
@@ -20351,7 +22117,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:22+00:00",
+      "collected_at": "2026-12-22T12:30:42+00:00",
       "tier": 4
     },
     {
@@ -20402,7 +22168,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 4
     },
     {
@@ -20419,7 +22185,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 4
     },
     {
@@ -20486,7 +22252,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 4
     },
     {
@@ -20518,7 +22284,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 1
     },
     {
@@ -20535,7 +22301,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:16:43+00:00",
+      "collected_at": "2026-12-22T12:30:35+00:00",
       "tier": 1
     },
     {
@@ -20686,7 +22452,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 2
     },
     {
@@ -20703,7 +22469,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -20737,7 +22503,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 2
     },
     {
@@ -20822,7 +22588,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 2
     },
     {
@@ -20916,7 +22682,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 3
     },
     {
@@ -20933,7 +22699,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:19+00:00",
+      "collected_at": "2026-12-22T12:30:39+00:00",
       "tier": 3
     },
     {
@@ -20950,7 +22716,7 @@
       "date": "2026-12-16",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:12+00:00",
+      "collected_at": "2026-12-22T12:30:32+00:00",
       "tier": 3
     },
     {
@@ -21071,7 +22837,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:15+00:00",
+      "collected_at": "2026-12-22T12:30:35+00:00",
       "tier": 2
     },
     {
@@ -21289,7 +23055,7 @@
       "date": "2026-12-15",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-22T12:22:17+00:00",
+      "collected_at": "2026-12-22T12:30:37+00:00",
       "tier": 4
     },
     {
@@ -26686,161 +28452,161 @@
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:22:12+00:00",
+      "checked_at": "2026-12-22T12:30:32+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:22:12+00:00",
+      "checked_at": "2026-12-22T12:30:32+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:22:12+00:00",
+      "checked_at": "2026-12-22T12:30:32+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:22:12+00:00",
+      "checked_at": "2026-12-22T12:30:32+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-22T12:22:12+00:00",
+      "checked_at": "2026-12-22T12:30:32+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-22T12:22:12+00:00",
+      "checked_at": "2026-12-22T12:30:32+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
-      "state": "OK \u00b7 4 headlines",
-      "checked_at": "2026-12-22T12:22:15+00:00",
+      "state": "OK \u00b7 5 headlines",
+      "checked_at": "2026-12-22T12:30:35+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
       "state": "OK \u00b7 14 headlines",
-      "checked_at": "2026-12-22T12:22:17+00:00",
+      "checked_at": "2026-12-22T12:30:37+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-22T12:22:19+00:00",
+      "checked_at": "2026-12-22T12:30:39+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "news",
-      "state": "OK \u00b7 3 headlines",
-      "checked_at": "2026-12-22T12:22:22+00:00",
+      "state": "OK \u00b7 4 headlines",
+      "checked_at": "2026-12-22T12:30:42+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "regional",
       "state": "OK \u00b7 12 headlines",
-      "checked_at": "2026-12-22T12:22:24+00:00",
+      "checked_at": "2026-12-22T12:30:44+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "regional",
       "state": "OK \u00b7 12 headlines",
-      "checked_at": "2026-12-22T12:22:27+00:00",
+      "checked_at": "2026-12-22T12:30:47+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:49+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:49+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:50+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:51+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:29+00:00",
+      "checked_at": "2026-12-22T12:30:51+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:33+00:00",
+      "checked_at": "2026-12-22T12:30:54+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:33+00:00",
+      "checked_at": "2026-12-22T12:30:55+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:33+00:00",
+      "checked_at": "2026-12-22T12:30:55+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:33+00:00",
+      "checked_at": "2026-12-22T12:30:55+00:00",
       "error": null
     },
     {
       "race_id": "global",
       "feed": "watch:Japan Racing Association overseas news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-22T12:22:35+00:00",
+      "checked_at": "2026-12-22T12:30:57+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2026-12-22T12:22:35+00:00",
+      "checked_at": "2026-12-22T12:30:57+00:00",
       "error": null
     }
   ],
