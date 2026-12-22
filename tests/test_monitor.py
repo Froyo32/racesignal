@@ -395,4 +395,35 @@ class SiteQuality(unittest.TestCase):
         self.assertFalse(m.PROMO.search('Cheltenham Gold Cup entries revealed'))
 
 
+class Collectors(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(pathlib.Path(m.ROOT) / 'scripts'))
+
+    def test_government_parsers(self):
+        import collect_advice as c
+        us = c.parse_us(json.dumps([{'Title': 'Saudi Arabia - Level 3: Reconsider Travel', 'Updated': '2026-10-23T00:00:00', 'Link': 'https://x'}]))
+        self.assertEqual((us['saudi arabia']['level'], us['saudi arabia']['updated']), (3, '2026-10-23'))
+        au = c.parse_au(json.dumps([{'title': 'Bahrain', 'field_overall_advice_level': 'Reconsider your need to travel', 'changed': 'Wed, 2026-12-02 15:01', 'field_url': 'https://x'}]))
+        self.assertEqual((au['bahrain']['level'], au['bahrain']['updated']), (3, '2026-12-02'))
+        ca = c.parse_ca(json.dumps({'data': {'SA': {'advisory-state': 1, 'has-regional-advisory': 1, 'date-published': {'date': '2026-10-29 10:00'}, 'eng': {'name': 'Saudi Arabia', 'url-slug': 'saudi-arabia'}}}}))
+        self.assertEqual((ca['saudi arabia']['level'], ca['saudi arabia']['regional']), (2, True))
+
+    def test_airspace_bulletins(self):
+        import collect_advice as c
+        page = '<tr><td>30/09/2026</td><td>16/11/2026</td><td>31/01/2027</td><td>Airspace of Saudi Arabia <a href="/en/domains/air-operations/czibs/czib-2026-09-r2">CZIB-2026-09-R2</a> Status: Active</td></tr><tr><td>16/01/2026</td><td>12/02/2026</td><td>31/03/2026</td><td>Iran 2026-02-R1 Status: Withdrawn</td></tr>'
+        b = c.parse_easa(page)
+        self.assertEqual([(x['number'], x['until']) for x in b], [('CZIB-2026-09-R2', '2027-01-31')])
+        self.assertTrue(b[0]['url'].endswith('czib-2026-09-r2'))
+
+    def test_interest_pace_compares_the_same_days_to_go(self):
+        import collect_interest as c
+        days = {(dt.date(2026, 1, 1) + dt.timedelta(days=i)).isoformat(): 10 if i < 200 else 20 for i in range(355)}
+        eds = [(2026, '2026-04-10'), (2027, '2027-04-10')]
+        p = c.pace(days, eds, '2026-12-21'); self.assertEqual(p, None)  # the same point last year is before the data starts
+        eds = [(2026, '2026-07-01'), (2027, '2027-01-10')]
+        p = c.pace(days, eds, '2026-12-20'); self.assertEqual((p['days_out'], p['now'], p['then'], p['change']), (21, 140, 70, 100))
+        self.assertIsNone(c.total({'2026-01-01': 5}, dt.date(2026, 1, 2), 2))
+
+
 if __name__ == '__main__': unittest.main()
