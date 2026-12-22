@@ -465,7 +465,7 @@ class Collectors(unittest.TestCase):
     def test_japanese_advice(self):
         import collect_advice as c
         t = '●リヤド州、東部州（イエメンとの国境地帯を除く）\nレベル3：渡航は止めてください。\n●カシーム州\nレベル2：不要不急の渡航は止めてください。'
-        x = f'<name>サウジアラビア</name><riskLevel4>N</riskLevel4><riskLevel3>Y</riskLevel3><riskLevel2>Y</riskLevel2><riskLevel1>N</riskLevel1><riskLeaveDate>2026/10/22 10:00:00</riskLeaveDate><riskSubText>{t}</riskSubText>'
+        x = f'<name>サウジアラビア</name><riskLevel4>N</riskLevel4><riskLevel3>Y</riskLevel3><riskLevel2>Y</riskLevel2><riskLevel1>N</riskLevel1><riskLeaveDate keyCd="2026T096">2026/10/22 10:00:00</riskLeaveDate><riskSubText>{t}</riskSubText>'
         a = c.parse_jp(x, 'サウジアラビア', 'リヤド州'); self.assertEqual((a['level'], a['own_level'], a['updated']), (4, 3, '2026-10-22'))
         self.assertEqual(c.area_level(t, 'カシーム州'), 2)
         with self.assertRaises(ValueError): c.parse_jp(x, 'アラブ首長国連邦')
