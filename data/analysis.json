@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "analyst_note": "Ratings are analyst judgements made on 2 December 2026 from the evidence linked to each factor. Likelihood and impact run 1 to 5. Scores are calculated from those ratings, so changing a rating changes the score.",
   "races": {
     "hkir": {
@@ -262,7 +262,7 @@
         "Watch invitations in early January for horses that would normally go to Riyadh",
         "Avoid committing to multi-year Pegasus packages beyond 2028 until Gulfstream's ownership is settled"
       ],
-      "reviewed": "2026-12-22"
+      "reviewed": "2026-12-23"
     },
     "saudi": {
       "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
@@ -312,7 +312,9 @@
             "sa-riyadh-1219",
             "sa-jeddah-1220",
             "sa-jazan-port-1221",
-            "sa-intercepts-1222"
+            "sa-intercepts-1222",
+            "sa-riyadh-drone-1223",
+            "sa-west-cruise-1222"
           ]
         },
         {
@@ -469,7 +471,7 @@
         "Prepare a schedule-swap offer for partners in case the meeting moves",
         "Check that the racecourse and broadcast compound have backup power, since the Houthis claimed on 15 and 18 December to have hit power stations in the city"
       ],
-      "reviewed": "2026-12-22"
+      "reviewed": "2026-12-23"
     },
     "cheltenham": {
       "verdict": "Recovering, with a calendar gift on Wednesday.",
@@ -611,7 +613,7 @@
         "Begin weather screening on 1 March",
         "Keep race-by-race broadcast and betting schedules provisional until Cheltenham confirms the course plan"
       ],
-      "reviewed": "2026-12-22"
+      "reviewed": "2026-12-23"
     },
     "dubai": {
       "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
@@ -736,7 +738,7 @@
         "Keep 2026 contingency playbook live; Dubai has already run once under these conditions",
         "Track overseas entries after Super Saturday on 27 February"
       ],
-      "reviewed": "2026-12-22"
+      "reviewed": "2026-12-23"
     },
     "national": {
       "verdict": "The largest audience on the slate, up against the Masters.",
@@ -753,13 +755,14 @@
           "type": "opportunity",
           "category": "Commercial",
           "title": "Racing's tax advantage starts 1 April",
-          "detail": "Online bets on UK racing stay at 15% duty; other online sports bets go to 25%. Bookmakers have a margin incentive to promote the National ten days later. William Hill has already renewed its £500,000 bonus for a horse that wins one of three trials and the National.",
+          "detail": "Online bets on UK racing stay at 15% duty; other online sports bets go to 25%. Bookmakers have a margin incentive to promote the National ten days later. William Hill has already renewed its £500,000 bonus for a horse that wins one of three trials and the National. Entain's 2026 data put the National first among all sporting events by bets placed, ahead of the World Cup final.",
           "likelihood": 4,
           "impact": 3,
           "trend": "rising",
           "evidence": [
             "g-tax",
-            "gn-bonus-1126"
+            "gn-bonus-1126",
+            "gn-entain-1223"
           ]
         },
         {
@@ -845,7 +848,7 @@
         "Build an I Am Maximus treble trailer once he is entered",
         "Use the bonus trials at Warwick on 16 January and Haydock on 20 February as build-up content"
       ],
-      "reviewed": "2026-12-22"
+      "reviewed": "2026-12-23"
     }
   }
 }
