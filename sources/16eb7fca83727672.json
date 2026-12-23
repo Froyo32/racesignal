@@ -1,11 +1,14 @@
 {
  "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/warnings-and-insurance",
- "fetched": "2026-12-17T11:45:25+00:00",
+ "fetched": "2026-12-23T13:28:16+00:00",
  "check": [
+  "Still current",
+  "advise against",
   "advises against",
   "airspace",
   "does not advise",
   "falling debris",
+  "regional tensions",
   "short notice"
  ],
  "http_status": 200,
@@ -14,8 +17,16 @@
  "title": "United Arab Emirates travel advice",
  "published": "2013-02-21T00:00:00+00:00",
  "words": 581,
- "content_hash": "c2010376d7ccf993",
+ "content_hash": "7b1098d51cac88ec",
  "extracts": [
+  {
+   "term": "Still current",
+   "text": null
+  },
+  {
+   "term": "advise against",
+   "text": null
+  },
   {
    "term": "advises against",
    "text": null
@@ -35,6 +46,10 @@
   {
    "term": "falling debris",
    "text": "The greatest risk is from falling debris caused by intercepts, and you are safest inside a secure structure."
+  },
+  {
+   "term": "regional tensions",
+   "text": "Updated information about regional tensions (See ‘Warnings and insurance’ page)."
   },
   {
    "term": "short notice",
