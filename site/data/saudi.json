@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:59:16+00:00",
+ "generated_at": "2026-12-23T19:43:01+00:00",
  "meeting": {
   "id": "saudi",
   "name": "Saudi Cup",
@@ -44,17 +44,8 @@
    "checked": "2026-12-23"
   }
  },
- "verdict": "Highest risk on the slate. Plan for a reduced event, not only for cancellation.",
- "summary": "The Jockey Club of Saudi Arabia is racing every weekend and still lists 5 and 6 February. Around it, the security picture is the worst on the slate: UK advice has been against all but essential travel nationwide since 16 October, the main airport has been hit, and several airlines have kept Riyadh suspended into January or beyond. Houthi missiles and drones aimed at Riyadh are reported almost daily, and on 9 December a strike on the Kingdom Tower injured 13 people. The attacks now reach the Red Sea coast too: a drone hit a gas company in Jeddah and a strike on Jazan's industrial port killed a worker, both on 20 December, and on 22 December the coalition said it had shot down a missile aimed at the east and drones aimed at Riyadh and the west. The US requires its own staff to get special authorisation before using any Saudi airport. The most likely outcome is a meeting that runs with fewer overseas horses and a lighter travelling production.",
- "scores": {
-  "risk": 98,
-  "opportunity": 23,
-  "net": -75,
-  "risk_band": "Severe",
-  "opportunity_band": "Thin",
-  "top_risk": "Active threat to Riyadh and its airport",
-  "top_opportunity": "Asian Cup moved out of the way"
- },
+ "verdict": "It should run, without Japan, and with the Americans still making up their minds.",
+ "summary": "The Jockey Club of Saudi Arabia races every weekend at the Saudi Cup track and still lists 5 and 6 February. It ran both days of its Kings' Weekend on 18 and 19 December while a missile and a drone aimed at the Riyadh region were being shot down. What has gone is the travelling world: Japan's racing authority has told its stables to stay away, every government we track advises against going or says to think again, and nearly every foreign airline we track has stopped flying to Riyadh. Ramadan starts around 8 February, so there's no room to put the meeting back a few weeks.",
  "forecasts": [
   {
    "id": "saudi-c1",
@@ -136,6 +127,44 @@
    "p": 75,
    "first": 80,
    "change_7d": 0,
+   "brier": null,
+   "base_brier": null
+  },
+  {
+   "id": "saudi-c4",
+   "race_id": "saudi",
+   "question": "The Six Kings Slam tennis starts in Riyadh on 27 December.",
+   "criteria": "At least one match of the rescheduled event is played in Riyadh on 27 December 2026, local time.",
+   "logged": "2026-12-23",
+   "resolves_by": "2026-12-29",
+   "about": "test",
+   "base": {
+    "p": 83,
+    "note": "All four shows and home meetings due since the end of October went ahead. Allowing for how few that is, call it five in six.",
+    "source": "https://froyo32.github.io/racesignal/#precedents"
+   },
+   "drivers": [
+    {
+     "label": "Six named players and an order of play are still being published",
+     "effect": 4,
+     "evidence_id": "sa-sixkings-1223"
+    }
+   ],
+   "triggers": [],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "p": 87,
+     "note": "Probability first published."
+    }
+   ],
+   "outcome": null,
+   "resolved_on": null,
+   "resolution_source": null,
+   "resolution_note": null,
+   "p": 87,
+   "first": 87,
+   "change_7d": null,
    "brier": null,
    "base_brier": null
   },

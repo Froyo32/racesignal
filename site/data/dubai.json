@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:59:16+00:00",
+ "generated_at": "2026-12-23T19:43:01+00:00",
  "meeting": {
   "id": "dubai",
   "name": "Dubai World Cup",
@@ -40,17 +40,8 @@
    "checked": "2026-12-23"
   }
  },
- "verdict": "Proven under pressure in 2026. Travel friction is the risk, and Riyadh's trouble is the upside.",
- "summary": "Dubai ran its 2026 World Cup four weeks into the Iran war, with a large crowd and about 100 horses, though some US and Japanese runners withdrew. FCDO no longer advises against travel to the UAE, though it warns of short-notice attacks and airspace closures; US advice stays at Level 3, reconsider travel. If the Saudi Cup weakens, Meydan is where displaced dirt horses go.",
- "scores": {
-  "risk": 53,
-  "opportunity": 44,
-  "net": -9,
-  "risk_band": "High",
-  "opportunity_band": "Modest",
-  "top_risk": "Regional escalation",
-  "top_opportunity": "Beneficiary of Saudi disruption"
- },
+ "verdict": "It should run as normal. Japan is the likely gap in the field.",
+ "summary": "Dubai ran its 2026 World Cup four weeks into a war, and lost horses rather than the race. Since the autumn, Qatar and the UAE have staged a MotoGP and two Formula 1 races. The doubt is Japan: Tokyo has the UAE at Level 2, which is enough to stop Japanese betting and keep stables at home unless it drops by 26 February. If Riyadh's field falls apart, Meydan is where those horses go next.",
  "forecasts": [
   {
    "id": "dubai-c1",
@@ -74,6 +65,11 @@
      "label": "Went ahead in 2026 despite the war",
      "effect": 3,
      "evidence_id": null
+    },
+    {
+     "label": "Qatar and Abu Dhabi both ran their autumn Grands Prix on the original dates",
+     "effect": 2,
+     "evidence_id": "gulf-autumn-1206"
     }
    ],
    "triggers": [
@@ -88,15 +84,20 @@
      "date": "2026-12-04",
      "p": 88,
      "note": "Probability first published."
+    },
+    {
+     "date": "2026-12-23",
+     "p": 90,
+     "note": "Visiting championships have come back to the UAE and Qatar since November."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 88,
+   "p": 90,
    "first": 88,
-   "change_7d": 0,
+   "change_7d": 2,
    "brier": null,
    "base_brier": null
   },

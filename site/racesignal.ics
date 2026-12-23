@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:RaceSignal key dates
 BEGIN:VEVENT
 UID:race-hkir@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Hong Kong International Races
@@ -14,7 +14,7 @@ URL:https://campaigns.hkjc.com/racing-event-hub-hkir/en/hkvase-racing-info
 END:VEVENT
 BEGIN:VEVENT
 UID:race-pegasus@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Pegasus World Cup
@@ -23,7 +23,7 @@ URL:https://www.pegasusworldcup.com/news/2027-pegasus-world-cup-announces-4-5-mi
 END:VEVENT
 BEGIN:VEVENT
 UID:race-saudi@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 SUMMARY:Saudi Cup
@@ -32,7 +32,7 @@ URL:https://jcsa.sa/en/venues/our-racecourses-riyadh/
 END:VEVENT
 BEGIN:VEVENT
 UID:race-cheltenham@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270320
 SUMMARY:Cheltenham Festival
@@ -41,7 +41,7 @@ URL:https://www.thejockeyclub.co.uk/cheltenham-festival/ever-evolving/experience
 END:VEVENT
 BEGIN:VEVENT
 UID:race-dubai@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Dubai World Cup
@@ -50,7 +50,7 @@ URL:https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-a
 END:VEVENT
 BEGIN:VEVENT
 UID:race-national@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270411
 SUMMARY:Grand National Festival
@@ -58,116 +58,53 @@ DESCRIPTION:Aintree Racecourse. Three days\, feature on Saturday 10 April
 URL:https://www.thejockeyclub.co.uk/the-grand-national/about-the-event
 END:VEVENT
 BEGIN:VEVENT
-UID:kd-690d2c60bd@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Hong Kong International Races barrier draw
-DESCRIPTION:Barriers allocated for all four Group 1s. Ka Ying Rising drew 6 in the Sprint.
-URL:https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-e632bf8e1b@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Hong Kong Vase\, first HKIR Group 1
-DESCRIPTION:Vase 14:10\, Sprint 14:50\, Mile 16:00\, Cup 16:50 local time.
-URL:https://www.thestandard.com.hk/hong-kong-racing/article/350968/Hong-Kong-racing-tips-and-early-analysis-Sha-Tin-Sunday-December-13
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-1e30eb0942@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Festive Friday at Meydan
-DESCRIPTION:First Dubai Racing Carnival feature day. Al Zanati won the Entisar by 11 3/4 lengths\; Hypnus beat Imperial Emperor in the Al Maktoum Mile.
-URL:https://www.thoroughbreddailynews.com/al-zanati-loughnane-in-dubai-world-cup-contention-after-explosive-victory/
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-244905355b@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Kings' Weekend in Riyadh
-DESCRIPTION:Completed. Oisin Murphy and Jose Ortiz rode winners on the second day\, and unbeaten Al Haram won the King Saud Cup.
-URL:https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5354685-%D8%A7%D9%84%D8%B3%D8%A7%D8%B7%D9%8A-%D9%88%D8%A5%D9%83%D8%B3%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D8%B3%D8%AA%D8%A7%D8%B1-%D8%A3%D9%88%D9%81-%D9%88%D9%86%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85-%D9%8A%D8%AA%D9%82%D8%A7%D8%B3%D9%85%D9%88%D9%86-%D9%83%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-98f1c553cc@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Boxing Day racing at Aintree
-DESCRIPTION:Aintree's winter fixture ahead of the Grand National Festival.
-URL:https://thejockeyclub.co.uk/aintree
-END:VEVENT
-BEGIN:VEVENT
 UID:kd-74cb9d5bd8@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Harlan's Holiday Stakes at Gulfstream
-DESCRIPTION:Local prep five weeks before the Pegasus. Fourteen nominations\, including Grade 1 winners Forged Steel\, Leading Change and Napoleon Solo.
+DESCRIPTION:Napoleon Solo and Leading Change are both nominated. How they run could settle whether they stay for the Pegasus or go abroad.
 URL:https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123
 END:VEVENT
 BEGIN:VEVENT
+UID:kd-b06e54045f@racesignal
+DTSTAMP:20261223T194301Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Six Kings Slam tennis in Riyadh
+DESCRIPTION:The next test of whether Riyadh can still bring in overseas stars. It was put back from October after the airport strike.
+URL:https://arenahub.sa/en/tournaments/six-kings-slam-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:kd-5bbfe36bd9@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Savills Chase at Leopardstown
-DESCRIPTION:Final Demand and Fact To File are expected to run\, with Gold Cup winner Gaelic Warrior also heading there.
+DESCRIPTION:The nearest thing to a Gold Cup trial. Gaelic Warrior\, Final Demand and Fact To File are all expected to run.
 URL:https://www.cityam.com/kitzbuhel-king-george-bid-depends-on-heavens-above/
 END:VEVENT
 BEGIN:VEVENT
-UID:kd-d5a8d70ef5@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Forever Young's planned final start
-DESCRIPTION:Tokyo Daishoten at Oi. The two-time Saudi Cup winner retires afterwards rather than defend in Riyadh.
-URL:https://www.americasbestracing.net/node/73290
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-25e215404c@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:New Year's Day at Cheltenham
-DESCRIPTION:Will be run on the Old course instead of the New because of dry ground.
-URL:https://www.racingpost.com/news/jump-racing/cheltenhams-new-years-day-card-to-take-place-on-the-old-course-after-challenging-autumn-aD4kI9T9Ixk5/
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-b73722cfee@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Dubai Racing Carnival resumes at Meydan
-DESCRIPTION:Next Carnival card\, with the Group 2 Zabeel Mile and Group 3 Dubawi Stakes.
-URL:https://www.sahracing.com/index/contents/news/36195
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-241270b0a7@racesignal
-DTSTAMP:20261223T185916Z
+UID:kd-dfce49f5dc@racesignal
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:JRA decides on Saudi Cup betting
-DESCRIPTION:No bets will be sold in Japan if its foreign ministry still has a Level 2 or higher warning in force. Riyadh is at Level 3.
+SUMMARY:Japan decides on Saudi Cup betting
+DESCRIPTION:If Tokyo still has Riyadh at Level 2 or above\, no bets are sold in Japan and its stables are urged to stay at home. Riyadh is at Level 3.
 URL:https://www.jra.go.jp/news/202612/122003.html
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-390a7f9eb6@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Custodian of the Two Holy Mosques Cup
-DESCRIPTION:Key Riyadh trial four weeks before the Saudi Cup. Watch for overseas runners.
+DESCRIPTION:The main Riyadh trial\, four weeks out. Any overseas runner here is a strong sign for February.
 URL:https://jcsa.sa/en/venues/our-racecourses-riyadh/
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-1db36c13f9@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Classic Chase at Warwick
@@ -175,35 +112,35 @@ DESCRIPTION:Second of three trials in William Hill's £500\,000 Grand National b
 URL:https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/
 END:VEVENT
 BEGIN:VEVENT
-UID:kd-29f6b448e3@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:Fashion Friday at Meydan
-DESCRIPTION:Second Carnival feature day.
-URL:https://www.khaleejtimes.com/entertainment/dubai-racing-carnival-2026-meydan-racecourse-new-restaurants
-END:VEVENT
-BEGIN:VEVENT
 UID:kd-a122ff7d6f@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Soldier In Milan's planned return
-DESCRIPTION:The Grand National second favourite goes to Thurles or Windsor. He needs the run to qualify.
+DESCRIPTION:The second favourite goes to Thurles or Windsor. He needs one more run over fences to qualify for the National.
 URL:https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-f799d44853@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Festival Trials day at Cheltenham
-DESCRIPTION:Last Cheltenham meeting before the Festival\, and the target for a return to the New course.
+DESCRIPTION:The last meeting at Cheltenham before the Festival\, and the target for racing on the New course again.
 URL:https://www.racingpost.com/news/jump-racing/cheltenhams-new-years-day-meeting-faces-course-switch-and-even-festival-changes-open-for-discussion-aqiN56m61KKZ/
 END:VEVENT
 BEGIN:VEVENT
+UID:kd-13d953f873@racesignal
+DTSTAMP:20261223T194301Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:UAE Tour cycling
+DESCRIPTION:The next big visiting field due in the UAE. If it goes ahead\, the World Cup should too.
+URL:https://www.domestiquecycling.com/en/news/alula-tour-cancellation-raises-questions-over-2027-races-in-the-gulf/
+END:VEVENT
+BEGIN:VEVENT
 UID:kd-248a34a448@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Grand National Trial at Haydock
@@ -211,57 +148,21 @@ DESCRIPTION:Last of three trials in William Hill's £500\,000 Grand National bon
 URL:https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/
 END:VEVENT
 BEGIN:VEVENT
-UID:kd-fb4b2cf9f9@racesignal
-DTSTAMP:20261223T185916Z
+UID:kd-4f4b8b8e43@racesignal
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-SUMMARY:JRA decides on Dubai World Cup betting
-DESCRIPTION:No bets will be sold in Japan if its foreign ministry still has a Level 2 or higher warning in force. The UAE is at Level 2.
+SUMMARY:Japan decides on Dubai World Cup betting
+DESCRIPTION:If Tokyo still has the UAE at Level 2 or above\, no bets are sold in Japan and its stables are urged to stay at home. The UAE is at Level 2.
 URL:https://www.jra.go.jp/news/202612/122003.html
 END:VEVENT
 BEGIN:VEVENT
 UID:kd-5b02854dd0@racesignal
-DTSTAMP:20261223T185916Z
+DTSTAMP:20261223T194301Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Emirates Super Saturday
-DESCRIPTION:Main Dubai World Cup trials day. Shows which international horses have committed to Meydan.
+DESCRIPTION:Trials day for the World Cup\, and the first look at which visiting horses are already in Dubai.
 URL:https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-and-31st-edition-of-dubai-world-cup
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-67376ed40b@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270313
-SUMMARY:King Abdulaziz Cup and last Carnival meeting
-DESCRIPTION:Riyadh stages the King Abdulaziz Cup\; Meydan closes its Carnival the same day.
-URL:https://tradearabia.com/News/466575/Riyadh-Racing-Season-to-offer-$63m-prize-money-starts-on-October-16
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-6ad9b4fac2@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:US clocks go forward
-DESCRIPTION:From here the Dubai World Cup feature lands around midday on the US East Coast.
-URL:https://www.timeanddate.com/time/change/usa
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-e0d7260ce0@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270329
-SUMMARY:UK clocks go forward
-DESCRIPTION:The day after the Dubai World Cup. Grand National is on BST.
-URL:https://www.gov.uk/when-do-the-clocks-change
-END:VEVENT
-BEGIN:VEVENT
-UID:kd-4356145b8f@racesignal
-DTSTAMP:20261223T185916Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
-SUMMARY:Riyadh racing season ends
-DESCRIPTION:Final day of the 50-meeting 2026/27 season.
-URL:https://jcsa.sa/en/venues/our-racecourses-riyadh/
 END:VEVENT
 END:VCALENDAR
