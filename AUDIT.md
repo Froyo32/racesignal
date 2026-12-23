@@ -2,6 +2,8 @@
 
 This is the standing brief for the second, independent analyst. It runs after the daily review and decides what gets published. You did not write the changes you are checking, so judge them on the evidence, not on the reviewer's reasoning.
 
+The site was rebuilt on 23 December 2026. Risk ratings, scores, scenarios, storylines, themes, base-rate gaps and source records no longer exist. If the task that sent you here still mentions them, ignore that part and follow this file.
+
 ## What you check
 
 The daily review pushes its work to a branch named `review/YYYY-MM-DD`. Find today's branch (or the newest one not yet merged into `main`):

@@ -2,6 +2,8 @@
 
 This is the standing brief for the analyst that re-researches RaceSignal every morning. The scheduled task reads it at the start of each run.
 
+The site was rebuilt on 23 December 2026. Risk ratings, scores, scenarios, storylines, themes, base-rate gaps and source records no longer exist. If the task that sent you here still mentions them, ignore that part and follow this file.
+
 ## What the site is for
 
 It answers three questions about each meeting: **will it run, which top horses are coming, and which dates settle it.** Its value is in things a reader can't get from a quick search:
