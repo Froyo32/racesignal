@@ -1,981 +1,995 @@
 [
-  {
-    "date": "2026-12-01",
-    "race_id": null,
-    "summary": "First full research pass published for all six meetings.",
-    "kind": "review"
-  },
-  {
-    "date": "2026-12-02",
-    "race_id": "saudi",
-    "summary": "Added the Saudi Press Agency report of two cruise missiles aimed at the Riyadh region being intercepted on 1 December; it supports the existing threat rating, which is unchanged.",
-    "kind": "evidence",
-    "source": "https://www.spa.gov.sa/en/N2740196"
-  },
-  {
-    "date": "2026-12-02",
-    "race_id": "hkir",
-    "summary": "Added Ka Ying Rising's comeback trial win at Sha Tin as support for the Sprint treble storyline; ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://www.scmp.com/sport/racing/article/3374315/david-hayes-very-happy-ka-ying-rising-breezes-through-key-trial-sha-tin"
-  },
-  {
-    "date": "2026-12-03",
-    "race_id": null,
-    "kind": "review",
-    "summary": "Daily review limited: no source pages could be opened in this run, so no facts, ratings or dates were changed. Unconfirmed leads on the Saudi Cup security picture and the Hong Kong International Races fields are held for the next run.",
-    "audit": "amended: removed an unverified report of a missile debris strike on a Riyadh tower dated 3 December and two other unchecked leads; the independent check found reports of Riyadh strikes on 27 October and 19 November but no confirmation of one on 3 December"
-  },
-  {
-    "date": "2026-12-04",
-    "race_id": "saudi",
-    "summary": "Added the Saudi Civil Defense report that debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower. It supports the existing threat rating, which is unchanged.",
-    "kind": "evidence",
-    "source": "https://english.aawsat.com/gulf/5348466-saudi-civil-defense-four-injured-riyadh-office-tower-debris-intercepted-houthi-missile",
-    "audit": "amended: proposed likelihood rise from 4 to 5 reverted as an overreaction (debris casualties in Riyadh already occurred in November when the rating was set at 4, and travel advice is unchanged); 3 December report kept with details trimmed to what could be confirmed; 4 December interception item removed because its source could not be opened"
-  },
-  {
-    "date": "2026-12-04",
-    "race_id": "hkir",
-    "summary": "Added the nine selected Hong Kong Sprint runners (Ka Ying Attack withdrawn), the 10 December declarations and barrier draw, and the Australian runners in the Cup and Vase; ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://www.horseracing.net/news/hong-kong-sprint-2026-runners-entries",
-    "audit": "reverted: Sprint field, 10 December draw date and Australian runners could not be confirmed because the source pages could not be opened; a South China Morning Post headline gives the Sprint field as Ka Ying Rising and nine rivals, which conflicts with nine selected"
-  },
-  {
-    "date": "2026-12-04",
-    "race_id": "pegasus",
-    "summary": "Added Nitrogen and Forged Steel as Pegasus targets and the Harlan's Holiday prep on 26 December; ratings unchanged.",
-    "kind": "field",
-    "source": "https://www.thoroughbreddailynews.com/forged-steel-on-pegasus-trajectory/",
-    "audit": "reverted: source pages could not be opened, so Nitrogen's Distaff win and plans and Forged Steel's trainer and race dates could not be confirmed"
-  },
-  {
-    "date": "2026-12-04",
-    "race_id": "cheltenham",
-    "summary": "Recorded that Jango Baie and Jingko Blue are out for the season, removing a leading Gold Cup rival to Gaelic Warrior; ratings unchanged.",
-    "kind": "field",
-    "source": "https://www.racingpost.com/news/people/trainers/blow-for-nicky-henderson-with-gold-cup-runner-up-and-cheltenham-festival-winner-both-ruled-out-for-the-season-a2VYV0d5B9sI/",
-    "audit": "amended: kept the Racing Post report that both horses are out for the season; removed the Coral Cup and hind-leg fracture details, which could not be confirmed"
-  },
-  {
-    "date": "2026-12-04",
-    "race_id": null,
-    "summary": "Daily review: Dubai World Cup and Grand National checked with no material change. FCDO pages could not be opened directly; the automated page watch shows no FCDO update since 18 November.",
-    "kind": "review",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-05",
-    "race_id": "hkir",
-    "summary": "Added Ka Ying Rising's 4 December colic treatment, his canter the next morning, his trainer's expectation that he runs and the planned 7 or 8 December gallop; trimmed his Sprint forecasts slightly (favourite 96 to 94, win 78 to 75). Risk ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://www.scmp.com/sport/racing/article/3376947/ka-ying-rising-track-hong-kong-sprint-three-peat-despite-colic-scare",
-    "audit": "amended: replaced relative time phrases in the colic item's implication with dates"
-  },
-  {
-    "date": "2026-12-05",
-    "race_id": "hkir",
-    "summary": "Recorded the four Japanese Sprint challengers named by The Standard: Red Mon Reve, Pair Pollux, Puro Magic and Sound Moryana.",
-    "kind": "field",
-    "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350534/Ka-Ying-Rising-under-veterinary-watch-nine-days-before-Hong-Kong-sprint-Hat-Trick-bid",
-    "audit": "amended: storyline now says Japan's Sprint challenge includes the four horses, as the source says, rather than that they lead it"
-  },
-  {
-    "date": "2026-12-05",
-    "race_id": "saudi",
-    "summary": "Added the coalition reports of a ballistic missile intercepted over Riyadh on 4 December and, in a 5 December statement, a missile and drone aimed at Riyadh shot down; the Houthi claim that King Khalid airport was among its 3 December targets; and the Jockey Club of Saudi Arabia's note that Pierre-Charles Boudot is riding in Riyadh on 5 December. They support the existing threat rating, which is unchanged; the FCDO page still advises against all but essential travel.",
-    "kind": "evidence",
-    "source": "https://www.arabnews.pk/saudi-arabia/air-defenses-down-outhi-missile-drone-targeting-riyadh-3009058",
-    "audit": "amended: removed an unconfirmed 'no casualties' line and a 'third strike in three days' count from the 5 December interception, removed an unconfirmed claim that Al Jazeera reported no airport damage, and added the Boudot item to this entry"
-  },
-  {
-    "date": "2026-12-05",
-    "race_id": "pegasus",
-    "summary": "Added Breeders' Cup Distaff winner Nitrogen as a Pegasus target, from the organiser's own news; ratings unchanged.",
-    "kind": "field",
-    "source": "https://www.pegasusworldcup.com/news/trainer-mark-casse-target-is-pegasus-world-cup-for-nitrogen",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-05",
-    "race_id": "saudi",
-    "summary": "Base rates: sourced the 2021 Saudi Cup running without spectators under Covid-19 restrictions; the meeting has still run every year since 2020.",
-    "kind": "evidence",
-    "source": "https://www.thenationalnews.com/business/economy/how-saudi-cup-2021-will-race-to-new-highs-despite-covid-restrictions-1.1145785",
-    "audit": "amended: reworded the 2021 entry to match the source, a pre-race report of the no-spectator arrangements"
-  },
-  {
-    "date": "2026-12-05",
-    "race_id": null,
-    "summary": "Daily review: Cheltenham Festival, Dubai World Cup and Grand National checked with no material change.",
-    "kind": "review",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-06",
-    "race_id": "saudi",
-    "summary": "Added the Houthi warning to airlines on 5 December that Saudi airspace is unsafe outside Mecca and Medina, the coalition's report of three drones aimed at Riyadh destroyed on 6 December, and The National's list of airline suspensions running into 2027; flight access trend moved to rising and the run-as-scheduled forecast trimmed from 80 to 78. Risk ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://www.thecontrail.org/houthi-warning-saudi-airspace-flights/",
-    "audit": "amended: Riyadh drone item said no damage was reported; Arab News quotes Al-Maliki saying limited damage and no injuries, corrected, and the unsupported 'coalition has announced a military response' clause removed. Airline round-up trimmed to what The National confirms (Qatar Airways and Oman Air resumptions and 'no end date' for Emirates not on the page). Houthi warning item no longer asserts a US Eastern time; lead 'why' no longer calls the warning the first direct threat to civil aviation, given the 10 October airport strike."
-  },
-  {
-    "date": "2026-12-06",
-    "race_id": "hkir",
-    "summary": "Recorded that Ka Ying Rising's final gallop was brought forward to 7 December, his trainer's view that the colic will not affect him, and that all 28 overseas challengers are in Hong Kong; overseas-starters forecast raised from 65 to 75. Risk ratings unchanged.",
-    "kind": "field",
-    "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350595/International-rivals-land-as-Ka-Ying-Rising-gallops-toward-Sprint-three-peat",
-    "audit": "amended: relative phrases 'a week out' and 'Monday's gallop' replaced with 6 December and 7 December. Content confirmed on The Standard."
-  },
-  {
-    "date": "2026-12-06",
-    "race_id": "hkir",
-    "summary": "Market: first dated Hong Kong Cup prices (Map Of Stars and Zaydann joint favourites) and new Vase and Mile prices from 5 December; Benvenuto Cellini shortened from 6.5 to 2.3 in the Vase as the final selected field took shape, though the report gives no specific reason.",
-    "kind": "evidence",
-    "source": "https://www.bets.com.au/horse-racing/group-1-races/hong-kong-cup-betting-odds-20261123-0006/",
-    "audit": "amended: Docklands at 13 removed from the Hong Kong Cup quotes (horse and price not on the bets.com.au page); Mile bookmaker named Unibet Australia as credited on the page. All other prices confirmed, correct on 5 December 2026."
-  },
-  {
-    "date": "2026-12-06",
-    "race_id": "saudi",
-    "summary": "Added the Jockey Club of Saudi Arabia's announcement that the Saudi 2000 Guineas on 8 January joins the Road to the Kentucky Derby and Saudi Derby points rise, a sign the organiser is planning around the published dates; ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://jcsa.sa/en/news/20261206_road_kentucky",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-06",
-    "race_id": null,
-    "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages unchanged since 18 November per the page watch.",
-    "kind": "review",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-07",
-    "race_id": "hkir",
-    "summary": "Ka Ying Rising breezed at Sha Tin on 7 December with no sign of his 4 December colic and is expected to run; Sprint favourite forecast up from 94 to 95 and win forecast from 75 to 77, ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://www.racingnews.co.nz/ka-ying-rising-dispels-fitness-fears-with-monday-morning-sha-tin-gallop/",
-    "audit": "amended: lead summary's 'three days after' replaced with the 4 December date"
-  },
-  {
-    "date": "2026-12-07",
-    "race_id": "saudi",
-    "summary": "Added Civil Defense's report that a Houthi drone struck a Riyadh office tower on 6 December with limited damage and no injuries; the threat factor already sits at likelihood 4 and impact 5 and is rising, so ratings are unchanged.",
-    "kind": "evidence",
-    "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-targeting-riyadh-region/4149837",
-    "audit": "amended: unsupported 'third tower incident since 24 November' count removed from the implication; Anadolu Agency moved from the official to the general-media tier"
-  },
-  {
-    "date": "2026-12-07",
-    "race_id": null,
-    "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch.",
-    "kind": "review",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-08",
-    "race_id": "cheltenham",
-    "summary": "Added the Jockey Club announcement that DPD becomes the Festival's first naming-rights partner from 2027, as The DPD Cheltenham Festival, with a new commercial opportunity factor; risk rating unchanged.",
-    "kind": "evidence",
-    "source": "https://www.thejockeyclub.co.uk/cheltenham/media/press-releases/2026/12/the-uks-leading-premium-parcel-delivery-company-dpd-to-become-first-ever-title-sponsor-of-the-cheltenham-festival/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-08",
-    "race_id": "saudi",
-    "summary": "Added AFP's report that Saudi air strikes in Yemen on 7 December followed the 6 December drone strike on Al Faisaliah Tower, with nine killed according to Houthi media; the threat factor already sits at likelihood 4, impact 5 and rising, so ratings and forecasts are unchanged. FCDO still advises against all but essential travel.",
-    "kind": "evidence",
-    "source": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
-    "audit": "amended: removed the unsupported claim that the Houthis framed the tower strike as retaliation for a Sanaa raid; the rest confirmed on Dawn"
-  },
-  {
-    "date": "2026-12-08",
-    "race_id": "dubai",
-    "summary": "Added Reuters' report of up to six possible tanker attacks off Fujairah, Khor Fakkan and Dibba within about 48 hours to 6 December; regional escalation trend moved from stable to rising, ratings unchanged because Dubai, its airports and FCDO advice on the UAE are unaffected.",
-    "kind": "evidence",
-    "source": "https://www.marinelink.com/news/six-possible-tanker-attacks-off-uae-raise-544832",
-    "audit": "amended: the 48-hour window was misdated as starting 5 December, and the supporting Arab News link was relabelled (the page does not credit AFP and now redirects to a new headline)"
-  },
-  {
-    "date": "2026-12-08",
-    "race_id": "hkir",
-    "summary": "Recorded that Hong Kong Cup runner Docklands galloped at Sha Tin, reported on 7 December, after lameness kept him out of the Jockey Club Cup in November; ratings unchanged.",
-    "kind": "field",
-    "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350662/Hong-Kong-International-Races-trackwork-Sir-Delius-sharpens-up-for-Hong-Kong-Cup-as-Docklands-returns-to-work-at-Sha-Tin",
-    "audit": "amended: the trainer's 'see how he pulls up' remark and the 7 December gallop date are not confirmed on the page; replaced with the page's own account and the page's 7 December date"
-  },
-  {
-    "date": "2026-12-08",
-    "race_id": null,
-    "summary": "Daily review: Pegasus World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE read through the source fetcher and unchanged.",
-    "kind": "review",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-09",
-    "race_id": "saudi",
-    "summary": "Added the projectile strike on Riyadh's Kingdom Tower on 9 December, which injured 13 a day after the Houthis publicly named it as a target, to the Riyadh threat factor; its likelihood stays at 4. Saudi Cup run-as-scheduled forecast cut from 78 to 75.",
-    "kind": "evidence",
-    "source": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-    "audit": "amended: proposed likelihood rise from 4 to 5 (risk 96 to 98) reverted as an overreaction; it rested on general-media reports with no official or racing-press confirmation and FCDO advice is unchanged"
-  },
-  {
-    "date": "2026-12-09",
-    "race_id": "saudi",
-    "summary": "Added the coalition's report of a ballistic missile aimed at Riyadh intercepted late on 7 December and IndiGo's extension of its Riyadh and Dammam suspension to 31 December to the flight access factor; that factor's rating is unchanged.",
-    "kind": "evidence",
-    "source": "https://thedefensepost.com/2026/12/08/saudi-coalition-downed-houthi-missile/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-09",
-    "race_id": "hkir",
-    "summary": "Market: Hong Kong Cup prices dated 7 December, with Minnie Hauk in from 8.5 to 6.5 after switching from the Vase to the Cup; risk ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://www.bets.com.au/horse-racing/group-1-races/hong-kong-cup-betting-odds-20261123-0006/",
-    "audit": "amended: Hong Kong Sprint quotes removed (no date for the prices on the page, and Crimson Flash and Sound Moryana at 34 not found); unverified race-times sentence removed"
-  },
-  {
-    "date": "2026-12-09",
-    "race_id": null,
-    "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch on 9 December.",
-    "kind": "review",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-10",
-    "race_id": "hkir",
-    "summary": "Recorded the 10 December barrier draw: Ka Ying Rising drew 6 in the Sprint with the South China Morning Post reporting no after-effects of the colic scare, Benvenuto Cellini 5 in the Vase and Voyage Bubble 13 in the Cup; the forecast that he starts Sprint favourite rises from 95 to 97 and risk ratings are unchanged.",
-    "kind": "field",
-    "source": "https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir",
-    "audit": "amended: 'no withdrawals reported' removed (not on the page); colic recovery attributed to the SCMP report, with Hayes quoted on a perfect week; 'three days to go' removed from the forecast note; lead 'Thursday's' replaced with the date"
-  },
-  {
-    "date": "2026-12-10",
-    "race_id": "hkir",
-    "summary": "Broadcast window start moved from an estimated 14:00 to 14:10 local, the provisional HKIR start listed on the Jockey Club's event page; individual race times are not yet published, so the window stays unconfirmed and no racecard is filed.",
-    "kind": "dates",
-    "source": "https://campaigns.hkjc.com/racing-event-hub-hkir/en/",
-    "audit": "reverted: the Jockey Club event page returned HTTP 403 to the audit fetcher and was not fetched for the review, so the 14:10 provisional start could not be confirmed; window kept at the 14:00 estimate and the hk-hub-times evidence item removed"
-  },
-  {
-    "date": "2026-12-10",
-    "race_id": "national",
-    "summary": "Added Aintree's appointment of Paul Townend as 2027 Grand National ambassador, with I Am Maximus again targeted at the race, as evidence for the treble-attempt factor; ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://www.sportinglife.com/racing/news/paul-townend-unveiled-as-ambassador-for-2027-grand-national/235565",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-10",
-    "race_id": null,
-    "summary": "Daily review: Saudi Cup, Pegasus World Cup, Cheltenham Festival and Dubai World Cup checked with no material change; FCDO advice for Saudi Arabia still dated 18 November.",
-    "kind": "review",
-    "audit": "amended: unsourced clause on the UAE's condemnation of the Kingdom Tower strike removed; FCDO 18 November date confirmed by the page watch"
-  },
-  {
-    "date": "2026-12-11",
-    "race_id": "saudi",
-    "summary": "Logged the coalition's report of two Houthi drones aimed at the Riyadh region and southern Saudi Arabia destroyed on 11 December; the spokesman gave no further details. Ratings unchanged because the interception adds to an existing pattern.",
-    "kind": "evidence",
-    "source": "https://kuwaittimes.com/article/55366/world/coalition-downs-2-houthi-drones-aimed-at-saudi-arabia/",
-    "audit": "amended: 'no damage reported' is not on the Kuwait Times page; replaced with the spokesman giving no further details"
-  },
-  {
-    "date": "2026-12-11",
-    "race_id": "hkir",
-    "summary": "Added the Hong Kong Observatory forecast of a few showers on 13 December to the weather factor; likelihood stays at 1 because the official outlook is for showers, not a rainstorm warning.",
-    "kind": "evidence",
-    "source": "https://www.hko.gov.hk/textonly/v2/forecast/nday.htm",
-    "audit": "amended: weather detail now says 11 December was forecast (not reported) to bring showers and attributes the 13 December showers to Guangdong as the Observatory does; 'Sunday showers' replaced with the date"
-  },
-  {
-    "date": "2026-12-11",
-    "race_id": null,
-    "summary": "Daily review: Pegasus, Cheltenham, Dubai and the Grand National checked with no material changes; FCDO Saudi Arabia and UAE advice unchanged since 18 November.",
-    "kind": "review",
-    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-11",
-    "race_id": "cheltenham",
-    "summary": "Base rates: sourced the 2001 cancellation to the British Horseracing Board's 1 April 2001 release ruling out the rescheduled Festival because of foot-and-mouth; postponement rating stays consistent with that history.",
-    "kind": "evidence",
-    "source": "https://www.britishhorseracing.com/press_releases/rescheduled-cheltenham-festival-cancelled/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-12",
-    "race_id": "hkir",
-    "summary": "Filed the HKIR racecard with published race times (Vase 14:10, Sprint 14:50, Mile 16:00, Cup 16:50 local), which confirms the broadcast window at 14:10 to 17:05 on the built site; runners not yet filed and risk ratings unchanged.",
-    "kind": "dates",
-    "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350968/Hong-Kong-racing-tips-and-early-analysis-Sha-Tin-Sunday-December-13",
-    "audit": "amended: racecard published date set to 10 December to match The Standard's card; times confirmed on The Standard 350968 and the Racing Post Sha Tin card; seed implication corrected from 'late Saturday night' to 'the early hours of Sunday' on the US East Coast (14:10 HKT is 01:10 EST)"
-  },
-  {
-    "date": "2026-12-12",
-    "race_id": "hkir",
-    "summary": "Market: Hong Kong Sprint prices correct on 5 December from Betr, with Ka Ying Rising at 1.04 and Raging Blizzard and Puro Magic joint second favourites at 16.",
-    "kind": "evidence",
-    "source": "https://www.bets.com.au/horse-racing/group-1-races/hong-kong-sprint-betting-odds-20261123-0005/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-12",
-    "race_id": "saudi",
-    "summary": "Added the coalition's report of two ballistic missiles aimed at Riyadh intercepted on 11 December and two drones aimed at the Riyadh region and western Saudi Arabia destroyed on 12 December. The coalition gave no further details. The threat factor stays at likelihood 4, impact 5 and rising, and forecasts are unchanged.",
-    "kind": "evidence",
-    "source": "https://kuwaittimes.com/article/55385/world/saudi-led-coalition-intercepts-houthi-drones-missiles-aimed-at-riyadh/",
-    "audit": "amended: 'with no damage reported' replaced with 'the coalition gave no further details' (damage not mentioned on the page); unverified Al Arabiya corroboration removed from the seed"
-  },
-  {
-    "date": "2026-12-12",
-    "race_id": null,
-    "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; saved FCDO pages for Saudi Arabia and the UAE show no change in advice, and no 2027 Pegasus futures prices are posted yet.",
-    "kind": "review",
-    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-13",
-    "race_id": "hkir",
-    "summary": "HKIR ran as scheduled on 13 December and Hong Kong-trained horses won all four Group 1s, with Ka Ying Rising taking a record third Sprint; results filed on the racecard, outcome logged as minor disruption (a late jockey change), verdict set to the result, forecasts hkir-c1, hkir-c2 and hkir-f3 resolved true, the 2026 edition added to the archive and the three HKIR horse profiles (Ka Ying Rising, Benvenuto Cellini, Voyage Bubble) removed now the meeting has run. hkir-f4 (overseas starters) is left open until the overseas count is checked.",
-    "kind": "field",
-    "source": "https://www.thoroughbreddailynews.com/the-improbable-becomes-reality-hong-kong-sweeps-the-hkir/",
-    "audit": "amended: outcome note no longer says the races ran at the scheduled times (no source shows the times); horse-profile removal added to this summary"
-  },
-  {
-    "date": "2026-12-13",
-    "race_id": "saudi",
-    "summary": "Added the coalition statement that a Houthi drone launched towards the Riyadh region was intercepted on 13 December; the threat factor stays at likelihood 4, impact 5 and rising, and forecasts are unchanged.",
-    "kind": "evidence",
-    "source": "https://thepeninsulaqatar.com/article/13/12/2026/coalition-forces-intercept-drone-launched-towards-riyadh",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-13",
-    "race_id": null,
-    "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch on 13 December, and the 2027 Pegasus odds page still shows no prices.",
-    "kind": "review",
-    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-    "audit": "amended: Pegasus market note reworded to what the odds page shows (odds marked TBA, not active prices) instead of claiming every row reads TBA"
-  },
-  {
-    "date": "2026-12-14",
-    "race_id": "pegasus",
-    "summary": "Raised the likelihood of 'Saudi uncertainty could strengthen the field' from 3 to 4 after Preakness winner Napoleon Solo's trainer named the Pegasus as the alternative to a Saudi Cup he doubts will be run; the factor is an opportunity, so the risk score does not move.",
-    "kind": "rating",
-    "risk_before": 30,
-    "risk_after": 30,
-    "source": "https://www.drf.com/news/napoleon-solos-first-2027-start-will-be-saudi-cup-or-pegasus-trainer-says",
-    "audit": "reverted: the DRF article returned HTTP 403 to the audit fetcher and could not be opened directly; only its headline was seen, so the trainer comments behind the 3 to 4 move are unverified"
-  },
-  {
-    "date": "2026-12-14",
-    "race_id": "saudi",
-    "summary": "Added Chad Summers' comments that Napoleon Solo's owners prefer the Saudi Cup but that he doubts the race will be held because of the Saudi-Yemen fighting; added as evidence to the overseas-runners factor, with ratings and forecasts unchanged because no plan has changed and his claim that Japanese horses lack permission to travel is unconfirmed.",
-    "kind": "evidence",
-    "source": "https://www.drf.com/news/napoleon-solos-first-2027-start-will-be-saudi-cup-or-pegasus-trainer-says",
-    "audit": "reverted: Chad Summers quotes (Saudi Cup doubt, Yemen fighting, holding pattern, Japanese travel permission) unverified because the DRF page could not be read; lead, seed item and horse entry removed. The review also added the item to the Dubai beneficiary factor, which this entry did not mention"
-  },
-  {
-    "date": "2026-12-14",
-    "race_id": "hkir",
-    "summary": "History archive: added 2026 HKIR attendance (42,682 per SCMP, 46,727 per TDN, marked conflicting), 15,477 tourists, HK$1,624 million turnover and a record HK$511.9 million in commingled turnover. hkir-f4 stays open because no source opened gives the final overseas starter count.",
-    "kind": "evidence",
-    "source": "https://www.scmp.com/sport/racing/article/3377902/jockey-club-boss-hails-hong-kong-international-races-success-despite-wet-weather",
-    "audit": "amended: figures confirmed on SCMP and TDN; unconfirmed yellow rainstorm detail removed, SCMP record also marked conflicting, and TDN note corrected (TDN published after SCMP, not before)"
-  },
-  {
-    "date": "2026-12-14",
-    "race_id": null,
-    "summary": "Daily review: Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO Saudi Arabia and UAE advice unchanged since 18 November per the page watch on 14 December, and the 13 December Riyadh drone interception is already logged.",
-    "kind": "review",
-    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "cheltenham",
-    "summary": "Added a 'Course plan and race order may change' risk (likelihood 2, impact 2) after clerk of the course Jon Pullin said dry ground leaves everything about the Festival open for discussion, though the intention is to run as normal; New Year's Day (confirmed for the Old course on 14 December) and Trials day added to key dates.",
-    "kind": "rating",
-    "risk_before": 39,
-    "risk_after": 42,
-    "source": "https://www.racingpost.com/news/jump-racing/cheltenhams-new-years-day-meeting-faces-course-switch-and-even-festival-changes-open-for-discussion-aqiN56m61KKZ/",
-    "audit": "amended: New Year's Day switch to the Old course confirmed by the Racing Post on 14 December"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "cheltenham",
-    "summary": "Logged Gaelic Warrior's 22 November John Durkan defeat by Final Demand and Paddy Power's Gold Cup prices after it (Final Demand 14-1 to 7-1, Gaelic Warrior 13-8 to 5-2); forecast that he starts favourite trimmed from 55 to 52. The 16/1 and 9/4 already on file for 26 November come from a different report and are kept.",
-    "kind": "evidence",
-    "source": "https://www.expressandstar.com/uk-sports/final-demand-battles-back-to-win-thrilling-john-durkan-9366559",
-    "audit": "amended: source replaced with the Express & Star report because the At The Races page could not be read"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "saudi",
-    "summary": "Added the thwarted 14 December drone attack on a civilian landmark in Riyadh, the missile and three drones aimed at Riyadh intercepted on 15 December, and the Houthis' late-November ceasefire proposal through Oman. The threat factor stays at likelihood 4, impact 5, and the run-as-scheduled forecast stays at 75, because the pattern of attacks and the level of UK travel advice have not changed.",
-    "kind": "evidence",
-    "source": "https://today.lorientlejour.com/article/1557733/coalition-says-thwarted-attack-on-riyadh-tower-after-blast.html",
-    "audit": "amended: landmark is not named or located by the coalition; travel advice wording corrected"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "saudi",
-    "summary": "Added Napoleon Solo: aimed at the Saudi Cup with the Pegasus as an alternative, his trainer doubting that Riyadh will race. Re-sourced from Thoroughbred Daily News after the earlier Daily Racing Form version could not be opened. Linked to the Saudi field, Pegasus field and Dubai beneficiary factors with no rating changed, because no horse has switched.",
-    "kind": "field",
-    "source": "https://www.thoroughbreddailynews.com/napoleon-solo-possible-for-saudi-cup-pegasus-also-remains-an-option/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "pegasus",
-    "summary": "Updated Nitrogen (first work on 12 December) and Skippylongstocking (no race or work since August, first work expected in mid-December); ratings unchanged.",
-    "kind": "field",
-    "source": "https://www.thoroughbreddailynews.com/skippylongstocking-still-aiming-to-defend-pegasus-title/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "national",
-    "summary": "Added the 11 December acquittal of eight activists over the 2023 Grand National protest to the welfare factor; rating unchanged because no plan to disrupt the 2027 race was found.",
-    "kind": "evidence",
-    "source": "https://www.yahoo.com/news/world/articles/eight-people-cleared-over-grand-093831627.html",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "dubai",
-    "summary": "Added the 13 December attack on a UAE-flagged dhow off Oman and the 14 December LNG tanker strike to the regional escalation factor; rating unchanged because no hit on the UAE itself was reported.",
-    "kind": "evidence",
-    "source": "https://www.sentinelassam.com/more-news/national-news/india-condemns-another-attack-on-commercial-vessel-in-hormuz-region",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "hkir",
-    "summary": "Resolved hkir-f4 as true: 28 of the 47 declared runners were from overseas and the result reports confirm at least 26 overseas starters. Added the final field to the international field record.",
-    "kind": "evidence",
-    "source": "https://www.thoroughbreddailynews.com/the-improbable-becomes-reality-hong-kong-sweeps-the-hkir/",
-    "audit": "amended: starter count and source replaced with ones the check could confirm"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "saudi",
-    "summary": "History archive: recorded that favourite White Abarrio was beaten in the 2024 Saudi Cup.",
-    "kind": "evidence",
-    "source": "https://www.khaleejtimes.com/sports/favourites-meet-their-waterloo-as-senor-buscador-surprises-in-20m-saudi-cup",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": null,
-    "summary": "Daily review: FCDO pages for Saudi Arabia and the UAE read on 15 December with no change in the level of advice; the Saudi page was revised later the same day (see separate entry). The Jockey Club of Saudi Arabia still lists racing on 18 and 19 December.",
-    "kind": "review",
-    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-    "audit": "amended: the FCDO Saudi page was revised after the review read it"
-  },
-  {
-    "date": "2026-12-15",
-    "race_id": "saudi",
-    "summary": "FCDO revised its Saudi Arabia page on 15 December: prominent landmarks and tower blocks are now listed as facing a heightened threat and the Kingdom Tower attack is named. The advice stays at all but essential travel for Riyadh, so no rating was changed.",
-    "kind": "evidence",
-    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-    "audit": "amended: entry added by the independent check"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "saudi",
-    "summary": "Raised the likelihood of the Riyadh threat factor from 4 to 5: the FCDO's 15 December revision officially records the attacks on Kingdom Tower and the financial district and says the main airport continues to be targeted, and the coalition has reported attacks aimed at the capital on every day from 11 to 16 December. This reconsiders the rise reverted on 9 December, when official confirmation was missing.",
-    "kind": "rating",
-    "risk_before": 96,
-    "risk_after": 98,
-    "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "saudi",
-    "summary": "Added the cruise missile intercepted on 16 December and the Houthis' unconfirmed 13 December claim of hits on the financial district, a pipeline and Jeddah port. The forecast that the Saudi Cup runs on 6 February stays at 75: the level of UK advice has not changed, the organiser still lists the meeting and US riders and stables are still planning to travel.",
-    "kind": "evidence",
-    "source": "https://www.click2houston.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "saudi",
-    "summary": "Added American sprinter Viking (aimed at the Riyadh Dirt Sprint) and Jose Ortiz's 12 booked rides in Riyadh on 18 and 19 December as evidence that some US connections still plan to travel; the field factor's rating is unchanged.",
-    "kind": "field",
-    "source": "https://www.thoroughbreddailynews.com/oaklawns-ring-the-bell-winner-viking-pointing-to-riyadh-dirt-sprint/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "saudi",
-    "summary": "Updated Riyadh flight suspensions from The National's 9 December round-up, adding Air France to 4 January.",
-    "kind": "evidence",
-    "source": "https://www.thenationalnews.com/travel/2026/12/09/saudi-arabia-flight-cancellations-riyadh-dammam/",
-    "audit": "amended: KLM's 10 January date replaced by its 16 December statement (see the separate entry); 'Qatar Airways is flying to Riyadh' removed because the cited page does not mention the airline"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "pegasus",
-    "summary": "Added The Puma, the Breeders' Cup Classic runner-up, who goes straight to either the Pegasus or the Saudi Cup according to a November report; also added the Harlan's Holiday Stakes to key dates. Ratings unchanged.",
-    "kind": "field",
-    "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html",
-    "audit": "amended: the Harlan's Holiday note on Napoleon Solo removed, because the latest report of his plans (14 December) does not mention that race"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "dubai",
-    "summary": "Added Dubai Racing Club's Carnival figures: 111 overseas horses from 13 countries so far and an opening night crowd up 47%. Ratings unchanged; FCDO advice for the UAE is unchanged since 18 November.",
-    "kind": "evidence",
-    "source": "https://gulfnews.com/sport/horse-racing/meydan-crowds-surge-as-fans-get-chance-to-own-a-world-cup-runner-1.500785763",
-    "audit": "amended: 'on course' for a record removed as unsupported"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "cheltenham",
-    "summary": "Added trainers' support for putting the ground first, even if races switch course at the Festival; rating unchanged. Removed the 26 November Final Demand price of 16/1 (JohnnyBet) after a recheck: the horse could not be found in the saved text of that page and the price conflicts with 7/1 reported after his 22 November win.",
-    "kind": "evidence",
-    "source": "https://www.racingpost.com/news/festivals/cheltenham-festival/trainers-back-cheltenhams-ground-first-approach-but-warn-festivals-opening-day-cannot-repeat-this-seasons-conditions-a0xce2E6ZsRN/",
-    "audit": "amended: reason for the price removal reworded to what the saved copy of the page shows"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "national",
-    "summary": "Added Betfred's 2 December Grand National prices, with I Am Maximus 15/2 favourite. No reason for the shortening was found; rating and forecasts unchanged.",
-    "kind": "evidence",
-    "source": "https://www.grandnational.fans/runners-odds/",
-    "audit": "reverted: the page confirms only that its odds are Betfred's of 2 December and that I Am Maximus is favourite; none of the five prices could be read in four fetches or found elsewhere, so the prices, the evidence item and the factor text were removed"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "pegasus",
-    "summary": "History archive: added the organiser's US$48.5 million handle for the 2026 Pegasus raceday.",
-    "kind": "evidence",
-    "source": "https://www.pegasusworldcup.com/news/mark-wahlberg-kevin-oleary-braxton-berrios-and-more-attend-the-10th-anniversary-pegasus-world-cup",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-16",
-    "race_id": "saudi",
-    "summary": "KLM extended its Riyadh cancellations to 26 March 2027 and Cathay Pacific to 27 March 2027, both past the Saudi Cup; the flight access factor is updated and its rating is unchanged.",
-    "kind": "evidence",
-    "source": "https://news.klm.com/statement-situation-middle-east/",
-    "audit": "amended: entry added by the independent check"
-  },
-  {
-    "date": "2026-12-17",
-    "race_id": "saudi",
-    "summary": "Raised the likelihood of the flight access factor from 4 to 5: KLM (to 26 March) and Cathay Pacific (to 27 March) have both cancelled Riyadh flights past the Saudi Cup, and the US Mission's 16 December alert requires its staff to get special authorisation for any Saudi airport. The overall score does not move because it was already near the ceiling.",
-    "kind": "rating",
-    "risk_before": 98,
-    "risk_after": 98,
-    "source": "https://news.klm.com/statement-situation-middle-east/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-17",
-    "race_id": "saudi",
-    "summary": "A Daily Racing Form report on The Puma's plans was checked but could not be read, so nothing was changed: he stays listed for either the Pegasus or the Saudi Cup, and the forecast on overseas runners stays at 55.",
-    "kind": "review",
-    "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html",
-    "audit": "reverted: the only source returned HTTP 403 and no readable report says Riyadh is now his first choice"
-  },
-  {
-    "date": "2026-12-17",
-    "race_id": "saudi",
-    "summary": "Added the US Mission's 16 December alert, including the standing order for non-emergency staff to leave, and the two ballistic missiles intercepted on their way to eastern Saudi Arabia on 17 December. UK advice was read again with no change. The forecast that the race runs stays at 75: the organiser still lists 5 and 6 February and the US has not raised its advice to the trigger level.",
-    "kind": "evidence",
-    "source": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-17",
-    "race_id": "pegasus",
-    "summary": "Added the 14 Harlan's Holiday nominations, including Forged Steel, Leading Change and Napoleon Solo. Ratings and trends unchanged.",
-    "kind": "field",
-    "source": "https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123",
-    "audit": "amended: the change of trend was removed because it rested on the unconfirmed report about The Puma"
-  },
-  {
-    "date": "2026-12-17",
-    "race_id": "dubai",
-    "summary": "Corrected the dossier: 2026 winner Magnitude was retired on 29 October, so he is removed from the horses to watch and the storyline now says there is no defending champion. Ratings unchanged.",
-    "kind": "field",
-    "source": "https://www.thoroughbreddailynews.com/magnitude-and-paladin-retired-plan-to-take-up-stud-duty-at-ashford-stud/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-17",
-    "race_id": "dubai",
-    "summary": "Added the airlines staying out of Dubai up to or past the World Cup: Singapore Airlines to 30 April, Cathay Pacific and KLM to 27 March. The airspace factor's trend moves from easing to stable; rating unchanged because several European routes are back.",
-    "kind": "evidence",
-    "source": "https://www.thenationalnews.com/travel/2026/12/16/uae-dubai-abu-dhabi-flights-status/",
-    "audit": "amended: evidence title reworded, since two of the three suspensions end on World Cup day, not after it"
-  },
-  {
-    "date": "2026-12-17",
-    "race_id": "cheltenham",
-    "summary": "Added the likely Savills Chase rematch between Gaelic Warrior and Final Demand on 28 December to evidence, key dates and signals to watch; ratings and forecasts unchanged.",
-    "kind": "field",
-    "source": "https://www.expressandstar.com/uk-sports/kitzbuhel-on-track-to-fly-mullins-flag-in-king-george-9511814",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-17",
-    "race_id": "national",
-    "summary": "Added Soldier In Milan's planned 24 January return (12-1 second favourite, still to qualify) and William Hill's £500,000 trials bonus, with the Warwick and Haydock trials added to key dates. Ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-17",
-    "race_id": "saudi",
-    "summary": "History archive: added the favourite's Saudi Cup record (two wins from seven, in 2025 and 2026) and the 2026 nominations as a comparison point for the 2027 field.",
-    "kind": "evidence",
-    "source": "https://www.olbg.com/blogs/saudi-cup-preview-tips-runners-trends",
-    "audit": "amended: starting prices for 2025 and 2026 removed because they could not be read on the cited pages"
-  },
-  {
-    "date": "2026-12-18",
-    "race_id": "saudi",
-    "summary": "Corrected the threat factor: Riyadh was also a target on 17 December, when two drones heading for the region were shot down hours after the missiles aimed at the east. UK advice was read again with no change since 15 December. Ratings and the 75% forecast that the race runs are unchanged.",
-    "kind": "evidence",
-    "source": "https://english.news.cn/20261218/3ec334f9b9674d60a55926c7506b2fe4/c.html",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-18",
-    "race_id": "saudi",
-    "summary": "The Puma: a readable report now says Riyadh is his camp's priority and the Pegasus the fallback. Daily Racing Form's Spanish edition states no preference, so both races stay listed and no rating or forecast moves.",
-    "kind": "field",
-    "source": "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-18",
-    "race_id": "saudi",
-    "summary": "Added Jose Ortiz and Oisin Murphy's bookings for the Kings' Weekend in Riyadh on 18 and 19 December; the preview gives Murphy no ride on the first day. The preparation list now ties the three production plans to the 8 January checkpoint, because its 18 December deadline has arrived.",
-    "kind": "evidence",
-    "source": "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en",
-    "audit": "amended: Murphy's rides limited to what the preview states, with none on 18 December"
-  },
-  {
-    "date": "2026-12-18",
-    "race_id": "dubai",
-    "summary": "Added the Festive Friday card at Meydan, with horses from nine countries. Ratings unchanged; UK advice for the UAE has not been updated since 18 November.",
-    "kind": "evidence",
-    "source": "https://www.gulftoday.ae/sport/2026/12/17/strong-international-field-assembles-for-festive-friday-card-at-meydan-racecourse",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-18",
-    "race_id": "national",
-    "summary": "Added Grand National prices dated 17 December. I Am Maximus is 8/1 favourite, from 9/1 with bet365 on 12 November; the two prices come from different sources and no reason for the move was found.",
-    "kind": "evidence",
-    "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-18",
-    "race_id": "national",
-    "summary": "Added I Am Maximus's likely route: last in the John Durkan, then the Savills Chase, the Bobbyjo Chase and Aintree. Rating and forecast unchanged, since the target itself is not new.",
-    "kind": "field",
-    "source": "https://www.racingpost.com/news/people/trainers/gaelic-warrior-kitzbuhel-lossiemouth-where-willie-mullins-stars-now-stand-and-their-likely-routes-to-the-cheltenham-festival-aqQCt6C9nrUW/",
-    "audit": "amended: the Savills Chase, which the trainer names before the Bobbyjo Chase, was missing; plan described as likely"
-  },
-  {
-    "date": "2026-12-18",
-    "race_id": "pegasus",
-    "summary": "Base rates and archive: favourites have won five of the ten runnings of the Pegasus. Also confirmed the 2017 date and added the 2026 winner's starting price. Ratings unchanged.",
-    "kind": "evidence",
-    "source": "https://www.olbg.com/blogs/pegasus-world-cup-preview-trends-analysis",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-18",
-    "race_id": "cheltenham",
-    "summary": "Checked with no material change. Mid-December Gold Cup prices were found but left out because the pages give no exact date for them.",
-    "kind": "review",
-    "source": "https://www.thejockeyclub.co.uk/cheltenham/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-19",
-    "race_id": "saudi",
-    "summary": "Added the Houthis' 18 December claim of strikes on Riyadh and Jazan energy sites, of which only a Jazan power site is confirmed. A similar claim on 15 December named a refinery and a power station in Riyadh. The threat factor is already at its maximum, so ratings and the 75% forecast that the race runs are unchanged. UK advice still dates from 15 December.",
-    "kind": "evidence",
-    "source": "https://www.yahoo.com/news/world/articles/yemens-houthis-targeted-energy-facilities-191539071.html",
-    "audit": "amended: the review presented Riyadh's energy supply as newly targeted; the 15 December claim is now recorded, and the lead title names both Riyadh and Jazan"
-  },
-  {
-    "date": "2026-12-19",
-    "race_id": "dubai",
-    "summary": "Added the mid-December peak in tanker attacks, including ships at anchor off Fujairah. Regional escalation stays at likelihood 3 because the attacks were offshore and UK advice for the UAE has not been updated since 18 November.",
-    "kind": "evidence",
-    "source": "https://www.rivieramm.com/news-content-hub/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf-90907",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-19",
-    "race_id": "dubai",
-    "summary": "Festive Friday ran on 18 December: Al Zanati won the Entisar on his dirt debut and joins the horses to watch. Added the Carnival's 1 January return to key dates. Ratings unchanged.",
-    "kind": "field",
-    "source": "https://www.thoroughbreddailynews.com/al-zanati-loughnane-in-dubai-world-cup-contention-after-explosive-victory/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-19",
-    "race_id": "pegasus",
-    "summary": "Added reports that Skippylongstocking is being aimed straight at the Pegasus and that Leading Change's main target is the Dubai World Cup. Ratings unchanged.",
-    "kind": "field",
-    "source": "https://inthemoneypodcast.com/stakes-tracker/",
-    "audit": "amended: an explicit statement that he is out of the Harlan's Holiday was not found, and the tracker's update date could not be confirmed"
-  },
-  {
-    "date": "2026-12-19",
-    "race_id": "national",
-    "summary": "Added I Am Maximus's entry for the Savills Chase on 28 December, the next check on his likely route to Aintree. Ratings unchanged.",
-    "kind": "field",
-    "source": "https://news.williamhill.com/horse-racing/how-to-bet-on-the-2026-savills-chase/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-19",
-    "race_id": "pegasus",
-    "summary": "History archive: confirmed the 2024 and 2025 race dates and added the 2025 winner's starting price (5/2, second favourite).",
-    "kind": "evidence",
-    "source": "https://www.pegasusworldcup.com/news/white-abarrio-romps-in-3m-pegasus-world-cup-g1-victory",
-    "audit": "amended: the 2024 date source was replaced with a Kentucky Thoroughbred Association report, because the cited page's extract did not show the full date"
-  },
-  {
-    "date": "2026-12-19",
-    "race_id": "cheltenham",
-    "summary": "Checked with no material change. A 17 December report says Gold Cup winner Gaelic Warrior is likely to run in the Savills Chase. No newly dated Gold Cup prices were added.",
-    "kind": "review",
-    "source": "https://www.racing-daily.com/post/kitzbuhel-on-course-for-king-george-as-final-demand-leans-towards-leopardstown",
-    "audit": "amended: the cited page carries no Gold Cup prices, so the claim about undated prices was removed"
-  },
-  {
-    "date": "2026-12-20",
-    "race_id": "saudi",
-    "summary": "Kings' Weekend was completed in Riyadh on 18 and 19 December, with Oisin Murphy and Jose Ortiz both riding winners on the second day. Ratings are unchanged because riders travelling does not show that overseas stables will ship horses.",
-    "kind": "evidence",
-    "source": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5354685-%D8%A7%D9%84%D8%B3%D8%A7%D8%B7%D9%8A-%D9%88%D8%A5%D9%83%D8%B3%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D8%B3%D8%AA%D8%A7%D8%B1-%D8%A3%D9%88%D9%81-%D9%88%D9%86%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85-%D9%8A%D8%AA%D9%82%D8%A7%D8%B3%D9%85%D9%88%D9%86-%D9%83%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
-    "audit": "amended: the lead story's claim to be the clearest sign so far was removed, because overseas-based riders were also booked at the course on 27 November; prize money wording corrected"
-  },
-  {
-    "date": "2026-12-20",
-    "race_id": "saudi",
-    "summary": "Added the 20 December drone strike on a Jeddah gas company and the cruise missile and drone aimed at the Riyadh region on 19 December. The threat and flight factors are already at their maximum likelihood, and the 75% forecast that the race runs stays put: UK advice still dates from 15 December, and the completed weekend offsets the new attacks.",
-    "kind": "evidence",
-    "source": "https://www.jpost.com/middle-east/article-918747",
-    "audit": "amended: the Jeddah item now says the reports gave no details of casualties or damage, and Jeddah's airport is described as a possible fallback"
-  },
-  {
-    "date": "2026-12-20",
-    "race_id": "saudi",
-    "summary": "Added unbeaten Al Haram, the King Saud Cup winner, to the horses to watch; he is reported to be on the path to the Saudi Cup.",
-    "kind": "field",
-    "source": "https://www.turfdiario.com/post/al-haram-returned-in-full-force-and-set-his-saudi-cup-dream-in-motion?lang=en",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-20",
-    "race_id": "cheltenham",
-    "summary": "Willie Mullins's assistant David Casey expects Final Demand and Fact To File to run in the Savills Chase on 28 December, with Gaelic Warrior also heading to Leopardstown. Ratings and forecasts unchanged; mid-December Gold Cup prices were left out because the page found does not give the day they were correct.",
-    "kind": "field",
-    "source": "https://www.cityam.com/kitzbuhel-king-george-bid-depends-on-heavens-above/",
-    "audit": "amended: worded as the assistant trainer's expectation rather than a definite plan"
-  },
-  {
-    "date": "2026-12-20",
-    "race_id": "hkir",
-    "summary": "History archive: added the 2025 Hong Kong International Races tourist attendance (13,300) and betting turnover (over HK$1.66 billion).",
-    "kind": "evidence",
-    "source": "https://www.thestandard.com.hk/hong-kong-racing/article/319292/Visitor-numbers-at-HKIR-hit-all-time-race-day-high",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-20",
-    "race_id": "pegasus",
-    "summary": "Checked with no material change; the organiser still lists 30 January 2027. History archive: confirmed the 2023 race date.",
-    "kind": "review",
-    "source": "https://www.pegasusworldcup.com/",
-    "audit": "amended: date source for the 2023 race replaced with a page that shows the full date"
-  },
-  {
-    "date": "2026-12-20",
-    "race_id": "dubai",
-    "summary": "Checked with no material change. UK advice for the UAE still dates from 18 November.",
-    "kind": "review",
-    "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-20",
-    "race_id": "national",
-    "summary": "Checked with no material change; no newer dated prices were found.",
-    "kind": "review",
-    "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-21",
-    "race_id": "saudi",
-    "summary": "Added Saudi reports that a projectile struck a wharf at Jazan's industrial port on 20 December, killing one worker and wounding two, the second Red Sea coast site hit that day after a Jeddah gas company. Ratings and the 75% forecast are unchanged: the threat factors are already at their maximum and UK advice still dates from 15 December.",
-    "kind": "evidence",
-    "source": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
-    "audit": "amended: the Jazan attack was on 20 December and killed one worker and wounded two (SPA via the source); 'early on 21 December', 'marine terminal', 'no details of damage' and the Anadolu attribution are not on the page and were corrected; lead title no longer calls the Jeddah gas company a port site"
-  },
-  {
-    "date": "2026-12-21",
-    "race_id": "pegasus",
-    "summary": "Nitrogen had her second work for the Pegasus, four furlongs in 47.85 seconds at Palm Meadows on 20 December. Ratings unchanged; no futures prices found.",
-    "kind": "field",
-    "source": "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-21",
-    "race_id": "cheltenham",
-    "summary": "Checked with no material change; no newly dated Gold Cup prices were found.",
-    "kind": "review",
-    "source": "https://www.racingahead.net/columnists/andy-newton/389421/king-george-vi-chase-2026-betting-tips-kempton/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-21",
-    "race_id": "dubai",
-    "summary": "Checked with no material change. UK advice for the UAE still dates from 18 November.",
-    "kind": "review",
-    "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-21",
-    "race_id": "national",
-    "summary": "Checked with no material change; no newer dated prices were found.",
-    "kind": "review",
-    "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-21",
-    "race_id": "cheltenham",
-    "summary": "History archive: confirmed the 2024 Gold Cup date (15 March) from the organiser's race-day press release.",
-    "kind": "evidence",
-    "source": "https://www.thejockeyclub.co.uk/cheltenham/media/press-releases/2024/03/cheltenham-festival-news-record-equalling-fourth-boodles-cheltenham-gold-cup-for-jockey-paul-townend-as-galopin-des-champs-scores-repeat-victory/",
-    "audit": "reverted: the press release carries no date and does not name the day; 15 March 2024 is not shown on the page"
-  },
-  {
-    "date": "2026-12-22",
-    "race_id": "saudi",
-    "summary": "Corrected the travel advice wording: UK advice against all but essential travel has covered the whole country since 16 October, before the forecast was logged. The 75% stands, and the trigger now watches for advice against all travel.",
-    "kind": "evidence",
-    "source": "https://www.arabianbusiness.com/abnews/saudi-arabia-travel-warning-uk-advises-against-all-but-essential-travel-nationwide",
-    "audit": null
-  },
-  {
-    "date": "2026-12-22",
-    "race_id": "saudi",
-    "summary": "Added the coalition's 22 December report of a ballistic missile aimed at the Eastern Province and drones aimed at the Riyadh region and the west shot down, with no damage mentioned in the report, and shortened the summary to the current picture. Ratings and the 75% forecast are unchanged: the threat factors are already at their maximum and UK advice still dates from 15 December.",
-    "kind": "evidence",
-    "source": "https://saudigazette.com.sa/article/667139/saudi-arabia/saudi-air-defenses-intercept-houthi-missile-drones-launched-toward-riyadh-eastern-and-western-regions",
-    "audit": "amended: 'no damage or casualties were reported' reworded to say the report mentioned none (the page does not address damage); unverifiable Al Arabiya cross-check removed from the evidence note; relative phrase 'six weeks before the Saudi Cup' in the lead replaced with the race dates"
-  },
-  {
-    "date": "2026-12-22",
-    "race_id": "dubai",
-    "summary": "Added Iran's 21 December demand that the UAE answer a retired Emirati air chief's unverified claim of UAE missions inside Iran, and the US renewal of its Level 3 advice for the UAE on 21 December with a summary updated for the Houthi threat. No level change in either government's advice, so ratings are unchanged; UK advice for the UAE still dates from 18 November.",
-    "kind": "evidence",
-    "source": "https://www.eurasiareview.com/22122026-iran-presses-uae-over-ex-commanders-air-raid-claims/",
-    "audit": "amended: grammar fix ('an 18 December'); both sources confirmed"
-  },
-  {
-    "date": "2026-12-22",
-    "race_id": "cheltenham",
-    "summary": "Clerk of the course Jon Pullin will leave after the 2027 Festival to run Retraining of Racehorses, staying in charge of the ground for the Festival. Ratings unchanged; no newly dated Gold Cup prices were found.",
-    "kind": "evidence",
-    "source": "https://www.sportinglife.com/racing/news/cheltenham-clerk-jon-pullin-to-leave-after-2027-festival-for-role-with-retraining-of-racehorses/236164",
-    "audit": "amended: Guy Lavender quote and 'no successor named' were not on the page; replaced with what he did say"
-  },
-  {
-    "date": "2026-12-22",
-    "race_id": "national",
-    "summary": "Added Iroko's likely route to the Grand National through Windsor's Fleur de Lys Chase in January. Ratings unchanged; no newer dated prices were found.",
-    "kind": "field",
-    "source": "https://www.sportinglife.com/racing/news/iroko-team-work-out-route-back-to-randox-grand-national/236039",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-22",
-    "race_id": "pegasus",
-    "summary": "Checked with no material change; the Harlan's Holiday prep is on 26 December and no futures prices were found. History archive: confirmed the 2022 race date.",
-    "kind": "review",
-    "source": "https://www.click2houston.com/sports/2022/01/29/at-the-pegasus-life-is-good-runs-away-from-knicks-go/",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-22",
-    "race_id": "saudi",
-    "summary": "No Japanese runner in the Saudi Cup raised from 40% to 85%, and fewer than half the field from overseas from 55% to 60%, after the JRA strongly urged Japanese stables not to travel.",
-    "kind": "evidence",
-    "source": "https://www.jra.go.jp/news/202612/122003.html",
-    "audit": null
-  },
-  {
-    "date": "2026-12-22",
-    "race_id": "dubai",
-    "summary": "Mikki Fight, Monroe Walk and Nebra Disk moved to doubtful for Dubai after the JRA notice. The JRA decides on betting on 26 February.",
-    "kind": "evidence",
-    "source": "https://www.jra.go.jp/news/202612/122003.html",
-    "audit": null
-  },
-  {
-    "date": "2026-12-23",
-    "race_id": "saudi",
-    "summary": "Added the coalition's 23 December interception of a drone aimed at the Riyadh region and its 22 December interception of a cruise missile and drone aimed at western Saudi Arabia; neither report mentions damage. Ratings unchanged: the threat factors are already at their maximum. UK advice still dates from 15 December.",
-    "kind": "evidence",
-    "source": "https://www.arabnews.pk/saudi-arabia/coalition-intercepts-houthi-drone-launched-toward-riyadh-3010846",
-    "audit": "amended: western Saudi intercept dated to 22 December (the Kuwait Times/KUNA report says Tuesday), not 23 December; 'no damage reported' reworded to say neither report mentions damage"
-  },
-  {
-    "date": "2026-12-23",
-    "race_id": "national",
-    "summary": "Entain's 2026 data ranked the Grand National the most bet-on sporting event of the year, ahead of the World Cup final; added as evidence for the betting-duty opportunity. Ratings unchanged; no newer dated prices were found.",
-    "kind": "evidence",
-    "source": "https://www.cityam.com/grand-national-most-bet-on-sport-event-in-2026-smashing-world-cup-wagers/",
-    "audit": "amended: lead 'why' called the Gold Cup's fall a warning sign for the Festival; City AM ties the drop to World Cup attention, so the sentence now says that"
-  },
-  {
-    "date": "2026-12-23",
-    "race_id": "cheltenham",
-    "summary": "Checked with no material change. The King George on 26 December and Savills Chase on 28 December are the next Gold Cup trials; no newly dated Gold Cup prices were found.",
-    "kind": "review",
-    "source": "https://www.sportinglife.com/racing/news/ladbrokes-king-george-vi-chase-tips-horse-by-horse-preview-and-verdict/236163",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-23",
-    "race_id": "dubai",
-    "summary": "Checked with no material change. UK advice for the UAE still dates from 18 November and advises against no travel.",
-    "kind": "review",
-    "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-    "audit": "approved"
-  },
-  {
-    "date": "2026-12-23",
-    "race_id": "pegasus",
-    "summary": "Checked with no material change; the Harlan's Holiday prep is on 26 December and no futures prices were found.",
-    "kind": "review",
-    "audit": "approved"
-  }
+ {
+  "date": "2026-12-01",
+  "race_id": null,
+  "summary": "First full research pass published for all six meetings.",
+  "kind": "review"
+ },
+ {
+  "date": "2026-12-02",
+  "race_id": "saudi",
+  "summary": "Added the Saudi Press Agency report of two cruise missiles aimed at the Riyadh region being intercepted on 1 December; it supports the existing threat rating, which is unchanged.",
+  "kind": "evidence",
+  "source": "https://www.spa.gov.sa/en/N2740196"
+ },
+ {
+  "date": "2026-12-02",
+  "race_id": "hkir",
+  "summary": "Added Ka Ying Rising's comeback trial win at Sha Tin as support for the Sprint treble storyline; ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.scmp.com/sport/racing/article/3374315/david-hayes-very-happy-ka-ying-rising-breezes-through-key-trial-sha-tin"
+ },
+ {
+  "date": "2026-12-03",
+  "race_id": null,
+  "kind": "review",
+  "summary": "Daily review limited: no source pages could be opened in this run, so no facts, ratings or dates were changed. Unconfirmed leads on the Saudi Cup security picture and the Hong Kong International Races fields are held for the next run.",
+  "audit": "amended: removed an unverified report of a missile debris strike on a Riyadh tower dated 3 December and two other unchecked leads; the independent check found reports of Riyadh strikes on 27 October and 19 November but no confirmation of one on 3 December"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": "saudi",
+  "summary": "Added the Saudi Civil Defense report that debris from a Houthi missile intercepted over Riyadh on 3 December injured four people at an office tower. It supports the existing threat rating, which is unchanged.",
+  "kind": "evidence",
+  "source": "https://english.aawsat.com/gulf/5348466-saudi-civil-defense-four-injured-riyadh-office-tower-debris-intercepted-houthi-missile",
+  "audit": "amended: proposed likelihood rise from 4 to 5 reverted as an overreaction (debris casualties in Riyadh already occurred in November when the rating was set at 4, and travel advice is unchanged); 3 December report kept with details trimmed to what could be confirmed; 4 December interception item removed because its source could not be opened"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": "hkir",
+  "summary": "Added the nine selected Hong Kong Sprint runners (Ka Ying Attack withdrawn), the 10 December declarations and barrier draw, and the Australian runners in the Cup and Vase; ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.horseracing.net/news/hong-kong-sprint-2026-runners-entries",
+  "audit": "reverted: Sprint field, 10 December draw date and Australian runners could not be confirmed because the source pages could not be opened; a South China Morning Post headline gives the Sprint field as Ka Ying Rising and nine rivals, which conflicts with nine selected"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": "pegasus",
+  "summary": "Added Nitrogen and Forged Steel as Pegasus targets and the Harlan's Holiday prep on 26 December; ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.thoroughbreddailynews.com/forged-steel-on-pegasus-trajectory/",
+  "audit": "reverted: source pages could not be opened, so Nitrogen's Distaff win and plans and Forged Steel's trainer and race dates could not be confirmed"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": "cheltenham",
+  "summary": "Recorded that Jango Baie and Jingko Blue are out for the season, removing a leading Gold Cup rival to Gaelic Warrior; ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.racingpost.com/news/people/trainers/blow-for-nicky-henderson-with-gold-cup-runner-up-and-cheltenham-festival-winner-both-ruled-out-for-the-season-a2VYV0d5B9sI/",
+  "audit": "amended: kept the Racing Post report that both horses are out for the season; removed the Coral Cup and hind-leg fracture details, which could not be confirmed"
+ },
+ {
+  "date": "2026-12-04",
+  "race_id": null,
+  "summary": "Daily review: Dubai World Cup and Grand National checked with no material change. FCDO pages could not be opened directly; the automated page watch shows no FCDO update since 18 November.",
+  "kind": "review",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-05",
+  "race_id": "hkir",
+  "summary": "Added Ka Ying Rising's 4 December colic treatment, his canter the next morning, his trainer's expectation that he runs and the planned 7 or 8 December gallop; trimmed his Sprint forecasts slightly (favourite 96 to 94, win 78 to 75). Risk ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.scmp.com/sport/racing/article/3376947/ka-ying-rising-track-hong-kong-sprint-three-peat-despite-colic-scare",
+  "audit": "amended: replaced relative time phrases in the colic item's implication with dates"
+ },
+ {
+  "date": "2026-12-05",
+  "race_id": "hkir",
+  "summary": "Recorded the four Japanese Sprint challengers named by The Standard: Red Mon Reve, Pair Pollux, Puro Magic and Sound Moryana.",
+  "kind": "field",
+  "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350534/Ka-Ying-Rising-under-veterinary-watch-nine-days-before-Hong-Kong-sprint-Hat-Trick-bid",
+  "audit": "amended: storyline now says Japan's Sprint challenge includes the four horses, as the source says, rather than that they lead it"
+ },
+ {
+  "date": "2026-12-05",
+  "race_id": "saudi",
+  "summary": "Added the coalition reports of a ballistic missile intercepted over Riyadh on 4 December and, in a 5 December statement, a missile and drone aimed at Riyadh shot down; the Houthi claim that King Khalid airport was among its 3 December targets; and the Jockey Club of Saudi Arabia's note that Pierre-Charles Boudot is riding in Riyadh on 5 December. They support the existing threat rating, which is unchanged; the FCDO page still advises against all but essential travel.",
+  "kind": "evidence",
+  "source": "https://www.arabnews.pk/saudi-arabia/air-defenses-down-outhi-missile-drone-targeting-riyadh-3009058",
+  "audit": "amended: removed an unconfirmed 'no casualties' line and a 'third strike in three days' count from the 5 December interception, removed an unconfirmed claim that Al Jazeera reported no airport damage, and added the Boudot item to this entry"
+ },
+ {
+  "date": "2026-12-05",
+  "race_id": "pegasus",
+  "summary": "Added Breeders' Cup Distaff winner Nitrogen as a Pegasus target, from the organiser's own news; ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.pegasusworldcup.com/news/trainer-mark-casse-target-is-pegasus-world-cup-for-nitrogen",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-05",
+  "race_id": "saudi",
+  "summary": "Base rates: sourced the 2021 Saudi Cup running without spectators under Covid-19 restrictions; the meeting has still run every year since 2020.",
+  "kind": "evidence",
+  "source": "https://www.thenationalnews.com/business/economy/how-saudi-cup-2021-will-race-to-new-highs-despite-covid-restrictions-1.1145785",
+  "audit": "amended: reworded the 2021 entry to match the source, a pre-race report of the no-spectator arrangements"
+ },
+ {
+  "date": "2026-12-05",
+  "race_id": null,
+  "summary": "Daily review: Cheltenham Festival, Dubai World Cup and Grand National checked with no material change.",
+  "kind": "review",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-06",
+  "race_id": "saudi",
+  "summary": "Added the Houthi warning to airlines on 5 December that Saudi airspace is unsafe outside Mecca and Medina, the coalition's report of three drones aimed at Riyadh destroyed on 6 December, and The National's list of airline suspensions running into 2027; flight access trend moved to rising and the run-as-scheduled forecast trimmed from 80 to 78. Risk ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.thecontrail.org/houthi-warning-saudi-airspace-flights/",
+  "audit": "amended: Riyadh drone item said no damage was reported; Arab News quotes Al-Maliki saying limited damage and no injuries, corrected, and the unsupported 'coalition has announced a military response' clause removed. Airline round-up trimmed to what The National confirms (Qatar Airways and Oman Air resumptions and 'no end date' for Emirates not on the page). Houthi warning item no longer asserts a US Eastern time; lead 'why' no longer calls the warning the first direct threat to civil aviation, given the 10 October airport strike."
+ },
+ {
+  "date": "2026-12-06",
+  "race_id": "hkir",
+  "summary": "Recorded that Ka Ying Rising's final gallop was brought forward to 7 December, his trainer's view that the colic will not affect him, and that all 28 overseas challengers are in Hong Kong; overseas-starters forecast raised from 65 to 75. Risk ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350595/International-rivals-land-as-Ka-Ying-Rising-gallops-toward-Sprint-three-peat",
+  "audit": "amended: relative phrases 'a week out' and 'Monday's gallop' replaced with 6 December and 7 December. Content confirmed on The Standard."
+ },
+ {
+  "date": "2026-12-06",
+  "race_id": "hkir",
+  "summary": "Market: first dated Hong Kong Cup prices (Map Of Stars and Zaydann joint favourites) and new Vase and Mile prices from 5 December; Benvenuto Cellini shortened from 6.5 to 2.3 in the Vase as the final selected field took shape, though the report gives no specific reason.",
+  "kind": "evidence",
+  "source": "https://www.bets.com.au/horse-racing/group-1-races/hong-kong-cup-betting-odds-20261123-0006/",
+  "audit": "amended: Docklands at 13 removed from the Hong Kong Cup quotes (horse and price not on the bets.com.au page); Mile bookmaker named Unibet Australia as credited on the page. All other prices confirmed, correct on 5 December 2026."
+ },
+ {
+  "date": "2026-12-06",
+  "race_id": "saudi",
+  "summary": "Added the Jockey Club of Saudi Arabia's announcement that the Saudi 2000 Guineas on 8 January joins the Road to the Kentucky Derby and Saudi Derby points rise, a sign the organiser is planning around the published dates; ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://jcsa.sa/en/news/20261206_road_kentucky",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-06",
+  "race_id": null,
+  "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages unchanged since 18 November per the page watch.",
+  "kind": "review",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-07",
+  "race_id": "hkir",
+  "summary": "Ka Ying Rising breezed at Sha Tin on 7 December with no sign of his 4 December colic and is expected to run; Sprint favourite forecast up from 94 to 95 and win forecast from 75 to 77, ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.racingnews.co.nz/ka-ying-rising-dispels-fitness-fears-with-monday-morning-sha-tin-gallop/",
+  "audit": "amended: lead summary's 'three days after' replaced with the 4 December date"
+ },
+ {
+  "date": "2026-12-07",
+  "race_id": "saudi",
+  "summary": "Added Civil Defense's report that a Houthi drone struck a Riyadh office tower on 6 December with limited damage and no injuries; the threat factor already sits at likelihood 4 and impact 5 and is rising, so ratings are unchanged.",
+  "kind": "evidence",
+  "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-targeting-riyadh-region/4149837",
+  "audit": "amended: unsupported 'third tower incident since 24 November' count removed from the implication; Anadolu Agency moved from the official to the general-media tier"
+ },
+ {
+  "date": "2026-12-07",
+  "race_id": null,
+  "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch.",
+  "kind": "review",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": "cheltenham",
+  "summary": "Added the Jockey Club announcement that DPD becomes the Festival's first naming-rights partner from 2027, as The DPD Cheltenham Festival, with a new commercial opportunity factor; risk rating unchanged.",
+  "kind": "evidence",
+  "source": "https://www.thejockeyclub.co.uk/cheltenham/media/press-releases/2026/12/the-uks-leading-premium-parcel-delivery-company-dpd-to-become-first-ever-title-sponsor-of-the-cheltenham-festival/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": "saudi",
+  "summary": "Added AFP's report that Saudi air strikes in Yemen on 7 December followed the 6 December drone strike on Al Faisaliah Tower, with nine killed according to Houthi media; the threat factor already sits at likelihood 4, impact 5 and rising, so ratings and forecasts are unchanged. FCDO still advises against all but essential travel.",
+  "kind": "evidence",
+  "source": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+  "audit": "amended: removed the unsupported claim that the Houthis framed the tower strike as retaliation for a Sanaa raid; the rest confirmed on Dawn"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": "dubai",
+  "summary": "Added Reuters' report of up to six possible tanker attacks off Fujairah, Khor Fakkan and Dibba within about 48 hours to 6 December; regional escalation trend moved from stable to rising, ratings unchanged because Dubai, its airports and FCDO advice on the UAE are unaffected.",
+  "kind": "evidence",
+  "source": "https://www.marinelink.com/news/six-possible-tanker-attacks-off-uae-raise-544832",
+  "audit": "amended: the 48-hour window was misdated as starting 5 December, and the supporting Arab News link was relabelled (the page does not credit AFP and now redirects to a new headline)"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": "hkir",
+  "summary": "Recorded that Hong Kong Cup runner Docklands galloped at Sha Tin, reported on 7 December, after lameness kept him out of the Jockey Club Cup in November; ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350662/Hong-Kong-International-Races-trackwork-Sir-Delius-sharpens-up-for-Hong-Kong-Cup-as-Docklands-returns-to-work-at-Sha-Tin",
+  "audit": "amended: the trainer's 'see how he pulls up' remark and the 7 December gallop date are not confirmed on the page; replaced with the page's own account and the page's 7 December date"
+ },
+ {
+  "date": "2026-12-08",
+  "race_id": null,
+  "summary": "Daily review: Pegasus World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE read through the source fetcher and unchanged.",
+  "kind": "review",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-09",
+  "race_id": "saudi",
+  "summary": "Added the projectile strike on Riyadh's Kingdom Tower on 9 December, which injured 13 a day after the Houthis publicly named it as a target, to the Riyadh threat factor; its likelihood stays at 4. Saudi Cup run-as-scheduled forecast cut from 78 to 75.",
+  "kind": "evidence",
+  "source": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+  "audit": "amended: proposed likelihood rise from 4 to 5 (risk 96 to 98) reverted as an overreaction; it rested on general-media reports with no official or racing-press confirmation and FCDO advice is unchanged"
+ },
+ {
+  "date": "2026-12-09",
+  "race_id": "saudi",
+  "summary": "Added the coalition's report of a ballistic missile aimed at Riyadh intercepted late on 7 December and IndiGo's extension of its Riyadh and Dammam suspension to 31 December to the flight access factor; that factor's rating is unchanged.",
+  "kind": "evidence",
+  "source": "https://thedefensepost.com/2026/12/08/saudi-coalition-downed-houthi-missile/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-09",
+  "race_id": "hkir",
+  "summary": "Market: Hong Kong Cup prices dated 7 December, with Minnie Hauk in from 8.5 to 6.5 after switching from the Vase to the Cup; risk ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.bets.com.au/horse-racing/group-1-races/hong-kong-cup-betting-odds-20261123-0006/",
+  "audit": "amended: Hong Kong Sprint quotes removed (no date for the prices on the page, and Crimson Flash and Sound Moryana at 34 not found); unverified race-times sentence removed"
+ },
+ {
+  "date": "2026-12-09",
+  "race_id": null,
+  "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch on 9 December.",
+  "kind": "review",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-10",
+  "race_id": "hkir",
+  "summary": "Recorded the 10 December barrier draw: Ka Ying Rising drew 6 in the Sprint with the South China Morning Post reporting no after-effects of the colic scare, Benvenuto Cellini 5 in the Vase and Voyage Bubble 13 in the Cup; the forecast that he starts Sprint favourite rises from 95 to 97 and risk ratings are unchanged.",
+  "kind": "field",
+  "source": "https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir",
+  "audit": "amended: 'no withdrawals reported' removed (not on the page); colic recovery attributed to the SCMP report, with Hayes quoted on a perfect week; 'three days to go' removed from the forecast note; lead 'Thursday's' replaced with the date"
+ },
+ {
+  "date": "2026-12-10",
+  "race_id": "hkir",
+  "summary": "Broadcast window start moved from an estimated 14:00 to 14:10 local, the provisional HKIR start listed on the Jockey Club's event page; individual race times are not yet published, so the window stays unconfirmed and no racecard is filed.",
+  "kind": "dates",
+  "source": "https://campaigns.hkjc.com/racing-event-hub-hkir/en/",
+  "audit": "reverted: the Jockey Club event page returned HTTP 403 to the audit fetcher and was not fetched for the review, so the 14:10 provisional start could not be confirmed; window kept at the 14:00 estimate and the hk-hub-times evidence item removed"
+ },
+ {
+  "date": "2026-12-10",
+  "race_id": "national",
+  "summary": "Added Aintree's appointment of Paul Townend as 2027 Grand National ambassador, with I Am Maximus again targeted at the race, as evidence for the treble-attempt factor; ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.sportinglife.com/racing/news/paul-townend-unveiled-as-ambassador-for-2027-grand-national/235565",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-10",
+  "race_id": null,
+  "summary": "Daily review: Saudi Cup, Pegasus World Cup, Cheltenham Festival and Dubai World Cup checked with no material change; FCDO advice for Saudi Arabia still dated 18 November.",
+  "kind": "review",
+  "audit": "amended: unsourced clause on the UAE's condemnation of the Kingdom Tower strike removed; FCDO 18 November date confirmed by the page watch"
+ },
+ {
+  "date": "2026-12-11",
+  "race_id": "saudi",
+  "summary": "Logged the coalition's report of two Houthi drones aimed at the Riyadh region and southern Saudi Arabia destroyed on 11 December; the spokesman gave no further details. Ratings unchanged because the interception adds to an existing pattern.",
+  "kind": "evidence",
+  "source": "https://kuwaittimes.com/article/55366/world/coalition-downs-2-houthi-drones-aimed-at-saudi-arabia/",
+  "audit": "amended: 'no damage reported' is not on the Kuwait Times page; replaced with the spokesman giving no further details"
+ },
+ {
+  "date": "2026-12-11",
+  "race_id": "hkir",
+  "summary": "Added the Hong Kong Observatory forecast of a few showers on 13 December to the weather factor; likelihood stays at 1 because the official outlook is for showers, not a rainstorm warning.",
+  "kind": "evidence",
+  "source": "https://www.hko.gov.hk/textonly/v2/forecast/nday.htm",
+  "audit": "amended: weather detail now says 11 December was forecast (not reported) to bring showers and attributes the 13 December showers to Guangdong as the Observatory does; 'Sunday showers' replaced with the date"
+ },
+ {
+  "date": "2026-12-11",
+  "race_id": null,
+  "summary": "Daily review: Pegasus, Cheltenham, Dubai and the Grand National checked with no material changes; FCDO Saudi Arabia and UAE advice unchanged since 18 November.",
+  "kind": "review",
+  "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-11",
+  "race_id": "cheltenham",
+  "summary": "Base rates: sourced the 2001 cancellation to the British Horseracing Board's 1 April 2001 release ruling out the rescheduled Festival because of foot-and-mouth; postponement rating stays consistent with that history.",
+  "kind": "evidence",
+  "source": "https://www.britishhorseracing.com/press_releases/rescheduled-cheltenham-festival-cancelled/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-12",
+  "race_id": "hkir",
+  "summary": "Filed the HKIR racecard with published race times (Vase 14:10, Sprint 14:50, Mile 16:00, Cup 16:50 local), which confirms the broadcast window at 14:10 to 17:05 on the built site; runners not yet filed and risk ratings unchanged.",
+  "kind": "dates",
+  "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350968/Hong-Kong-racing-tips-and-early-analysis-Sha-Tin-Sunday-December-13",
+  "audit": "amended: racecard published date set to 10 December to match The Standard's card; times confirmed on The Standard 350968 and the Racing Post Sha Tin card; seed implication corrected from 'late Saturday night' to 'the early hours of Sunday' on the US East Coast (14:10 HKT is 01:10 EST)"
+ },
+ {
+  "date": "2026-12-12",
+  "race_id": "hkir",
+  "summary": "Market: Hong Kong Sprint prices correct on 5 December from Betr, with Ka Ying Rising at 1.04 and Raging Blizzard and Puro Magic joint second favourites at 16.",
+  "kind": "evidence",
+  "source": "https://www.bets.com.au/horse-racing/group-1-races/hong-kong-sprint-betting-odds-20261123-0005/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-12",
+  "race_id": "saudi",
+  "summary": "Added the coalition's report of two ballistic missiles aimed at Riyadh intercepted on 11 December and two drones aimed at the Riyadh region and western Saudi Arabia destroyed on 12 December. The coalition gave no further details. The threat factor stays at likelihood 4, impact 5 and rising, and forecasts are unchanged.",
+  "kind": "evidence",
+  "source": "https://kuwaittimes.com/article/55385/world/saudi-led-coalition-intercepts-houthi-drones-missiles-aimed-at-riyadh/",
+  "audit": "amended: 'with no damage reported' replaced with 'the coalition gave no further details' (damage not mentioned on the page); unverified Al Arabiya corroboration removed from the seed"
+ },
+ {
+  "date": "2026-12-12",
+  "race_id": null,
+  "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; saved FCDO pages for Saudi Arabia and the UAE show no change in advice, and no 2027 Pegasus futures prices are posted yet.",
+  "kind": "review",
+  "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-13",
+  "race_id": "hkir",
+  "summary": "HKIR ran as scheduled on 13 December and Hong Kong-trained horses won all four Group 1s, with Ka Ying Rising taking a record third Sprint; results filed on the racecard, outcome logged as minor disruption (a late jockey change), verdict set to the result, forecasts hkir-c1, hkir-c2 and hkir-f3 resolved true, the 2026 edition added to the archive and the three HKIR horse profiles (Ka Ying Rising, Benvenuto Cellini, Voyage Bubble) removed now the meeting has run. hkir-f4 (overseas starters) is left open until the overseas count is checked.",
+  "kind": "field",
+  "source": "https://www.thoroughbreddailynews.com/the-improbable-becomes-reality-hong-kong-sweeps-the-hkir/",
+  "audit": "amended: outcome note no longer says the races ran at the scheduled times (no source shows the times); horse-profile removal added to this summary"
+ },
+ {
+  "date": "2026-12-13",
+  "race_id": "saudi",
+  "summary": "Added the coalition statement that a Houthi drone launched towards the Riyadh region was intercepted on 13 December; the threat factor stays at likelihood 4, impact 5 and rising, and forecasts are unchanged.",
+  "kind": "evidence",
+  "source": "https://thepeninsulaqatar.com/article/13/12/2026/coalition-forces-intercept-drone-launched-towards-riyadh",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-13",
+  "race_id": null,
+  "summary": "Daily review: Pegasus World Cup, Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO pages for Saudi Arabia and the UAE unchanged since 18 November per the page watch on 13 December, and the 2027 Pegasus odds page still shows no prices.",
+  "kind": "review",
+  "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+  "audit": "amended: Pegasus market note reworded to what the odds page shows (odds marked TBA, not active prices) instead of claiming every row reads TBA"
+ },
+ {
+  "date": "2026-12-14",
+  "race_id": "pegasus",
+  "summary": "Raised the likelihood of 'Saudi uncertainty could strengthen the field' from 3 to 4 after Preakness winner Napoleon Solo's trainer named the Pegasus as the alternative to a Saudi Cup he doubts will be run; the factor is an opportunity, so the risk score does not move.",
+  "kind": "rating",
+  "risk_before": 30,
+  "risk_after": 30,
+  "source": "https://www.drf.com/news/napoleon-solos-first-2027-start-will-be-saudi-cup-or-pegasus-trainer-says",
+  "audit": "reverted: the DRF article returned HTTP 403 to the audit fetcher and could not be opened directly; only its headline was seen, so the trainer comments behind the 3 to 4 move are unverified"
+ },
+ {
+  "date": "2026-12-14",
+  "race_id": "saudi",
+  "summary": "Added Chad Summers' comments that Napoleon Solo's owners prefer the Saudi Cup but that he doubts the race will be held because of the Saudi-Yemen fighting; added as evidence to the overseas-runners factor, with ratings and forecasts unchanged because no plan has changed and his claim that Japanese horses lack permission to travel is unconfirmed.",
+  "kind": "evidence",
+  "source": "https://www.drf.com/news/napoleon-solos-first-2027-start-will-be-saudi-cup-or-pegasus-trainer-says",
+  "audit": "reverted: Chad Summers quotes (Saudi Cup doubt, Yemen fighting, holding pattern, Japanese travel permission) unverified because the DRF page could not be read; lead, seed item and horse entry removed. The review also added the item to the Dubai beneficiary factor, which this entry did not mention"
+ },
+ {
+  "date": "2026-12-14",
+  "race_id": "hkir",
+  "summary": "History archive: added 2026 HKIR attendance (42,682 per SCMP, 46,727 per TDN, marked conflicting), 15,477 tourists, HK$1,624 million turnover and a record HK$511.9 million in commingled turnover. hkir-f4 stays open because no source opened gives the final overseas starter count.",
+  "kind": "evidence",
+  "source": "https://www.scmp.com/sport/racing/article/3377902/jockey-club-boss-hails-hong-kong-international-races-success-despite-wet-weather",
+  "audit": "amended: figures confirmed on SCMP and TDN; unconfirmed yellow rainstorm detail removed, SCMP record also marked conflicting, and TDN note corrected (TDN published after SCMP, not before)"
+ },
+ {
+  "date": "2026-12-14",
+  "race_id": null,
+  "summary": "Daily review: Cheltenham Festival, Dubai World Cup and Grand National checked with no material change; FCDO Saudi Arabia and UAE advice unchanged since 18 November per the page watch on 14 December, and the 13 December Riyadh drone interception is already logged.",
+  "kind": "review",
+  "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "cheltenham",
+  "summary": "Added a 'Course plan and race order may change' risk (likelihood 2, impact 2) after clerk of the course Jon Pullin said dry ground leaves everything about the Festival open for discussion, though the intention is to run as normal; New Year's Day (confirmed for the Old course on 14 December) and Trials day added to key dates.",
+  "kind": "rating",
+  "risk_before": 39,
+  "risk_after": 42,
+  "source": "https://www.racingpost.com/news/jump-racing/cheltenhams-new-years-day-meeting-faces-course-switch-and-even-festival-changes-open-for-discussion-aqiN56m61KKZ/",
+  "audit": "amended: New Year's Day switch to the Old course confirmed by the Racing Post on 14 December"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "cheltenham",
+  "summary": "Logged Gaelic Warrior's 22 November John Durkan defeat by Final Demand and Paddy Power's Gold Cup prices after it (Final Demand 14-1 to 7-1, Gaelic Warrior 13-8 to 5-2); forecast that he starts favourite trimmed from 55 to 52. The 16/1 and 9/4 already on file for 26 November come from a different report and are kept.",
+  "kind": "evidence",
+  "source": "https://www.expressandstar.com/uk-sports/final-demand-battles-back-to-win-thrilling-john-durkan-9366559",
+  "audit": "amended: source replaced with the Express & Star report because the At The Races page could not be read"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "saudi",
+  "summary": "Added the thwarted 14 December drone attack on a civilian landmark in Riyadh, the missile and three drones aimed at Riyadh intercepted on 15 December, and the Houthis' late-November ceasefire proposal through Oman. The threat factor stays at likelihood 4, impact 5, and the run-as-scheduled forecast stays at 75, because the pattern of attacks and the level of UK travel advice have not changed.",
+  "kind": "evidence",
+  "source": "https://today.lorientlejour.com/article/1557733/coalition-says-thwarted-attack-on-riyadh-tower-after-blast.html",
+  "audit": "amended: landmark is not named or located by the coalition; travel advice wording corrected"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "saudi",
+  "summary": "Added Napoleon Solo: aimed at the Saudi Cup with the Pegasus as an alternative, his trainer doubting that Riyadh will race. Re-sourced from Thoroughbred Daily News after the earlier Daily Racing Form version could not be opened. Linked to the Saudi field, Pegasus field and Dubai beneficiary factors with no rating changed, because no horse has switched.",
+  "kind": "field",
+  "source": "https://www.thoroughbreddailynews.com/napoleon-solo-possible-for-saudi-cup-pegasus-also-remains-an-option/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "pegasus",
+  "summary": "Updated Nitrogen (first work on 12 December) and Skippylongstocking (no race or work since August, first work expected in mid-December); ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.thoroughbreddailynews.com/skippylongstocking-still-aiming-to-defend-pegasus-title/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "national",
+  "summary": "Added the 11 December acquittal of eight activists over the 2023 Grand National protest to the welfare factor; rating unchanged because no plan to disrupt the 2027 race was found.",
+  "kind": "evidence",
+  "source": "https://www.yahoo.com/news/world/articles/eight-people-cleared-over-grand-093831627.html",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "dubai",
+  "summary": "Added the 13 December attack on a UAE-flagged dhow off Oman and the 14 December LNG tanker strike to the regional escalation factor; rating unchanged because no hit on the UAE itself was reported.",
+  "kind": "evidence",
+  "source": "https://www.sentinelassam.com/more-news/national-news/india-condemns-another-attack-on-commercial-vessel-in-hormuz-region",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "hkir",
+  "summary": "Resolved hkir-f4 as true: 28 of the 47 declared runners were from overseas and the result reports confirm at least 26 overseas starters. Added the final field to the international field record.",
+  "kind": "evidence",
+  "source": "https://www.thoroughbreddailynews.com/the-improbable-becomes-reality-hong-kong-sweeps-the-hkir/",
+  "audit": "amended: starter count and source replaced with ones the check could confirm"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "saudi",
+  "summary": "History archive: recorded that favourite White Abarrio was beaten in the 2024 Saudi Cup.",
+  "kind": "evidence",
+  "source": "https://www.khaleejtimes.com/sports/favourites-meet-their-waterloo-as-senor-buscador-surprises-in-20m-saudi-cup",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": null,
+  "summary": "Daily review: FCDO pages for Saudi Arabia and the UAE read on 15 December with no change in the level of advice; the Saudi page was revised later the same day (see separate entry). The Jockey Club of Saudi Arabia still lists racing on 18 and 19 December.",
+  "kind": "review",
+  "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+  "audit": "amended: the FCDO Saudi page was revised after the review read it"
+ },
+ {
+  "date": "2026-12-15",
+  "race_id": "saudi",
+  "summary": "FCDO revised its Saudi Arabia page on 15 December: prominent landmarks and tower blocks are now listed as facing a heightened threat and the Kingdom Tower attack is named. The advice stays at all but essential travel for Riyadh, so no rating was changed.",
+  "kind": "evidence",
+  "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+  "audit": "amended: entry added by the independent check"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "saudi",
+  "summary": "Raised the likelihood of the Riyadh threat factor from 4 to 5: the FCDO's 15 December revision officially records the attacks on Kingdom Tower and the financial district and says the main airport continues to be targeted, and the coalition has reported attacks aimed at the capital on every day from 11 to 16 December. This reconsiders the rise reverted on 9 December, when official confirmation was missing.",
+  "kind": "rating",
+  "risk_before": 96,
+  "risk_after": 98,
+  "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "saudi",
+  "summary": "Added the cruise missile intercepted on 16 December and the Houthis' unconfirmed 13 December claim of hits on the financial district, a pipeline and Jeddah port. The forecast that the Saudi Cup runs on 6 February stays at 75: the level of UK advice has not changed, the organiser still lists the meeting and US riders and stables are still planning to travel.",
+  "kind": "evidence",
+  "source": "https://www.click2houston.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "saudi",
+  "summary": "Added American sprinter Viking (aimed at the Riyadh Dirt Sprint) and Jose Ortiz's 12 booked rides in Riyadh on 18 and 19 December as evidence that some US connections still plan to travel; the field factor's rating is unchanged.",
+  "kind": "field",
+  "source": "https://www.thoroughbreddailynews.com/oaklawns-ring-the-bell-winner-viking-pointing-to-riyadh-dirt-sprint/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "saudi",
+  "summary": "Updated Riyadh flight suspensions from The National's 9 December round-up, adding Air France to 4 January.",
+  "kind": "evidence",
+  "source": "https://www.thenationalnews.com/travel/2026/12/09/saudi-arabia-flight-cancellations-riyadh-dammam/",
+  "audit": "amended: KLM's 10 January date replaced by its 16 December statement (see the separate entry); 'Qatar Airways is flying to Riyadh' removed because the cited page does not mention the airline"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "pegasus",
+  "summary": "Added The Puma, the Breeders' Cup Classic runner-up, who goes straight to either the Pegasus or the Saudi Cup according to a November report; also added the Harlan's Holiday Stakes to key dates. Ratings unchanged.",
+  "kind": "field",
+  "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html",
+  "audit": "amended: the Harlan's Holiday note on Napoleon Solo removed, because the latest report of his plans (14 December) does not mention that race"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "dubai",
+  "summary": "Added Dubai Racing Club's Carnival figures: 111 overseas horses from 13 countries so far and an opening night crowd up 47%. Ratings unchanged; FCDO advice for the UAE is unchanged since 18 November.",
+  "kind": "evidence",
+  "source": "https://gulfnews.com/sport/horse-racing/meydan-crowds-surge-as-fans-get-chance-to-own-a-world-cup-runner-1.500785763",
+  "audit": "amended: 'on course' for a record removed as unsupported"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "cheltenham",
+  "summary": "Added trainers' support for putting the ground first, even if races switch course at the Festival; rating unchanged. Removed the 26 November Final Demand price of 16/1 (JohnnyBet) after a recheck: the horse could not be found in the saved text of that page and the price conflicts with 7/1 reported after his 22 November win.",
+  "kind": "evidence",
+  "source": "https://www.racingpost.com/news/festivals/cheltenham-festival/trainers-back-cheltenhams-ground-first-approach-but-warn-festivals-opening-day-cannot-repeat-this-seasons-conditions-a0xce2E6ZsRN/",
+  "audit": "amended: reason for the price removal reworded to what the saved copy of the page shows"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "national",
+  "summary": "Added Betfred's 2 December Grand National prices, with I Am Maximus 15/2 favourite. No reason for the shortening was found; rating and forecasts unchanged.",
+  "kind": "evidence",
+  "source": "https://www.grandnational.fans/runners-odds/",
+  "audit": "reverted: the page confirms only that its odds are Betfred's of 2 December and that I Am Maximus is favourite; none of the five prices could be read in four fetches or found elsewhere, so the prices, the evidence item and the factor text were removed"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "pegasus",
+  "summary": "History archive: added the organiser's US$48.5 million handle for the 2026 Pegasus raceday.",
+  "kind": "evidence",
+  "source": "https://www.pegasusworldcup.com/news/mark-wahlberg-kevin-oleary-braxton-berrios-and-more-attend-the-10th-anniversary-pegasus-world-cup",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-16",
+  "race_id": "saudi",
+  "summary": "KLM extended its Riyadh cancellations to 26 March 2027 and Cathay Pacific to 27 March 2027, both past the Saudi Cup; the flight access factor is updated and its rating is unchanged.",
+  "kind": "evidence",
+  "source": "https://news.klm.com/statement-situation-middle-east/",
+  "audit": "amended: entry added by the independent check"
+ },
+ {
+  "date": "2026-12-17",
+  "race_id": "saudi",
+  "summary": "Raised the likelihood of the flight access factor from 4 to 5: KLM (to 26 March) and Cathay Pacific (to 27 March) have both cancelled Riyadh flights past the Saudi Cup, and the US Mission's 16 December alert requires its staff to get special authorisation for any Saudi airport. The overall score does not move because it was already near the ceiling.",
+  "kind": "rating",
+  "risk_before": 98,
+  "risk_after": 98,
+  "source": "https://news.klm.com/statement-situation-middle-east/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-17",
+  "race_id": "saudi",
+  "summary": "A Daily Racing Form report on The Puma's plans was checked but could not be read, so nothing was changed: he stays listed for either the Pegasus or the Saudi Cup, and the forecast on overseas runners stays at 55.",
+  "kind": "review",
+  "source": "https://sports.yahoo.com/articles/pegasus-saudi-cup-possible-breeders-214655371.html",
+  "audit": "reverted: the only source returned HTTP 403 and no readable report says Riyadh is now his first choice"
+ },
+ {
+  "date": "2026-12-17",
+  "race_id": "saudi",
+  "summary": "Added the US Mission's 16 December alert, including the standing order for non-emergency staff to leave, and the two ballistic missiles intercepted on their way to eastern Saudi Arabia on 17 December. UK advice was read again with no change. The forecast that the race runs stays at 75: the organiser still lists 5 and 6 February and the US has not raised its advice to the trigger level.",
+  "kind": "evidence",
+  "source": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-17",
+  "race_id": "pegasus",
+  "summary": "Added the 14 Harlan's Holiday nominations, including Forged Steel, Leading Change and Napoleon Solo. Ratings and trends unchanged.",
+  "kind": "field",
+  "source": "https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123",
+  "audit": "amended: the change of trend was removed because it rested on the unconfirmed report about The Puma"
+ },
+ {
+  "date": "2026-12-17",
+  "race_id": "dubai",
+  "summary": "Corrected the dossier: 2026 winner Magnitude was retired on 29 October, so he is removed from the horses to watch and the storyline now says there is no defending champion. Ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.thoroughbreddailynews.com/magnitude-and-paladin-retired-plan-to-take-up-stud-duty-at-ashford-stud/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-17",
+  "race_id": "dubai",
+  "summary": "Added the airlines staying out of Dubai up to or past the World Cup: Singapore Airlines to 30 April, Cathay Pacific and KLM to 27 March. The airspace factor's trend moves from easing to stable; rating unchanged because several European routes are back.",
+  "kind": "evidence",
+  "source": "https://www.thenationalnews.com/travel/2026/12/16/uae-dubai-abu-dhabi-flights-status/",
+  "audit": "amended: evidence title reworded, since two of the three suspensions end on World Cup day, not after it"
+ },
+ {
+  "date": "2026-12-17",
+  "race_id": "cheltenham",
+  "summary": "Added the likely Savills Chase rematch between Gaelic Warrior and Final Demand on 28 December to evidence, key dates and signals to watch; ratings and forecasts unchanged.",
+  "kind": "field",
+  "source": "https://www.expressandstar.com/uk-sports/kitzbuhel-on-track-to-fly-mullins-flag-in-king-george-9511814",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-17",
+  "race_id": "national",
+  "summary": "Added Soldier In Milan's planned 24 January return (12-1 second favourite, still to qualify) and William Hill's £500,000 trials bonus, with the Warwick and Haydock trials added to key dates. Ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-17",
+  "race_id": "saudi",
+  "summary": "History archive: added the favourite's Saudi Cup record (two wins from seven, in 2025 and 2026) and the 2026 nominations as a comparison point for the 2027 field.",
+  "kind": "evidence",
+  "source": "https://www.olbg.com/blogs/saudi-cup-preview-tips-runners-trends",
+  "audit": "amended: starting prices for 2025 and 2026 removed because they could not be read on the cited pages"
+ },
+ {
+  "date": "2026-12-18",
+  "race_id": "saudi",
+  "summary": "Corrected the threat factor: Riyadh was also a target on 17 December, when two drones heading for the region were shot down hours after the missiles aimed at the east. UK advice was read again with no change since 15 December. Ratings and the 75% forecast that the race runs are unchanged.",
+  "kind": "evidence",
+  "source": "https://english.news.cn/20261218/3ec334f9b9674d60a55926c7506b2fe4/c.html",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-18",
+  "race_id": "saudi",
+  "summary": "The Puma: a readable report now says Riyadh is his camp's priority and the Pegasus the fallback. Daily Racing Form's Spanish edition states no preference, so both races stay listed and no rating or forecast moves.",
+  "kind": "field",
+  "source": "https://meridiano.net/hipismo/saudi-cup-o-pegasus-world-cup-el-dilema-de-the-puma-tras-trabajar-en-gulfstream-park-20261214141100",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-18",
+  "race_id": "saudi",
+  "summary": "Added Jose Ortiz and Oisin Murphy's bookings for the Kings' Weekend in Riyadh on 18 and 19 December; the preview gives Murphy no ride on the first day. The preparation list now ties the three production plans to the 8 January checkpoint, because its 18 December deadline has arrived.",
+  "kind": "evidence",
+  "source": "https://www.turfdiario.com/post/undefeated-al-haram-headlines-a-marquee-weekend-in-riyadh-featuring-jos%C3%A9-ortiz-and-oisin-murphy?lang=en",
+  "audit": "amended: Murphy's rides limited to what the preview states, with none on 18 December"
+ },
+ {
+  "date": "2026-12-18",
+  "race_id": "dubai",
+  "summary": "Added the Festive Friday card at Meydan, with horses from nine countries. Ratings unchanged; UK advice for the UAE has not been updated since 18 November.",
+  "kind": "evidence",
+  "source": "https://www.gulftoday.ae/sport/2026/12/17/strong-international-field-assembles-for-festive-friday-card-at-meydan-racecourse",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-18",
+  "race_id": "national",
+  "summary": "Added Grand National prices dated 17 December. I Am Maximus is 8/1 favourite, from 9/1 with bet365 on 12 November; the two prices come from different sources and no reason for the move was found.",
+  "kind": "evidence",
+  "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-18",
+  "race_id": "national",
+  "summary": "Added I Am Maximus's likely route: last in the John Durkan, then the Savills Chase, the Bobbyjo Chase and Aintree. Rating and forecast unchanged, since the target itself is not new.",
+  "kind": "field",
+  "source": "https://www.racingpost.com/news/people/trainers/gaelic-warrior-kitzbuhel-lossiemouth-where-willie-mullins-stars-now-stand-and-their-likely-routes-to-the-cheltenham-festival-aqQCt6C9nrUW/",
+  "audit": "amended: the Savills Chase, which the trainer names before the Bobbyjo Chase, was missing; plan described as likely"
+ },
+ {
+  "date": "2026-12-18",
+  "race_id": "pegasus",
+  "summary": "Base rates and archive: favourites have won five of the ten runnings of the Pegasus. Also confirmed the 2017 date and added the 2026 winner's starting price. Ratings unchanged.",
+  "kind": "evidence",
+  "source": "https://www.olbg.com/blogs/pegasus-world-cup-preview-trends-analysis",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-18",
+  "race_id": "cheltenham",
+  "summary": "Checked with no material change. Mid-December Gold Cup prices were found but left out because the pages give no exact date for them.",
+  "kind": "review",
+  "source": "https://www.thejockeyclub.co.uk/cheltenham/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-19",
+  "race_id": "saudi",
+  "summary": "Added the Houthis' 18 December claim of strikes on Riyadh and Jazan energy sites, of which only a Jazan power site is confirmed. A similar claim on 15 December named a refinery and a power station in Riyadh. The threat factor is already at its maximum, so ratings and the 75% forecast that the race runs are unchanged. UK advice still dates from 15 December.",
+  "kind": "evidence",
+  "source": "https://www.yahoo.com/news/world/articles/yemens-houthis-targeted-energy-facilities-191539071.html",
+  "audit": "amended: the review presented Riyadh's energy supply as newly targeted; the 15 December claim is now recorded, and the lead title names both Riyadh and Jazan"
+ },
+ {
+  "date": "2026-12-19",
+  "race_id": "dubai",
+  "summary": "Added the mid-December peak in tanker attacks, including ships at anchor off Fujairah. Regional escalation stays at likelihood 3 because the attacks were offshore and UK advice for the UAE has not been updated since 18 November.",
+  "kind": "evidence",
+  "source": "https://www.rivieramm.com/news-content-hub/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf-90907",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-19",
+  "race_id": "dubai",
+  "summary": "Festive Friday ran on 18 December: Al Zanati won the Entisar on his dirt debut and joins the horses to watch. Added the Carnival's 1 January return to key dates. Ratings unchanged.",
+  "kind": "field",
+  "source": "https://www.thoroughbreddailynews.com/al-zanati-loughnane-in-dubai-world-cup-contention-after-explosive-victory/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-19",
+  "race_id": "pegasus",
+  "summary": "Added reports that Skippylongstocking is being aimed straight at the Pegasus and that Leading Change's main target is the Dubai World Cup. Ratings unchanged.",
+  "kind": "field",
+  "source": "https://inthemoneypodcast.com/stakes-tracker/",
+  "audit": "amended: an explicit statement that he is out of the Harlan's Holiday was not found, and the tracker's update date could not be confirmed"
+ },
+ {
+  "date": "2026-12-19",
+  "race_id": "national",
+  "summary": "Added I Am Maximus's entry for the Savills Chase on 28 December, the next check on his likely route to Aintree. Ratings unchanged.",
+  "kind": "field",
+  "source": "https://news.williamhill.com/horse-racing/how-to-bet-on-the-2026-savills-chase/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-19",
+  "race_id": "pegasus",
+  "summary": "History archive: confirmed the 2024 and 2025 race dates and added the 2025 winner's starting price (5/2, second favourite).",
+  "kind": "evidence",
+  "source": "https://www.pegasusworldcup.com/news/white-abarrio-romps-in-3m-pegasus-world-cup-g1-victory",
+  "audit": "amended: the 2024 date source was replaced with a Kentucky Thoroughbred Association report, because the cited page's extract did not show the full date"
+ },
+ {
+  "date": "2026-12-19",
+  "race_id": "cheltenham",
+  "summary": "Checked with no material change. A 17 December report says Gold Cup winner Gaelic Warrior is likely to run in the Savills Chase. No newly dated Gold Cup prices were added.",
+  "kind": "review",
+  "source": "https://www.racing-daily.com/post/kitzbuhel-on-course-for-king-george-as-final-demand-leans-towards-leopardstown",
+  "audit": "amended: the cited page carries no Gold Cup prices, so the claim about undated prices was removed"
+ },
+ {
+  "date": "2026-12-20",
+  "race_id": "saudi",
+  "summary": "Kings' Weekend was completed in Riyadh on 18 and 19 December, with Oisin Murphy and Jose Ortiz both riding winners on the second day. Ratings are unchanged because riders travelling does not show that overseas stables will ship horses.",
+  "kind": "evidence",
+  "source": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5354685-%D8%A7%D9%84%D8%B3%D8%A7%D8%B7%D9%8A-%D9%88%D8%A5%D9%83%D8%B3%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D8%B3%D8%AA%D8%A7%D8%B1-%D8%A3%D9%88%D9%81-%D9%88%D9%86%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85-%D9%8A%D8%AA%D9%82%D8%A7%D8%B3%D9%85%D9%88%D9%86-%D9%83%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83",
+  "audit": "amended: the lead story's claim to be the clearest sign so far was removed, because overseas-based riders were also booked at the course on 27 November; prize money wording corrected"
+ },
+ {
+  "date": "2026-12-20",
+  "race_id": "saudi",
+  "summary": "Added the 20 December drone strike on a Jeddah gas company and the cruise missile and drone aimed at the Riyadh region on 19 December. The threat and flight factors are already at their maximum likelihood, and the 75% forecast that the race runs stays put: UK advice still dates from 15 December, and the completed weekend offsets the new attacks.",
+  "kind": "evidence",
+  "source": "https://www.jpost.com/middle-east/article-918747",
+  "audit": "amended: the Jeddah item now says the reports gave no details of casualties or damage, and Jeddah's airport is described as a possible fallback"
+ },
+ {
+  "date": "2026-12-20",
+  "race_id": "saudi",
+  "summary": "Added unbeaten Al Haram, the King Saud Cup winner, to the horses to watch; he is reported to be on the path to the Saudi Cup.",
+  "kind": "field",
+  "source": "https://www.turfdiario.com/post/al-haram-returned-in-full-force-and-set-his-saudi-cup-dream-in-motion?lang=en",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-20",
+  "race_id": "cheltenham",
+  "summary": "Willie Mullins's assistant David Casey expects Final Demand and Fact To File to run in the Savills Chase on 28 December, with Gaelic Warrior also heading to Leopardstown. Ratings and forecasts unchanged; mid-December Gold Cup prices were left out because the page found does not give the day they were correct.",
+  "kind": "field",
+  "source": "https://www.cityam.com/kitzbuhel-king-george-bid-depends-on-heavens-above/",
+  "audit": "amended: worded as the assistant trainer's expectation rather than a definite plan"
+ },
+ {
+  "date": "2026-12-20",
+  "race_id": "hkir",
+  "summary": "History archive: added the 2025 Hong Kong International Races tourist attendance (13,300) and betting turnover (over HK$1.66 billion).",
+  "kind": "evidence",
+  "source": "https://www.thestandard.com.hk/hong-kong-racing/article/319292/Visitor-numbers-at-HKIR-hit-all-time-race-day-high",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-20",
+  "race_id": "pegasus",
+  "summary": "Checked with no material change; the organiser still lists 30 January 2027. History archive: confirmed the 2023 race date.",
+  "kind": "review",
+  "source": "https://www.pegasusworldcup.com/",
+  "audit": "amended: date source for the 2023 race replaced with a page that shows the full date"
+ },
+ {
+  "date": "2026-12-20",
+  "race_id": "dubai",
+  "summary": "Checked with no material change. UK advice for the UAE still dates from 18 November.",
+  "kind": "review",
+  "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-20",
+  "race_id": "national",
+  "summary": "Checked with no material change; no newer dated prices were found.",
+  "kind": "review",
+  "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-21",
+  "race_id": "saudi",
+  "summary": "Added Saudi reports that a projectile struck a wharf at Jazan's industrial port on 20 December, killing one worker and wounding two, the second Red Sea coast site hit that day after a Jeddah gas company. Ratings and the 75% forecast are unchanged: the threat factors are already at their maximum and UK advice still dates from 15 December.",
+  "kind": "evidence",
+  "source": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+  "audit": "amended: the Jazan attack was on 20 December and killed one worker and wounded two (SPA via the source); 'early on 21 December', 'marine terminal', 'no details of damage' and the Anadolu attribution are not on the page and were corrected; lead title no longer calls the Jeddah gas company a port site"
+ },
+ {
+  "date": "2026-12-21",
+  "race_id": "pegasus",
+  "summary": "Nitrogen had her second work for the Pegasus, four furlongs in 47.85 seconds at Palm Meadows on 20 December. Ratings unchanged; no futures prices found.",
+  "kind": "field",
+  "source": "https://www.horseracingnation.com/news/Nitrogen_sharpens_up_for_Pegasus_World_Cup_test_against_the_boys_123",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-21",
+  "race_id": "cheltenham",
+  "summary": "Checked with no material change; no newly dated Gold Cup prices were found.",
+  "kind": "review",
+  "source": "https://www.racingahead.net/columnists/andy-newton/389421/king-george-vi-chase-2026-betting-tips-kempton/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-21",
+  "race_id": "dubai",
+  "summary": "Checked with no material change. UK advice for the UAE still dates from 18 November.",
+  "kind": "review",
+  "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-21",
+  "race_id": "national",
+  "summary": "Checked with no material change; no newer dated prices were found.",
+  "kind": "review",
+  "source": "https://www.grandnational.org.uk/grand-national-favourites.php",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-21",
+  "race_id": "cheltenham",
+  "summary": "History archive: confirmed the 2024 Gold Cup date (15 March) from the organiser's race-day press release.",
+  "kind": "evidence",
+  "source": "https://www.thejockeyclub.co.uk/cheltenham/media/press-releases/2024/03/cheltenham-festival-news-record-equalling-fourth-boodles-cheltenham-gold-cup-for-jockey-paul-townend-as-galopin-des-champs-scores-repeat-victory/",
+  "audit": "reverted: the press release carries no date and does not name the day; 15 March 2024 is not shown on the page"
+ },
+ {
+  "date": "2026-12-22",
+  "race_id": "saudi",
+  "summary": "Corrected the travel advice wording: UK advice against all but essential travel has covered the whole country since 16 October, before the forecast was logged. The 75% stands, and the trigger now watches for advice against all travel.",
+  "kind": "evidence",
+  "source": "https://www.arabianbusiness.com/abnews/saudi-arabia-travel-warning-uk-advises-against-all-but-essential-travel-nationwide",
+  "audit": null
+ },
+ {
+  "date": "2026-12-22",
+  "race_id": "saudi",
+  "summary": "Added the coalition's 22 December report of a ballistic missile aimed at the Eastern Province and drones aimed at the Riyadh region and the west shot down, with no damage mentioned in the report, and shortened the summary to the current picture. Ratings and the 75% forecast are unchanged: the threat factors are already at their maximum and UK advice still dates from 15 December.",
+  "kind": "evidence",
+  "source": "https://saudigazette.com.sa/article/667139/saudi-arabia/saudi-air-defenses-intercept-houthi-missile-drones-launched-toward-riyadh-eastern-and-western-regions",
+  "audit": "amended: 'no damage or casualties were reported' reworded to say the report mentioned none (the page does not address damage); unverifiable Al Arabiya cross-check removed from the evidence note; relative phrase 'six weeks before the Saudi Cup' in the lead replaced with the race dates"
+ },
+ {
+  "date": "2026-12-22",
+  "race_id": "dubai",
+  "summary": "Added Iran's 21 December demand that the UAE answer a retired Emirati air chief's unverified claim of UAE missions inside Iran, and the US renewal of its Level 3 advice for the UAE on 21 December with a summary updated for the Houthi threat. No level change in either government's advice, so ratings are unchanged; UK advice for the UAE still dates from 18 November.",
+  "kind": "evidence",
+  "source": "https://www.eurasiareview.com/22122026-iran-presses-uae-over-ex-commanders-air-raid-claims/",
+  "audit": "amended: grammar fix ('an 18 December'); both sources confirmed"
+ },
+ {
+  "date": "2026-12-22",
+  "race_id": "cheltenham",
+  "summary": "Clerk of the course Jon Pullin will leave after the 2027 Festival to run Retraining of Racehorses, staying in charge of the ground for the Festival. Ratings unchanged; no newly dated Gold Cup prices were found.",
+  "kind": "evidence",
+  "source": "https://www.sportinglife.com/racing/news/cheltenham-clerk-jon-pullin-to-leave-after-2027-festival-for-role-with-retraining-of-racehorses/236164",
+  "audit": "amended: Guy Lavender quote and 'no successor named' were not on the page; replaced with what he did say"
+ },
+ {
+  "date": "2026-12-22",
+  "race_id": "national",
+  "summary": "Added Iroko's likely route to the Grand National through Windsor's Fleur de Lys Chase in January. Ratings unchanged; no newer dated prices were found.",
+  "kind": "field",
+  "source": "https://www.sportinglife.com/racing/news/iroko-team-work-out-route-back-to-randox-grand-national/236039",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-22",
+  "race_id": "pegasus",
+  "summary": "Checked with no material change; the Harlan's Holiday prep is on 26 December and no futures prices were found. History archive: confirmed the 2022 race date.",
+  "kind": "review",
+  "source": "https://www.click2houston.com/sports/2022/01/29/at-the-pegasus-life-is-good-runs-away-from-knicks-go/",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-22",
+  "race_id": "saudi",
+  "summary": "No Japanese runner in the Saudi Cup raised from 40% to 85%, and fewer than half the field from overseas from 55% to 60%, after the JRA strongly urged Japanese stables not to travel.",
+  "kind": "evidence",
+  "source": "https://www.jra.go.jp/news/202612/122003.html",
+  "audit": null
+ },
+ {
+  "date": "2026-12-22",
+  "race_id": "dubai",
+  "summary": "Mikki Fight, Monroe Walk and Nebra Disk moved to doubtful for Dubai after the JRA notice. The JRA decides on betting on 26 February.",
+  "kind": "evidence",
+  "source": "https://www.jra.go.jp/news/202612/122003.html",
+  "audit": null
+ },
+ {
+  "date": "2026-12-23",
+  "race_id": "saudi",
+  "summary": "Added the coalition's 23 December interception of a drone aimed at the Riyadh region and its 22 December interception of a cruise missile and drone aimed at western Saudi Arabia; neither report mentions damage. Ratings unchanged: the threat factors are already at their maximum. UK advice still dates from 15 December.",
+  "kind": "evidence",
+  "source": "https://www.arabnews.pk/saudi-arabia/coalition-intercepts-houthi-drone-launched-toward-riyadh-3010846",
+  "audit": "amended: western Saudi intercept dated to 22 December (the Kuwait Times/KUNA report says Tuesday), not 23 December; 'no damage reported' reworded to say neither report mentions damage"
+ },
+ {
+  "date": "2026-12-23",
+  "race_id": "national",
+  "summary": "Entain's 2026 data ranked the Grand National the most bet-on sporting event of the year, ahead of the World Cup final; added as evidence for the betting-duty opportunity. Ratings unchanged; no newer dated prices were found.",
+  "kind": "evidence",
+  "source": "https://www.cityam.com/grand-national-most-bet-on-sport-event-in-2026-smashing-world-cup-wagers/",
+  "audit": "amended: lead 'why' called the Gold Cup's fall a warning sign for the Festival; City AM ties the drop to World Cup attention, so the sentence now says that"
+ },
+ {
+  "date": "2026-12-23",
+  "race_id": "cheltenham",
+  "summary": "Checked with no material change. The King George on 26 December and Savills Chase on 28 December are the next Gold Cup trials; no newly dated Gold Cup prices were found.",
+  "kind": "review",
+  "source": "https://www.sportinglife.com/racing/news/ladbrokes-king-george-vi-chase-tips-horse-by-horse-preview-and-verdict/236163",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-23",
+  "race_id": "dubai",
+  "summary": "Checked with no material change. UK advice for the UAE still dates from 18 November and advises against no travel.",
+  "kind": "review",
+  "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-23",
+  "race_id": "pegasus",
+  "summary": "Checked with no material change; the Harlan's Holiday prep is on 26 December and no futures prices were found.",
+  "kind": "review",
+  "audit": "approved"
+ },
+ {
+  "date": "2026-12-23",
+  "race_id": "dubai",
+  "summary": "Chance of the World Cup running raised from 88% to 90%: Qatar and Abu Dhabi both ran their autumn Grands Prix on the original dates.",
+  "kind": "forecast",
+  "source": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
+ },
+ {
+  "date": "2026-12-23",
+  "race_id": "saudi",
+  "summary": "Added a record of what happened to every other big sports event in Saudi Arabia since the October airport strike, and a forecast that tests the pattern: that the Six Kings Slam starts in Riyadh on 27 December.",
+  "kind": "evidence",
+  "source": "https://www.timeslive.co.za/motoring/2026-11-12-formula-e-delays-saudi-opener-amid-middle-east-conflict/"
+ }
 ]

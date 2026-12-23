@@ -306,6 +306,39 @@
   "resolution_note": null
  },
  {
+  "id": "saudi-c4",
+  "race_id": "saudi",
+  "question": "The Six Kings Slam tennis starts in Riyadh on 27 December.",
+  "criteria": "At least one match of the rescheduled event is played in Riyadh on 27 December 2026, local time.",
+  "logged": "2026-12-23",
+  "resolves_by": "2026-12-29",
+  "about": "test",
+  "base": {
+   "p": 83,
+   "note": "All four shows and home meetings due since the end of October went ahead. Allowing for how few that is, call it five in six.",
+   "source": "https://froyo32.github.io/racesignal/#precedents"
+  },
+  "drivers": [
+   {
+    "label": "Six named players and an order of play are still being published",
+    "effect": 4,
+    "evidence_id": "sa-sixkings-1223"
+   }
+  ],
+  "triggers": [],
+  "history": [
+   {
+    "date": "2026-12-23",
+    "p": 87,
+    "note": "Probability first published."
+   }
+  ],
+  "outcome": null,
+  "resolved_on": null,
+  "resolution_source": null,
+  "resolution_note": null
+ },
+ {
   "id": "saudi-c2",
   "race_id": "saudi",
   "question": "Fewer than half of the Saudi Cup runners are trained outside the Middle East.",
@@ -519,6 +552,11 @@
     "label": "Went ahead in 2026 despite the war",
     "effect": 3,
     "evidence_id": null
+   },
+   {
+    "label": "Qatar and Abu Dhabi both ran their autumn Grands Prix on the original dates",
+    "effect": 2,
+    "evidence_id": "gulf-autumn-1206"
    }
   ],
   "triggers": [
@@ -533,6 +571,11 @@
     "date": "2026-12-04",
     "p": 88,
     "note": "Probability first published."
+   },
+   {
+    "date": "2026-12-23",
+    "p": 90,
+    "note": "Visiting championships have come back to the UAE and Qatar since November."
    }
   ],
   "outcome": null,

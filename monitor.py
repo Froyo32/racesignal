@@ -5,7 +5,7 @@ Standard library only: no API keys, no paid services. Run `python3 monitor.py`
 to collect headlines and forecasts, or `python3 monitor.py --offline` to rebuild
 the site from the research files without network calls.
 """
-import html as html_lib, email.utils, xml.etree.ElementTree as ET, urllib.error, argparse, datetime as dt, hashlib, json, math, pathlib, re, time, urllib.request, urllib.parse, concurrent.futures
+import html as html_lib, email.utils, xml.etree.ElementTree as ET, urllib.error, argparse, csv, datetime as dt, hashlib, io, json, pathlib, re, time, urllib.request, urllib.parse, concurrent.futures
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -37,90 +37,6 @@ def day(value): return dt.date.fromisoformat(value)
 def local_date(now, race): return now.astimezone(ZoneInfo(race['timezone'])).date()
 def days_until(now, race): return (day(race['start']) - local_date(now, race)).days
 def parse(ts): return dt.datetime.fromisoformat(ts)
-
-
-# ---------------------------------------------------------------- scoring
-
-def factor_weight(f):
-    """Chance-weighted severity of one factor, 0 to 0.8.
-    Impact is squared so a likely-but-minor factor (4 x 2) weighs far less than
-    a possible-but-serious one (3 x 5)."""
-    l, i = int(f['likelihood']), int(f['impact'])
-    if not (1 <= l <= 5 and 1 <= i <= 5): raise ValueError('Likelihood and impact must be 1-5')
-    return 0.8 * (l / 5) * (i / 5) ** 2
-
-
-def combine(factors):
-    """Combine factors like independent events: 100 * (1 - product(1 - w)).
-    Several moderate factors add up, but the score can never pass 100."""
-    p = 1.0
-    for f in factors: p *= 1 - factor_weight(f)
-    return round(100 * (1 - p))
-
-
-def band(score, kind='risk'):
-    names = ('Severe', 'High', 'Moderate', 'Low') if kind == 'risk' else ('Strong', 'Good', 'Modest', 'Thin')
-    return names[0] if score >= 70 else names[1] if score >= 50 else names[2] if score >= 30 else names[3]
-
-
-def assess(entry):
-    risks = [f for f in entry['factors'] if f['type'] == 'risk']
-    opps = [f for f in entry['factors'] if f['type'] == 'opportunity']
-    r, o = combine(risks), combine(opps)
-    top = sorted(entry['factors'], key=factor_weight, reverse=True)
-    return dict(risk=r, opportunity=o, net=o - r, risk_band=band(r), opportunity_band=band(o, 'opportunity'),
-                top_risk=next((f['title'] for f in top if f['type'] == 'risk'), None),
-                top_opportunity=next((f['title'] for f in top if f['type'] == 'opportunity'), None))
-
-
-# ---------------------------------------------------------------- clashes
-
-def overlap(a, b, c, d):
-    vals = [parse(x) for x in (a, b, c, d)]
-    if any(v.tzinfo is None for v in vals) or vals[1] <= vals[0] or vals[3] <= vals[2]:
-        raise ValueError('Require valid timezone-aware windows')
-    return max(0, (min(vals[1], vals[3]) - max(vals[0], vals[2])).total_seconds() / 60)
-
-
-def clashes(races, fixtures):
-    """Compare each race's feature window with competing fixtures in shared markets.
-    Same-day checks use the market's own clock, not the venue's."""
-    out = []
-    for r in races:
-        w = r.get('window') or {}
-        if not (w.get('start') and w.get('end')): continue
-        rs, re_ = parse(w['start']), parse(w['end'])
-        race_days = {day(r['start']) + dt.timedelta(days=n) for n in range((day(r['end']) - day(r['start'])).days + 1)}
-        for f in fixtures:
-            shared = [m for m in f['markets'] if m in r['markets']]
-            if not shared: continue
-            fs, fe = parse(f['start']), parse(f['end'])
-            if f.get('kind') == 'cultural':
-                venue_tz = ZoneInfo(r['timezone'])
-                span = {fs.astimezone(venue_tz).date() + dt.timedelta(days=n) for n in range(max(1, (fe - fs).days))}
-                gap = min(abs((d - x).days) for d in race_days for x in span)
-                if gap > 3: continue
-                status = 'Cultural date' if gap == 0 else 'Cultural date nearby'
-                out.append(dict(race_id=r['id'], fixture_id=f['id'], markets=shared, overlap_minutes=None, status=status, gap_days=gap,
-                                estimated=f.get('timing') != 'confirmed' or not w.get('confirmed')))
-                continue
-            mins = overlap(w['start'], w['end'], f['start'], f['end'])
-            gaps = []
-            for m in shared:
-                tz = ZoneInfo(MARKET_TZ.get(m, 'UTC'))
-                gaps.append(abs((fs.astimezone(tz).date() - rs.astimezone(tz).date()).days))
-            gap = min(gaps)
-            if fs.astimezone(ZoneInfo(r['timezone'])).date() in race_days: gap = 0
-            if mins > 0: status = 'Overlap'
-            elif gap == 0: status = 'Same day'
-            elif gap == 1: status = 'Adjacent day'
-            else: continue
-            between = None
-            if mins == 0 and gap == 0 and fs.date() == rs.date():
-                between = round(min(abs((fs - re_).total_seconds()), abs((rs - fe).total_seconds())) / 60)
-            out.append(dict(race_id=r['id'], fixture_id=f['id'], markets=shared, overlap_minutes=round(mins), status=status, gap_days=gap,
-                            minutes_apart=between, estimated=f.get('timing') != 'confirmed' or not w.get('confirmed')))
-    return out
 
 
 # ---------------------------------------------------------------- news
@@ -281,33 +197,6 @@ def tier_of(item, cfg=None):
         for n, key in ((1, 'official'), (2, 'racing'), (3, 'general')):
             if any(h == d or h.endswith('.' + d) for d in cfg[key]): return n
     return cfg['publishers'].get(item.get('publisher', ''), 4)
-
-
-STOP = set('the a an and or of to in on at for with by from as is are was be after before over into his her their its new says said will can could may than more up out ahead set his this that it'.split())
-
-
-def tokens(title):
-    return {w for w in re.findall(r"[a-z0-9']+", title.lower()) if len(w) > 2 and w not in STOP}
-
-
-def group_stories(items, days=5, today=None, threshold=0.45):
-    """Cluster near-duplicate headlines about the same meeting. Each story lists the best
-    source first (lowest tier, then earliest), so ten outlets on one trial show as one item."""
-    today = today or dt.date.today()
-    cut = (today - dt.timedelta(days=days)).isoformat()
-    pool = [a for a in items if a.get('date', '') >= cut and a.get('date') != 'Unknown' and 'checked date' not in (a.get('evidence') or '')]
-    stories = []
-    for a in sorted(pool, key=lambda x: (x.get('tier', 4), x.get('date', ''))):
-        t = tokens(a['title'])
-        for st in stories:
-            if st['race_id'] != a.get('race_id'): continue
-            u = st['_tok']
-            if t and len(t & u) / len(t | u) >= threshold:
-                st['members'].append(a['id']); st['_tok'] = u | t; st['latest'] = max(st['latest'], a.get('date', '')); break
-        else:
-            stories.append(dict(id='story-' + a['id'], race_id=a.get('race_id'), lead=a['id'], members=[a['id']], latest=a.get('date', ''), _tok=t))
-    for st in stories: st.pop('_tok')
-    return sorted(stories, key=lambda s: s['latest'], reverse=True)
 
 
 # ---------------------------------------------------------------- page watchers
@@ -481,10 +370,47 @@ def compact(snap):
     """What the site said on a given day: enough to compare later, small enough to keep for years."""
     an = snap.get('analysis', {}).get('races', {})
     fc = (snap.get('forecasts') or {}).get('items', [])
-    return dict(date=snap['generated_at'][:10],
-                races={rid: dict(verdict=a.get('verdict'), risk=(a.get('scores') or {}).get('risk'), opportunity=(a.get('scores') or {}).get('opportunity')) for rid, a in an.items()},
+    return dict(date=snap['generated_at'][:10], races={rid: dict(verdict=a.get('verdict')) for rid, a in an.items()},
                 forecasts={f['id']: f['p'] for f in fc}, lead=(snap.get('lead') or [None])[0],
                 changes=[c for c in snap.get('changelog', []) if c.get('date') == snap['generated_at'][:10]])
+
+
+# ---------------------------------------------------------------- precedents
+
+FOUR_WEEKS = 28
+
+
+def events_view(ev):
+    """Count what happened to other events under the same threat, and how much notice each cancellation gave.
+    A rescheduled event is counted once, on its original date; the new date is shown but not counted until it has run."""
+    out = dict(ev, events=[dict(e) for e in ev['events']], gulf=[dict(e) for e in ev.get('gulf', [])])
+    for e in out['events'] + out['gulf']:
+        dated = e['status'] == 'called off' and e.get('decided') and len(e['start']) == 10
+        e['notice'] = (day(e['start']) - day(e['decided'])).days if dated else None
+    tally = {}
+    for g in ev['groups']:
+        xs = [e for e in out['events'] if e['group'] == g and not e.get('rerun_of')]
+        reruns = [e for e in out['events'] if e['group'] == g and e.get('rerun_of')]
+        tally[g] = dict(total=len(xs), ran=sum(e['status'] == 'ran' for e in xs), called_off=sum(e['status'] == 'called off' for e in xs), due=sum(e['status'] == 'due' for e in xs),
+                        later_ran=sum(e['status'] == 'ran' for e in reruns))
+    first_week = (day(ev['trigger']['date']) + dt.timedelta(days=7)).isoformat()
+    later = [e for e in out['events'] if e['notice'] is not None and e['decided'] > first_week]
+    early = [e for e in out['events'] if e['notice'] is not None and e['decided'] <= first_week]
+    out.update(tally=tally, least_notice=min((e['notice'] for e in later), default=None), dated_later=len(later), first_week_end=first_week,
+               least_notice_first_week=min((e['notice'] for e in early), default=None))
+    return out
+
+
+def withdrawals_view(wd):
+    """Put every step of a past withdrawal on a days-before-the-race clock, so it can be laid over the next meeting."""
+    race = day(wd['race_date']); out = dict(wd, steps=[dict(x, days_before=(race - day(x['date'])).days) for x in wd['steps']])
+    return dict(out, quarantine_days=(race - day(wd['quarantine'])).days, warning_days=(race - day(wd['warning'])).days)
+
+
+def flights_view(flights, races):
+    """Flag airlines that expect to be back before a meeting, and count how often each return date has already slipped."""
+    start = {r['id']: r['start'] for r in races}
+    return [dict(f, slips=len(f.get('earlier') or []), in_time=None if f['status'] == 'flying' else bool(f.get('back') and f['back'] <= start[f['race_id']])) for f in flights]
 
 
 def ics(races, key_dates):
@@ -532,21 +458,6 @@ def atom(changes, base='https://froyo32.github.io/racesignal/'):
     items = ''.join(f"<entry><id>tag:racesignal,2026:{hashlib.sha1((c['date'] + c['title']).encode()).hexdigest()[:16]}</id><title>{e(c['title'])}</title><updated>{c['date']}T12:00:00Z</updated>"
                     f"<link href=\"{e(base)}#meetings/{e(c['race_id'])}\"/><summary>{e(c['detail'])}</summary></entry>" for c in changes[:30])
     return f'<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><id>{base}changes.xml</id><title>RaceSignal: answers that changed</title><updated>{last}T12:00:00Z</updated><author><name>RaceSignal</name></author><link href="{base}"/><link rel="self" href="{base}changes.xml"/>{items}</feed>\n'
-
-
-def source_record(seed, changelog):
-    """How often each publisher's claims held up, from checks recorded on evidence items and audit verdicts."""
-    rec = {}
-    def add(pub, kind):
-        if not pub: return
-        r = rec.setdefault(pub, dict(publisher=pub, confirmed=0, contradicted=0, overreach=0)); r[kind] += 1
-    for s in seed:
-        c = (s.get('check') or {}).get('result')
-        if c in ('confirmed', 'contradicted'): add(s.get('publisher'), c)
-    for c in changelog:
-        if str(c.get('audit', '')).startswith('reverted') and c.get('publisher'): add(c['publisher'], 'overreach')
-    out = [dict(r, resolved=r['confirmed'] + r['contradicted'] + r['overreach']) for r in rec.values()]
-    return sorted(out, key=lambda r: (-r['resolved'], r['publisher']))
 
 
 # ---------------------------------------------------------------- market
@@ -631,18 +542,43 @@ def outlook(races):
 
 # ---------------------------------------------------------------- build
 
+def page_data(snap):
+    """Only what the page shows. The full record, automated headlines included, stays in snapshot.json for the daily review."""
+    h = snap['history']; ed = {e['id'] for e in h['editions']}
+    evidence = [{k: a.get(k) for k in ('id', 'race_id', 'title', 'date', 'publisher', 'source')} for a in snap['alerts'] if a.get('origin') == 'Research snapshot']
+    races = [{k: r.get(k) for k in ('id', 'name', 'short', 'country', 'venue', 'timezone', 'start', 'end', 'prize', 'source', 'organiser', 'window', 'silks', 'travel')} for r in snap['races']]
+    keep = lambda e: {k: e.get(k) for k in ('id', 'race_id', 'year', 'date', 'status', 'winner', 'trainer', 'trained_in', 'sp', 'favourite_won', 'result_source')}
+    langs = {}
+    for rid, x in (h.get('interest') or {}).get('meetings', {}).items():
+        langs[rid] = {l: [e for e in v['editions'] if e.get('race_week') is not None][-1:] for l, v in (x.get('langs') or {}).items()}
+    return dict({k: snap[k] for k in ('generated_at', 'advice', 'base_rates', 'racecards', 'outcomes', 'market', 'fields', 'key_dates', 'horses', 'forecasts', 'events', 'withdrawals', 'flights', 'answer_changes')},
+                races=races, lead=snap['lead'][:1], evidence=evidence, valuemap=snap['valuemap'], audit=(snap['audits'] or [None])[0] if snap['audits'] else None,
+                analysis={rid: {k: a.get(k) for k in ('verdict', 'summary', 'triggers', 'reviewed')} for rid, a in snap['analysis']['races'].items()},
+                watch={k: {x: v.get(x) for x in ('key', 'advice', 'alert_status', 'page')} for k, v in snap['watch_state'].items() if k.startswith('fcdo')},
+                watch_pages={w['id']: w.get('page') for w in snap['watch'] if w['id'].startswith('fcdo')},
+                outlook={r['id']: (snap['outlook'].get(r['id']) or {}).get('daily') for r in snap['races'] if 0 <= (day(r['end']) - day(snap['generated_at'][:10])).days <= 16},
+                history=dict(editions=[keep(e) for e in h['editions']], audiences=[a for a in h['audiences'] if a['edition_id'] in ed and a['unit'] == 'viewers' and a['tier'] < 3],
+                             indicators=[i for i in h['indicators'] if i['tier'] < 3], japan=h['japan'], interest=langs))
+
+
 def build(snapshot):
     (ROOT / 'site').mkdir(exist_ok=True)
-    safe = json.dumps(snapshot, ensure_ascii=True).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
+    safe = json.dumps(page_data(snapshot), ensure_ascii=True).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
     html = (ROOT / 'template.html').read_text().replace('/*__DATA__*/null', safe)
     (ROOT / 'site' / 'index.html').write_text(html)
     (ROOT / 'site' / 'snapshot.json').write_text(json.dumps(snapshot, indent=2))
 
 
-def run(offline=False):
+def table(rows, cols):
+    """A plain CSV for people who would rather have the numbers."""
+    out = io.StringIO(); w = csv.writer(out, lineterminator='\n'); w.writerow(cols)
+    for r in rows: w.writerow(['; '.join(map(str, v)) if isinstance(v, list) else '' if v is None else v for v in (r.get(c) for c in cols)])
+    return out.getvalue()
+
+
+def run(offline=False, write=True):
     now = dt.datetime.now(UTC); races = apply_racecards(read('races.json'), read('racecards.json')); cfg = read('config.json'); fixtures = read('fixtures.json')
-    analysis = read('analysis.json'); themes = read('themes.json')
-    for rid, entry in analysis['races'].items(): entry['scores'] = assess(entry)
+    analysis = read('analysis.json')
     path = ROOT / 'site' / 'snapshot.json'; previous = json.loads(path.read_text()) if path.exists() else {}
     history = {a['id']: a for a in previous.get('alerts', []) if a.get('origin') in ('GDELT', 'Google News', 'Regional news', 'Page watch')}
     status = []; forecasts = {}; alerts = [dict(a, origin='Research snapshot') for a in read('seed.json')]; old_weather = previous.get('weather', {})
@@ -743,25 +679,20 @@ def run(offline=False):
     src_cfg = read('sources.json')
     for a in alerts: a['tier'] = a.get('tier') or tier_of(a, src_cfg)
     alerts.sort(key=lambda a: (a.get('date', ''), -a['tier']), reverse=True)
-    stories = group_stories(alerts, today=now.date())
-    # Rating history is kept for good in data/rating_history.json so ratings can be scored against outcomes.
-    hp = ROOT / 'data' / 'rating_history.json'
-    score_history = json.loads(hp.read_text()) if hp.exists() else {}
-    for k, v in previous.get('score_history', {}).items(): score_history.setdefault(k, v)
-    score_history[now.date().isoformat()] = {rid: dict(risk=e['scores']['risk'], opportunity=e['scores']['opportunity']) for rid, e in analysis['races'].items()}
-    score_history = dict(sorted(score_history.items()))
-    if not offline: hp.write_text(json.dumps(score_history, indent=1) + '\n')
-    snapshot = dict(generated_at=iso(), score_history=score_history, changelog=read('changelog.json'), stories=stories, watch_state=watch_state, watch=read('watch.json'),
-                    lead=read('lead.json'), advice=advice, predictions=read('predictions.json'), base_rates=read('base_rates.json'), racecards=read('racecards.json'), outcomes=read('outcomes.json'), market=market_view(read('markets.json'), now.date()), history=history_view(), audits=read('audits.json'), tiers=src_cfg['tiers'], mode='Offline build' if offline else 'Collection attempted', snapshot_date=cfg['snapshot_date'], races=races, analysis=analysis, themes=themes,
-                    fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'), outlook=venue_outlook, market_tz=MARKET_TZ, alerts=alerts, weather=forecasts, clashes=clashes(races, fixtures), feed_status=status, config=cfg)
+    snapshot = dict(generated_at=iso(), changelog=read('changelog.json'), watch_state=watch_state, watch=read('watch.json'),
+                    lead=sorted(read('lead.json'), key=lambda l: l['date'], reverse=True), advice=advice, base_rates=read('base_rates.json'), racecards=read('racecards.json'), outcomes=read('outcomes.json'),
+                    market=market_view(read('markets.json'), now.date()), history=history_view(), audits=sorted(read('audits.json'), key=lambda a: a['date'], reverse=True), tiers=src_cfg['tiers'],
+                    mode='Offline build' if offline else 'Collection attempted', races=races, analysis=analysis, fixtures=fixtures, key_dates=read('key_dates.json'), horses=read('horses.json'),
+                    events=events_view(read('events.json')), withdrawals=withdrawals_view(read('withdrawals.json')), flights=flights_view(read('flights.json'), races),
+                    outlook=venue_outlook, alerts=alerts, weather=forecasts, feed_status=status, config=cfg)
     fc_items = read('forecasts.json'); flds = read('fields.json')
-    snapshot.update(forecasts=forecast_view(fc_items, now.date()), fields=flds, valuemap=value_map(races, flds, snapshot['history'], fixtures),
-                    notes=read('notes.json'), source_record=source_record(read('seed.json'), snapshot['changelog']))
+    snapshot.update(forecasts=forecast_view(fc_items, now.date()), fields=flds, valuemap=value_map(races, flds, snapshot['history'], fixtures))
     # Daily record of what the site said, kept for good so anyone can look back.
     snapdir = ROOT / 'data' / 'snapshots'; snapdir.mkdir(exist_ok=True)
     if not offline: (snapdir / f"{now.date().isoformat()}.json").write_text(json.dumps(compact(snapshot), ensure_ascii=False) + '\n')
     snapshot['snapshot_days'] = sorted(f.stem for f in snapdir.glob('*.json'))
     snapshot['answer_changes'] = answer_changes(snapshot['forecasts']['items'], snapshot['horses'], alerts, races)
+    if not write: return snapshot
     build(snapshot)
     out = ROOT / 'site'; (out / 'snapshots').mkdir(exist_ok=True); (out / 'data').mkdir(exist_ok=True)
     for f in snapdir.glob('*.json'): (out / 'snapshots' / f.name).write_text(f.read_text())
@@ -769,9 +700,13 @@ def run(offline=False):
     (out / 'racesignal.ics').write_text(ics(races, snapshot['key_dates']))
     for r in races:
         a = analysis['races'].get(r['id'], {})
-        (out / 'data' / f"{r['id']}.json").write_text(json.dumps(dict(generated_at=snapshot['generated_at'], meeting=r, verdict=a.get('verdict'), summary=a.get('summary'), scores=a.get('scores'),
+        (out / 'data' / f"{r['id']}.json").write_text(json.dumps(dict(generated_at=snapshot['generated_at'], meeting=r, verdict=a.get('verdict'), summary=a.get('summary'),
             forecasts=[f for f in snapshot['forecasts']['items'] if f['race_id'] == r['id']], field=[e for e in flds if e['race_id'] == r['id']], markets=snapshot['valuemap'].get(r['id'])), indent=1, ensure_ascii=False))
-    print(f"Built {len(races)} races, {len(alerts)} evidence items, {len(snapshot['clashes'])} calendar comparisons; {sum(s['state'] == 'Error' for s in status)} feed errors.")
+    ev = snapshot['events']
+    (out / 'data' / 'events.csv').write_text(table(ev['events'] + ev['gulf'], ['name', 'kind', 'city', 'group', 'start', 'end', 'status', 'decided', 'notice', 'new_date', 'note', 'source']))
+    (out / 'data' / 'dubai-2026.csv').write_text(table(snapshot['withdrawals']['steps'], ['date', 'days_before', 'kind', 'title', 'detail', 'names', 'source']))
+    (out / 'data' / 'flights.csv').write_text(table(snapshot['flights'], ['race_id', 'airline', 'from', 'status', 'back', 'earlier', 'slips', 'in_time', 'note', 'source', 'checked']))
+    print(f"Built {len(races)} races, {len(alerts)} evidence items; {sum(s['state'] == 'Error' for s in status)} feed errors.")
     return snapshot
 
 

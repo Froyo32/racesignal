@@ -95,10 +95,8 @@ def build():
                     (i['edition_id'], i['metric'], i['value'], i.get('unit'), i.get('publisher'), i.get('published'), i['source'], i['tier'], i.get('note')))
     for eid, w in wx.items():
         con.execute('INSERT INTO weather VALUES (?,?,?,?,?,?,?,?,?,?,?)', (eid, w['date'], w['temp_max'], w['temp_min'], w['rain_mm'], w['rain_prior_7d_mm'], w['gust_kmh'], w['weather_code'], w['source'], w['method'], w['collected']))
-    for p in json.loads((ROOT / 'data' / 'predictions.json').read_text()):
-        con.execute('INSERT INTO assessments (race_id,logged,kind,text,outcome,source) VALUES (?,?,?,?,?,?)', (p['race_id'], p['logged'], 'call', p['call'], None, None))
-        for c in p['claims']:
-            con.execute('INSERT INTO assessments (race_id,logged,kind,text,outcome,source) VALUES (?,?,?,?,?,?)', (p['race_id'], p['logged'], 'claim', c['text'], None if c['outcome'] is None else int(c['outcome']), c.get('source')))
+    for f in json.loads((ROOT / 'data' / 'forecasts.json').read_text()):
+        con.execute('INSERT INTO assessments (race_id,logged,kind,text,outcome,source) VALUES (?,?,?,?,?,?)', (f['race_id'], f['logged'], 'forecast', f"{f['question']} {f['history'][-1]['p']}%", None if f['outcome'] is None else int(f['outcome']), f.get('resolution_source')))
     for c in json.loads((ROOT / 'data' / 'changelog.json').read_text()):
         con.execute('INSERT INTO assessments (race_id,logged,kind,text,outcome,source) VALUES (?,?,?,?,?,?)', (c.get('race_id') or 'all', c['date'], 'change', c['summary'], None, c.get('source')))
     for g in gaps(eds, wx, bc, au, fb, ind):

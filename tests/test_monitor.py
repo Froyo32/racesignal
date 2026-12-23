@@ -5,74 +5,11 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 import monitor as m
 
 
-class TestOverlap(unittest.TestCase):
-    def test_overlap_timezone(self):
-        self.assertEqual(m.overlap('2026-12-13T15:00:00+08:00', '2026-12-13T17:00:00+08:00', '2026-12-13T08:30:00+00:00', '2026-12-13T10:00:00+00:00'), 30)
-
-    def test_no_overlap(self):
-        self.assertEqual(m.overlap('2026-12-13T07:00:00+00:00', '2026-12-13T09:00:00+00:00', '2026-12-13T09:00:00+00:00', '2026-12-13T11:00:00+00:00'), 0)
-
-    def test_missing_zone_rejected(self):
-        with self.assertRaises(ValueError): m.overlap('2026-12-13T07:00', '2026-12-13T09:00', '2026-12-13T08:00', '2026-12-13T10:00')
-
-
-class TestClashes(unittest.TestCase):
-    def setUp(self):
-        self.c = m.clashes(m.read('races.json'), m.read('fixtures.json'))
-
-    def find(self, race, fixture):
-        return next(x for x in self.c if x['race_id'] == race and x['fixture_id'] == fixture)
-
-    def test_hanshin_overlaps_hkir_in_japan(self):
-        x = self.find('hkir', 'hanshin-jf'); self.assertEqual(x['status'], 'Overlap'); self.assertEqual(x['markets'], ['Japan']); self.assertTrue(x['estimated'])
-
-    def test_six_nations_close_to_saudi_cup(self):
-        x = self.find('saudi', '6n-fra-wal'); self.assertEqual(x['status'], 'Overlap'); self.assertEqual(x['overlap_minutes'], 80)
-
-    def test_nfl_is_adjacent_not_clash(self):
-        self.assertEqual(self.find('pegasus', 'nfl-conf')['status'], 'Adjacent day')
-
-    def test_ucl_does_not_overlap_cheltenham(self):
-        x = self.find('cheltenham', 'ucl-r16'); self.assertEqual(x['overlap_minutes'], 0); self.assertEqual(x['minutes_apart'], 25)
-
-    def test_masters_overlaps_national_in_us(self):
-        x = self.find('national', 'masters-r3'); self.assertEqual(x['status'], 'Overlap'); self.assertIn('US', x['markets'])
-
-    def test_cultural_dates(self):
-        self.assertEqual(self.find('saudi', 'cny')['status'], 'Cultural date')
-        self.assertEqual(self.find('saudi', 'ramadan')['status'], 'Cultural date nearby')
-
-    def test_unrelated_market_ignored(self):
-        self.assertFalse(any(x['race_id'] == 'pegasus' and x['fixture_id'] == 'hanshin-jf' for x in self.c))
-
-
-class TestScoring(unittest.TestCase):
-    def f(self, l, i, t='risk'): return dict(type=t, likelihood=l, impact=i, title='x')
-
-    def test_bounds(self):
-        self.assertEqual(m.combine([]), 0)
-        self.assertLessEqual(m.combine([self.f(5, 5)] * 20), 100)
-
-    def test_more_risk_scores_higher(self):
-        self.assertGreater(m.combine([self.f(4, 5), self.f(2, 2)]), m.combine([self.f(4, 5)]))
-
-    def test_invalid_rating(self):
-        with self.assertRaises(ValueError): m.combine([self.f(6, 1)])
-
-    def test_bands(self):
-        self.assertEqual([m.band(x) for x in (10, 35, 55, 80)], ['Low', 'Moderate', 'High', 'Severe'])
-
-    def test_saudi_is_highest_risk(self):
-        a = m.read('analysis.json')['races']; s = {k: m.assess(v)['risk'] for k, v in a.items()}
-        self.assertEqual(max(s, key=s.get), 'saudi')
-
-    def test_evidence_ids_exist(self):
-        ids = {x['id'] for x in m.read('seed.json')}
-        for race in m.read('analysis.json')['races'].values():
-            for f in race['factors']:
-                for e in f['evidence']: self.assertIn(e, ids)
-        for t in m.read('themes.json'):
-            for e in t['evidence']: self.assertIn(e, ids)
+class TestDataShape(unittest.TestCase):
+    def test_analysis_is_short_and_plain(self):
+        for rid, a in m.read('analysis.json')['races'].items():
+            self.assertEqual(set(a), {'verdict', 'summary', 'triggers', 'reviewed'}, rid)
+            self.assertLessEqual(len(a['verdict'].split()), 32, rid); self.assertLessEqual(len(a['summary'].split()), 130, rid); self.assertLessEqual(len(a['triggers']), 4, rid)
 
     def test_changelog_shape(self):
         ids = {r['id'] for r in m.read('races.json')}
@@ -94,17 +31,6 @@ class TestNewFeatures(unittest.TestCase):
         self.assertEqual(m.tier_of({'source': 'https://www.bbc.co.uk/sport/x'}), 3)
         self.assertEqual(m.tier_of({'source': 'https://unknown-blog.example/x'}), 4)
         self.assertEqual(m.tier_of({'source': 'https://news.google.com/rss/x', 'source_domain': 'www.sportinglife.com'}), 2)
-
-    def test_story_grouping_best_source_first(self):
-        d = '2026-12-02'
-        items = [dict(id='a', race_id='hkir', title='Ka Ying Rising pleases trainer Hayes with impressive gallop', date=d, tier=4),
-                 dict(id='b', race_id='hkir', title='Ka Ying Rising pleases Hayes with impressive gallop', date=d, tier=2),
-                 dict(id='c', race_id='hkir', title='Benvenuto Cellini arrives in Hong Kong', date=d, tier=1),
-                 dict(id='d', race_id='saudi', title='Ka Ying Rising pleases trainer Hayes with impressive gallop', date=d, tier=3)]
-        st = m.group_stories(items, today=m.day(d))
-        grouped = next(s for s in st if 'a' in s['members'])
-        self.assertEqual(grouped['lead'], 'b'); self.assertEqual(sorted(grouped['members']), ['a', 'b'])
-        self.assertEqual(len(st), 3)
 
     def test_page_links(self):
         html = '<a href="/english/2026/12/02/story">Overseas contenders arrive for the big day</a><a href="/x">Home</a>'
@@ -130,14 +56,6 @@ class TestNewFeatures(unittest.TestCase):
         w = next(r for r in races if r['id'] == 'hkir')['window']
         self.assertTrue(w['confirmed']); self.assertEqual(w['start'], '2026-12-13T14:30:00+08:00'); self.assertEqual(w['end'], '2026-12-13T16:55:00+08:00')
 
-    def test_predictions_shape(self):
-        ids = {r['id'] for r in m.read('races.json')}
-        for p in m.read('predictions.json'):
-            self.assertIn(p['race_id'], ids); m.day(p['logged']); self.assertTrue(p['claims'])
-            for c in p['claims']:
-                self.assertIn(c['outcome'], (None, True, False))
-                if c['outcome'] is not None: self.assertTrue(m.url_ok(c['source']), c['id'])
-
     def test_base_rates_shape(self):
         for b in m.read('base_rates.json'):
             self.assertLessEqual(b['ran'], b['editions'])
@@ -147,6 +65,8 @@ class TestNewFeatures(unittest.TestCase):
     def test_lead_story(self):
         for l in m.read('lead.json'):
             m.day(l['date']); self.assertTrue(m.url_ok(l['source'])); self.assertTrue(l['why'])
+            # From 23 December 2026 a lead must say which of the three answers it changes. Interesting is not enough.
+            if l['date'] >= '2026-12-24' or 'answer' in l: self.assertIn(l.get('answer'), ('run', 'who', 'when'), l['title'])
 
     def test_no_hba_mentions(self):
         import pathlib as pl
@@ -243,11 +163,6 @@ class TestSourcesAndOutcomes(unittest.TestCase):
         for o in m.read('outcomes.json'):
             self.assertIn(o['race_id'], ids); m.day(o['date']); self.assertIn(o['disruption'], (0, 1, 2, 3)); self.assertTrue(m.url_ok(o['source']))
 
-    def test_rating_history_shape(self):
-        h = m.read('rating_history.json')
-        for d, v in h.items():
-            m.day(d)
-            for rid, x in v.items(): self.assertTrue(0 <= x['risk'] <= 100)
 
 
 class TestForecastsAndExports(unittest.TestCase):
@@ -272,15 +187,13 @@ class TestForecastsAndExports(unittest.TestCase):
         self.assertEqual(v['items'][0]['p'], 80); self.assertAlmostEqual(v['items'][0]['brier'], 0.04); self.assertAlmostEqual(v['score']['base_brier'], 0.25)
         self.assertEqual(v['items'][0]['change_7d'], 10)
 
-    def test_fields_and_notes(self):
+    def test_fields(self):
         ids = {r['id'] for r in m.read('races.json')}
         for e in m.read('fields.json'):
             self.assertIn(e['race_id'], ids); self.assertIsInstance(e['edition'], int)
             for s in e['stages']:
                 if s.get('date'): m.day(s['date'])
                 self.assertTrue(m.url_ok(s['source'])); self.assertIsInstance(s.get('by_country', {}), dict)
-        for n in m.read('notes.json'):
-            m.day(n['date']); self.assertTrue(n['text'] and n['author'])
 
     def test_value_map_and_exports(self):
         races = m.read('races.json'); import importlib.util
@@ -289,14 +202,8 @@ class TestForecastsAndExports(unittest.TestCase):
         vm = m.value_map(races, m.read('fields.json'), hist, m.read('fixtures.json'))
         uk = next(x for x in vm['national'] if x['market'] == 'UK'); self.assertEqual(uk['slot'], 'Prime'); self.assertTrue(uk['audience'])
         cal = m.ics(races, m.read('key_dates.json')); self.assertTrue(cal.startswith('BEGIN:VCALENDAR')); self.assertEqual(cal.count('BEGIN:VEVENT'), cal.count('END:VEVENT'))
-        snap = dict(generated_at='2026-12-04T10:00:00Z', analysis=dict(races=dict(hkir=dict(verdict='v', scores=dict(risk=20, opportunity=60)))), forecasts=dict(items=[dict(id='a', p=60)]), lead=[], changelog=[])
-        c = m.compact(snap); self.assertEqual(c['races']['hkir']['risk'], 20); self.assertEqual(c['forecasts'], {'a': 60})
-
-    def test_source_record(self):
-        seed = [dict(publisher='A', check=dict(result='confirmed')), dict(publisher='A', check=dict(result='contradicted')), dict(publisher='B')]
-        r = m.source_record(seed, [dict(audit='reverted: weak', publisher='B')])
-        a = next(x for x in r if x['publisher'] == 'A'); self.assertEqual((a['confirmed'], a['contradicted'], a['resolved']), (1, 1, 2))
-        self.assertEqual(next(x for x in r if x['publisher'] == 'B')['overreach'], 1)
+        snap = dict(generated_at='2026-12-04T10:00:00Z', analysis=dict(races=dict(hkir=dict(verdict='v'))), forecasts=dict(items=[dict(id='a', p=60)]), lead=[], changelog=[])
+        c = m.compact(snap); self.assertEqual(c['races']['hkir'], {'verdict': 'v'}); self.assertEqual(c['forecasts'], {'a': 60})
 
     def test_snapshots_immutable_shape(self):
         for f in (pathlib.Path(m.ROOT) / 'data' / 'snapshots').glob('*.json'):
@@ -469,6 +376,52 @@ class Collectors(unittest.TestCase):
         a = c.parse_jp(x, 'サウジアラビア', 'リヤド州'); self.assertEqual((a['level'], a['own_level'], a['updated']), (4, 3, '2026-10-22'))
         self.assertEqual(c.area_level(t, 'カシーム州'), 2)
         with self.assertRaises(ValueError): c.parse_jp(x, 'アラブ首長国連邦')
+
+
+class Precedents(unittest.TestCase):
+    def test_events_file(self):
+        ev = m.read('events.json'); seen = set(); today = dt.date.today().isoformat()
+        for e in ev['events'] + ev['gulf']:
+            self.assertNotIn(e['id'], seen); seen.add(e['id']); self.assertIn(e['status'], ('ran', 'called off', 'due'), e['id'])
+            self.assertTrue(m.url_ok(e['source']) and e['publisher'] and e['note'], e['id'])
+            if len(e['start']) == 10: m.day(e['start'])
+            if e['status'] == 'called off': self.assertLessEqual(e['decided'], e['start'] if len(e['start']) == 10 else e['decided'], e['id'])
+            if e['status'] == 'ran': self.assertLessEqual(e['start'], today, e['id'])
+        for e in ev['events']:
+            self.assertIn(e['group'], ev['groups'])
+            if e.get('rerun_of'): self.assertIn(e['rerun_of'], seen)
+
+    def test_events_are_counted_once_and_notice_is_measured(self):
+        ev = dict(trigger=dict(date='2026-10-10'), groups=dict(show={}, tour={}), gulf=[], events=[
+            dict(id='a', group='show', start='2026-10-21', status='called off', decided='2026-10-14'),
+            dict(id='a2', group='show', start='2026-12-27', status='ran', rerun_of='a'),
+            dict(id='b', group='show', start='2026-10-31', status='ran'),
+            dict(id='c', group='tour', start='2027-01-01', status='called off', decided='2026-10-25'),
+            dict(id='d', group='tour', start='2026-11', status='called off', decided='2026-10-18')])
+        v = m.events_view(ev)
+        self.assertEqual((v['tally']['show']['total'], v['tally']['show']['ran'], v['tally']['show']['later_ran']), (2, 1, 1))
+        self.assertEqual([e['notice'] for e in v['events']], [7, None, None, 68, None])
+        self.assertEqual((v['least_notice'], v['least_notice_first_week']), (68, 7))
+
+    def test_withdrawals_clock(self):
+        v = m.withdrawals_view(m.read('withdrawals.json'))
+        self.assertEqual((v['quarantine_days'], v['warning_days']), (17, 23)); days = [x['days_before'] for x in v['steps']]
+        self.assertEqual(days, sorted(days, reverse=True)); self.assertEqual(days[-1], 0)
+        self.assertTrue(all(m.url_ok(x['source']) for x in v['steps']))
+
+    def test_flights(self):
+        races = m.read('races.json'); fl = m.read('flights.json'); ids = {r['id'] for r in races}
+        for f in fl:
+            self.assertIn(f['race_id'], ids); self.assertIn(f['status'], ('flying', 'suspended', 'new')); self.assertTrue(m.url_ok(f['source'])); m.day(f['checked'])
+            for d in f['earlier'] + ([f['back']] if f['back'] else []): m.day(d)
+            if f['back']: self.assertTrue(all(d < f['back'] for d in f['earlier']), f['airline'])
+        v = m.flights_view([dict(race_id='saudi', status='suspended', back='2027-01-11', earlier=['2026-11-03']), dict(race_id='saudi', status='suspended', back=None, earlier=[]), dict(race_id='saudi', status='flying', back=None, earlier=[])], races)
+        self.assertEqual([(x['in_time'], x['slips']) for x in v], [(True, 1), (False, 0), (None, 0)])
+
+    def test_the_page_carries_no_automated_headlines(self):
+        snap = m.run(offline=True, write=False); page = m.page_data(snap)
+        self.assertTrue(page['evidence']); self.assertFalse([e for e in page['evidence'] if 'news.google.com' in (e['source'] or '')])
+        self.assertNotIn('alerts', page); self.assertEqual(len(page['lead']), 1)
 
 
 if __name__ == '__main__': unittest.main()

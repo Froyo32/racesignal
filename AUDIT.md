@@ -22,16 +22,18 @@ If you cannot open a page directly, use the source fetcher rather than relying o
 
 Check every changed or added item in the diff:
 
-1. **Sources.** Open every new or changed `source` URL. Confirm the page exists, says what the `fact`, `summary` or `note` claims, and carries the stated date. Text must be paraphrased, not copied.
-2. **Ratings.** For each changed `likelihood` or `impact`, ask whether the new evidence justifies the move. More than one step at once needs decisive evidence (an official cancellation, a change in government travel advice). Moves driven by a single general-media or unrated source are overreactions unless an official or racing-press source confirms them.
-3. **Change log.** Each material change must have a change log entry with an accurate summary, and rating changes must carry the correct `risk_before` and `risk_after`. Recompute them with `python3 -c "import monitor as m; print({k: m.assess(v)['risk'] for k, v in m.read('analysis.json')['races'].items()})"` on both versions.
-4. **Lead story.** It must be recent, verified, matched to a `seed.json` item, and genuinely the most important story of the day. If a clearly more important verified story exists in the evidence, say so in the audit.
-5. **Forecasts.** For every changed forecast: the base plus drivers must equal the new probability; each new driver must be backed by evidence you can confirm; the move must be at most 10 points unless the evidence is decisive and official; earlier `history` entries, `question`, `criteria`, `logged` and `base` must be unchanged. Resolutions need an official or racing-press source that shows the outcome. Revert unexplained or oversized moves. Also confirm nothing in `data/snapshots/` or `data/notes.json` was changed.
-5a. **Track record.** `call`, `claims[].text` and `logged` must not change after the logged date. Any resolved claim needs a source that confirms the outcome.
-6. **Outcomes.** A new entry in `data/outcomes.json` must match the official result or report, and the disruption level must follow the scale in `RESEARCH.md`. Do not let the outcome be shaded to flatter the site's earlier rating.
-7. **Base rates, racecards and market prices.** Spot-check at least one figure against its source. For every new market quote, open the source and confirm the horse, the price and the date the prices were correct. Reject quotes with no clear date or taken from a bookmaker's own betting page.
-8. **History archive.** For every new or changed record in `data/history/`, open the source and confirm the value, the metric definition (peak, average, share), the platform and the date. Reject estimates, ranges and figures the reviewer derived. Check that revisions keep the original record. `python3 scripts/build_db.py` must succeed.
-9. **Writing.** No relative time phrases ("this week", "in nine days"), no mention of HBA Media outside source citations in `data/history/`, no invented figures.
+1. **Sources.** Open every new or changed `source`. Confirm the page exists, says what the `fact`, `note` or `summary` claims, and carries the stated date. Text must be paraphrased, not copied.
+2. **Precedents** (`data/events.json`). This is the site's main evidence, so be strict. Confirm the event, its original date, what happened and the day the decision became public. Check that `group` follows from what the event is, not from how it turned out, and reject any change of group after the result is known. Ask whether an event that went ahead has been left out: a list that collects only cancellations is misleading. `rerun_of` entries must not be counted twice.
+3. **Horses.** For every changed status, open the source in the new `history` entry and confirm it supports that status for that meeting. `plans` must match the latest `history` entry. "Doubtful" needs a named obstacle, not a hunch.
+4. **Flights.** Confirm new dates on the airline's page or a dated round-up. `back` is the first day of flying, so "suspended until 26 March" is 27 March. A replaced date must move to `earlier`, not vanish.
+5. **Forecasts.** Base plus drivers must equal the new probability. Each new driver needs evidence you can confirm. A new `base` must be a count, and must say what was counted. The move must be at most 10 points unless the evidence is decisive and official. Earlier `history`, `question`, `criteria`, `logged` and `base` must be unchanged. Resolutions need an official or racing-press source. If a forecast's resolve-by date has passed and it's still open, resolve it or say why not.
+6. **Dates.** For every new `"decision": true` date, confirm it on the organiser's or authority's own page where one exists, and check that the note says why it matters.
+7. **Lead story.** It must change one of the three answers named in `answer`, and match a `seed.json` item. If it's only interesting, remove it. No lead is fine.
+8. **Outcomes and results** must match the official report, and must not be shaded to flatter an earlier forecast.
+9. **Prices, fields and archive.** Spot-check at least one figure against its source. Reject prices with no clear date or taken from a bookmaker's own page, and any archive figure that is an estimate, a range or the reviewer's own sum. Revisions keep the original record. `python3 scripts/build_db.py` must succeed.
+10. **Writing.** Could a reader get this line from a quick search? If so, cut it. No relative time phrases, no jargon, no mention of HBA Media outside source citations in `data/history/`, no invented figures.
+
+Also confirm that nothing in `data/snapshots/`, the template, the code or the tests was changed.
 
 ## Decide
 
@@ -60,7 +62,3 @@ git push origin --delete review/YYYY-MM-DD
 ```
 
 Never push failing tests to `main`. Do not change `template.html`, `monitor.py`, the workflow, the tests, `RESEARCH.md` or this file.
-
-## Horse statuses and decision dates
-
-For every changed status in `data/horses.json`, open the source in the new `history` entry and confirm it supports that status for that meeting. `plans` must match the latest `history` entry for each meeting. "Doubtful" needs a named obstacle, not a hunch. For every new `"decision": true` date, confirm the date on the organiser's or authority's own page where one exists.

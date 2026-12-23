@@ -1,171 +1,100 @@
 [
-  {
-    "date": "2026-12-10",
-    "title": "Hong Kong International Races barrier draw",
-    "race_id": "hkir",
-    "note": "Barriers allocated for all four Group 1s. Ka Ying Rising drew 6 in the Sprint.",
-    "source": "https://www.scmp.com/sport/racing/article/3377560/david-hayes-delighted-barrier-six-ka-ying-rising-draws-revealed-hkir"
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Hong Kong Vase, first HKIR Group 1",
-    "race_id": "hkir",
-    "note": "Vase 14:10, Sprint 14:50, Mile 16:00, Cup 16:50 local time.",
-    "source": "https://www.thestandard.com.hk/hong-kong-racing/article/350968/Hong-Kong-racing-tips-and-early-analysis-Sha-Tin-Sunday-December-13"
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Festive Friday at Meydan",
-    "race_id": "dubai",
-    "note": "First Dubai Racing Carnival feature day. Al Zanati won the Entisar by 11 3/4 lengths; Hypnus beat Imperial Emperor in the Al Maktoum Mile.",
-    "source": "https://www.thoroughbreddailynews.com/al-zanati-loughnane-in-dubai-world-cup-contention-after-explosive-victory/"
-  },
-  {
-    "date": "2026-12-18",
-    "end": "2026-12-19",
-    "title": "Kings' Weekend in Riyadh",
-    "race_id": "saudi",
-    "note": "Completed. Oisin Murphy and Jose Ortiz rode winners on the second day, and unbeaten Al Haram won the King Saud Cup.",
-    "source": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5354685-%D8%A7%D9%84%D8%B3%D8%A7%D8%B7%D9%8A-%D9%88%D8%A5%D9%83%D8%B3%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D8%B3%D8%AA%D8%A7%D8%B1-%D8%A3%D9%88%D9%81-%D9%88%D9%86%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85-%D9%8A%D8%AA%D9%82%D8%A7%D8%B3%D9%85%D9%88%D9%86-%D9%83%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83"
-  },
-  {
-    "date": "2026-12-26",
-    "title": "Boxing Day racing at Aintree",
-    "race_id": "national",
-    "note": "Aintree's winter fixture ahead of the Grand National Festival.",
-    "source": "https://thejockeyclub.co.uk/aintree"
-  },
-  {
-    "date": "2026-12-26",
-    "title": "Harlan's Holiday Stakes at Gulfstream",
-    "race_id": "pegasus",
-    "note": "Local prep five weeks before the Pegasus. Fourteen nominations, including Grade 1 winners Forged Steel, Leading Change and Napoleon Solo.",
-    "source": "https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123",
-    "decision": true
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Savills Chase at Leopardstown",
-    "race_id": "cheltenham",
-    "note": "Final Demand and Fact To File are expected to run, with Gold Cup winner Gaelic Warrior also heading there.",
-    "source": "https://www.cityam.com/kitzbuhel-king-george-bid-depends-on-heavens-above/",
-    "decision": true
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Forever Young's planned final start",
-    "race_id": "saudi",
-    "note": "Tokyo Daishoten at Oi. The two-time Saudi Cup winner retires afterwards rather than defend in Riyadh.",
-    "source": "https://www.americasbestracing.net/node/73290"
-  },
-  {
-    "date": "2027-01-01",
-    "title": "New Year's Day at Cheltenham",
-    "race_id": "cheltenham",
-    "note": "Will be run on the Old course instead of the New because of dry ground.",
-    "source": "https://www.racingpost.com/news/jump-racing/cheltenhams-new-years-day-card-to-take-place-on-the-old-course-after-challenging-autumn-aD4kI9T9Ixk5/"
-  },
-  {
-    "date": "2027-01-01",
-    "title": "Dubai Racing Carnival resumes at Meydan",
-    "race_id": "dubai",
-    "note": "Next Carnival card, with the Group 2 Zabeel Mile and Group 3 Dubawi Stakes.",
-    "source": "https://www.sahracing.com/index/contents/news/36195"
-  },
-  {
-    "date": "2027-01-05",
-    "title": "JRA decides on Saudi Cup betting",
-    "race_id": "saudi",
-    "note": "No bets will be sold in Japan if its foreign ministry still has a Level 2 or higher warning in force. Riyadh is at Level 3.",
-    "source": "https://www.jra.go.jp/news/202612/122003.html",
-    "decision": true
-  },
-  {
-    "date": "2027-01-08",
-    "title": "Custodian of the Two Holy Mosques Cup",
-    "race_id": "saudi",
-    "note": "Key Riyadh trial four weeks before the Saudi Cup. Watch for overseas runners.",
-    "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/"
-  },
-  {
-    "date": "2027-01-16",
-    "title": "Classic Chase at Warwick",
-    "race_id": "national",
-    "note": "Second of three trials in William Hill's £500,000 Grand National bonus.",
-    "source": "https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/"
-  },
-  {
-    "date": "2027-01-22",
-    "title": "Fashion Friday at Meydan",
-    "race_id": "dubai",
-    "note": "Second Carnival feature day.",
-    "source": "https://www.khaleejtimes.com/entertainment/dubai-racing-carnival-2026-meydan-racecourse-new-restaurants"
-  },
-  {
-    "date": "2027-01-24",
-    "title": "Soldier In Milan's planned return",
-    "race_id": "national",
-    "note": "The Grand National second favourite goes to Thurles or Windsor. He needs the run to qualify.",
-    "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485",
-    "decision": true
-  },
-  {
-    "date": "2027-01-30",
-    "title": "Festival Trials day at Cheltenham",
-    "race_id": "cheltenham",
-    "note": "Last Cheltenham meeting before the Festival, and the target for a return to the New course.",
-    "source": "https://www.racingpost.com/news/jump-racing/cheltenhams-new-years-day-meeting-faces-course-switch-and-even-festival-changes-open-for-discussion-aqiN56m61KKZ/",
-    "decision": true
-  },
-  {
-    "date": "2027-02-20",
-    "title": "Grand National Trial at Haydock",
-    "race_id": "national",
-    "note": "Last of three trials in William Hill's £500,000 Grand National bonus.",
-    "source": "https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/",
-    "decision": true
-  },
-  {
-    "date": "2027-02-26",
-    "title": "JRA decides on Dubai World Cup betting",
-    "race_id": "dubai",
-    "note": "No bets will be sold in Japan if its foreign ministry still has a Level 2 or higher warning in force. The UAE is at Level 2.",
-    "source": "https://www.jra.go.jp/news/202612/122003.html",
-    "decision": true
-  },
-  {
-    "date": "2027-02-27",
-    "title": "Emirates Super Saturday",
-    "race_id": "dubai",
-    "note": "Main Dubai World Cup trials day. Shows which international horses have committed to Meydan.",
-    "source": "https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-and-31st-edition-of-dubai-world-cup"
-  },
-  {
-    "date": "2027-03-12",
-    "title": "King Abdulaziz Cup and last Carnival meeting",
-    "race_id": "dubai",
-    "note": "Riyadh stages the King Abdulaziz Cup; Meydan closes its Carnival the same day.",
-    "source": "https://tradearabia.com/News/466575/Riyadh-Racing-Season-to-offer-$63m-prize-money-starts-on-October-16"
-  },
-  {
-    "date": "2027-03-14",
-    "title": "US clocks go forward",
-    "race_id": null,
-    "note": "From here the Dubai World Cup feature lands around midday on the US East Coast.",
-    "source": "https://www.timeanddate.com/time/change/usa"
-  },
-  {
-    "date": "2027-03-28",
-    "title": "UK clocks go forward",
-    "race_id": null,
-    "note": "The day after the Dubai World Cup. Grand National is on BST.",
-    "source": "https://www.gov.uk/when-do-the-clocks-change"
-  },
-  {
-    "date": "2027-04-17",
-    "title": "Riyadh racing season ends",
-    "race_id": "saudi",
-    "note": "Final day of the 50-meeting 2026/27 season.",
-    "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/"
-  }
+ {
+  "date": "2026-12-26",
+  "title": "Harlan's Holiday Stakes at Gulfstream",
+  "race_id": "pegasus",
+  "note": "Napoleon Solo and Leading Change are both nominated. How they run could settle whether they stay for the Pegasus or go abroad.",
+  "source": "https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123",
+  "decision": true
+ },
+ {
+  "date": "2026-12-27",
+  "end": "2026-12-30",
+  "title": "Six Kings Slam tennis in Riyadh",
+  "race_id": "saudi",
+  "note": "The next test of whether Riyadh can still bring in overseas stars. It was put back from October after the airport strike.",
+  "source": "https://arenahub.sa/en/tournaments/six-kings-slam-2026",
+  "decision": true,
+  "test": true
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Savills Chase at Leopardstown",
+  "race_id": "cheltenham",
+  "note": "The nearest thing to a Gold Cup trial. Gaelic Warrior, Final Demand and Fact To File are all expected to run.",
+  "source": "https://www.cityam.com/kitzbuhel-king-george-bid-depends-on-heavens-above/",
+  "decision": true
+ },
+ {
+  "date": "2027-01-05",
+  "title": "Japan decides on Saudi Cup betting",
+  "race_id": "saudi",
+  "note": "If Tokyo still has Riyadh at Level 2 or above, no bets are sold in Japan and its stables are urged to stay at home. Riyadh is at Level 3.",
+  "source": "https://www.jra.go.jp/news/202612/122003.html",
+  "decision": true
+ },
+ {
+  "date": "2027-01-08",
+  "title": "Custodian of the Two Holy Mosques Cup",
+  "race_id": "saudi",
+  "note": "The main Riyadh trial, four weeks out. Any overseas runner here is a strong sign for February.",
+  "source": "https://jcsa.sa/en/venues/our-racecourses-riyadh/",
+  "decision": true
+ },
+ {
+  "date": "2027-01-16",
+  "title": "Classic Chase at Warwick",
+  "race_id": "national",
+  "note": "Second of three trials in William Hill's £500,000 Grand National bonus.",
+  "source": "https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/"
+ },
+ {
+  "date": "2027-01-24",
+  "title": "Soldier In Milan's planned return",
+  "race_id": "national",
+  "note": "The second favourite goes to Thurles or Windsor. He needs one more run over fences to qualify for the National.",
+  "source": "https://www.expressandstar.com/uk-sports/emmet-mullins-outlines-plans-for-january-return-with-soldier-in-milan-9510485",
+  "decision": true
+ },
+ {
+  "date": "2027-01-30",
+  "title": "Festival Trials day at Cheltenham",
+  "race_id": "cheltenham",
+  "note": "The last meeting at Cheltenham before the Festival, and the target for racing on the New course again.",
+  "source": "https://www.racingpost.com/news/jump-racing/cheltenhams-new-years-day-meeting-faces-course-switch-and-even-festival-changes-open-for-discussion-aqiN56m61KKZ/",
+  "decision": true
+ },
+ {
+  "date": "2027-02-15",
+  "end": "2027-02-21",
+  "title": "UAE Tour cycling",
+  "race_id": "dubai",
+  "note": "The next big visiting field due in the UAE. If it goes ahead, the World Cup should too.",
+  "source": "https://www.domestiquecycling.com/en/news/alula-tour-cancellation-raises-questions-over-2027-races-in-the-gulf/",
+  "decision": true,
+  "test": true
+ },
+ {
+  "date": "2027-02-20",
+  "title": "Grand National Trial at Haydock",
+  "race_id": "national",
+  "note": "Last of three trials in William Hill's £500,000 Grand National bonus.",
+  "source": "https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/"
+ },
+ {
+  "date": "2027-02-26",
+  "title": "Japan decides on Dubai World Cup betting",
+  "race_id": "dubai",
+  "note": "If Tokyo still has the UAE at Level 2 or above, no bets are sold in Japan and its stables are urged to stay at home. The UAE is at Level 2.",
+  "source": "https://www.jra.go.jp/news/202612/122003.html",
+  "decision": true
+ },
+ {
+  "date": "2027-02-27",
+  "title": "Emirates Super Saturday",
+  "race_id": "dubai",
+  "note": "Trials day for the World Cup, and the first look at which visiting horses are already in Dubai.",
+  "source": "https://www.gulftoday.ae/sport/2026/06/09/drc-announces-dates-for-carnival-and-31st-edition-of-dubai-world-cup",
+  "decision": true
+ }
 ]
