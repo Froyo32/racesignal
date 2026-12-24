@@ -997,48 +997,55 @@
   "race_id": "saudi",
   "summary": "Added the coalition's interception of four drones aimed at the Riyadh region on 23 December and a missile aimed at the east on 24 December, with no injuries. Answers unchanged; the 75% forecast stands.",
   "kind": "evidence",
-  "source": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia"
+  "source": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
+  "audit": "amended: seed implication said attacks on the host city came on three days in a row; the 24 December missile was aimed at the east, so it now says drones were aimed at Riyadh on 22 and 23 December. Unverified Al Arabiya cross-check removed"
  },
  {
   "date": "2026-12-24",
   "race_id": "saudi",
-  "summary": "Six Kings Slam line-up updated: Fritz and De Minaur withdrew on 22 December and were replaced by Ruud and Musetti, with the 27 December start unchanged. The 87% test forecast stands.",
+  "summary": "Six Kings Slam line-up updated: Fritz and De Minaur's withdrawals were reported on 22 December, and Ruud and Musetti replace them; the 27 December start is unchanged. The 87% test forecast stands.",
   "kind": "evidence",
-  "source": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html"
+  "source": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
+  "audit": "amended: summary and event note now say the withdrawals were reported on 22 December (the page does not date the withdrawals); '27, 28 and 30 December at the ANB Arena' and the Tennis365 cross-check are not on the cited page and were removed from the seed item"
  },
  {
   "date": "2026-12-24",
   "race_id": "pegasus",
   "summary": "Added Goodwood winner Forged Steel as aiming at the Pegasus after his Harlan's Holiday prep; rewrote the 26 December date because Napoleon Solo and Leading Change aren't in the organiser's preview.",
   "kind": "field",
-  "source": "https://www.pegasusworldcup.com/news/joseph-eying-double-up-with-forged-steel-in-g3-harlan-s-holiday"
+  "source": "https://www.pegasusworldcup.com/news/joseph-eying-double-up-with-forged-steel-in-g3-harlan-s-holiday",
+  "audit": "amended: absence from a preview doesn't prove a horse isn't running; key date and seed wording softened to 'don't appear to be running' and 'may not settle'"
  },
  {
   "date": "2026-12-24",
   "race_id": "dubai",
   "summary": "Added the Dubai Desert Classic golf (21 to 24 January) to the Gulf precedents and key dates as the next test of a visiting field in the UAE.",
   "kind": "dates",
-  "source": "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910"
+  "source": "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910",
+  "audit": "amended: relative phrase 'two months before the World Cup' replaced with the 27 March race date"
  },
  {
   "date": "2026-12-24",
   "race_id": "dubai",
   "summary": "Marked three re-dated headlines as old stories: the drones near Dubai airport (11 March), the Fujairah oil zone fire (4 May) and a war 'day 13' live blog (12 March).",
   "kind": "review",
-  "source": "https://www.thenationalnews.com/news/uae/2026/03/11/four-injured-after-iranian-drone-strike-near-dubai-airport/"
+  "source": "https://www.thenationalnews.com/news/uae/2026/03/11/four-injured-after-iranian-drone-strike-near-dubai-airport/",
+  "audit": "approved"
  },
  {
   "date": "2026-12-24",
   "race_id": null,
   "summary": "Australia's travel advice pages for Saudi Arabia and the UAE timed out for both the reviewer and the source fetcher, so advice_manual.json is unchanged from 22 December. Cheltenham and Grand National checked with no material change.",
   "kind": "review",
-  "source": "https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia"
+  "source": "https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia",
+  "audit": "approved"
  },
  {
   "date": "2026-12-24",
   "race_id": "pegasus",
   "summary": "History archive: confirmed the 2021 race date (23 January) from the Associated Press race report.",
   "kind": "evidence",
-  "source": "https://www.news4jax.com/sports/2021/01/23/knicks-go-gets-to-the-lead-and-stays-there-to-win-pegasus/"
+  "source": "https://www.news4jax.com/sports/2021/01/23/knicks-go-gets-to-the-lead-and-stays-there-to-win-pegasus/",
+  "audit": "approved"
  }
 ]
