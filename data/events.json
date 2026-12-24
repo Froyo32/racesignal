@@ -215,10 +215,11 @@
    "start": "2026-12-27",
    "end": "2026-12-30",
    "status": "due",
-   "note": "The rescheduled dates. Alcaraz, Djokovic, Zverev, Fritz, De Minaur and Medvedev are listed.",
+   "note": "The rescheduled dates. Fritz and De Minaur's withdrawals and their replacements were reported on 22 December; Alcaraz, Djokovic, Medvedev, Zverev, Ruud and Musetti are listed.",
    "source": "https://arenahub.sa/en/tournaments/six-kings-slam-2026",
    "publisher": "ArenaHub",
-   "rerun_of": "sixkings"
+   "rerun_of": "sixkings",
+   "source2": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html"
   }
  ],
  "gulf": [
@@ -325,6 +326,17 @@
    "note": "Ran on its original date.",
    "source": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
    "publisher": "Wikipedia"
+  },
+  {
+   "id": "desertclassic",
+   "name": "Dubai Desert Classic",
+   "kind": "Golf",
+   "city": "Dubai",
+   "start": "2027-01-21",
+   "status": "due",
+   "note": "A full visiting golf field, with McIlroy, Fox and Hovland due to play.",
+   "source": "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910",
+   "publisher": "Gulf News"
   }
  ]
 }
