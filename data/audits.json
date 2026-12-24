@@ -509,5 +509,29 @@
    "Not part of this review: two 22 December change log entries on main (JRA notice for Saudi and Dubai) still carry audit null; they were added on main after the 22 December check and have not been independently checked",
    "Lead story choice accepted: the Saudi intercepts caused no reported damage and no rating moves, so no clearly more important verified story was in the evidence"
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "branch": "review/2026-12-24",
+  "verdict": "approved with changes",
+  "checked": 11,
+  "fetched_by_audit": [
+   "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
+   "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
+   "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910",
+   "https://www.thenationalnews.com/news/uae/2026/03/11/four-injured-after-iranian-drone-strike-near-dubai-airport/",
+   "https://cyprus-mail.com/2026/05/04/fujairah-oil-zone-hit-by-fire-after-drone-attack-as-uae-says-it-intercepted-iran-missiles",
+   "https://gulfnews.com/uae/us-israel-war-on-iran-day-13-iran-hits-gulf-countries-minor-drone-incidents-in-dubai-1.500471643",
+   "https://www.news4jax.com/sports/2021/01/23/knicks-go-gets-to-the-lead-and-stays-there-to-win-pegasus/",
+   "https://www.tennis365.com/atp-tour/six-kings-slam"
+  ],
+  "issues": [
+   "Saudi Gazette intercepts (sa-intercepts-1224, 24 December): four drones toward the Riyadh region on Wednesday evening, a ballistic missile toward eastern Saudi Arabia early Thursday, Al-Malki, no injuries from debris all confirmed. The implication's 'attacks aimed at the host city on three days in a row' was wrong: the 24 December missile was aimed at the east, so only 22 and 23 December were Riyadh-aimed. Reworded. The Al Arabiya cross-check was not verified and was removed.",
+   "Tennis Majors Six Kings (22 December): Fritz's practice injury, Musetti replacing De Minaur, Ruud replacing Fritz, the six-man field and Sunday 27 December confirmed. '28 and 30 December at the ANB Arena' is not on the page and was cut from the seed item; the page reports the withdrawals on 22 December but doesn't date them, so the change log and event note now say 'reported on 22 December'. The Tennis365 cross-check was not verified and was removed (the Tennis365 page the audit could reach is from 30 November and predates the change).",
+   "Forged Steel (pegasusworldcup.com, 22 December, confirmed by the Yahoo/Gulfstream copy): Goodwood win, 6-5 favourite, Saffie Joseph Jr., eye on the Harlan's Holiday-Pegasus double and Poster at 9-2 all confirmed; 'aiming' status supported. Napoleon Solo and Leading Change are absent from both previews, but absence doesn't prove they aren't entered; 'won't settle where Napoleon Solo goes' softened to 'don't appear to be running' and 'may not settle'. BloodHorse extract had only 6 words and confirms nothing.",
+   "Dubai Desert Classic (Gulf News, 18 November): Hero Dubai Desert Classic, Emirates Golf Club, 21-24 January 2027, reigning Open champion Ryan Fox, Hovland and McIlroy confirmed. Relative phrase 'two months before the World Cup' replaced with the 27 March date in the key date and seed item. Date confirmed on a dated news report, not the organiser's own page.",
+   "Confirmed without change: resurfaced items (The National: four injured by drones near DXB, 11 March, published 12 March; Cyprus Mail: Fujairah oil zone fire, 4 May; Gulf News day 13 live blog, 12 March, though 'Epic Fury' is only the headline match term and not on that page); 2021 Pegasus date of 23 January from the AP report on news4jax; Smartraveller timeouts shown in the saved extracts.",
+   "No lead change, no forecast, outcome, price, racecard or flight changes; snapshots, template, code and tests untouched; tests and build_db pass."
+  ]
  }
 ]
