@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:05:51+00:00",
+  "generated_at": "2026-12-24T13:33:07+00:00",
   "changelog": [
     {
       "date": "2026-12-01",
@@ -993,6 +993,62 @@
       "summary": "Added a record of what happened to every other big sports event in Saudi Arabia since the October airport strike, and a forecast that tests the pattern: that the Six Kings Slam starts in Riyadh on 27 December.",
       "kind": "evidence",
       "source": "https://www.timeslive.co.za/motoring/2026-11-12-formula-e-delays-saudi-opener-amid-middle-east-conflict/"
+    },
+    {
+      "date": "2026-12-24",
+      "race_id": "saudi",
+      "summary": "Added the coalition's interception of four drones aimed at the Riyadh region on 23 December and a missile aimed at the east on 24 December, with no injuries. Answers unchanged; the 75% forecast stands.",
+      "kind": "evidence",
+      "source": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
+      "audit": "amended: seed implication said attacks on the host city came on three days in a row; the 24 December missile was aimed at the east, so it now says drones were aimed at Riyadh on 22 and 23 December. Unverified Al Arabiya cross-check removed"
+    },
+    {
+      "date": "2026-12-24",
+      "race_id": "saudi",
+      "summary": "Six Kings Slam line-up updated: Fritz and De Minaur's withdrawals were reported on 22 December, and Ruud and Musetti replace them; the 27 December start is unchanged. The 87% test forecast stands.",
+      "kind": "evidence",
+      "source": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
+      "audit": "amended: summary and event note now say the withdrawals were reported on 22 December (the page does not date the withdrawals); '27, 28 and 30 December at the ANB Arena' and the Tennis365 cross-check are not on the cited page and were removed from the seed item"
+    },
+    {
+      "date": "2026-12-24",
+      "race_id": "pegasus",
+      "summary": "Added Goodwood winner Forged Steel as aiming at the Pegasus after his Harlan's Holiday prep; rewrote the 26 December date because Napoleon Solo and Leading Change aren't in the organiser's preview.",
+      "kind": "field",
+      "source": "https://www.pegasusworldcup.com/news/joseph-eying-double-up-with-forged-steel-in-g3-harlan-s-holiday",
+      "audit": "amended: absence from a preview doesn't prove a horse isn't running; key date and seed wording softened to 'don't appear to be running' and 'may not settle'"
+    },
+    {
+      "date": "2026-12-24",
+      "race_id": "dubai",
+      "summary": "Added the Dubai Desert Classic golf (21 to 24 January) to the Gulf precedents and key dates as the next test of a visiting field in the UAE.",
+      "kind": "dates",
+      "source": "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910",
+      "audit": "amended: relative phrase 'two months before the World Cup' replaced with the 27 March race date"
+    },
+    {
+      "date": "2026-12-24",
+      "race_id": "dubai",
+      "summary": "Marked three re-dated headlines as old stories: the drones near Dubai airport (11 March), the Fujairah oil zone fire (4 May) and a war 'day 13' live blog (12 March).",
+      "kind": "review",
+      "source": "https://www.thenationalnews.com/news/uae/2026/03/11/four-injured-after-iranian-drone-strike-near-dubai-airport/",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-24",
+      "race_id": null,
+      "summary": "Australia's travel advice pages for Saudi Arabia and the UAE timed out for both the reviewer and the source fetcher, so advice_manual.json is unchanged from 22 December. Cheltenham and Grand National checked with no material change.",
+      "kind": "review",
+      "source": "https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia",
+      "audit": "approved"
+    },
+    {
+      "date": "2026-12-24",
+      "race_id": "pegasus",
+      "summary": "History archive: confirmed the 2021 race date (23 January) from the Associated Press race report.",
+      "kind": "evidence",
+      "source": "https://www.news4jax.com/sports/2021/01/23/knicks-go-gets-to-the-lead-and-stays-there-to-win-pegasus/",
+      "audit": "approved"
     }
   ],
   "watch_state": {
@@ -1007,7 +1063,7 @@
         "avoid_all_travel_to_parts",
         "avoid_all_but_essential_travel_to_parts"
       ],
-      "checked_at": "2026-12-24T13:05:44+00:00",
+      "checked_at": "2026-12-24T13:33:00+00:00",
       "ok": true
     },
     "fcdo-uae": {
@@ -1015,7 +1071,7 @@
       "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2026-12-24T13:05:45+00:00",
+      "checked_at": "2026-12-24T13:33:00+00:00",
       "ok": true
     },
     "fcdo-hk": {
@@ -1023,7 +1079,7 @@
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2026-12-24T13:05:45+00:00",
+      "checked_at": "2026-12-24T13:33:01+00:00",
       "ok": true
     },
     "fcdo-usa": {
@@ -1031,7 +1087,7 @@
       "note": "Removal of information about air traffic disruptions across the US",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2026-12-24T13:05:45+00:00",
+      "checked_at": "2026-12-24T13:33:01+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -1237,7 +1293,7 @@
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising",
         "\u2018It\u2019s very, very special\u2019 - James McDonald achieves a major career ambition in winning a first LONGINES International Jockeys\u2019 Championship"
       ],
-      "checked_at": "2026-12-24T13:05:45+00:00",
+      "checked_at": "2026-12-24T13:33:01+00:00",
       "ok": true,
       "count": 19
     },
@@ -1262,7 +1318,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2026-12-24T13:05:49+00:00",
+      "checked_at": "2026-12-24T13:33:04+00:00",
       "ok": true,
       "count": 12
     },
@@ -1431,7 +1487,7 @@
         "November 4, 2021 Florida Attracts More Buyers in Search of Better Deals Read more \u2192",
         "October 14, 2021 Hold Your Horses, The Pegasus World Cup Invitational Tickets Go On Sale Soon Read more \u2192"
       ],
-      "checked_at": "2026-12-24T13:05:49+00:00",
+      "checked_at": "2026-12-24T13:33:05+00:00",
       "ok": true,
       "count": 162
     },
@@ -1458,7 +1514,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2026-12-24T13:05:50+00:00",
+      "checked_at": "2026-12-24T13:33:05+00:00",
       "ok": true,
       "count": 15
     },
@@ -1484,7 +1540,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2026-12-24T13:05:50+00:00",
+      "checked_at": "2026-12-24T13:33:05+00:00",
       "ok": true,
       "count": 12
     },
@@ -1654,7 +1710,7 @@
         "Tulip Sho (Japanese 1000 Guineas Trial) (G2)",
         "Yushun Himba (Japanese Oaks) (G1)"
       ],
-      "checked_at": "2026-12-24T13:05:51+00:00",
+      "checked_at": "2026-12-24T13:33:07+00:00",
       "ok": true,
       "count": 122
     }
@@ -3960,8 +4016,8 @@
         "race_id": "pegasus",
         "year": 2021,
         "date": "2021-01-23",
-        "date_checked": false,
-        "date_source": null,
+        "date_checked": true,
+        "date_source": "https://www.news4jax.com/sports/2021/01/23/knicks-go-gets-to-the-lead-and-stays-there-to-win-pegasus/",
         "feature": "Pegasus World Cup Invitational",
         "status": "ran",
         "winner": "Knicks Go",
@@ -13595,11 +13651,6 @@
         "note": null
       },
       {
-        "edition_id": "pegasus-2021",
-        "dataset": "date",
-        "note": "Date not yet confirmed against a cited source"
-      },
-      {
         "edition_id": "pegasus-2022",
         "dataset": "audience",
         "note": null
@@ -15667,13 +15718,37 @@
     },
     "problems": [],
     "collect": {
-      "run": "2026-12-24T13:05:27+00:00",
+      "run": "2026-12-24T13:32:43+00:00",
       "weather": 59,
       "football": 59,
       "errors": []
     }
   },
   "audits": [
+    {
+      "date": "2026-12-24",
+      "branch": "review/2026-12-24",
+      "verdict": "approved with changes",
+      "checked": 11,
+      "fetched_by_audit": [
+        "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
+        "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
+        "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910",
+        "https://www.thenationalnews.com/news/uae/2026/03/11/four-injured-after-iranian-drone-strike-near-dubai-airport/",
+        "https://cyprus-mail.com/2026/05/04/fujairah-oil-zone-hit-by-fire-after-drone-attack-as-uae-says-it-intercepted-iran-missiles",
+        "https://gulfnews.com/uae/us-israel-war-on-iran-day-13-iran-hits-gulf-countries-minor-drone-incidents-in-dubai-1.500471643",
+        "https://www.news4jax.com/sports/2021/01/23/knicks-go-gets-to-the-lead-and-stays-there-to-win-pegasus/",
+        "https://www.tennis365.com/atp-tour/six-kings-slam"
+      ],
+      "issues": [
+        "Saudi Gazette intercepts (sa-intercepts-1224, 24 December): four drones toward the Riyadh region on Wednesday evening, a ballistic missile toward eastern Saudi Arabia early Thursday, Al-Malki, no injuries from debris all confirmed. The implication's 'attacks aimed at the host city on three days in a row' was wrong: the 24 December missile was aimed at the east, so only 22 and 23 December were Riyadh-aimed. Reworded. The Al Arabiya cross-check was not verified and was removed.",
+        "Tennis Majors Six Kings (22 December): Fritz's practice injury, Musetti replacing De Minaur, Ruud replacing Fritz, the six-man field and Sunday 27 December confirmed. '28 and 30 December at the ANB Arena' is not on the page and was cut from the seed item; the page reports the withdrawals on 22 December but doesn't date them, so the change log and event note now say 'reported on 22 December'. The Tennis365 cross-check was not verified and was removed (the Tennis365 page the audit could reach is from 30 November and predates the change).",
+        "Forged Steel (pegasusworldcup.com, 22 December, confirmed by the Yahoo/Gulfstream copy): Goodwood win, 6-5 favourite, Saffie Joseph Jr., eye on the Harlan's Holiday-Pegasus double and Poster at 9-2 all confirmed; 'aiming' status supported. Napoleon Solo and Leading Change are absent from both previews, but absence doesn't prove they aren't entered; 'won't settle where Napoleon Solo goes' softened to 'don't appear to be running' and 'may not settle'. BloodHorse extract had only 6 words and confirms nothing.",
+        "Dubai Desert Classic (Gulf News, 18 November): Hero Dubai Desert Classic, Emirates Golf Club, 21-24 January 2027, reigning Open champion Ryan Fox, Hovland and McIlroy confirmed. Relative phrase 'two months before the World Cup' replaced with the 27 March date in the key date and seed item. Date confirmed on a dated news report, not the organiser's own page.",
+        "Confirmed without change: resurfaced items (The National: four injured by drones near DXB, 11 March, published 12 March; Cyprus Mail: Fujairah oil zone fire, 4 May; Gulf News day 13 live blog, 12 March, though 'Epic Fury' is only the headline match term and not on that page); 2021 Pegasus date of 23 January from the AP report on news4jax; Smartraveller timeouts shown in the saved extracts.",
+        "No lead change, no forecast, outcome, price, racecard or flight changes; snapshots, template, code and tests untouched; tests and build_db pass."
+      ]
+    },
     {
       "date": "2026-12-23",
       "branch": "review/2026-12-23",
@@ -16405,7 +16480,7 @@
     }
   ],
   "analysis": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "races": {
       "hkir": {
         "verdict": "Ran as planned on 13 December: Hong Kong-trained horses won all four Group 1s, led by Ka Ying Rising's record third Sprint (source: Thoroughbred Daily News).",
@@ -16421,7 +16496,7 @@
           "The invitation list includes a Grade 1 winner who had been aimed at the Saudi Cup",
           "NBC moves or shortens the broadcast window"
         ],
-        "reviewed": "2026-12-23"
+        "reviewed": "2026-12-24"
       },
       "saudi": {
         "verdict": "It should run, without Japan, and with the Americans still making up their minds.",
@@ -16432,7 +16507,7 @@
           "An American stable books its flights, or says it won't",
           "The organisers publish, or hold back, their overseas entries"
         ],
-        "reviewed": "2026-12-23"
+        "reviewed": "2026-12-24"
       },
       "cheltenham": {
         "verdict": "It will run. The Gold Cup picture settles on 28 December.",
@@ -16442,7 +16517,7 @@
           "Cheltenham can't return to the New course for Trials day on 30 January, or announces a changed race order",
           "A Met Office frost or rain warning for Gloucestershire in Festival week"
         ],
-        "reviewed": "2026-12-23"
+        "reviewed": "2026-12-24"
       },
       "dubai": {
         "verdict": "It should run as normal. Japan is the likely gap in the field.",
@@ -16452,7 +16527,7 @@
           "Japan lowers the UAE to Level 1 before 26 February, or raises it",
           "A major stable switches from Riyadh to Meydan"
         ],
-        "reviewed": "2026-12-23"
+        "reviewed": "2026-12-24"
       },
       "national": {
         "verdict": "It will run. Watch whether I Am Maximus gets there.",
@@ -16462,7 +16537,7 @@
           "Soldier In Milan doesn't get the run over fences he needs to qualify",
           "Weather in Augusta forces the Masters to change its Saturday schedule"
         ],
-        "reviewed": "2026-12-23"
+        "reviewed": "2026-12-24"
       }
     }
   },
@@ -16666,8 +16741,8 @@
       "date": "2026-12-26",
       "title": "Harlan's Holiday Stakes at Gulfstream",
       "race_id": "pegasus",
-      "note": "Napoleon Solo and Leading Change are both nominated. How they run could settle whether they stay for the Pegasus or go abroad.",
-      "source": "https://www.horseracingnation.com/news/Harlan_s_Holiday_nominations_include_3_Grade_1_winners_123",
+      "note": "Goodwood winner Forged Steel is the 6-5 favourite and is being aimed at the Pegasus. Napoleon Solo and Leading Change, both nominated, aren't mentioned in the organiser's preview or the morning-line report, so they don't appear to be running.",
+      "source": "https://www.pegasusworldcup.com/news/joseph-eying-double-up-with-forged-steel-in-g3-harlan-s-holiday",
       "decision": true
     },
     {
@@ -16710,6 +16785,16 @@
       "race_id": "national",
       "note": "Second of three trials in William Hill's \u00a3500,000 Grand National bonus.",
       "source": "https://www.thejockeyclub.co.uk/aintree/media/press-releases/2026/11/william-hill-half-a-mill-bonus-series-returns-ahead-of-2027-randox-grand-national/"
+    },
+    {
+      "date": "2027-01-21",
+      "end": "2027-01-24",
+      "title": "Dubai Desert Classic golf",
+      "race_id": "dubai",
+      "note": "A full visiting golf field in Dubai, ahead of the Dubai World Cup on 27 March. If it goes ahead, the World Cup's chances look better; a move would be the first sign of trouble.",
+      "source": "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910",
+      "decision": true,
+      "test": true
     },
     {
       "date": "2027-01-24",
@@ -17182,6 +17267,30 @@
       ]
     },
     {
+      "name": "Forged Steel",
+      "race_id": "pegasus",
+      "target": "Pegasus World Cup, 30 Jan",
+      "note": "Won the Grade 1 Goodwood at Santa Anita. Runs in the Harlan's Holiday on 26 December as 6-5 favourite, as a prep for the Pegasus.",
+      "source": "https://www.pegasusworldcup.com/news/joseph-eying-double-up-with-forged-steel-in-g3-harlan-s-holiday",
+      "from": "United States",
+      "plans": [
+        {
+          "race_id": "pegasus",
+          "status": "aiming"
+        }
+      ],
+      "updated": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "race_id": "pegasus",
+          "status": "aiming",
+          "note": "Trainer Saffie Joseph Jr. runs him in the Harlan's Holiday with an eye to the Pegasus.",
+          "source": "https://www.pegasusworldcup.com/news/joseph-eying-double-up-with-forged-steel-in-g3-harlan-s-holiday"
+        }
+      ]
+    },
+    {
       "name": "Gaelic Warrior",
       "race_id": "cheltenham",
       "target": "Cheltenham Gold Cup, 19 Mar",
@@ -17580,10 +17689,11 @@
         "start": "2026-12-27",
         "end": "2026-12-30",
         "status": "due",
-        "note": "The rescheduled dates. Alcaraz, Djokovic, Zverev, Fritz, De Minaur and Medvedev are listed.",
+        "note": "The rescheduled dates. Fritz and De Minaur's withdrawals and their replacements were reported on 22 December; Alcaraz, Djokovic, Medvedev, Zverev, Ruud and Musetti are listed.",
         "source": "https://arenahub.sa/en/tournaments/six-kings-slam-2026",
         "publisher": "ArenaHub",
         "rerun_of": "sixkings",
+        "source2": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
         "notice": null
       }
     ],
@@ -17699,6 +17809,18 @@
         "note": "Ran on its original date.",
         "source": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
         "publisher": "Wikipedia",
+        "notice": null
+      },
+      {
+        "id": "desertclassic",
+        "name": "Dubai Desert Classic",
+        "kind": "Golf",
+        "city": "Dubai",
+        "start": "2027-01-21",
+        "status": "due",
+        "note": "A full visiting golf field, with McIlroy, Fox and Hovland due to play.",
+        "source": "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910",
+        "publisher": "Gulf News",
         "notice": null
       }
     ],
@@ -18099,9 +18221,9 @@
   "outlook": {
     "hkir": {
       "current": {
-        "time": "2026-12-24T18:45",
+        "time": "2026-12-24T21:30",
         "interval": 900,
-        "temperature_2m": 19.3,
+        "temperature_2m": 19.8,
         "weather_code": 3,
         "wind_speed_10m": 3.6
       },
@@ -18140,7 +18262,7 @@
           3,
           3,
           3,
-          51,
+          55,
           3,
           0,
           3,
@@ -18164,13 +18286,13 @@
           15.6,
           20.1,
           23.1,
-          24.5,
-          19.5,
-          14.7,
-          15.1,
-          17.9,
-          19.6,
-          21.9,
+          24.7,
+          19.7,
+          14.5,
+          14.9,
+          17.5,
+          20.2,
+          23.4,
           23.2,
           19.1,
           17.9,
@@ -18179,7 +18301,7 @@
           20.0,
           19.8,
           17.7,
-          19.7
+          23.1
         ],
         "temperature_2m_min": [
           14.0,
@@ -18190,12 +18312,12 @@
           9.8,
           12.9,
           18.0,
-          11.8,
-          7.4,
-          5.0,
-          5.6,
-          11.6,
-          15.7,
+          11.5,
+          7.3,
+          4.9,
+          5.8,
+          11.9,
+          15.8,
           13.2,
           10.2,
           8.2,
@@ -18215,12 +18337,12 @@
           0.0,
           0.0,
           0.0,
-          0.1,
+          2.2,
           0.0,
           0.0,
           0.0,
-          3.3,
-          2.4,
+          4.5,
+          1.8,
           0.6,
           0.0,
           0.0,
@@ -18240,12 +18362,12 @@
           25.9,
           34.9,
           31.0,
-          50.4,
-          51.5,
-          44.6,
-          23.0,
-          23.8,
-          25.2,
+          51.1,
+          54.4,
+          45.0,
+          24.1,
+          21.2,
+          25.9,
           38.2,
           37.4,
           37.4,
@@ -18265,32 +18387,32 @@
           2,
           12,
           15,
-          16,
-          0,
-          0,
-          2,
-          29,
           31,
+          0,
+          0,
+          0,
+          43,
+          27,
           16,
-          1,
+          4,
           0,
-          0,
+          4,
+          5,
           6,
-          18,
-          11,
           12,
-          10
+          4,
+          11
         ]
       },
-      "checked_at": "2026-12-24T10:58:22+00:00"
+      "checked_at": "2026-12-24T13:33:07+00:00"
     },
     "pegasus": {
       "current": {
-        "time": "2026-12-24T05:45",
+        "time": "2026-12-24T08:30",
         "interval": 900,
-        "temperature_2m": 24.2,
+        "temperature_2m": 26.0,
         "weather_code": 0,
-        "wind_speed_10m": 13.1
+        "wind_speed_10m": 15.4
       },
       "daily": {
         "time": [
@@ -18326,22 +18448,22 @@
           3,
           51,
           3,
-          3,
-          63,
+          82,
           51,
-          53,
-          1,
-          3,
+          51,
+          51,
           3,
           51,
+          3,
           51,
           51,
           51,
+          3,
+          51,
+          3,
           51,
           51,
-          51,
-          55,
-          null
+          80
         ],
         "temperature_2m_max": [
           22.7,
@@ -18351,22 +18473,22 @@
           24.9,
           27.0,
           28.0,
-          28.4,
-          17.1,
-          23.3,
-          26.1,
-          23.0,
-          21.8,
-          20.1,
-          20.4,
-          22.0,
-          22.1,
-          23.3,
-          24.3,
+          28.6,
+          23.5,
+          23.4,
+          25.7,
+          23.9,
           25.6,
-          25.9,
-          25.2,
-          null
+          20.4,
+          19.0,
+          21.6,
+          22.4,
+          23.1,
+          23.2,
+          24.2,
+          23.9,
+          24.6,
+          24.8
         ],
         "temperature_2m_min": [
           20.6,
@@ -18376,22 +18498,22 @@
           17.2,
           21.6,
           23.4,
-          17.1,
+          23.0,
           8.3,
           16.7,
-          20.8,
-          18.6,
-          15.9,
-          13.4,
-          16.7,
-          19.9,
-          20.5,
-          21.8,
-          22.9,
-          23.2,
-          24.1,
-          23.7,
-          null
+          21.5,
+          19.8,
+          20.0,
+          16.0,
+          15.0,
+          18.0,
+          20.6,
+          21.6,
+          22.3,
+          22.3,
+          22.2,
+          22.8,
+          22.1
         ],
         "precipitation_sum": [
           29.4,
@@ -18401,22 +18523,22 @@
           0.0,
           0.5,
           0.0,
-          0.0,
-          2.9,
+          11.4,
+          0.45,
           0.1,
-          1.7,
+          0.9,
           0.0,
+          0.2,
           0.0,
+          1.5,
+          1.2,
+          0.9,
           0.0,
-          1.0,
-          1.1,
-          0.6,
-          1.3,
-          4.2,
-          1.4,
-          1.7,
-          10.1,
-          null
+          1.5,
+          0.0,
+          0.4,
+          2.9,
+          10.9
         ],
         "wind_gusts_10m_max": [
           45.7,
@@ -18426,22 +18548,22 @@
           31.3,
           40.0,
           43.9,
-          42.5,
+          44.6,
           55.4,
-          33.5,
-          32.8,
-          32.8,
+          35.3,
+          26.3,
+          27.4,
+          28.8,
+          31.3,
+          40.0,
           34.2,
-          38.2,
+          31.7,
+          29.9,
+          27.7,
+          22.0,
+          31.3,
           30.2,
-          31.0,
-          34.6,
-          38.9,
-          44.3,
-          42.5,
-          41.4,
-          33.5,
-          null
+          24.1
         ],
         "precipitation_probability_max": [
           100,
@@ -18451,8 +18573,8 @@
           11,
           43,
           9,
-          32,
-          68,
+          37,
+          50,
           6,
           47,
           13,
@@ -18461,23 +18583,23 @@
           19,
           14,
           12,
-          13,
-          39,
-          57,
-          58,
-          48,
-          39
+          11,
+          36,
+          42,
+          32,
+          32,
+          32
         ]
       },
-      "checked_at": "2026-12-24T10:58:22+00:00"
+      "checked_at": "2026-12-24T13:33:07+00:00"
     },
     "saudi": {
       "current": {
-        "time": "2026-12-24T13:45",
+        "time": "2026-12-24T16:30",
         "interval": 900,
-        "temperature_2m": 19.1,
+        "temperature_2m": 19.0,
         "weather_code": 0,
-        "wind_speed_10m": 7.6
+        "wind_speed_10m": 6.1
       },
       "daily": {
         "time": [
@@ -18553,7 +18675,7 @@
           14.4,
           17.9,
           17.8,
-          21.5
+          29.5
         ],
         "temperature_2m_min": [
           15.5,
@@ -18564,11 +18686,11 @@
           3.2,
           3.9,
           4.3,
-          4.1,
+          3.8,
           5.6,
           10.2,
           10.4,
-          11.4,
+          11.5,
           11.2,
           5.1,
           4.1,
@@ -18578,7 +18700,7 @@
           9.9,
           9.9,
           11.0,
-          9.4
+          13.2
         ],
         "precipitation_sum": [
           0.0,
@@ -18628,7 +18750,7 @@
           35.3,
           23.0,
           18.4,
-          49.3
+          26.6
         ],
         "precipitation_probability_max": [
           3,
@@ -18646,25 +18768,25 @@
           2,
           3,
           7,
-          10,
+          15,
           12,
+          10,
+          11,
+          18,
           16,
-          29,
-          28,
-          20,
-          8,
-          10
+          10,
+          6
         ]
       },
-      "checked_at": "2026-12-24T10:58:22+00:00"
+      "checked_at": "2026-12-24T13:33:07+00:00"
     },
     "cheltenham": {
       "current": {
-        "time": "2026-12-24T10:45",
+        "time": "2026-12-24T13:30",
         "interval": 900,
-        "temperature_2m": 10.9,
+        "temperature_2m": 11.6,
         "weather_code": 3,
-        "wind_speed_10m": 17.3
+        "wind_speed_10m": 19.8
       },
       "daily": {
         "time": [
@@ -18800,7 +18922,7 @@
           46.4,
           24.5,
           49.3,
-          43.6,
+          46.4,
           36.4,
           58.0,
           36.0,
@@ -18825,33 +18947,33 @@
           100,
           0,
           12,
-          6,
-          2,
-          90,
-          10,
-          6,
-          31,
-          24,
-          24,
-          39,
-          47,
+          4,
+          0,
+          89,
+          25,
+          1,
+          16,
+          16,
+          17,
+          33,
+          35,
           29,
           39,
-          39,
-          32,
-          null,
+          41,
+          33,
+          33,
           null
         ]
       },
-      "checked_at": "2026-12-24T10:58:22+00:00"
+      "checked_at": "2026-12-24T13:33:07+00:00"
     },
     "dubai": {
       "current": {
-        "time": "2026-12-24T14:45",
+        "time": "2026-12-24T17:30",
         "interval": 900,
-        "temperature_2m": 24.6,
+        "temperature_2m": 21.6,
         "weather_code": 0,
-        "wind_speed_10m": 12.4
+        "wind_speed_10m": 10.1
       },
       "daily": {
         "time": [
@@ -18902,7 +19024,7 @@
           51,
           51,
           1,
-          51
+          1
         ],
         "temperature_2m_max": [
           30.4,
@@ -18913,7 +19035,7 @@
           24.3,
           24.2,
           24.8,
-          24.4,
+          24.3,
           23.4,
           23.7,
           24.2,
@@ -18927,7 +19049,7 @@
           25.5,
           23.5,
           23.5,
-          20.1
+          26.7
         ],
         "temperature_2m_min": [
           17.3,
@@ -18938,7 +19060,7 @@
           12.7,
           9.4,
           11.3,
-          10.7,
+          11.4,
           12.2,
           10.7,
           11.8,
@@ -18952,7 +19074,7 @@
           11.2,
           14.3,
           16.5,
-          16.8
+          16.3
         ],
         "precipitation_sum": [
           0.0,
@@ -18977,7 +19099,7 @@
           0.1,
           0.5,
           0.0,
-          0.4
+          0.0
         ],
         "wind_gusts_10m_max": [
           26.6,
@@ -18987,8 +19109,8 @@
           25.2,
           23.4,
           24.5,
-          23.4,
-          27.7,
+          24.1,
+          28.1,
           25.2,
           24.1,
           18.0,
@@ -19019,26 +19141,26 @@
           0,
           0,
           0,
-          5,
-          6,
-          6,
-          6,
-          4,
-          9,
-          4,
+          26,
+          10,
           8,
-          3
+          2,
+          2,
+          0,
+          2,
+          6,
+          5
         ]
       },
-      "checked_at": "2026-12-24T10:58:22+00:00"
+      "checked_at": "2026-12-24T13:33:07+00:00"
     },
     "national": {
       "current": {
-        "time": "2026-12-24T10:45",
+        "time": "2026-12-24T13:30",
         "interval": 900,
-        "temperature_2m": 12.3,
+        "temperature_2m": 13.6,
         "weather_code": 3,
-        "wind_speed_10m": 18.7
+        "wind_speed_10m": 21.6
       },
       "daily": {
         "time": [
@@ -19099,7 +19221,7 @@
           8.1,
           8.6,
           13.2,
-          13.4,
+          13.6,
           14.1,
           13.6,
           10.5,
@@ -19124,7 +19246,7 @@
           5.0,
           6.6,
           6.9,
-          11.2,
+          11.4,
           12.6,
           6.7,
           6.9,
@@ -19149,7 +19271,7 @@
           9.8,
           0.0,
           0.3,
-          0.3,
+          0.2,
           0.0,
           11.7,
           2.3,
@@ -19199,25 +19321,25 @@
           100,
           100,
           92,
+          80,
+          12,
+          100,
+          61,
+          45,
           69,
-          20,
-          98,
-          69,
-          33,
-          89,
-          88,
           88,
           73,
-          68,
+          59,
           65,
-          59,
-          59,
-          61,
-          null,
+          65,
+          65,
+          71,
+          63,
+          47,
           null
         ]
       },
-      "checked_at": "2026-12-24T10:58:22+00:00"
+      "checked_at": "2026-12-24T13:33:07+00:00"
     }
   },
   "alerts": [
@@ -19379,7 +19501,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -19396,7 +19518,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -19413,7 +19535,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -19430,8 +19552,23 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:30+00:00",
+      "collected_at": "2026-12-24T13:32:46+00:00",
       "tier": 2
+    },
+    {
+      "id": "sa-intercepts-1224",
+      "race_id": "saudi",
+      "category": "Security",
+      "priority": "Review",
+      "title": "Four drones aimed at the Riyadh region and a missile aimed at the east shot down on 23 and 24 December",
+      "fact": "The coalition spokesman, Maj. Gen. Turki Al-Malki, said air defences destroyed four Houthi drones launched towards the Riyadh region on the evening of Wednesday 23 December, and a ballistic missile launched towards eastern Saudi Arabia early on Thursday 24 December. He said falling debris caused no injuries.",
+      "implication": "Drones were aimed at the Saudi Cup's host city on both 22 and 23 December, without reported damage. It doesn't change whether the meeting runs; it adds to what overseas stables weigh before booking.",
+      "source": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
+      "publisher": "Saudi Gazette",
+      "date": "2026-12-24",
+      "evidence": "Saudi daily reporting the coalition's statement, published 24 December.",
+      "origin": "Research snapshot",
+      "tier": 3
     },
     {
       "id": "3e740ad4045f4461bd4f",
@@ -19447,7 +19584,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:37+00:00",
+      "collected_at": "2026-12-24T13:32:53+00:00",
       "tier": 3
     },
     {
@@ -19464,7 +19601,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 3
     },
     {
@@ -19481,7 +19618,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 3
     },
     {
@@ -19498,7 +19635,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 3
     },
     {
@@ -19515,7 +19652,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 3
     },
     {
@@ -19532,7 +19669,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 4
     },
     {
@@ -19549,7 +19686,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 4
     },
     {
@@ -19583,7 +19720,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 4
     },
     {
@@ -19600,7 +19737,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 4
     },
     {
@@ -19617,7 +19754,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 4
     },
     {
@@ -19634,7 +19771,7 @@
       "date": "2026-12-24",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 4
     },
     {
@@ -19862,7 +19999,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -19924,7 +20061,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:37+00:00",
+      "collected_at": "2026-12-24T13:32:53+00:00",
       "tier": 3
     },
     {
@@ -19992,7 +20129,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 3
     },
     {
@@ -20009,7 +20146,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 3
     },
     {
@@ -20043,7 +20180,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 3
     },
     {
@@ -20060,7 +20197,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 3
     },
     {
@@ -20086,7 +20223,7 @@
       "category": "Geopolitical",
       "priority": "Review",
       "title": "Six Kings Slam still listed to start in Riyadh on 27 December",
-      "fact": "The rescheduled tennis exhibition is listed with six named players: Alcaraz, Djokovic, Zverev, Fritz, De Minaur and Medvedev, who replaces the injured Sinner. Quarter-finals are down for 27 December.",
+      "fact": "The rescheduled tennis exhibition is listed with six named players, with quarter-finals down for 27 December. The line-up has since changed: see the 22 December withdrawals of Fritz and De Minaur.",
       "implication": "The next test of whether Riyadh can bring in overseas stars. If it falls through this close, the pattern that favours the Saudi Cup running is weaker.",
       "source": "https://arenahub.sa/en/tournaments/six-kings-slam-2026",
       "publisher": "ArenaHub",
@@ -20109,7 +20246,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 4
     },
     {
@@ -20126,7 +20263,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T08:59:20+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 4
     },
     {
@@ -20177,7 +20314,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 4
     },
     {
@@ -20211,7 +20348,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 4
     },
     {
@@ -20228,7 +20365,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 4
     },
     {
@@ -20246,40 +20383,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
       "collected_at": "2026-12-24T13:05:40+00:00",
-      "tier": 4
-    },
-    {
-      "id": "f0cd6bdd3d028fdc72a3",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Drone attack injures four at Dubai Airport as Iran escalates Gulf operations",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlMtamRoYTR6SVlmVkhud0JRZWpndXpPZjZZUDFGd3phSE9jRE8yQTJ4RHNWLVczNXdRdHM4VjVFbmkzNkYxakplYy1DSXNCZFZLN3hvY19oY19VN3MyVS1VbTcyQzFKZE54SVVVbm1Ib1E5SUp5WHhqR3c1S3p6bFJDZ1YzWUNjcFp6Ym5qLXJiQ2V4cy1RYUxvZG9zSE5TTmRJZw?oc=5",
-      "source_domain": "ddnews.gov.in",
-      "publisher": "DD News",
-      "date": "2026-12-23",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-24T07:14:18+00:00",
-      "tier": 4
-    },
-    {
-      "id": "c45371e81ad308764857",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
-      "source_domain": "energynow.com",
-      "publisher": "EnergyNow.com",
-      "date": "2026-12-23",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
       "tier": 4
     },
     {
@@ -20313,24 +20416,7 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T10:58:10+00:00",
-      "tier": 4
-    },
-    {
-      "id": "3b69aec39a07f36a1daa",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Operation Epic Fury Day 13: Gulf States Intercept Missiles, Drone Falls in Dubai",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVdFSHBteUtrTHFvY2hvb2NGOFdVZGdIeDRtem9DaFhkZ2hRSklPQzRhX2NBTnh4TDQtNUU5VVpKM2RZYmhEa3dPSDlIUktfcGRRdEh4WnViaVJMaWNSdzhHZUNZVXN0bW96VHlqbk1QMkhsclV4NUZnY3R4X3JPLTdRTVZEa3E4ZjRVQWlvVXZqcWdCS19xX2Q0anM1Sk5ydU8zVUVEWQ?oc=5",
-      "source_domain": "ddnews.gov.in",
-      "publisher": "DD News",
-      "date": "2026-12-23",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 4
     },
     {
@@ -20347,8 +20433,23 @@
       "date": "2026-12-23",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 4
+    },
+    {
+      "id": "pg-harlans-1222",
+      "race_id": "pegasus",
+      "category": "Field",
+      "priority": "Info",
+      "title": "Goodwood winner Forged Steel is 6-5 favourite for the Pegasus prep; Napoleon Solo and Leading Change aren't in the preview",
+      "fact": "Gulfstream's preview of the 26 December Harlan's Holiday says trainer Saffie Joseph Jr. runs Forged Steel, winner of the Grade 1 Goodwood at Santa Anita, as the 6-5 morning-line favourite, with an eye to the Harlan's Holiday and Pegasus double he completed with Skippylongstocking. Godolphin's Poster is 9-2. The preview doesn't mention Napoleon Solo or Leading Change, both of whom had been nominated.",
+      "implication": "The prep adds a Grade 1 winner to the Pegasus picture. Neither Gulfstream's preview nor the morning-line report mentions Napoleon Solo, so the race may not settle where he starts: his trainer has said his first start of 2027 will be the Saudi Cup or the Pegasus.",
+      "source": "https://www.pegasusworldcup.com/news/joseph-eying-double-up-with-forged-steel-in-g3-harlan-s-holiday",
+      "publisher": "Pegasus World Cup (Gulfstream Park)",
+      "date": "2026-12-22",
+      "evidence": "Organiser's race preview, published 22 December; read through the source fetcher. Napoleon Solo and Leading Change were checked and not found on the page.",
+      "origin": "Research snapshot",
+      "tier": 1
     },
     {
       "id": "watch-d32d2fe9924af33fe7",
@@ -20380,7 +20481,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -20414,7 +20515,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -20431,7 +20532,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -20465,7 +20566,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:35+00:00",
+      "collected_at": "2026-12-24T13:32:51+00:00",
       "tier": 2
     },
     {
@@ -20482,7 +20583,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -20499,7 +20600,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -20650,7 +20751,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 3
     },
     {
@@ -20684,7 +20785,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:40+00:00",
+      "collected_at": "2026-12-24T13:32:56+00:00",
       "tier": 3
     },
     {
@@ -20737,6 +20838,21 @@
       "origin": "Regional news",
       "collected_at": "2026-12-23T08:58:06+00:00",
       "tier": 3
+    },
+    {
+      "id": "sa-sixkings-lineup-1222",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Fritz and De Minaur drop out of the Six Kings Slam; Ruud and Musetti take their places",
+      "fact": "Taylor Fritz withdrew with a practice injury and Alex de Minaur also pulled out; Casper Ruud and Lorenzo Musetti were reported as their replacements on 22 December. The field is now Alcaraz, Djokovic, Medvedev, Zverev, Ruud and Musetti, with the opening matches on Sunday 27 December.",
+      "implication": "Two late withdrawals, but the organisers filled both places the same day and kept the dates. The event still tests whether Riyadh can bring in overseas stars; only a postponement or a wave of further withdrawals would change the pattern.",
+      "source": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
+      "publisher": "Tennis Majors",
+      "date": "2026-12-22",
+      "evidence": "Tennis news site, published 22 December. No reason given for De Minaur's withdrawal.",
+      "origin": "Research snapshot",
+      "tier": 4
     },
     {
       "id": "du-iran-uae-1221",
@@ -20902,7 +21018,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:37+00:00",
+      "collected_at": "2026-12-24T13:32:53+00:00",
       "tier": 4
     },
     {
@@ -21004,7 +21120,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 4
     },
     {
@@ -21021,7 +21137,7 @@
       "date": "2026-12-22",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 4
     },
     {
@@ -21102,7 +21218,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -21136,7 +21252,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -21170,7 +21286,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -21338,7 +21454,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:37+00:00",
+      "collected_at": "2026-12-24T13:32:53+00:00",
       "tier": 4
     },
     {
@@ -21507,7 +21623,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:37+00:00",
+      "collected_at": "2026-12-24T13:32:53+00:00",
       "tier": 4
     },
     {
@@ -21524,7 +21640,7 @@
       "date": "2026-12-21",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-24T13:05:42+00:00",
+      "collected_at": "2026-12-24T13:32:58+00:00",
       "tier": 4
     },
     {
@@ -21620,7 +21736,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -21671,7 +21787,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -21688,7 +21804,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -21705,7 +21821,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -21769,7 +21885,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 3
     },
     {
@@ -21786,7 +21902,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:35+00:00",
+      "collected_at": "2026-12-24T13:32:51+00:00",
       "tier": 3
     },
     {
@@ -21888,7 +22004,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 4
     },
     {
@@ -21922,7 +22038,7 @@
       "date": "2026-12-20",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 4
     },
     {
@@ -21956,7 +22072,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -21973,7 +22089,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -21990,7 +22106,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:28+00:00",
+      "collected_at": "2026-12-24T13:32:44+00:00",
       "tier": 2
     },
     {
@@ -22039,7 +22155,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:37+00:00",
+      "collected_at": "2026-12-24T13:32:53+00:00",
       "tier": 3
     },
     {
@@ -22072,7 +22188,7 @@
       "date": "2026-12-19",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 3
     },
     {
@@ -22155,7 +22271,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:35+00:00",
+      "collected_at": "2026-12-24T13:32:51+00:00",
       "tier": 1
     },
     {
@@ -22187,7 +22303,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:35+00:00",
+      "collected_at": "2026-12-24T13:32:51+00:00",
       "tier": 2
     },
     {
@@ -22204,7 +22320,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:35+00:00",
+      "collected_at": "2026-12-24T13:32:51+00:00",
       "tier": 2
     },
     {
@@ -22221,7 +22337,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -22304,7 +22420,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:35+00:00",
+      "collected_at": "2026-12-24T13:32:51+00:00",
       "tier": 3
     },
     {
@@ -22336,7 +22452,7 @@
       "date": "2026-12-18",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:35+00:00",
+      "collected_at": "2026-12-24T13:32:51+00:00",
       "tier": 4
     },
     {
@@ -22423,7 +22539,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:33+00:00",
+      "collected_at": "2026-12-24T13:32:48+00:00",
       "tier": 2
     },
     {
@@ -22858,7 +22974,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:35+00:00",
+      "collected_at": "2026-12-24T13:32:51+00:00",
       "tier": 4
     },
     {
@@ -22875,7 +22991,7 @@
       "date": "2026-12-17",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2026-12-24T13:05:35+00:00",
+      "collected_at": "2026-12-24T13:32:51+00:00",
       "tier": 4
     },
     {
@@ -27083,6 +27199,21 @@
       "tier": 1
     },
     {
+      "id": "du-desertclassic-1118",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Info",
+      "title": "Dubai Desert Classic golf due on 21 to 24 January with McIlroy, Fox and Hovland",
+      "fact": "The Hero Dubai Desert Classic is due at Emirates Golf Club from 21 to 24 January 2027. Rory McIlroy, Open champion Ryan Fox and 2022 winner Viktor Hovland have said they will play.",
+      "implication": "A full visiting golf field in Dubai ahead of the Dubai World Cup on 27 March. If it goes ahead as planned, it is another sign the UAE can still bring in overseas competitors; if it moves, that matters more for Dubai than any headline.",
+      "source": "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910",
+      "publisher": "Gulf News",
+      "date": "2026-11-18",
+      "evidence": "UAE daily, last updated 18 November; page opened in this run.",
+      "origin": "Research snapshot",
+      "tier": 3
+    },
+    {
       "id": "g-cny",
       "race_id": "global",
       "category": "Calendar",
@@ -27551,162 +27682,162 @@
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-24T13:05:28+00:00",
+      "checked_at": "2026-12-24T13:32:43+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-24T13:05:28+00:00",
+      "checked_at": "2026-12-24T13:32:43+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-24T13:05:28+00:00",
+      "checked_at": "2026-12-24T13:32:43+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-24T13:05:28+00:00",
+      "checked_at": "2026-12-24T13:32:43+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2026-12-24T13:05:28+00:00",
+      "checked_at": "2026-12-24T13:32:43+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-24T13:05:28+00:00",
+      "checked_at": "2026-12-24T13:32:44+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
       "state": "OK \u00b7 1 headlines",
-      "checked_at": "2026-12-24T13:05:30+00:00",
+      "checked_at": "2026-12-24T13:32:46+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2026-12-24T13:05:33+00:00",
+      "checked_at": "2026-12-24T13:32:48+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "news",
       "state": "OK \u00b7 9 headlines",
-      "checked_at": "2026-12-24T13:05:35+00:00",
+      "checked_at": "2026-12-24T13:32:51+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "news",
       "state": "OK \u00b7 7 headlines",
-      "checked_at": "2026-12-24T13:05:37+00:00",
+      "checked_at": "2026-12-24T13:32:53+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "regional",
       "state": "OK \u00b7 12 headlines",
-      "checked_at": "2026-12-24T13:05:40+00:00",
+      "checked_at": "2026-12-24T13:32:56+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "regional",
       "state": "OK \u00b7 12 headlines",
-      "checked_at": "2026-12-24T13:05:42+00:00",
+      "checked_at": "2026-12-24T13:32:58+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-24T13:05:44+00:00",
+      "checked_at": "2026-12-24T13:33:00+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-24T13:05:45+00:00",
+      "checked_at": "2026-12-24T13:33:00+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-24T13:05:45+00:00",
+      "checked_at": "2026-12-24T13:33:01+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-24T13:05:45+00:00",
+      "checked_at": "2026-12-24T13:33:01+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-24T13:05:45+00:00",
+      "checked_at": "2026-12-24T13:33:01+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
-      "state": "OK \u00b7 2 changes",
-      "checked_at": "2026-12-24T13:05:49+00:00",
+      "state": "OK \u00b7 0 changes",
+      "checked_at": "2026-12-24T13:33:04+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-24T13:05:49+00:00",
+      "checked_at": "2026-12-24T13:33:05+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-24T13:05:50+00:00",
+      "checked_at": "2026-12-24T13:33:05+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-24T13:05:50+00:00",
+      "checked_at": "2026-12-24T13:33:05+00:00",
       "error": null
     },
     {
       "race_id": "global",
       "feed": "watch:Japan Racing Association overseas news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2026-12-24T13:05:51+00:00",
+      "checked_at": "2026-12-24T13:33:07+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
-      "state": "Error",
-      "checked_at": "2026-12-24T13:05:51+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "state": "OK",
+      "checked_at": "2026-12-24T13:33:07+00:00",
+      "error": null
     }
   ],
   "config": {
