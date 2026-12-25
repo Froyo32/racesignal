@@ -1053,27 +1053,31 @@
   "race_id": "saudi",
   "summary": "Added the 2027 Saudi Cup nominations: 108 in all, with 24 from the United States and 17 from Japan despite its racing authority's request not to travel. Horse statuses unchanged, since a nomination isn't a decision to go.",
   "kind": "field",
-  "source": "https://jcsa.sa/en/news/20261224_nominations"
+  "source": "https://jcsa.sa/en/news/20261224_nominations",
+  "audit": "amended: the 42 Saudi entries now cite the organiser's release, which states them; the Paulick Report copy was blocked and couldn't be read"
  },
  {
   "date": "2026-12-25",
   "race_id": "saudi",
   "summary": "IndiGo's Riyadh return slipped from 1 January to 16 January.",
   "kind": "evidence",
-  "source": "https://gulfnews.com/business/aviation/indigo-extends-riyadh-flight-suspension-until-january-15-latest-saudi-travel-updates-from-air-india-akasa-1.500795373"
+  "source": "https://gulfnews.com/business/aviation/indigo-extends-riyadh-flight-suspension-until-january-15-latest-saudi-travel-updates-from-air-india-akasa-1.500795373",
+  "audit": "amended: dropped 'IndiGo hasn't confirmed a restart date', which the page doesn't show; Akasa's suspension given as 'until the end of January' as the page says, not 31 January inclusive; unverified Tribune match removed"
  },
  {
   "date": "2026-12-25",
   "race_id": "saudi",
   "summary": "Added the coalition's 25 December interception of a drone aimed at the Riyadh region, with no damage reported. Answers and the 75% forecast unchanged.",
   "kind": "evidence",
-  "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-destroyed-near-riyadh/4170654"
+  "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-destroyed-near-riyadh/4170654",
+  "audit": "approved"
  },
  {
   "date": "2026-12-25",
   "race_id": null,
   "summary": "Pegasus, Cheltenham, Dubai and the Grand National checked with no material change; the Harlan's Holiday and King George run on 26 December and the Savills Chase on 28 December. Australia's travel advice pages timed out again for the reviewer and the fetcher, so advice_manual.json is unchanged.",
   "kind": "review",
-  "source": "https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia"
+  "source": "https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia",
+  "audit": "approved"
  }
 ]
