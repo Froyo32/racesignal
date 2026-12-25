@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:58:41+00:00",
+ "generated_at": "2026-12-25T13:36:29+00:00",
  "meeting": {
   "id": "saudi",
   "name": "Saudi Cup",
@@ -45,7 +45,7 @@
   }
  },
  "verdict": "It should run, without Japan, and with the Americans still making up their minds.",
- "summary": "The Jockey Club of Saudi Arabia races every weekend at the Saudi Cup track and still lists 5 and 6 February. It ran both days of its Kings' Weekend on 18 and 19 December while a missile and a drone aimed at the Riyadh region were being shot down. What has gone is the travelling world: Japan's racing authority has told its stables to stay away, every government we track advises against going or says to think again, and nearly every foreign airline we track has stopped flying to Riyadh. Ramadan starts around 8 February, so there's no room to put the meeting back a few weeks.",
+ "summary": "The Jockey Club of Saudi Arabia races every weekend at the Saudi Cup track and still lists 5 and 6 February. It ran both days of its Kings' Weekend on 18 and 19 December while a missile and a drone aimed at the Riyadh region were being shot down. What has gone is the travelling world: Japan's racing authority has told its stables to stay away (they still nominated 17 horses on 23 December), every government we track advises against going or says to think again, and nearly every foreign airline we track has stopped flying to Riyadh. Ramadan starts around 8 February, so there's no room to put the meeting back a few weeks.",
  "forecasts": [
   {
    "id": "saudi-c1",
@@ -288,6 +288,29 @@
      "publisher": "Thoroughbred Daily News"
     }
    ]
+  },
+  {
+   "race_id": "saudi",
+   "edition": 2027,
+   "stages": [
+    {
+     "stage": "Nominations",
+     "date": "2026-12-23",
+     "days_before": 45,
+     "total": 108,
+     "overseas": null,
+     "by_country": {
+      "United States": 24,
+      "UAE": 18,
+      "Japan": 17,
+      "UK": 4,
+      "Uruguay": 3
+     },
+     "note": "Saudi Cup race only. The organiser calls all 108 international, but its release also lists 42 entries from Saudi Arabia as host nation, which with the five countries shown makes up the 108, so the overseas figure is left blank. The 2026 figure was counted differently (Group 1 winners across the whole meeting).",
+     "source": "https://jcsa.sa/en/news/20261224_nominations",
+     "publisher": "Jockey Club of Saudi Arabia"
+    }
+   ]
   }
  ],
  "markets": [
@@ -316,7 +339,7 @@
    "local_end": "2027-02-06T18:00:00+00:00",
    "slot": "Prime",
    "confirmed": false,
-   "home_runners": null,
+   "home_runners": 4,
    "broadcaster": {
     "edition": 2026,
     "names": [
@@ -383,7 +406,7 @@
    "local_end": "2027-02-07T03:00:00+09:00",
    "slot": "Overnight",
    "confirmed": false,
-   "home_runners": null,
+   "home_runners": 17,
    "broadcaster": {
     "edition": 2026,
     "names": [
