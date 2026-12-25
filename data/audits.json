@@ -533,5 +533,25 @@
    "Confirmed without change: resurfaced items (The National: four injured by drones near DXB, 11 March, published 12 March; Cyprus Mail: Fujairah oil zone fire, 4 May; Gulf News day 13 live blog, 12 March, though 'Epic Fury' is only the headline match term and not on that page); 2021 Pegasus date of 23 January from the AP report on news4jax; Smartraveller timeouts shown in the saved extracts.",
    "No lead change, no forecast, outcome, price, racecard or flight changes; snapshots, template, code and tests untouched; tests and build_db pass."
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "branch": "review/2026-12-25",
+  "verdict": "approved with changes",
+  "checked": 7,
+  "sources_via_fetcher": [
+   "https://jcsa.sa/en/news/20261224_nominations",
+   "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-destroyed-near-riyadh/4170654",
+   "https://gulfnews.com/business/aviation/indigo-extends-riyadh-flight-suspension-until-january-15-latest-saudi-travel-updates-from-air-india-akasa-1.500795373",
+   "https://paulickreport.com/news/thoroughbred-racing/napoleon-solo-the-puma-among-nominations-to-saudi-cup (HTTP 403)"
+  ],
+  "issues": [
+   "Saudi Cup nominations (JCSA release, 23 December): 108, USA 24, UAE 18, Japan 17, UK 4, Uruguay 3, T O Password, Mikki Fight and Diktaean all confirmed. The 42 Saudi-trained count was attributed to the Paulick Report, which returned 403 to the fetcher; the official release itself says 'Saudi Arabia as host nation has 42 entries', so the seed item, field note and evidence now cite that. days_before 45 checks out.",
+   "IndiGo (Gulf News, 24 December): suspension of Riyadh flights until 15 January 2027 inclusive and Dammam from 7 January confirmed; back 16 January and the 1 January date moved to earlier are correct. 'IndiGo hasn't confirmed a restart date' isn't on the saved page and was removed from the flight note and seed implication. Akasa's Riyadh cancellations run 'until the end of January' per the page; '31 January inclusive' reworded. The Tribune/ANI match in the evidence line had no URL and couldn't be checked, so it was removed.",
+   "Riyadh drone, 25 December (Anadolu, published 25 December): interception toward the Riyadh area and no casualty or damage information confirmed. 'Fourth straight day' matches the 22, 23 and 24 December items already on main.",
+   "Saudi summary line on the 17 Japanese nominations matches the release; horse statuses correctly left at undecided.",
+   "Review entry: Harlan's Holiday 26 December and Savills Chase 28 December match key_dates.json; Smartraveller timeouts confirmed in the saved extracts.",
+   "No lead, forecast, outcome, price, racecard, event or archive changes; snapshots, template, code and tests untouched; tests and build_db pass."
+  ]
  }
 ]
