@@ -553,5 +553,27 @@
    "Review entry: Harlan's Holiday 26 December and Savills Chase 28 December match key_dates.json; Smartraveller timeouts confirmed in the saved extracts.",
    "No lead, forecast, outcome, price, racecard, event or archive changes; snapshots, template, code and tests untouched; tests and build_db pass."
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "branch": "review/2026-12-26",
+  "verdict": "approved with changes",
+  "checked": 9,
+  "fetched_by_audit": [
+   "https://gulfbusiness.com/en/2026/travel/uae-saudi-travel-alert-etihad-cancels-riyadh-and-dammam-flights-as-indigo-extends-suspension/",
+   "https://gulfnews.com/business/aviation/uae-saudi-arabia-travel-update-etihad-extends-flight-cancellations-to-riyadh-dammam-until-january-20-1.500795813",
+   "https://www.siasat.com/etihad-extends-flight-cancellations-to-riyadh-dammam-3607870/",
+   "https://www.urdupoint.com/en/world/etihad-extends-abu-dhabi-riyadh-dammam-flight-cancellations-2320244.html",
+   "https://www.ynetnews.com/article/1yji7wtq1",
+   "https://www.aljazeera.com/news/2026/3/31/drone-attack-sparks-fire-on-kuwaiti-tanker-in-uae-amid-irans-gulf-attacks",
+   "https://cyprus-mail.com/2026/03/16/fire-near-dubai-airport-under-control-after-drone-attack-flights-suspended",
+   "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"
+  ],
+  "issues": [
+   "Etihad 20 January cancellation (flights.json, seed sa-etihad-1225, change log): the cited Gulf Business page returned HTTP 403 to the fetcher and couldn't be read. Gulf News (25 December), Siasat and UrduPoint confirm all passenger and cargo flights to Riyadh and Dammam cancelled until 20 January 2027, so the source was switched to Gulf News; the reviewer's Travel Market News cross-check was not verified and was dropped from the evidence line.",
+   "Resurfaced entry 'uae denies himars launch allegations' removed: its Ynet source (14 March) is headlined 'Iran issues evacuation warnings for UAE ports' and never mentions HIMARS or a denial, so it doesn't show that headline is an old story. Dubai change log entry now lists two headlines, not three.",
+   "Six Kings Slam '27 to 30 December' cut from the review change log line: the Netflix page (17 December) doesn't give those dates and calls it a three-day event.",
+   "Al Jazeera tanker strike (31 March) and Cyprus Mail Dubai airport fire (16 March) resurfaced entries confirmed on the pages; kept."
+  ]
  }
 ]
