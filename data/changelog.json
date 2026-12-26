@@ -1079,5 +1079,29 @@
   "kind": "review",
   "source": "https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia",
   "audit": "approved"
+ },
+ {
+  "date": "2026-12-26",
+  "race_id": "saudi",
+  "summary": "Etihad's Riyadh return slipped from 1 January to 21 January: it has cancelled Riyadh and Dammam flights, cargo included, up to and including 20 January.",
+  "kind": "evidence",
+  "source": "https://gulfnews.com/business/aviation/uae-saudi-arabia-travel-update-etihad-extends-flight-cancellations-to-riyadh-dammam-until-january-20-1.500795813",
+  "audit": "amended: source changed from Gulf Business, which the audit and the fetcher couldn't open, to Gulf News (25 December), which confirms the 20 January date and the cargo cancellation"
+ },
+ {
+  "date": "2026-12-26",
+  "race_id": "dubai",
+  "summary": "Marked two re-dated headlines as old stories: the drone fire at Dubai airport (16 March) and the drone strike on a Kuwaiti tanker at Dubai Port (31 March). Verdict unchanged.",
+  "kind": "review",
+  "source": "https://www.aljazeera.com/news/2026/3/31/drone-attack-sparks-fire-on-kuwaiti-tanker-in-uae-amid-irans-gulf-attacks",
+  "audit": "amended: the 'UAE denies HIMARS launch allegations' entry was removed, because its Ynet source is the 14 March evacuation-warning story and never mentions HIMARS or a denial"
+ },
+ {
+  "date": "2026-12-26",
+  "race_id": null,
+  "summary": "Pegasus, Cheltenham and the Grand National checked with no material change; the Harlan's Holiday and King George run later on 26 December. Netflix's Six Kings Slam page, dated 17 December, still lists the event in Riyadh. Australia's travel advice pages couldn't be read, so advice_manual.json is unchanged.",
+  "kind": "review",
+  "source": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026",
+  "audit": "amended: '27 to 30 December' cut, because the Netflix page doesn't give those dates and calls the event a three-day showdown"
  }
 ]
