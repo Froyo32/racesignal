@@ -1103,5 +1103,40 @@
   "kind": "review",
   "source": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026",
   "audit": "amended: '27 to 30 December' cut, because the Netflix page doesn't give those dates and calls the event a three-day showdown"
+ },
+ {
+  "date": "2026-12-27",
+  "race_id": "saudi",
+  "summary": "Added the 26 December Riyadh missile debris that killed two women and injured 24, the first deaths in the city since October. Saudi Cup forecast cut from 75% to 72%; verdict unchanged.",
+  "kind": "forecast",
+  "source": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+ },
+ {
+  "date": "2026-12-27",
+  "race_id": "saudi",
+  "summary": "Added Chad Brown's Emerging Market, winner of the Harlan's Holiday, as aiming at the Saudi Cup.",
+  "kind": "field",
+  "source": "https://paulickreport.com/news/thoroughbred-racing/emerging-market-gets-the-nod-in-harlans-holiday-thriller"
+ },
+ {
+  "date": "2026-12-27",
+  "race_id": "pegasus",
+  "summary": "Forged Steel finished fifth of six in the Harlan's Holiday, the Pegasus prep; no change of plan reported, so his status stays aiming. Passed key date removed.",
+  "kind": "evidence",
+  "source": "https://paulickreport.com/news/thoroughbred-racing/emerging-market-gets-the-nod-in-harlans-holiday-thriller"
+ },
+ {
+  "date": "2026-12-27",
+  "race_id": "cheltenham",
+  "summary": "Lulamba won the King George by 13 lengths and is now 4-1 second favourite for the Gold Cup behind Gaelic Warrior; Gaelic Warrior, Final Demand, Fact To File and I Am Maximus are all declared for the Savills Chase. Gold Cup favourite forecast held at 52% until the Savills result.",
+  "kind": "evidence",
+  "source": "https://www.racingpost.com/news/racing-post-festive-feast/king-george-vi-chase-result-live-lulamba-claims-stunning-win-rA5da6F8xZld/"
+ },
+ {
+  "date": "2026-12-27",
+  "race_id": null,
+  "summary": "Dubai and the Grand National checked with no material change. Flight return dates match The National's 24 December round-up. The Six Kings Slam starts with Zverev v Ruud on the evening of 27 December, after this review, so its forecast is not yet resolved. Australia's travel advice pages couldn't be read, so advice_manual.json is unchanged.",
+  "kind": "review",
+  "source": "https://www.thenationalnews.com/travel/2026/12/24/saudi-arabia-flight-cancellations-riyadh-dammam/"
  }
 ]
