@@ -575,5 +575,34 @@
    "Six Kings Slam '27 to 30 December' cut from the review change log line: the Netflix page (17 December) doesn't give those dates and calls it a three-day event.",
    "Al Jazeera tanker strike (31 March) and Cyprus Mail Dubai airport fire (16 March) resurfaced entries confirmed on the pages; kept."
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "branch": "review/2026-12-27",
+  "verdict": "approved with changes",
+  "checked": 13,
+  "fetched_by_audit": [
+   "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+   "https://paulickreport.com/news/thoroughbred-racing/emerging-market-gets-the-nod-in-harlans-holiday-thriller",
+   "https://www.racingpost.com/news/racing-post-festive-feast/king-george-vi-chase-result-live-lulamba-claims-stunning-win-rA5da6F8xZld/",
+   "https://racingpost.com/news/big-race-latest/confirmed-runners-and-riders-for-the-2026-welsh-grand-national-plus-willie-mullins-big-guns-primed-for-savills-chase-stormer-a3xr73x7jiV8",
+   "https://www.thenationalnews.com/travel/2026/12/24/saudi-arabia-flight-cancellations-riyadh-dammam/",
+   "https://www.horseracingnation.com/news/Emerging_Market_wins_Harlan_s_Holiday_heads_to_Saudi_Cup_next_123",
+   "https://www.bloodhorse.com/horse-racing/articles/296765/emerging-market-edges-full-screen-in-harlans-holiday",
+   "https://www.worldofhorses.co.uk/king-george-vi-chase-2026",
+   "https://web.matrixnews.in/news/eu4w4ukijmxns/five-year-old-lulamba-wins-king-george-vi-chase-by-13-lengths",
+   "https://www.103fm.ie/racing/leopardstown-christmas/",
+   "https://horseacademy.com/en/trends/leopardstown-christmas-festival-2026",
+   "https://inthemoneypodcast.com/racing-news-of-the-day-december-27-2026/",
+   "https://www.thenationalnews.com/travel/2026/12/27/saudi-arabia-flight-cancellations-riyadh-dammam/"
+  ],
+  "issues": [
+   "Riyadh missile debris (seed sa-riyadh-deaths-1226): Al Jazeera confirms two women killed (Egyptian and Syrian), 24 injured, first Riyadh deaths since October, Houthis claiming two power stations. The 'eight Saudis and nationals of seven other countries' breakdown, 'no airport disruption' and the AnewZ cross-check were not on the page and were cut. The -3 driver and 75% to 72% move hold; base plus drivers equals 72.",
+   "Emerging Market (seed, horses.json): the Paulick Report source returned HTTP 403. Horse Racing Nation (26 December) confirms the win by Chad Brown's Louisiana Derby winner and that he goes next to the Saudi Cup, so the source was switched. Owner Saleh Al Otaibi and 'bought after the Travers with the Saudi Cup in mind' were not confirmed and were cut.",
+   "Forged Steel (seed pg-harlans-1226): fifth of six as second choice confirmed, but he faded on the far turn, not the backstretch (In the Money, 27 December). 'Saffie Joseph Jr.'s Full Screen' unconfirmed and dropped.",
+   "Lulamba (seed ch-lulamba-1226, markets.json, analysis, change log): both Racing Post pages showed only a bot check. 13 lengths from Koktail Divin, five-year-old, Henderson confirmed (Matrix News, World of Horses). The 4-1 second-favourite claim and the two Paddy Power and BoyleSports prices could not be confirmed and were removed. 'The favourite Kitzbuhel fourth' was wrong: Lulamba started 13-8 favourite (World of Horses), and Kitzbuhel's placing wasn't confirmed.",
+   "Savills Chase declarations (seed, key_dates.json): 15 declared, 2.35pm, Gaelic Warrior, Final Demand and Fact To File (John Durkan's first three) and I Am Maximus confirmed on 103fm and Horse Academy; source switched from the unreadable Racing Post page. 'Good to yielding' unconfirmed and cut.",
+   "Flight return dates checked against The National (now updated 27 December): British Airways, Air France, Lufthansa, Cathay Pacific, Philippine Airlines and IndiGo all match flights.json. Six Kings Slam forecast left open with a stated reason; resolves by 29 December."
+  ]
  }
 ]
