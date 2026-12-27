@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:57:57+00:00",
+ "generated_at": "2026-12-27T13:31:16+00:00",
  "meeting": {
   "id": "saudi",
   "name": "Saudi Cup",
@@ -45,7 +45,7 @@
   }
  },
  "verdict": "It should run, without Japan, and with the Americans still making up their minds.",
- "summary": "The Jockey Club of Saudi Arabia races every weekend at the Saudi Cup track and still lists 5 and 6 February. It ran both days of its Kings' Weekend on 18 and 19 December while a missile and a drone aimed at the Riyadh region were being shot down. What has gone is the travelling world: Japan's racing authority has told its stables to stay away (they still nominated 17 horses on 23 December), every government we track advises against going or says to think again, and nearly every foreign airline we track has stopped flying to Riyadh. Ramadan starts around 8 February, so there's no room to put the meeting back a few weeks.",
+ "summary": "The Jockey Club of Saudi Arabia races every weekend at the Saudi Cup track and still lists 5 and 6 February. It ran its Kings' Weekend on 18 and 19 December under missile and drone fire, but on 26 December debris from an intercepted missile killed two women and injured 24 in Riyadh, the first deaths there since October. The travelling world has gone: Japan's racing authority has told its stables to stay away, every government we track advises against going or says to think again, and nearly every foreign airline we track has stopped flying to Riyadh. Ramadan starts around 8 February, so there's no room to put the meeting back.",
  "forecasts": [
   {
    "id": "saudi-c1",
@@ -84,6 +84,11 @@
      "label": "Kingdom Tower in central Riyadh hit on 9 December, 13 injured, after a public Houthi warning",
      "effect": -3,
      "evidence_id": "sa-kingdomtower-1209"
+    },
+    {
+     "label": "Missile debris kills two and injures 24 in Riyadh on 26 December, the first deaths there since October",
+     "effect": -3,
+     "evidence_id": "sa-riyadh-deaths-1226"
     }
    ],
    "triggers": [
@@ -118,15 +123,20 @@
      "date": "2026-12-09",
      "p": 75,
      "note": "Small cut: a publicly named Riyadh landmark was hit with 13 injured, more than in any earlier Riyadh attack in the site's evidence."
+    },
+    {
+     "date": "2026-12-27",
+     "p": 72,
+     "note": "Small cut: the first deaths in Riyadh since October, from an intercepted missile. The record in events.json still favours home meetings (four of five shows have run since October), so the cut stays small."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 75,
+   "p": 72,
    "first": 80,
-   "change_7d": 0,
+   "change_7d": -3,
    "brier": null,
    "base_brier": null
   },
