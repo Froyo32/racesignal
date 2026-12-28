@@ -604,5 +604,21 @@
    "Savills Chase declarations (seed, key_dates.json): 15 declared, 2.35pm, Gaelic Warrior, Final Demand and Fact To File (John Durkan's first three) and I Am Maximus confirmed on 103fm and Horse Academy; source switched from the unreadable Racing Post page. 'Good to yielding' unconfirmed and cut.",
    "Flight return dates checked against The National (now updated 27 December): British Airways, Air France, Lufthansa, Cathay Pacific, Philippine Airlines and IndiGo all match flights.json. Six Kings Slam forecast left open with a stated reason; resolves by 29 December."
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "branch": "review/2026-12-28",
+  "verdict": "approved with changes",
+  "checked": 9,
+  "issues": [
+   "Arab News report (arabnews.com, Six Kings Slam semi-finals) returned 403 to the checker and the fetcher; removed as the event's second source and from the seed evidence, previous Tennis Majors field article restored as source2",
+   "'No interruption reported' in events.json and seed.json is an absence claim the Tennis Majors extract can't confirm; removed (the forecast resolution doesn't depend on it)",
+   "Middle East Eye drone entry (79 words, read through the fetcher) confirms date, spokesman, three drones and the Riyadh target but says nothing about damage; 'no damage' removed from seed and change log",
+   "Business Upturn comparison in the drone evidence note had no link and couldn't be checked; removed"
+  ],
+  "fetched_by_audit": [
+   "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched",
+   "https://www.arabnews.com/sport/musetti-zverev-advance-to-2026-six-kings-slam-semifinals-in-riyadh-3018012"
+  ]
  }
 ]
