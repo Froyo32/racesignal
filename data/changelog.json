@@ -1143,5 +1143,29 @@
   "kind": "review",
   "source": "https://www.thenationalnews.com/travel/2026/12/24/saudi-arabia-flight-cancellations-riyadh-dammam/",
   "audit": "approved"
+ },
+ {
+  "date": "2026-12-28",
+  "race_id": "saudi",
+  "summary": "The Six Kings Slam started in Riyadh on schedule on 27 December, so the test forecast resolves yes; the Saudi Cup forecast stays at 72%, since a star show running was what the record predicted.",
+  "kind": "forecast",
+  "source": "https://www.tennismajors.com/atp/zverev-beats-ruud-and-sets-up-six-kings-slam-semi-final-with-djokovic-868544.html",
+  "audit": "amended: dropped the Arab News second source (blocked to both checker and fetcher) and the 'no interruption' claims, which the saved extract can't confirm; the resolution itself is confirmed"
+ },
+ {
+  "date": "2026-12-28",
+  "race_id": "saudi",
+  "summary": "Added the coalition's 27 December interception of a drone aimed at Riyadh and two aimed at the west. Answers and the 72% forecast unchanged.",
+  "kind": "evidence",
+  "source": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched",
+  "audit": "amended: removed 'no damage', which the short source entry doesn't state, and the unconfirmed Business Upturn comparison"
+ },
+ {
+  "date": "2026-12-28",
+  "race_id": null,
+  "summary": "Pegasus, Cheltenham, Dubai and the Grand National checked with no material change. Flight return dates match The National's 27 December round-up. The Savills Chase runs later on 28 December, after this review. Australia's travel advice pages couldn't be opened, so advice_manual.json is unchanged.",
+  "kind": "review",
+  "source": "https://www.thenationalnews.com/travel/2026/12/27/saudi-arabia-flight-cancellations-riyadh-dammam/",
+  "audit": "approved"
  }
 ]
