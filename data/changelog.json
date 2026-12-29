@@ -1171,29 +1171,33 @@
  {
   "date": "2026-12-29",
   "race_id": "cheltenham",
-  "summary": "Final Demand won the Savills Chase from Fact To File and Gaelic Warrior and is now joint 3-1 Gold Cup favourite with him, so the forecast that Gaelic Warrior starts favourite falls from 52% to 44%; verdict, summary and lead updated.",
+  "summary": "Final Demand won the Savills Chase from Fact To File and Gaelic Warrior and now disputes Gold Cup favouritism with him, so the forecast that Gaelic Warrior starts favourite falls from 52% to 44%; verdict, summary and lead updated.",
   "kind": "forecast",
-  "source": "https://irishtimes.com/sport/racing/2026/12/28/final-demand-backs-up-durkan-success-with-more-grade-one-glory"
+  "source": "https://irishtimes.com/sport/racing/2026/12/28/final-demand-backs-up-durkan-success-with-more-grade-one-glory",
+  "audit": "amended: bet365 prices and 'Twelve ran' removed (Racing Post report unreadable to checker and fetcher); favouritism now rests on the Irish Times; 'almost nine lengths' reworded; 'no Mullins horse has a confirmed target' corrected (Gaelic Warrior is aiming at the Gold Cup)"
  },
  {
   "date": "2026-12-29",
   "race_id": "cheltenham",
   "summary": "Added bet365's post-race Gold Cup prices as reported by the Racing Post: Final Demand and Gaelic Warrior 3-1, Lulamba 7-2. Passed Savills Chase date removed.",
   "kind": "evidence",
-  "source": "https://www.racingpost.com/news/reports/final-demand-enhances-gold-cup-credentials-with-commanding-savills-chase-success-over-illustrious-stablemates-azCgp6F0PqTN/"
+  "source": "https://www.racingpost.com/news/reports/final-demand-enhances-gold-cup-credentials-with-commanding-savills-chase-success-over-illustrious-stablemates-azCgp6F0PqTN/",
+  "audit": "reverted: bet365 prices could not be confirmed; the Racing Post report returned only a bot check to the checker and the fetcher. The passed Savills Chase date stays removed"
  },
  {
   "date": "2026-12-29",
   "race_id": "dubai",
   "summary": "Added Arima Kinen winner Croix du Nord as undecided for Dubai: his owner says he stays in training and Dubai is one option, with no race named.",
   "kind": "field",
-  "source": "https://idolhorse.com/horse-racing-news/japan/croix-du-nord-to-race-on-at-five-as-connections-weigh-dubai-start"
+  "source": "https://idolhorse.com/horse-racing-news/japan/croix-du-nord-to-race-on-at-five-as-connections-weigh-dubai-start",
+  "audit": "amended: 'Japan's best middle-distance horse' removed from the seed implication as unsupported"
  },
  {
   "date": "2026-12-29",
   "race_id": null,
   "summary": "Pegasus, Saudi Cup and Grand National checked with no material change. The coalition's 27 and 28 December drone interceptions are the ones already logged; the Six Kings Slam played its quarter-finals on schedule on 27 December, with the semi-finals set for 28 December and the final on 30 December. I Am Maximus was a 40-1 runner in the Savills Chase but no report opened in this run gives his finishing position, so his entry is unchanged. Australia's travel advice pages could not be opened in this run or by the fetcher.",
   "kind": "review",
-  "source": "https://bleacherreport.com/articles/25549568-six-kings-slam-2026-quarterfinals-scores-bracket-results-highlights-semis-schedule"
+  "source": "https://bleacherreport.com/articles/25549568-six-kings-slam-2026-quarterfinals-scores-bracket-results-highlights-semis-schedule",
+  "audit": "approved"
  }
 ]
