@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:05:03+00:00",
+ "generated_at": "2026-12-29T13:33:42+00:00",
  "meeting": {
   "id": "cheltenham",
   "name": "Cheltenham Festival",
@@ -31,8 +31,8 @@
   "climate": "Mid-March in the Cotswolds is changeable: highs near 10 °C, frost possible overnight, rain and wind the usual threats to the ground.",
   "silks": "chevrons"
  },
- "verdict": "It will run. The Gold Cup picture settles on 28 December.",
- "summary": "Every Festival in the last decade has run all four days. Gaelic Warrior, Final Demand and Fact To File are all declared for the Savills Chase at Leopardstown on 28 December, which is as close to a Gold Cup trial as there is. Lulamba's 13-length King George win puts him in the Gold Cup picture, though his trainer hasn't committed to the race. The open question at the course is the ground: dry weather has kept racing on the Old course, and Cheltenham hasn't ruled out changing the Festival's course plan or race order.",
+ "verdict": "It will run. Gaelic Warrior now shares Gold Cup favouritism with Final Demand, with King George winner Lulamba also in the picture.",
+ "summary": "Every Festival in the last decade has run all four days. Final Demand beat Fact To File and the defending champion Gaelic Warrior in the Savills Chase on 28 December, his second win over both in five weeks, and now disputes Gold Cup favouritism with Gaelic Warrior. King George winner Lulamba is also in the Gold Cup picture. Neither Final Demand nor Fact To File has a confirmed Festival target. The open question at the course is the ground: dry weather has kept racing on the Old course, and Cheltenham hasn't ruled out changing the Festival's course plan or race order.",
  "forecasts": [
   {
    "id": "cheltenham-c1",
@@ -87,6 +87,11 @@
      "label": "Beaten behind Final Demand in the John Durkan on 22 November; still market leader but a closer rival has emerged",
      "effect": -3,
      "evidence_id": "ch-durkan-1122"
+    },
+    {
+     "label": "Beaten into third behind Final Demand again in the Savills Chase on 28 December; Final Demand now disputes Gold Cup favouritism with him",
+     "effect": -8,
+     "evidence_id": "ch-savills-result-1228"
     }
    ],
    "triggers": [],
@@ -100,15 +105,20 @@
      "date": "2026-12-15",
      "p": 52,
      "note": "Small cut: the 22 November defeat by Final Demand, not previously logged, halved that rival's price."
+    },
+    {
+     "date": "2026-12-29",
+     "p": 44,
+     "note": "Cut from 52% after Gaelic Warrior's second defeat by Final Demand. He shares favouritism rather than losing it, and a joint favourite still counts as yes, so the cut is moderate."
     }
    ],
    "outcome": null,
    "resolved_on": null,
    "resolution_source": null,
    "resolution_note": null,
-   "p": 52,
+   "p": 44,
    "first": 55,
-   "change_7d": 0,
+   "change_7d": -8,
    "brier": null,
    "base_brier": null
   },
