@@ -620,5 +620,25 @@
    "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched",
    "https://www.arabnews.com/sport/musetti-zverev-advance-to-2026-six-kings-slam-semifinals-in-riyadh-3018012"
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "branch": "review/2026-12-29",
+  "verdict": "approved with changes",
+  "checked": 11,
+  "issues": [
+   "Racing Post Savills Chase report (racingpost.com) returned only a bot check to the checker and to the fetcher; the bet365 Gold Cup prices taken from it (Final Demand and Gaelic Warrior 3-1, Lulamba 7-2, and the 'from' prices) are unverified. Three markets.json entries and seed item ch-goldcup-odds-1228 removed; lead, analysis, horses and forecast driver now rest on the Irish Times line that Final Demand 'disputes Cheltenham favouritism' with Gaelic Warrior",
+   "'Twelve ran' in seed ch-savills-result-1228 is not in the Irish Times or The Journal extracts (the Sporting Life card lists 15 declared); removed",
+   "Gaelic Warrior 'almost nine lengths behind him' was the reviewer's own sum of two margins; reworded to the Irish Times wording, almost five lengths behind Fact To File",
+   "Cheltenham summary 'No Mullins horse has a confirmed Festival target' contradicted horses.json, where Gaelic Warrior is aiming at the Gold Cup; changed to Final Demand and Fact To File",
+   "Croix du Nord seed implication 'Japan's best middle-distance horse' is not on the Idol Horse page; replaced with 'The Arima Kinen winner'",
+   "Cheltenham verdict and lead 'why' called it a three-way question resting on the unverified Lulamba price; reworded"
+  ],
+  "fetched_by_audit": [
+   "https://irishtimes.com/sport/racing/2026/12/28/final-demand-backs-up-durkan-success-with-more-grade-one-glory",
+   "https://thejournal.ie/leopardstown-christmas-festival-results-2-7270553-Dec2026",
+   "https://bleacherreport.com/articles/25549568-six-kings-slam-2026-quarterfinals-scores-bracket-results-highlights-semis-schedule",
+   "https://www.racingpost.com/news/reports/final-demand-enhances-gold-cup-credentials-with-commanding-savills-chase-success-over-illustrious-stablemates-azCgp6F0PqTN/"
+  ]
  }
 ]
