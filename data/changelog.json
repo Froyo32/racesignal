@@ -1199,5 +1199,21 @@
   "kind": "review",
   "source": "https://bleacherreport.com/articles/25549568-six-kings-slam-2026-quarterfinals-scores-bracket-results-highlights-semis-schedule",
   "audit": "approved"
+ },
+ {
+  "date": "2026-12-30",
+  "race_id": "saudi",
+  "summary": "Marked Avi-Go's 29 December 'last warning to airlines' headline as an old claim: TASS reported the same Houthi claim of a missile strike on Riyadh's King Khalid airport, with airlines told to avoid Saudi airspace except over Mecca and Medina, on 4 November, and a similar warning was reported on 8 October. Answers and the 72% forecast unchanged.",
+  "kind": "review",
+  "source": "https://tass.com/world/2212967",
+  "audit": "amended: removed what the Avi-Go page was said to contain (no date, no Saudi confirmation, 'theatre of operations'), since that page couldn't be read; the match rests on TASS, 4 November, and The Traveler, 8 October"
+ },
+ {
+  "date": "2026-12-30",
+  "race_id": null,
+  "summary": "Daily review: no material changes. The Six Kings Slam played its semi-finals on 28 December and the final is on 30 December; Napoleon Solo's plan is still Saudi Cup with the Pegasus as fallback, as of the mid-December reports. Australia's travel advice pages could not be opened, and the fetcher last failed on them on 28 December.",
+  "kind": "review",
+  "source": "https://journalarta.com/news/2026/12/28/six-kings-slam-2026-hasil/",
+  "audit": "amended: Air Cargo Week round-up returned 403 to the checker and fetcher, so the flight-dates line was cut; source switched to JournalArta (28 December), which confirms the semi-final and final dates"
  }
 ]
