@@ -640,5 +640,23 @@
    "https://bleacherreport.com/articles/25549568-six-kings-slam-2026-quarterfinals-scores-bracket-results-highlights-semis-schedule",
    "https://www.racingpost.com/news/reports/final-demand-enhances-gold-cup-credentials-with-commanding-savills-chase-success-over-illustrious-stablemates-azCgp6F0PqTN/"
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "branch": "review/2026-12-30",
+  "verdict": "approved with changes",
+  "checked": 6,
+  "issues": [
+   "Avi-Go 'last warning' headline (resurfaced.json, change log): the Avi-Go page is only a Google News link and couldn't be read, so the change log's account of it (no date for the strike, no Saudi confirmation, 'theatre of operations') is unverified and was cut. TASS (4 November, read through the fetcher) confirms Saree's claimed ballistic missile strike on King Khalid airport, the call to avoid Saudi airspace and the Mecca and Medina exception; The Traveler (8 October) carries the same 'last time' warning. No Houthi airline warning dated after 3 December was found, so the resurfaced marking holds.",
+   "Air Cargo Week flight round-up (aircargoweek.com) returned 403 to the checker and the fetcher; 'flight return dates match' is unverified and was cut from the review change log line. flights.json is unchanged.",
+   "Six Kings Slam semi-finals 28 December and final 30 December confirmed on JournalArta (28 December); source switched to it. 'After this run' removed as a relative phrase.",
+   "Australia travel advice: the fetcher's last attempt was 28 December, not this run; reworded.",
+   "Confirmed without change: Napoleon Solo line matches horses.json and its 13 December TDN source; analysis.json changes are date stamps only.",
+   "No lead, forecast, outcome, price, racecard, event, flight or archive changes; snapshots, template, code and tests untouched."
+  ],
+  "fetched_by_audit": [
+   "https://tass.com/world/2212967",
+   "https://aircargoweek.com/airlines-extend-saudi-suspensions-disruption/ (HTTP 403)"
+  ]
  }
 ]
