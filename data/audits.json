@@ -658,5 +658,31 @@
    "https://tass.com/world/2212967",
    "https://aircargoweek.com/airlines-extend-saudi-suspensions-disruption/ (HTTP 403)"
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "branch": "review/2026-12-31",
+  "verdict": "approved with changes",
+  "checked": 9,
+  "issues": [
+   "Six Kings Slam final (events.json, seed sa-sixkings-final-1230): Musetti beat Djokovic 6-2, 5-7, 7-6(4) confirmed on the review's saved VAVEL extract and on Last Word On Sports (30 December); VAVEL returned 403 to the checker's fetch. 'No interruption reported' is an absence claim no page confirms and was cut, as on 28 December.",
+   "Al Majdoul Tower (seed sa-majdoul-1231, change log): tower warning, 54 storeys, King Fahd Road, ten-minute alert, four claimed sites (Jazan, Najran, Yanbu pumping station) and the Jazan refinery tanker confirmed on The Defense Post and The National (31 December); TASS confirms the interception. 'No damage or casualties were reported' overstated The Defense Post's 'without giving details of casualties or damage' and was reworded; 'the night before' dated to 30 December.",
+   "Asian Indoor Games (events.json, seed sa-aimag-dated-1026): 26 October announcement by the OCA and organisers confirmed on Arab News and UNI ('joint statement on Monday'), so dropping decided_by holds. The old '11 to 21 December' dates are not on the Arab News page and were cut from the seed fact; 'citing the participation of national delegations' reworded to the page's 'participation of sports delegations'.",
+   "Flights (flights.json, change log): British Airways, Air France, Lufthansa, Cathay Pacific, Emirates and Delta confirmed on The National's 27 December round-up. KLM, IndiGo, Etihad, Philippine Airlines and flydubai could not be read there (the fetcher's extract cap stopped before them on two fetches), so their source switch and new checked date were reverted to the previously checked sources; no return dates changed.",
+   "Confirmed without change: resurfaced headlines (The Star, 10 October; Yeni Safak, 9 October), Six Kings Slam key date removal, Australia travel advice still unreadable, analysis.json date stamps only. Snapshots, template, code and tests untouched."
+  ],
+  "fetched_by_audit": [
+   "https://www.thenationalnews.com/travel/2026/12/27/saudi-arabia-flight-cancellations-riyadh-dammam/",
+   "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/",
+   "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/",
+   "https://tass.com/world/2243767",
+   "https://www.vavel.com/en/more-sport/2026/12/30/tennis/1285647-musetti-withstands-djokovic-fightback-to-claim-six-kings-slam-title.html (HTTP 403)",
+   "https://journalarta.com/en/2026/12/29/novak-djokovic-lorenzo-musetti-six-kings-slam-final/",
+   "https://lastwordonsports.com/tennis/2026/12/30/musetti-six-kings-slam/",
+   "https://www.arabnews.pk/sport/6th-asian-indoor-and-martial-arts-games-rescheduled-to-2027-3005316",
+   "https://www.uniindia.com/sports/sports-riyadh-martial-art-games-postponed/227300",
+   "https://www.thestar.com.my/news/world/2026/10/10/major-saudi-conferences-to-proceed-organisers-say-despite-deadly-airport-attack",
+   "https://en.yenisafak.com/world/vessel-struck-by-projectile-off-uae-ukmto-3724321"
+  ]
  }
 ]
