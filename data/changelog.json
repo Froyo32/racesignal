@@ -1255,5 +1255,37 @@
   "kind": "review",
   "source": "https://en.yenisafak.com/world/vessel-struck-by-projectile-off-uae-ukmto-3724321",
   "audit": "approved"
+ },
+ {
+  "date": "2027-01-01",
+  "race_id": "pegasus",
+  "summary": "Added Plutarch as undecided for both the Pegasus and the Saudi Cup: Horse Racing Nation names him a leading Pegasus contender and says the Saudi Cup is also under consideration.",
+  "kind": "field",
+  "source": "https://www.horseracingnation.com/news/Pegasus_fair_odds_Nitrogen_s_presence_helps_prices_elsewhere_123",
+  "audit": "approved"
+ },
+ {
+  "date": "2027-01-01",
+  "race_id": "saudi",
+  "summary": "Added the cruise missile and drones aimed at Riyadh and destroyed on 31 December. Answers and the 72% forecast unchanged.",
+  "kind": "evidence",
+  "source": "https://saudigazette.com.sa/article/667367/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missile-and-drones-launched-toward-riyadh-and-western-regions",
+  "audit": "amended: cut 'no casualties or damage reported' and, in the seed item, 'without reaching the racecourse or the airport', absence claims no page confirms; 'into the new year' corrected to 31 December; the ballistic missile is no longer placed before the cruise missile"
+ },
+ {
+  "date": "2027-01-01",
+  "race_id": "saudi",
+  "summary": "KLM, Philippine Airlines, IndiGo and Etihad return dates checked against AirHelp's round-up of 27 December, with no change.",
+  "kind": "dates",
+  "source": "https://www.airhelp.com/en/flight-disruptions/saudi-arabia-etihad-indigo-klm-flight-cancellations-27122026/",
+  "audit": "approved"
+ },
+ {
+  "date": "2027-01-01",
+  "race_id": null,
+  "summary": "Cheltenham, Dubai and the Grand National checked with no material change. Horse Racing Nation's Pegasus preview gives the race date as the 24th and the purse as $3 million, but Gulfstream Park's announcement confirms 30 January and $2 million, so the site is unchanged. Australia's travel advice pages again could not be read, so advice_manual.json is unchanged.",
+  "kind": "review",
+  "source": "https://www.gulfstreampark.com/news/2027-pegasus-world-cup-announces-4-5-million-on-the-line-for-south-floridas-premier-winter-showcase/",
+  "audit": "approved"
  }
 ]
