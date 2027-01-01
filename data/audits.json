@@ -684,5 +684,24 @@
    "https://www.thestar.com.my/news/world/2026/10/10/major-saudi-conferences-to-proceed-organisers-say-despite-deadly-airport-attack",
    "https://en.yenisafak.com/world/vessel-struck-by-projectile-off-uae-ukmto-3724321"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "branch": "review/2027-01-01",
+  "verdict": "approved with changes",
+  "checked": 7,
+  "issues": [
+   "Riyadh cruise missile and drones (seed sa-cruise-0101, change log): cruise missile destroyed on Thursday 31 December and drones aimed at Riyadh and the west confirmed on Saudi Gazette; Gulf News confirms two drones, Asharq Al-Awsat's headline one drone. 'No casualties or damage reported' and 'without reaching the racecourse or the airport' are absence claims no page confirms and were cut, as on 31 December; 'continued into the new year' corrected to the last day of 2026; the ordering after the ballistic missile is not on any page and was reworded.",
+   "Confirmed without change: Plutarch (horses.json, seed peg-plutarch-1231) on Horse Racing Nation, 31 December (Malibu runner-up, Baffert not sure, Saudi Cup under consideration, Bracket Buster and Nitrogen travel unlikely); Napoleon Solo and The Puma comparison matches horses.json.",
+   "Confirmed without change: Horse Racing Nation's 'Jan. 24' and '$3 million' and Gulfstream Park's announcement of 20 November (30 January, $2 million purse, $4.5 million card), so races.json stands.",
+   "Confirmed without change: KLM (to 26 March, back 27 March), Philippine Airlines (to 28 February), IndiGo Riyadh (to 15 January) and Etihad (to 20 January) on AirHelp's round-up published 28 December; source switch holds this time because the extract covers all four.",
+   "analysis.json changes are date stamps only. No lead, forecast, outcome, price, racecard, event or archive changes; snapshots, template, code and tests untouched. Direct page fetches were blocked for the checker, so all sources were read through the saved extracts and the fetcher."
+  ],
+  "fetched_by_audit": [
+   "https://www.horseracingnation.com/news/Pegasus_fair_odds_Nitrogen_s_presence_helps_prices_elsewhere_123",
+   "https://www.gulfstreampark.com/news/2027-pegasus-world-cup-announces-4-5-million-on-the-line-for-south-floridas-premier-winter-showcase/",
+   "https://english.aawsat.com/gulf/5359097-coalition-destroys-houthi-drone-cruise-missile-fired-riyadh-booby-trapped-boat-red-sea",
+   "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+  ]
  }
 ]
