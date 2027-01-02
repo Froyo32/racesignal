@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:20:07+00:00",
+  "generated_at": "2027-01-02T02:41:59+00:00",
   "changelog": [
     {
       "date": "2026-12-01",
@@ -1293,25 +1293,27 @@
   ],
   "watch_state": {
     "fcdo-saudi": {
-      "key": "2026-12-15T12:36:19+00:00",
-      "note": "Updated information about regional tensions (\u2018Warnings and insurance\u2019 page)",
+      "key": "2027-01-02T01:29:00+00:00",
+      "note": "Information added on how British nationals can register their presence with the UK government to receive updates (\u2018Warnings and insurance\u2019 page).",
       "advice": [
         "all travel to within 10km of the border with Yemen",
         "all but essential travel to the rest of Saudi Arabia"
       ],
       "alert_status": [
         "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_parts"
+        "avoid_all_but_essential_travel_to_whole_country"
       ],
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "checked_at": "2027-01-02T02:41:50+00:00",
       "ok": true
     },
     "fcdo-uae": {
-      "key": "2026-11-18T16:33:03+00:00",
-      "note": "Updated information about regional tensions (See \u2018Warnings and insurance\u2019 page).",
+      "key": "2027-01-02T01:19:05+00:00",
+      "note": "Information added on how British nationals can register their presence with the UK government to receive updates (\u2018Warnings and insurance\u2019 page).",
       "advice": [],
-      "alert_status": [],
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "alert_status": [
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "checked_at": "2027-01-02T02:41:51+00:00",
       "ok": true
     },
     "fcdo-hk": {
@@ -1319,7 +1321,7 @@
       "note": "Updated information on dual Chinese-British nationality, E-cigarettes and illegal drugs including CBD (cannabidiol) (\u2018Warnings and insurance\u2019, \u2018Entry requirements\u2019 and \u2018Safety and security\u2019 pages).",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "checked_at": "2027-01-02T02:41:52+00:00",
       "ok": true
     },
     "fcdo-usa": {
@@ -1327,7 +1329,7 @@
       "note": "Removal of information about air traffic disruptions across the US",
       "advice": [],
       "alert_status": [],
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "checked_at": "2027-01-02T02:41:52+00:00",
       "ok": true
     },
     "hkjc-news": {
@@ -1581,7 +1583,7 @@
         "Zac Purton slots quartet ahead of LONGINES Hong Kong International Races bid with Ka Ying Rising",
         "\u2018It\u2019s very, very special\u2019 - James McDonald achieves a major career ambition in winning a first LONGINES International Jockeys\u2019 Championship"
       ],
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "checked_at": "2027-01-02T02:41:53+00:00",
       "ok": true,
       "count": 18
     },
@@ -1607,7 +1609,7 @@
         "The Story So Far of The Saudi Cup",
         "Zefzaf Returns On Valuable Card 19 Nov 2026 Riyadh News"
       ],
-      "checked_at": "2027-01-01T21:20:05+00:00",
+      "checked_at": "2027-01-02T02:41:56+00:00",
       "ok": true,
       "count": 12
     },
@@ -1776,7 +1778,7 @@
         "November 4, 2021 Florida Attracts More Buyers in Search of Better Deals Read more \u2192",
         "October 14, 2021 Hold Your Horses, The Pegasus World Cup Invitational Tickets Go On Sale Soon Read more \u2192"
       ],
-      "checked_at": "2027-01-01T21:20:05+00:00",
+      "checked_at": "2027-01-02T02:41:57+00:00",
       "ok": true,
       "count": 162
     },
@@ -1804,7 +1806,7 @@
         "icon dashboard Betting Self Exclusion",
         "icon dashboard My Promo Codes"
       ],
-      "checked_at": "2027-01-01T21:20:05+00:00",
+      "checked_at": "2027-01-02T02:41:58+00:00",
       "ok": true,
       "count": 13
     },
@@ -1830,7 +1832,7 @@
         "icon dashboard My Promo Codes",
         "\u2018WILLIAM HILL HALF A MILL\u2019 BONUS SERIES RETURNS AHEAD OF 2027 RANDOX GRAND NATIONAL"
       ],
-      "checked_at": "2027-01-01T21:20:06+00:00",
+      "checked_at": "2027-01-02T02:41:58+00:00",
       "ok": true,
       "count": 12
     },
@@ -2015,7 +2017,7 @@
         "Tulip Sho (Japanese 1000 Guineas Trial) (G2)",
         "Yushun Himba (Japanese Oaks) (G1)"
       ],
-      "checked_at": "2027-01-01T21:20:07+00:00",
+      "checked_at": "2027-01-02T02:41:59+00:00",
       "ok": true,
       "count": 97
     }
@@ -2321,7 +2323,7 @@
     }
   ],
   "advice": {
-    "collected": "2027-01-01T21:19:41+00:00",
+    "collected": "2027-01-02T02:41:26+00:00",
     "meetings": {
       "hkir": {
         "country": "Hong Kong",
@@ -2332,7 +2334,7 @@
             "updated": "2026-09-03",
             "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hkg.html",
             "name": "United States",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "ca": {
             "level": 2,
@@ -2341,7 +2343,7 @@
             "updated": "2026-10-14",
             "url": "https://travel.gc.ca/destinations/hong-kong",
             "name": "Canada",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "jp": {
             "level": 2,
@@ -2351,7 +2353,7 @@
             "updated": "2021-08-27",
             "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2021T079.html",
             "name": "Japan",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "au": {
             "level": 2,
@@ -2374,7 +2376,7 @@
             "updated": "2026-12-02",
             "url": "https://travel.gc.ca/destinations/united-states",
             "name": "Canada",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "jp": {
             "level": 1,
@@ -2384,7 +2386,7 @@
             "updated": null,
             "url": "https://www.anzen.mofa.go.jp/",
             "name": "Japan",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "au": {
             "level": 1,
@@ -2401,12 +2403,12 @@
         "country": "Saudi Arabia",
         "governments": {
           "us": {
-            "level": 3,
-            "text": "Reconsider Travel",
-            "updated": "2026-10-22",
+            "level": 4,
+            "text": "Do Not Travel",
+            "updated": "2026-12-31",
             "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
             "name": "United States",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "ca": {
             "level": 3,
@@ -2415,7 +2417,7 @@
             "updated": "2026-12-07",
             "url": "https://travel.gc.ca/destinations/saudi-arabia",
             "name": "Canada",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "jp": {
             "level": 4,
@@ -2425,7 +2427,7 @@
             "updated": "2026-10-22",
             "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T096.html",
             "name": "Japan",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "au": {
             "level": 4,
@@ -2447,7 +2449,7 @@
             "updated": "2026-09-08",
             "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
             "name": "United States",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "ca": {
             "level": 2,
@@ -2456,7 +2458,7 @@
             "updated": "2026-12-01",
             "url": "https://travel.gc.ca/destinations/united-kingdom",
             "name": "Canada",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "jp": {
             "level": 1,
@@ -2466,7 +2468,7 @@
             "updated": null,
             "url": "https://www.anzen.mofa.go.jp/",
             "name": "Japan",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "au": {
             "level": 2,
@@ -2483,12 +2485,12 @@
         "country": "United Arab Emirates",
         "governments": {
           "us": {
-            "level": 3,
-            "text": "Reconsider Travel",
-            "updated": "2026-12-20",
+            "level": 4,
+            "text": "Do Not Travel",
+            "updated": "2026-12-31",
             "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html",
             "name": "United States",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "ca": {
             "level": 2,
@@ -2497,7 +2499,7 @@
             "updated": "2026-12-01",
             "url": "https://travel.gc.ca/destinations/united-arab-emirates",
             "name": "Canada",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "jp": {
             "level": 3,
@@ -2507,7 +2509,7 @@
             "updated": "2026-06-25",
             "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T066.html",
             "name": "Japan",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "au": {
             "level": 2,
@@ -2529,7 +2531,7 @@
             "updated": "2026-09-08",
             "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
             "name": "United States",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "ca": {
             "level": 2,
@@ -2538,7 +2540,7 @@
             "updated": "2026-12-01",
             "url": "https://travel.gc.ca/destinations/united-kingdom",
             "name": "Canada",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "jp": {
             "level": 1,
@@ -2548,7 +2550,7 @@
             "updated": null,
             "url": "https://www.anzen.mofa.go.jp/",
             "name": "Japan",
-            "read": "2027-01-01"
+            "read": "2027-01-02"
           },
           "au": {
             "level": 2,
@@ -2571,7 +2573,7 @@
           "revised": "2026-11-16",
           "until": "2027-01-31",
           "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-09-r2",
-          "read": "2027-01-01"
+          "read": "2027-01-02"
         }
       ],
       "dubai": [
@@ -2582,7 +2584,7 @@
           "revised": "2026-11-16",
           "until": "2027-01-31",
           "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-07r4",
-          "read": "2027-01-01"
+          "read": "2027-01-02"
         }
       ]
     },
@@ -14423,7 +14425,7 @@
       }
     ],
     "interest": {
-      "collected": "2027-01-01",
+      "collected": "2027-01-02",
       "source": "https://pageviews.wmcloud.org/",
       "method": "Wikipedia daily readership, people only (bots excluded)",
       "meetings": {
@@ -14432,9 +14434,9 @@
             "en": {
               "title": "Hong Kong International Races",
               "url": "https://en.wikipedia.org/wiki/Hong_Kong_International_Races",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": null,
-              "last7": 79,
+              "last7": 108,
               "editions": [
                 {
                   "year": 2016,
@@ -14496,9 +14498,9 @@
             "ja": {
               "title": "\u9999\u6e2f\u56fd\u969b\u7af6\u8d70",
               "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9B%BD%E9%9A%9B%E7%AB%B6%E8%B5%B0",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": null,
-              "last7": 160,
+              "last7": 178,
               "editions": [
                 {
                   "year": 2016,
@@ -14560,7 +14562,7 @@
             "zh": {
               "title": "\u9999\u6e2f\u570b\u969b\u8cfd\u4e8b",
               "url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E8%B3%BD%E4%BA%8B",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": null,
               "last7": 81,
               "editions": [
@@ -14628,15 +14630,15 @@
             "en": {
               "title": "Pegasus World Cup Invitational Stakes",
               "url": "https://en.wikipedia.org/wiki/Pegasus_World_Cup_Invitational_Stakes",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 31,
-                "now": 132,
-                "then": 193,
+                "days_out": 30,
+                "now": 140,
+                "then": 188,
                 "previous": "2026",
-                "change": -32
+                "change": -26
               },
-              "last7": 132,
+              "last7": 140,
               "editions": [
                 {
                   "year": 2017,
@@ -14698,9 +14700,9 @@
             "fr": {
               "title": "Pegasus World Cup",
               "url": "https://fr.wikipedia.org/wiki/Pegasus_World_Cup",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": null,
-              "last7": 3,
+              "last7": 4,
               "editions": [
                 {
                   "year": 2017,
@@ -14762,15 +14764,15 @@
             "ja": {
               "title": "\u30da\u30ac\u30b5\u30b9\u30ef\u30fc\u30eb\u30c9\u30ab\u30c3\u30d7",
               "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AB%E3%83%83%E3%83%97",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 31,
-                "now": 224,
-                "then": 321,
+                "days_out": 30,
+                "now": 222,
+                "then": 311,
                 "previous": "2026",
-                "change": -30
+                "change": -29
               },
-              "last7": 224,
+              "last7": 222,
               "editions": [
                 {
                   "year": 2017,
@@ -14836,15 +14838,15 @@
             "en": {
               "title": "Saudi Cup",
               "url": "https://en.wikipedia.org/wiki/Saudi_Cup",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 38,
-                "now": 622,
-                "then": 787,
+                "days_out": 37,
+                "now": 549,
+                "then": 854,
                 "previous": "2026",
-                "change": -21
+                "change": -36
               },
-              "last7": 622,
+              "last7": 549,
               "editions": [
                 {
                   "year": 2020,
@@ -14891,15 +14893,15 @@
             "ar": {
               "title": "\u0643\u0623\u0633 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
               "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 38,
-                "now": 46,
-                "then": 80,
+                "days_out": 37,
+                "now": 41,
+                "then": 83,
                 "previous": "2026",
-                "change": -43
+                "change": -51
               },
-              "last7": 46,
+              "last7": 41,
               "editions": [
                 {
                   "year": 2020,
@@ -14946,15 +14948,15 @@
             "fr": {
               "title": "Saudi Cup",
               "url": "https://fr.wikipedia.org/wiki/Saudi_Cup",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 38,
-                "now": 12,
+                "days_out": 37,
+                "now": 14,
                 "then": 19,
                 "previous": "2026",
-                "change": -37
+                "change": -26
               },
-              "last7": 12,
+              "last7": 14,
               "editions": [
                 {
                   "year": 2020,
@@ -15001,15 +15003,15 @@
             "ja": {
               "title": "\u30b5\u30a6\u30b8\u30ab\u30c3\u30d7",
               "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%82%B8%E3%82%AB%E3%83%83%E3%83%97",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 38,
-                "now": 1980,
-                "then": 3344,
+                "days_out": 37,
+                "now": 1993,
+                "then": 3184,
                 "previous": "2026",
-                "change": -41
+                "change": -37
               },
-              "last7": 1980,
+              "last7": 1993,
               "editions": [
                 {
                   "year": 2020,
@@ -15056,15 +15058,15 @@
             "zh": {
               "title": "\u6c99\u7279\u76c3",
               "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E7%89%B9%E7%9B%83",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 38,
-                "now": 97,
-                "then": 162,
+                "days_out": 37,
+                "now": 109,
+                "then": 167,
                 "previous": "2026",
-                "change": -40
+                "change": -35
               },
-              "last7": 97,
+              "last7": 109,
               "editions": [
                 {
                   "year": 2020,
@@ -15115,13 +15117,13 @@
             "en": {
               "title": "Cheltenham Festival",
               "url": "https://en.wikipedia.org/wiki/Cheltenham_Festival",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 79,
+                "days_out": 78,
                 "now": 370,
-                "then": 356,
+                "then": 349,
                 "previous": "2026",
-                "change": 4
+                "change": 6
               },
               "last7": 370,
               "editions": [
@@ -15190,15 +15192,15 @@
             "ja": {
               "title": "\u30c1\u30a7\u30eb\u30c8\u30ca\u30e0\u30d5\u30a7\u30b9\u30c6\u30a3\u30d0\u30eb",
               "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%AB%E3%83%88%E3%83%8A%E3%83%A0%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 79,
-                "now": 18,
-                "then": 48,
+                "days_out": 78,
+                "now": 16,
+                "then": 50,
                 "previous": "2026",
-                "change": -62
+                "change": -68
               },
-              "last7": 18,
+              "last7": 16,
               "editions": [
                 {
                   "year": 2016,
@@ -15269,15 +15271,15 @@
             "en": {
               "title": "Dubai World Cup",
               "url": "https://en.wikipedia.org/wiki/Dubai_World_Cup",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 87,
-                "now": 623,
-                "then": 1052,
+                "days_out": 86,
+                "now": 624,
+                "then": 1041,
                 "previous": "2026",
-                "change": -41
+                "change": -40
               },
-              "last7": 623,
+              "last7": 624,
               "editions": [
                 {
                   "year": 2016,
@@ -15339,15 +15341,15 @@
             "ar": {
               "title": "\u0643\u0623\u0633 \u062f\u0628\u064a \u0627\u0644\u0639\u0627\u0644\u0645\u064a",
               "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 87,
-                "now": 11,
+                "days_out": 86,
+                "now": 9,
                 "then": 33,
                 "previous": "2026",
-                "change": -67
+                "change": -73
               },
-              "last7": 11,
+              "last7": 9,
               "editions": [
                 {
                   "year": 2016,
@@ -15409,9 +15411,9 @@
             "fr": {
               "title": "Duba\u00ef World Cup",
               "url": "https://fr.wikipedia.org/wiki/Duba%C3%AF_World_Cup",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": null,
-              "last7": 6,
+              "last7": 10,
               "editions": [
                 {
                   "year": 2016,
@@ -15473,15 +15475,15 @@
             "ja": {
               "title": "\u30c9\u30d0\u30a4\u30ef\u30fc\u30eb\u30c9\u30ab\u30c3\u30d7",
               "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%90%E3%82%A4%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AB%E3%83%83%E3%83%97",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 87,
-                "now": 1227,
-                "then": 1967,
+                "days_out": 86,
+                "now": 1251,
+                "then": 2061,
                 "previous": "2026",
-                "change": -38
+                "change": -39
               },
-              "last7": 1227,
+              "last7": 1251,
               "editions": [
                 {
                   "year": 2016,
@@ -15543,15 +15545,15 @@
             "zh": {
               "title": "\u675c\u62dc\u4e16\u754c\u76c3",
               "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%8B%9C%E4%B8%96%E7%95%8C%E7%9B%83",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 87,
-                "now": 77,
-                "then": 196,
+                "days_out": 86,
+                "now": 84,
+                "then": 180,
                 "previous": "2026",
-                "change": -61
+                "change": -53
               },
-              "last7": 77,
+              "last7": 84,
               "editions": [
                 {
                   "year": 2016,
@@ -15617,15 +15619,15 @@
             "en": {
               "title": "Grand National",
               "url": "https://en.wikipedia.org/wiki/Grand_National",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 101,
-                "now": 1253,
-                "then": 1833,
+                "days_out": 100,
+                "now": 1285,
+                "then": 1871,
                 "previous": "2026",
-                "change": -32
+                "change": -31
               },
-              "last7": 1253,
+              "last7": 1285,
               "editions": [
                 {
                   "year": 2016,
@@ -15687,7 +15689,7 @@
             "ar": {
               "title": "\u0627\u0644\u0633\u0628\u0627\u0642 \u0627\u0644\u0648\u0637\u0646\u064a \u0627\u0644\u0643\u0628\u064a\u0631",
               "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D9%82_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1",
-              "latest": "2026-12-29",
+              "latest": "2026-12-31",
               "pace": null,
               "last7": 2,
               "editions": [
@@ -15751,15 +15753,15 @@
             "fr": {
               "title": "Grand National (course hippique)",
               "url": "https://fr.wikipedia.org/wiki/Grand_National_%28course_hippique%29",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 101,
-                "now": 18,
-                "then": 36,
+                "days_out": 100,
+                "now": 16,
+                "then": 30,
                 "previous": "2026",
-                "change": -50
+                "change": -47
               },
-              "last7": 18,
+              "last7": 16,
               "editions": [
                 {
                   "year": 2016,
@@ -15821,15 +15823,15 @@
             "ja": {
               "title": "\u30b0\u30e9\u30f3\u30c9\u30ca\u30b7\u30e7\u30ca\u30eb",
               "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 101,
-                "now": 461,
-                "then": 819,
+                "days_out": 100,
+                "now": 457,
+                "then": 799,
                 "previous": "2026",
-                "change": -44
+                "change": -43
               },
-              "last7": 461,
+              "last7": 457,
               "editions": [
                 {
                   "year": 2016,
@@ -15891,13 +15893,13 @@
             "zh": {
               "title": "\u82f1\u56fd\u56fd\u5bb6\u969c\u788d\u8d5b\u9a6c\u5927\u8d5b",
               "url": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E5%9B%BD%E5%AE%B6%E9%9A%9C%E7%A2%8D%E8%B5%9B%E9%A9%AC%E5%A4%A7%E8%B5%9B",
-              "latest": "2026-12-30",
+              "latest": "2026-12-31",
               "pace": {
-                "days_out": 101,
+                "days_out": 100,
                 "now": 16,
-                "then": 22,
+                "then": 21,
                 "previous": "2026",
-                "change": -27
+                "change": -24
               },
               "last7": 16,
               "editions": [
@@ -16028,7 +16030,7 @@
     },
     "problems": [],
     "collect": {
-      "run": "2027-01-01T21:19:41+00:00",
+      "run": "2027-01-02T02:41:08+00:00",
       "weather": 59,
       "football": 59,
       "errors": []
@@ -16847,13 +16849,13 @@
       "travel": {
         "level": "FCDO advises against all travel within 10km of the Yemen border and all but essential travel to the rest of Saudi Arabia, including Riyadh",
         "tone": "risk",
-        "updated": "2026-12-15",
+        "updated": "2027-01-02",
         "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
         "areas": [
           "all travel to within 10km of the border with Yemen",
           "all but essential travel to the rest of Saudi Arabia"
         ],
-        "checked": "2027-01-01"
+        "checked": "2027-01-02"
       }
     },
     {
@@ -16921,10 +16923,10 @@
       "travel": {
         "level": "FCDO does not advise against travel; warns of short-notice attacks and airspace closures",
         "tone": "caution",
-        "updated": "2026-11-18",
+        "updated": "2027-01-02",
         "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
         "areas": [],
-        "checked": "2027-01-01"
+        "checked": "2027-01-02"
       }
     },
     {
@@ -18763,11 +18765,11 @@
   "outlook": {
     "hkir": {
       "current": {
-        "time": "2027-01-02T05:15",
+        "time": "2027-01-02T10:30",
         "interval": 900,
-        "temperature_2m": 11.4,
+        "temperature_2m": 14.3,
         "weather_code": 3,
-        "wind_speed_10m": 11.5
+        "wind_speed_10m": 11.4
       },
       "daily": {
         "time": [
@@ -18805,9 +18807,9 @@
           3,
           3,
           3,
-          2,
-          3,
           1,
+          2,
+          0,
           3,
           3,
           3,
@@ -18818,7 +18820,7 @@
           3,
           3,
           53,
-          null
+          3
         ],
         "temperature_2m_max": [
           11.4,
@@ -18828,11 +18830,11 @@
           22.4,
           25.0,
           16.6,
-          16.5,
-          18.4,
-          19.9,
-          20.8,
-          19.3,
+          17.0,
+          18.2,
+          20.4,
+          21.2,
+          19.1,
           15.3,
           14.5,
           20.1,
@@ -18843,7 +18845,7 @@
           19.7,
           22.2,
           18.8,
-          null
+          19.0
         ],
         "temperature_2m_min": [
           8.3,
@@ -18853,12 +18855,12 @@
           14.4,
           16.4,
           13.4,
+          11.2,
+          8.0,
+          10.0,
           11.1,
-          9.7,
-          10.6,
-          11.0,
           9.5,
-          6.1,
+          6.2,
           4.0,
           11.2,
           16.7,
@@ -18868,7 +18870,7 @@
           14.0,
           16.6,
           14.5,
-          null
+          15.9
         ],
         "precipitation_sum": [
           0.0,
@@ -18893,7 +18895,7 @@
           0.0,
           0.0,
           3.6,
-          null
+          0.0
         ],
         "wind_gusts_10m_max": [
           50.0,
@@ -18904,11 +18906,11 @@
           33.1,
           51.1,
           35.6,
+          28.8,
           31.0,
-          32.0,
-          34.2,
-          46.1,
-          46.8,
+          33.8,
+          45.7,
+          45.0,
           40.3,
           39.6,
           35.3,
@@ -18918,7 +18920,7 @@
           49.3,
           23.0,
           37.1,
-          null
+          17.6
         ],
         "precipitation_probability_max": [
           25,
@@ -18931,30 +18933,30 @@
           2,
           0,
           0,
+          0,
+          0,
+          0,
+          0,
           2,
-          4,
-          0,
-          0,
-          0,
-          14,
-          41,
-          23,
-          20,
-          31,
+          8,
           29,
-          34,
-          41
+          12,
+          16,
+          27,
+          29,
+          25,
+          30
         ]
       },
-      "checked_at": "2027-01-01T21:20:07+00:00"
+      "checked_at": "2027-01-02T02:41:59+00:00"
     },
     "pegasus": {
       "current": {
-        "time": "2027-01-01T16:15",
+        "time": "2027-01-01T21:30",
         "interval": 900,
-        "temperature_2m": 22.0,
-        "weather_code": 0,
-        "wind_speed_10m": 17.7
+        "temperature_2m": 17.2,
+        "weather_code": 2,
+        "wind_speed_10m": 11.4
       },
       "daily": {
         "time": [
@@ -18990,22 +18992,22 @@
           45,
           61,
           3,
+          2,
           3,
-          1,
+          51,
           53,
+          51,
           55,
           51,
-          80,
-          80,
+          51,
+          95,
+          51,
+          3,
+          3,
           55,
-          53,
-          80,
-          1,
           3,
           3,
-          3,
-          81,
-          81
+          51
         ],
         "temperature_2m_max": [
           19.5,
@@ -19016,21 +19018,21 @@
           19.5,
           22.9,
           23.6,
-          23.5,
-          22.2,
-          21.5,
-          22.7,
-          23.2,
-          23.4,
-          23.9,
-          24.8,
-          24.2,
-          24.5,
-          26.6,
-          25.6,
-          22.1,
+          23.7,
           23.0,
-          23.7
+          22.0,
+          23.0,
+          23.2,
+          23.7,
+          23.5,
+          24.4,
+          25.3,
+          23.8,
+          25.5,
+          22.9,
+          19.0,
+          22.1,
+          22.3
         ],
         "temperature_2m_min": [
           11.5,
@@ -19041,21 +19043,21 @@
           12.3,
           13.7,
           12.7,
-          12.8,
-          10.0,
-          20.0,
+          13.2,
+          11.1,
           20.1,
-          20.8,
-          21.0,
-          21.0,
-          21.5,
-          19.2,
-          19.2,
           20.4,
-          20.0,
-          17.8,
-          20.7,
-          21.0
+          21.3,
+          21.7,
+          22.3,
+          19.7,
+          19.3,
+          18.4,
+          19.3,
+          17.5,
+          14.7,
+          16.1,
+          20.8
         ],
         "precipitation_sum": [
           1.7,
@@ -19067,20 +19069,20 @@
           0.0,
           0.0,
           0.0,
-          1.1,
-          5.0,
-          0.5,
-          20.0,
-          18.5,
-          9.8,
-          8.0,
-          8.0,
+          0.3,
+          4.1,
+          0.7,
+          5.1,
+          0.6,
+          0.3,
+          21.9,
+          0.3,
           0.0,
           0.0,
+          9.3,
           0.0,
           0.0,
-          10.7,
-          10.4
+          1.0
         ],
         "wind_gusts_10m_max": [
           49.7,
@@ -19090,22 +19092,22 @@
           27.4,
           40.0,
           38.9,
-          37.4,
-          34.9,
-          29.5,
-          33.5,
-          31.0,
-          27.7,
-          28.4,
-          25.9,
+          34.6,
           35.3,
-          73.8,
-          75.2,
-          60.1,
-          42.5,
-          17.6,
-          26.3,
-          27.4
+          30.2,
+          32.0,
+          29.5,
+          31.7,
+          23.4,
+          33.8,
+          35.3,
+          76.7,
+          72.0,
+          40.0,
+          32.4,
+          34.2,
+          29.9,
+          32.8
         ],
         "precipitation_probability_max": [
           64,
@@ -19115,8 +19117,8 @@
           1,
           61,
           12,
-          0,
-          0,
+          1,
+          2,
           59,
           59,
           15,
@@ -19126,22 +19128,22 @@
           36,
           57,
           38,
-          25,
-          8,
+          18,
+          14,
+          17,
           23,
-          35,
-          33
+          29
         ]
       },
-      "checked_at": "2027-01-01T21:20:07+00:00"
+      "checked_at": "2027-01-02T02:41:59+00:00"
     },
     "saudi": {
       "current": {
-        "time": "2027-01-02T00:15",
+        "time": "2027-01-02T05:30",
         "interval": 900,
-        "temperature_2m": 10.8,
+        "temperature_2m": 8.0,
         "weather_code": 0,
-        "wind_speed_10m": 6.5
+        "wind_speed_10m": 3.7
       },
       "daily": {
         "time": [
@@ -19202,11 +19204,11 @@
           23.2,
           19.2,
           19.2,
-          17.0,
-          17.9,
-          16.6,
-          20.3,
+          17.1,
+          18.8,
+          16.3,
           21.1,
+          22.1,
           22.6,
           20.9,
           15.7,
@@ -19216,7 +19218,7 @@
           14.0,
           11.0,
           15.9,
-          18.8,
+          27.2,
           null
         ],
         "temperature_2m_min": [
@@ -19226,12 +19228,12 @@
           15.0,
           15.0,
           14.3,
+          11.1,
+          7.2,
+          9.0,
           11.0,
-          7.3,
-          8.0,
           10.6,
-          10.1,
-          9.7,
+          11.9,
           13.8,
           6.5,
           5.1,
@@ -19254,8 +19256,8 @@
           0.0,
           0.0,
           0.0,
-          5.7,
-          0.1,
+          5.0,
+          0.0,
           0.0,
           0.0,
           0.45,
@@ -19277,11 +19279,11 @@
           36.0,
           28.4,
           25.9,
-          18.4,
-          24.5,
-          33.8,
-          25.9,
-          28.4,
+          17.3,
+          25.2,
+          30.6,
+          25.6,
+          25.2,
           41.0,
           32.4,
           23.0,
@@ -19291,7 +19293,7 @@
           28.8,
           21.6,
           20.5,
-          19.8,
+          34.2,
           null
         ],
         "precipitation_probability_max": [
@@ -19304,35 +19306,34 @@
           8,
           0,
           3,
-          65,
-          59,
+          60,
+          58,
           0,
           5,
           36,
-          35,
+          30,
+          2,
           1,
-          0,
-          0,
-          6,
-          3,
           4,
           10,
-          10
+          8,
+          10,
+          12,
+          3
         ]
       },
-      "checked_at": "2027-01-01T21:20:07+00:00"
+      "checked_at": "2027-01-02T02:41:59+00:00"
     },
     "cheltenham": {
       "current": {
-        "time": "2027-01-01T21:15",
+        "time": "2027-01-02T02:30",
         "interval": 900,
         "temperature_2m": 1.5,
         "weather_code": 2,
-        "wind_speed_10m": 10.8
+        "wind_speed_10m": 7.9
       },
       "daily": {
         "time": [
-          "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
@@ -19354,10 +19355,10 @@
           "2027-01-13",
           "2027-01-14",
           "2027-01-15",
-          "2027-01-16"
+          "2027-01-16",
+          "2027-01-17"
         ],
         "weather_code": [
-          51,
           55,
           3,
           3,
@@ -19366,12 +19367,12 @@
           53,
           75,
           3,
-          53,
-          3,
-          53,
+          71,
           3,
           51,
           51,
+          3,
+          1,
           3,
           53,
           53,
@@ -19379,10 +19380,10 @@
           53,
           51,
           80,
+          null,
           null
         ],
         "temperature_2m_max": [
-          12.8,
           13.0,
           11.6,
           11.3,
@@ -19390,12 +19391,12 @@
           10.0,
           6.4,
           4.1,
-          5.0,
+          4.9,
           3.7,
-          4.4,
-          11.2,
-          11.1,
-          6.5,
+          4.7,
+          10.1,
+          12.0,
+          8.0,
           5.4,
           6.0,
           7.2,
@@ -19404,10 +19405,10 @@
           8.1,
           6.7,
           10.4,
+          null,
           null
         ],
         "temperature_2m_min": [
-          11.6,
           5.2,
           5.0,
           7.5,
@@ -19415,12 +19416,12 @@
           3.2,
           3.1,
           0.3,
-          -3.4,
-          -3.6,
-          -0.3,
-          3.4,
-          5.5,
-          2.8,
+          -2.8,
+          -2.5,
+          -2.1,
+          4.7,
+          6.8,
+          3.0,
           -0.4,
           -1.3,
           -1.4,
@@ -19429,10 +19430,10 @@
           4.0,
           1.3,
           1.5,
+          null,
           null
         ],
         "precipitation_sum": [
-          0.1,
           2.5,
           0.0,
           0.0,
@@ -19441,12 +19442,12 @@
           1.3,
           17.6,
           0.0,
-          1.3,
+          1.1,
+          0.15,
+          3.3,
+          0.9,
           0.0,
-          3.6,
           0.0,
-          3.25,
-          0.05,
           0.0,
           5.3,
           5.5,
@@ -19454,10 +19455,10 @@
           10.9,
           0.1,
           14.2,
+          null,
           null
         ],
         "wind_gusts_10m_max": [
-          37.8,
           75.6,
           37.1,
           36.7,
@@ -19465,13 +19466,13 @@
           38.5,
           41.8,
           45.4,
-          22.3,
+          25.6,
           36.4,
-          32.4,
-          51.8,
+          38.2,
+          46.4,
+          51.5,
           39.6,
-          38.9,
-          30.6,
+          30.2,
           37.4,
           40.0,
           45.0,
@@ -19479,10 +19480,10 @@
           47.5,
           45.7,
           67.7,
+          null,
           null
         ],
         "precipitation_probability_max": [
-          0,
           100,
           12,
           4,
@@ -19490,32 +19491,33 @@
           69,
           84,
           100,
-          6,
-          55,
-          33,
-          40,
-          44,
-          40,
-          27,
+          4,
+          47,
+          34,
+          45,
+          41,
+          31,
           20,
-          35,
-          33,
-          22,
-          20,
-          24,
           26,
+          27,
+          25,
+          24,
+          25,
+          25,
+          29,
+          null,
           null
         ]
       },
-      "checked_at": "2027-01-01T21:20:07+00:00"
+      "checked_at": "2027-01-02T02:41:59+00:00"
     },
     "dubai": {
       "current": {
-        "time": "2027-01-02T01:15",
+        "time": "2027-01-02T06:30",
         "interval": 900,
-        "temperature_2m": 19.9,
+        "temperature_2m": 18.8,
         "weather_code": 0,
-        "wind_speed_10m": 21.3
+        "wind_speed_10m": 21.6
       },
       "daily": {
         "time": [
@@ -19578,9 +19580,9 @@
           23.2,
           21.6,
           24.6,
-          26.3,
-          23.3,
-          23.5,
+          26.1,
+          23.8,
+          23.9,
           25.4,
           28.4,
           22.4,
@@ -19590,7 +19592,7 @@
           23.2,
           21.5,
           22.6,
-          24.2,
+          24.5,
           null
         ],
         "temperature_2m_min": [
@@ -19601,11 +19603,11 @@
           15.2,
           17.9,
           19.7,
-          17.2,
-          11.3,
-          13.4,
-          16.2,
-          13.7,
+          16.6,
+          11.1,
+          13.5,
+          16.3,
+          16.0,
           14.6,
           17.7,
           14.9,
@@ -19629,8 +19631,8 @@
           0.0,
           0.0,
           0.0,
-          0.3,
-          0.3,
+          0.0,
+          0.0,
           0.0,
           0.15,
           8.4,
@@ -19651,11 +19653,11 @@
           21.2,
           26.6,
           45.4,
-          46.4,
-          27.0,
-          27.0,
-          15.5,
-          26.7,
+          45.0,
+          26.3,
+          26.6,
+          20.9,
+          27.7,
           13.3,
           43.6,
           42.8,
@@ -19665,7 +19667,7 @@
           29.9,
           25.6,
           31.0,
-          25.2,
+          24.8,
           null
         ],
         "precipitation_probability_max": [
@@ -19676,37 +19678,36 @@
           0,
           23,
           90,
-          3,
           0,
+          0,
+          5,
+          4,
+          5,
           0,
           15,
-          3,
-          0,
-          15,
-          56,
-          48,
+          64,
+          33,
           8,
-          2,
-          4,
-          4,
-          3,
           6,
+          4,
+          8,
+          7,
+          4,
           3
         ]
       },
-      "checked_at": "2027-01-01T21:20:07+00:00"
+      "checked_at": "2027-01-02T02:41:59+00:00"
     },
     "national": {
       "current": {
-        "time": "2027-01-01T21:15",
+        "time": "2027-01-02T02:30",
         "interval": 900,
-        "temperature_2m": 5.3,
-        "weather_code": 3,
-        "wind_speed_10m": 18.7
+        "temperature_2m": 3.2,
+        "weather_code": 1,
+        "wind_speed_10m": 6.8
       },
       "daily": {
         "time": [
-          "2026-12-25",
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
@@ -19728,23 +19729,23 @@
           "2027-01-13",
           "2027-01-14",
           "2027-01-15",
-          "2027-01-16"
+          "2027-01-16",
+          "2027-01-17"
         ],
         "weather_code": [
-          3,
           63,
           53,
           51,
           61,
           3,
           53,
+          55,
+          3,
+          55,
+          3,
           61,
-          3,
-          53,
-          3,
-          51,
-          51,
-          53,
+          61,
+          55,
           85,
           51,
           71,
@@ -19753,10 +19754,10 @@
           53,
           51,
           80,
+          null,
           null
         ],
         "temperature_2m_max": [
-          14.6,
           13.8,
           11.5,
           10.8,
@@ -19764,13 +19765,13 @@
           8.4,
           6.8,
           5.4,
-          5.0,
-          5.3,
-          3.9,
-          8.0,
-          8.3,
-          8.0,
-          5.3,
+          4.9,
+          4.8,
+          4.0,
+          8.8,
+          11.4,
+          7.8,
+          5.8,
           6.0,
           3.0,
           8.7,
@@ -19778,10 +19779,10 @@
           6.9,
           5.6,
           7.6,
+          null,
           null
         ],
         "temperature_2m_min": [
-          12.6,
           6.8,
           7.3,
           9.0,
@@ -19789,13 +19790,13 @@
           4.5,
           4.5,
           0.9,
-          0.3,
-          0.2,
-          2.1,
-          3.4,
-          6.6,
-          3.5,
           1.8,
+          0.8,
+          1.7,
+          4.0,
+          7.1,
+          5.8,
+          2.7,
           0.3,
           0.8,
           2.9,
@@ -19803,24 +19804,24 @@
           3.5,
           2.0,
           0.9,
+          null,
           null
         ],
         "precipitation_sum": [
-          0.0,
           8.7,
           1.0,
           0.3,
           2.0,
           0.0,
           3.2,
-          1.8,
+          2.2,
           0.0,
-          2.95,
+          3.5,
           0.0,
+          8.9,
+          3.7,
+          7.4,
           2.4,
-          0.3,
-          7.73,
-          8.23,
           0.1,
           9.1,
           17.9,
@@ -19828,23 +19829,23 @@
           11.0,
           0.1,
           17.9,
+          null,
           null
         ],
         "wind_gusts_10m_max": [
-          41.0,
           61.6,
           61.9,
           63.4,
           55.8,
           50.0,
           55.4,
-          39.2,
-          29.2,
-          48.2,
-          34.2,
-          41.8,
-          60.5,
-          56.9,
+          41.0,
+          27.7,
+          51.5,
+          33.5,
+          46.4,
+          65.5,
+          65.9,
           54.0,
           65.2,
           39.2,
@@ -19853,10 +19854,10 @@
           38.5,
           47.2,
           45.0,
+          null,
           null
         ],
         "precipitation_probability_max": [
-          20,
           100,
           100,
           16,
@@ -19864,27 +19865,328 @@
           90,
           100,
           100,
-          45,
+          57,
           100,
-          59,
-          66,
-          53,
-          78,
-          78,
-          55,
-          53,
+          73,
+          75,
+          50,
+          80,
+          73,
+          54,
+          52,
           45,
+          38,
           39,
-          25,
-          31,
-          44,
+          39,
+          39,
+          null,
           null
         ]
       },
-      "checked_at": "2027-01-01T21:20:07+00:00"
+      "checked_at": "2027-01-02T02:41:59+00:00"
     }
   },
   "alerts": [
+    {
+      "id": "watch-fcdo-saudi-level-2027-01-02",
+      "watch_id": "fcdo-saudi",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Critical",
+      "title": "FCDO travel advice: Saudi Arabia: the areas covered have changed",
+      "fact": "Now: all travel to within 10km of the border with Yemen; all but essential travel to the rest of Saudi Arabia.",
+      "implication": "The areas listed on the official page changed. Read it, then apply any matching forecast trigger today.",
+      "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+      "publisher": "FCDO",
+      "date": "2027-01-02",
+      "evidence": "Official page change detected automatically",
+      "origin": "Page watch",
+      "tier": 1
+    },
+    {
+      "id": "watch-fcdo-saudi-2027-01-02T01:29:00",
+      "watch_id": "fcdo-saudi",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Critical",
+      "title": "FCDO travel advice: Saudi Arabia changed",
+      "fact": "Updated 2027-01-02: Information added on how British nationals can register their presence with the UK government to receive updates (\u2018Warnings and insurance\u2019 page).",
+      "implication": "Official advice changed. Read the full page and recheck the travel factor in the dossier.",
+      "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+      "publisher": "FCDO",
+      "date": "2027-01-02",
+      "evidence": "Official page change detected automatically",
+      "origin": "Page watch",
+      "tier": 1
+    },
+    {
+      "id": "watch-fcdo-uae-level-2027-01-02",
+      "watch_id": "fcdo-uae",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Critical",
+      "title": "FCDO travel advice: UAE: the areas covered have changed",
+      "fact": "Now: no areas listed.",
+      "implication": "The areas listed on the official page changed. Read it, then apply any matching forecast trigger today.",
+      "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+      "publisher": "FCDO",
+      "date": "2027-01-02",
+      "evidence": "Official page change detected automatically",
+      "origin": "Page watch",
+      "tier": 1
+    },
+    {
+      "id": "watch-fcdo-uae-2027-01-02T01:19:05",
+      "watch_id": "fcdo-uae",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Critical",
+      "title": "FCDO travel advice: UAE changed",
+      "fact": "Updated 2027-01-02: Information added on how British nationals can register their presence with the UK government to receive updates (\u2018Warnings and insurance\u2019 page).",
+      "implication": "Official advice changed. Read the full page and recheck the travel factor in the dossier.",
+      "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+      "publisher": "FCDO",
+      "date": "2027-01-02",
+      "evidence": "Official page change detected automatically",
+      "origin": "Page watch",
+      "tier": 1
+    },
+    {
+      "id": "watch-advice-us-saudi-2027-01-02",
+      "watch_id": "advice-us-saudi",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Critical",
+      "title": "United States raises its advice for Saudi Arabia",
+      "fact": "Now level 4 of 4: Do Not Travel. It was level 3: Reconsider Travel.",
+      "implication": "Official advice changed. Check who it affects: horses, staff and guests travel under their own government's advice.",
+      "source": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
+      "publisher": "United States government",
+      "date": "2027-01-02",
+      "evidence": "Official page change detected automatically",
+      "origin": "Page watch",
+      "tier": 1
+    },
+    {
+      "id": "watch-advice-us-dubai-2027-01-02",
+      "watch_id": "advice-us-dubai",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Critical",
+      "title": "United States raises its advice for United Arab Emirates",
+      "fact": "Now level 4 of 4: Do Not Travel. It was level 3: Reconsider Travel.",
+      "implication": "Official advice changed. Check who it affects: horses, staff and guests travel under their own government's advice.",
+      "source": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html",
+      "publisher": "United States government",
+      "date": "2027-01-02",
+      "evidence": "Official page change detected automatically",
+      "origin": "Page watch",
+      "tier": 1
+    },
+    {
+      "id": "9603cca0dacede02171f",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "UAE issues missile alert as US, Israel launch fresh strikes on Iran",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORi1icHpkTXJkRmtnNFk4UEprbTZra1FXZGoxWmt3TXU0cEdZVWFCUTVwY3pxX01PNEprWG12cS1CZnlIUFc0TElsM2VmR2Q2ZVVBSG95bmFYcmhWdS1fUExfU2tKeVp6OGFPeDFQX1c0MkU2UkFEZHlSWHk1dWJub1drclBhR2ZJOGxIV24xN3MwQmxFaktNbmhsT3FuOWF6bkRtMWNB0gG2AUFVX3lxTE5QcVNRTS1xUUh2XzNZc2UyV2hweEZZRDVYdklpR29ZdmZwY2FqaVJfLXhLbVV6TlhqNkRRV1JOQmRXa0NOV253QWNJQ3JaWHdUYURpaTVIVE5ta0tpLU9ubVZoSU9oTjFWQzE4b29ZTmRRWF9LMzQ2WTZ6OEh0b3dOUkZGeHNycktvQnBhU1RxNk14YmRsbzlRR3B3UjUtR3hHVl9FdEFyOVhMSmRFUHhURVlPY05B?oc=5",
+      "source_domain": "gulfnews.com",
+      "publisher": "Gulf News",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 3
+    },
+    {
+      "id": "7d4ab5be1d556b47799e",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "UAE air defences dealing with missile threat, authorities say, as residents are told to stay in a safe place",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTW53aTdpcVhfa1l4U0NLZ1FOb1ppZEprM2lrSkpyQ2t6SEc3T0ZGYUhtR0NEZDYwVUJYLTRIcFdFbjFnbkNiRXM2WVB4Yk9qUHdLaC1YS002Z1ZXNUNfb1l4aGFoZGFwcU9BamxfRXFhT2l1YWt5LTQ3dVJtWjZ5VEZZamsyTm9HN2VUX2M3b1gtNzVKcDhDSkF0M2FxWFktbHRWV3dQVTVjSFROd2gzc2o2RFF3dUI4V0NGR25WbWtfM2RTazlPeEVhbjXSAecBQVVfeXFMT3dlRUJBS0d3N2tGREItbllBRUZHeU41R0dwSTZ0ZDZ0QXd0WERud0NHZ1I3Q3dmMkxLdHVIeWlURlVkck9pWTQtZ2ktZ05SQ3pzR1ZMWWhWLVdTMGtPR0tYQWJEclBmM1hLbktYNHR1c0E4T3dqd1dYZmsxTmNmdy1xT2ZNQlhRVThVaTFXOFdjUDdJbFhFZEN6a3FoUUU5ZUFqclFqMHpxbV9HYTFram8ycUItRVJ4alJjWjhITE9hVnBSZllreFFmLU1NSTJ3Rk5BcXhGSGZPZ2dRMUd4RWxhZjI5cUNV?oc=5",
+      "source_domain": "www.emirates247.com",
+      "publisher": "Emirates 24|7",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 3
+    },
+    {
+      "id": "81fa772960c94360609e",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "UAE issues missile alert after 137 days as US, Israel trade fresh blows with Iran",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ3hYOTd5VTQ2dzVBUG0xZ0lBWEpER3lxQnB4VHR1TnFEeVd0dmFlZnUzVTVtYThEa3VuV1phbzlwR1pCWnctQ0pEVjRsRHNpREdGaVRCNzBVOEhJSGJ0Zm9sdjFaNVduS1RKYjVuTndDdnlqVXR2bmFvd0dtX1JVRXJQckdxSUF6T20tT3ZwVWg1SkNuQnRRcXh3N053Y1JFQlYyRGFaWk1kbFFMYTlEODhucVA1QdIBvgFBVV95cUxNY0QtYXl4UDJkR3RfcFhsdjM1OThtenRqOHRSeVZxQU55bU9reVlVOVNEcERoM2R3Vkd5ZnhGdXFKaXVNVGZVVlhnLWNIVE52c0VyM2QtRUMwN2JlRXJuVG81LUxRLWtjR0tWQmhDRHVNd3hSN3UtMFc5QzlidHNLVFNuSVZ2SENyN21DdDc5dWxHWEpjNXNxQnZxRzdlMXREY1Y0QlNwZ3FJejhvZ0VFaXM0VnpkV0N4X3NlV1N3?oc=5",
+      "source_domain": "www.khaleejtimes.com",
+      "publisher": "Khaleej Times",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 3
+    },
+    {
+      "id": "527c6e22136e7506cd00",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Missile attacks hit Dubai and Bahrain amid regional war",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT1U5WHlHM3lVdEtNZnQzX19mZHA5ZWdFaW1XbWFIek9xbEdRTFFLVVRlMk9RREQtQ0pUYXpOTDVCcHBMbGZ2NjRPT2c2dk1CWUgwUm93NFJxRi1sQmdDcjR1RUZOZm8wdEoxd00wM2ZVQzcxeUhfUlVmMU5aV0R4ajc0X2FkZmk5?oc=5",
+      "source_domain": "ukrmedia.news",
+      "publisher": "UkrMedia News",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 4
+    },
+    {
+      "id": "ea027fbcf5eb0b953faf",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Iran conflict spreads as UAE, Jordan report missile threats and Iraq attacks",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXV0eVB5OHhWRmpCaXVtY2NpazhySUpqX001bm9ETEhrUURHX21wYmJiZ0JSZFJiSUhMTVdxc3Nib2R0cmNfLUtYYnNsRVM1NGZXRmZHOEstVmYxUEJkekd6UXNBSEpPbWxXb2ZQekhzdF9fQ3UzR2JjZ3ctTDhrWGp3MnEzUkpjLWZsZUNBeDZ2RVgzNUV0R2xLT2pQSmloXzNNVF8xNDJHdw?oc=5",
+      "source_domain": "middle-east-online.com",
+      "publisher": "Middle East Online",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 4
+    },
+    {
+      "id": "49c7177f7fdecd0c3ebc",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Dubai Flights Divert as Crews Told UAE Airspace Is Closed",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTVIV0c3MzJTLVpENV9JZUlCSTN5VXNwVFlVRWF5YXF6VWpvZ2thNk9hVUdaM2o1Y3p6RVZNVVlRVUM0N3oyYnhYZVREU0d1MnBRMG5lTFJENFRHcXpHYzdXS2VMZnkzbm83aXkwcnN5eVRwWXRidjFYY3IzN3JHZFRSc282ZHc?oc=5",
+      "source_domain": "theaviationhub.co.uk",
+      "publisher": "The Aviation Hub",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 4
+    },
+    {
+      "id": "018cfd435248162bf73c",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "UAE issues missile threat alert, gives all-clear minutes later as US and Israel strike Iran",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVzlSaTc1YWRwclpaS0xlMGd3VFg2dGFWSERzLXVVMGlVbnVuaWxvazVseEpfWldZbHlSaUgzVmRuaTVBVzQwMW9OR2VJc3dBc3dUWkJYVmltYUFsQnVZanA4ZWhFREhWRFhxYkJpYTZHUTk3d3hZWG13Y1o3UklfbDhFcVhMc1BYUlEwTmVfLXRfQTlmVnlES3NWVE9hc1ZGdmVRZ0doM011VGxpVXpfNW95MVhZZE0zZG1BbXhQLXJTMWowa3c0?oc=5",
+      "source_domain": "gulfbusiness.com",
+      "publisher": "Gulf Business",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 4
+    },
+    {
+      "id": "eea272cc83ea6c95ce17",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Dubai Explosions: UAE Detects Missile Threat, Cites Air Defenses",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTVURTloRk1VenRwb1oxTUpib3lZdjFkTTgxai1VYTBGbWNWd2stVjVlZG9wV1IyRWIxcGhheXhfWTlsaHdwa0JwNHI1NVlyUjdJU3ZHcnRkc0ZPZ0dsM2tCRGhJa0s1WENyRVc4WW9BcGJTSmlhUU84bktQQURyXzRQNUtJMm5OLWFaTnc5TGNQa0M4SHk4ZE1BOUg1Rk5tM2hXNmlTUTNkcXY0VmVQNmhSOXQxaWJL?oc=5",
+      "source_domain": "clashreport.com",
+      "publisher": "ClashReport",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 4
+    },
+    {
+      "id": "3e8e5390845229c04261",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Dubai International Airport Grounds All Planes After UAE Targeted By Iranian Missiles",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGg5TU1qbHNkcnZYQlpKYlVvY3BIQmNSbjJ6Y20tSlNJZUZweGEtWk1DTkROSlc5Q0JpLV84WVNxQzhzRWVFUDhqTzhRQzlfMUw1QURKdVF1bUEzNDVYVUNNaW9nSjlMa0NmdGktZG5wVkJLOUFxTDZPNEE5YmlkQ05jX1VSd0h3emh5b3BZVDRpb09FMnppNHhsVjZibHhkcS1VdzFVTjJlRWsyWmt3YnRLbnN1MnBNRmI3MkhISmNmRFhYQ0Y2ak5pcko?oc=5",
+      "source_domain": "www.paddleyourownkanoo.com",
+      "publisher": "PYOK",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 4
+    },
+    {
+      "id": "25a4a69c04d95dc9c4b0",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "Iran Airspace Closed January 2: What Dubai and Doha Flyers Need",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFRfZy1mM0YtQWNBS0hFN1MzV1dnM2lWSGpYcS00bXFPam9WZnRoaHpVM0RHaWlUdVo3VFgyam1lZ2Vja2xSLS1YNzBtb0lEWkdwNnNob2NGeXY2R2pDRGg4VEtvWXlxZS05bm5ubWE2VVNGcDV4SWZiaXh4TEk3OTV0czNvRnl5LUVUcA?oc=5",
+      "source_domain": "deeparrival.com",
+      "publisher": "https://deeparrival.com/",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 4
+    },
+    {
+      "id": "bc131f755220b68686cd",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "UAE issues emergency alert after missile threat",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2tUYUhkb2l3UHNKTEZhbUFraVNDTUlUUXlOWjN3Mm9NaHkzS0J1VnluNnFpM2JPbnh6d0Zlc1dpSmhHcUVLOXZiT19sX3FYSWNCS0Z1RTlKWFV1SmxsZDFMTW8xZVhONTdadDFWaWdsWFhJbnJXQ1Y0cDBjWW1WWnQ5QjRJeHpycVl3YmlhWnpfUQ?oc=5",
+      "source_domain": "www.dubaieye1038.com",
+      "publisher": "Dubai Eye 103.8",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 4
+    },
+    {
+      "id": "57f24b9bee62e716c549",
+      "race_id": "dubai",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "US, Israel Strike Iran: Is Dubai Airport Closed? Here's What We Know So Far",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0xyRFYyWnpJT0ZFTGJrQ08wbWhMRm94VF81LW1zOW9oUU9LN3VLRmM5QmU2TWswNkR4aTR6WjRKYnJMTWFzT3pPM3RZQWFwNlJ6RVp6VjZpLWFaZ3BKcHliaWRZc0xkV1BxWlFJa01VVEQ4djhvbEtVVmtrak5ZVWIwOTVuRWh3ZVk4YUR3elpDdDNnSy1LMTJTVWhzWFVrX2w2MmhYb0pubmtwalRheWc3andkYzjSAb8BQVVfeXFMTXByX3RNbjQ4S25nZUFPTWpuZGY5QmgyakF6M0hoZUtVbzl0Q0otWldTckdRUzcxYTBEQWtWaFkzZDhXUkZ4alYxWFozQlJTcUVtemdBN2ZFNDRSTENES2ZERmlyQWpIdkIwWDlyc19peHoxZl9JX0F2Wmlhd1RrcHl0WEhGY3VSMkx3RWdGSFZRWUlwMXVSSEN3WjI3dkFsTlBCSFBvWlJlNVFBN3VIU1hBbUVhaVEwc1lDSDZTYmM?oc=5",
+      "source_domain": "www.ndtvprofit.com",
+      "publisher": "NDTV Profit",
+      "date": "2027-01-02",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:47+00:00",
+      "tier": 4
+    },
     {
       "id": "watch-ae4c4c9b20ea772e50",
       "watch_id": "hkjc-news",
@@ -19963,7 +20265,7 @@
       "date": "2027-01-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:47+00:00",
+      "collected_at": "2027-01-02T02:41:35+00:00",
       "tier": 2
     },
     {
@@ -19980,7 +20282,7 @@
       "date": "2027-01-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 2
     },
     {
@@ -19997,7 +20299,7 @@
       "date": "2027-01-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 2
     },
     {
@@ -20014,7 +20316,7 @@
       "date": "2027-01-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:47+00:00",
+      "collected_at": "2027-01-02T02:41:35+00:00",
       "tier": 2
     },
     {
@@ -20031,7 +20333,24 @@
       "date": "2027-01-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:51+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
+      "tier": 2
+    },
+    {
+      "id": "4eb88a442b72883cab33",
+      "race_id": "dubai",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "Cintra and Olascoaga started the year in grand style in Dubai and are already dreaming of the Derby",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ1ctNFAzbXJDcFRETUt5OVptUkFoM2k3RXZTeFZSWERabklBVW1NUHpTUmxyZHo4bEFNVmNjRFU1bW13UHdleXY3eXk0eHViazhPZWUzSzYzd1hwc3ItV2ZDV3hBNVFhWno5N1hoUXJhclEwRDl4Z0ExWHR5RHc5RmU4Z2VLbFpYczh5Yi01VHVVZ3BOeFlONWhuMjUtN2JZOVk4cHVJZ2xJOFd2bzhRRks1RnF5QVFhOFQ0NTJJTGxRSW5acEs4VUhONA?oc=5",
+      "source_domain": "www.turfdiario.com",
+      "publisher": "Turf Diario",
+      "date": "2027-01-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 2
     },
     {
@@ -20063,7 +20382,7 @@
       "date": "2027-01-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T21:19:56+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 3
     },
     {
@@ -20098,6 +20417,23 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
       "collected_at": "2027-01-01T21:19:56+00:00",
+      "tier": 3
+    },
+    {
+      "id": "72feb923feebbf24acc7",
+      "race_id": "cheltenham",
+      "category": "Race news",
+      "priority": "Info",
+      "title": "So much racing to look forward to in 2027... and my 180-1 Cheltenham Festival four-fold tip could be one of them",
+      "fact": "",
+      "implication": "Read the original to judge relevance; no impact inferred.",
+      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPem9ST01heWhic2xJZnpaYzhMYkUxRTh3QXNHeHZ6NVdiMHU5YnZxb1ZROUgyc3c0bW9heTNBNndVSFg2NDE5VkdKOEhyNUlQdmhCMkdaUjh1SU8tS2hRdTF6cEoxV2k1RFNhUmtpQUY5aDhfMWF2bG43WEdyYlpURlktSW1uRFdpUkdzM1BNVDI?oc=5",
+      "source_domain": "www.thesun.co.uk",
+      "publisher": "The Sun",
+      "date": "2027-01-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Google News",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 3
     },
     {
@@ -20146,7 +20482,7 @@
       "date": "2027-01-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T12:46:16+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 4
     },
     {
@@ -20180,7 +20516,7 @@
       "date": "2027-01-01",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 4
     },
     {
@@ -20198,6 +20534,23 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
       "collected_at": "2027-01-01T21:19:58+00:00",
+      "tier": 4
+    },
+    {
+      "id": "e97d35c619214e0580d6",
+      "race_id": "saudi",
+      "category": "Geopolitical",
+      "priority": "Review",
+      "title": "BP Withdraws From World Petroleum Council Energy Congress in Riyadh After Airport Attack",
+      "fact": "",
+      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
+      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDlnQ0xZbkVkbC1UU2h4STF6WlRrbFVpQWN3eUNhSmlVRlgzb2hCZV8xVXZySEtxb0tXelMwT3hCdE1LS0NibHJ3cjQ2cVNRcUYwc2VDQlp3Z0JDaXp4NndWdS16NzduTXA4bWk3N3NqZWNSMnBhMzJKa0ZCN3NCNDBnQl8zS1NNTWF6Y2JxWlhoN201RFZlcE9RNkNQNkZTenU5dVAtb0V0Y2M0dE5NTTNmU1lTSzJZbjJR?oc=5",
+      "source_domain": "energynow.com",
+      "publisher": "EnergyNow.com",
+      "date": "2027-01-01",
+      "evidence": "Google News search result; headline only, unverified",
+      "origin": "Regional news",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 4
     },
     {
@@ -20279,7 +20632,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 1
     },
     {
@@ -20311,7 +20664,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 2
     },
     {
@@ -20345,7 +20698,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 2
     },
     {
@@ -20362,7 +20715,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:47+00:00",
+      "collected_at": "2027-01-02T02:41:35+00:00",
       "tier": 2
     },
     {
@@ -20394,7 +20747,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T12:46:21+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 3
     },
     {
@@ -20411,7 +20764,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T21:19:56+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 3
     },
     {
@@ -20479,7 +20832,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T21:19:56+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 3
     },
     {
@@ -20530,7 +20883,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:54+00:00",
+      "collected_at": "2027-01-02T02:41:42+00:00",
       "tier": 3
     },
     {
@@ -20596,7 +20949,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T21:19:56+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 3
     },
     {
@@ -20613,7 +20966,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:47+00:00",
+      "collected_at": "2027-01-02T02:41:35+00:00",
       "tier": 3
     },
     {
@@ -20647,7 +21000,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T21:19:56+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 4
     },
     {
@@ -20698,7 +21051,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T21:19:56+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 4
     },
     {
@@ -20766,7 +21119,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T21:19:56+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 4
     },
     {
@@ -20851,7 +21204,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:47+00:00",
+      "collected_at": "2027-01-02T02:41:35+00:00",
       "tier": 4
     },
     {
@@ -20868,7 +21221,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T21:19:56+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 4
     },
     {
@@ -20953,7 +21306,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:54+00:00",
+      "collected_at": "2027-01-02T02:41:42+00:00",
       "tier": 4
     },
     {
@@ -20970,7 +21323,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2027-01-01T21:19:56+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 4
     },
     {
@@ -20987,7 +21340,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:47+00:00",
+      "collected_at": "2027-01-02T02:41:35+00:00",
       "tier": 4
     },
     {
@@ -21004,7 +21357,7 @@
       "date": "2026-12-31",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:51+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 4
     },
     {
@@ -21262,7 +21615,7 @@
       "date": "2026-12-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 2
     },
     {
@@ -21279,7 +21632,7 @@
       "date": "2026-12-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 2
     },
     {
@@ -21296,7 +21649,7 @@
       "date": "2026-12-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 2
     },
     {
@@ -21330,7 +21683,7 @@
       "date": "2026-12-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:51+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 2
     },
     {
@@ -21347,7 +21700,7 @@
       "date": "2026-12-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:51+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 2
     },
     {
@@ -21464,7 +21817,7 @@
       "date": "2026-12-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:51+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 4
     },
     {
@@ -21475,13 +21828,13 @@
       "title": "Be Aware set to evoke memories of Suny Bay at Aintree",
       "fact": "",
       "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWk2ellLa0lRMnlEamVYYUVZY0NyeW9MZzI2YmllWU9uXzdHSHFYOXdxVXUwRVdZQVVoSng1aVFUQ2tNejZ0SEpCV2hXR182WWJ1bVFrOGNiMTFLSDFFWnRacE5FdWlUWnZwVk9TblBoTi1QeFNiSVlzN0l3cl9JdF93X0hDcDVITFZFYzlRS183Nk0xMDNfTS0xN3MxWFdn?oc=5",
-      "source_domain": "www.sidmouthherald.co.uk",
-      "publisher": "Sidmouth Herald",
+      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUJtNmR6YWJ2OTA4VnQ0dmUyMkdHMkdBakd5V2duczJyTEUxWmI1aHhHTUs0ZzlTalh0TGxzbFNtRWVmRDRrZVlPU3FtUll4WS04RzFzZGdHTTBkOHF4LXd2UzhDZFJ3cC1FZUlEeGVQdzk1ZkhnWXZWRktyVGxESXJfeHhZNEJ6emZfN1UzSGxnUi1zejFvRHprNTlTZThiRkE?oc=5",
+      "source_domain": "www.guardian-series.co.uk",
+      "publisher": "East London and West Essex Guardian",
       "date": "2026-12-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:54+00:00",
+      "collected_at": "2027-01-02T02:41:42+00:00",
       "tier": 4
     },
     {
@@ -21651,7 +22004,7 @@
       "date": "2026-12-30",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
-      "collected_at": "2026-12-31T02:57:58+00:00",
+      "collected_at": "2027-01-02T02:41:45+00:00",
       "tier": 4
     },
     {
@@ -21865,7 +22218,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:51+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 1
     },
     {
@@ -21916,7 +22269,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 2
     },
     {
@@ -21950,7 +22303,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 2
     },
     {
@@ -21967,7 +22320,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 2
     },
     {
@@ -21984,7 +22337,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:47+00:00",
+      "collected_at": "2027-01-02T02:41:35+00:00",
       "tier": 2
     },
     {
@@ -22001,7 +22354,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 2
     },
     {
@@ -22150,7 +22503,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 3
     },
     {
@@ -22167,7 +22520,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:47+00:00",
+      "collected_at": "2027-01-02T02:41:35+00:00",
       "tier": 3
     },
     {
@@ -22184,7 +22537,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:51+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 3
     },
     {
@@ -22218,7 +22571,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:51+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 3
     },
     {
@@ -22253,22 +22606,6 @@
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Regional news",
       "collected_at": "2027-01-01T02:44:00+00:00",
-      "tier": 4
-    },
-    {
-      "id": "df85caa1e1c7f480e3be",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "12 killed in airstrike on Yemeni market , Houthis blame Saudi Arabia",
-      "fact": "Indexed headline: 12 killed in airstrike on Yemeni market , Houthis blame Saudi Arabia",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.siasat.com/12-killed-in-airstrike-in-yemen-houthis-blame-saudi-arabia-3610040/",
-      "publisher": "siasat.com",
-      "date": "2026-12-29",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-29T13:33:15+00:00",
       "tier": 4
     },
     {
@@ -22336,7 +22673,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 4
     },
     {
@@ -22370,7 +22707,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:54+00:00",
+      "collected_at": "2027-01-02T02:41:42+00:00",
       "tier": 4
     },
     {
@@ -22404,7 +22741,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 4
     },
     {
@@ -22455,7 +22792,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:51+00:00",
+      "collected_at": "2027-01-02T02:41:40+00:00",
       "tier": 4
     },
     {
@@ -22476,23 +22813,6 @@
       "tier": 4
     },
     {
-      "id": "a98e6ff71abe532fcb4d",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Houthi Spokesman Says Four Operations in Saudi Arabia Respond to Attacks on Yemen Oil Stations | Qatar Standard",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE42VC1LaTJHMEt1Z0pHSktiTnZ2dTNKUDdwb3k4VTlPWlpuakY3Y0diZzVuT0hRQlhjcG44?oc=5",
-      "source_domain": "t.co",
-      "publisher": "Howl.Link",
-      "date": "2026-12-29",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-30T16:55:46+00:00",
-      "tier": 4
-    },
-    {
       "id": "4d92ee6ff08946c06edc",
       "race_id": "national",
       "category": "Race news",
@@ -22506,24 +22826,7 @@
       "date": "2026-12-29",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:54+00:00",
-      "tier": 4
-    },
-    {
-      "id": "f4241f0f32b5a709aa86",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Saudi Arabia vows firm defence against missile, drone and maritime threats",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVhRNkNfdTlxY1JsNGVtcTJpdk1EUGlrbWdCOTRLWTJieVFLMEYxRWhLNDlJWTBZaDdRZ01FYThBWTFsbjZIeDF2cHBPQTVXM3gxLVE5U1poZkdrcnJBRHUyZ2hGNDQ2dGo2TlFPWEY0Yk03TzJibDJacjNiSmdoNTBOcm8tblBEemdSOGxWcEg5aDZCSTZrZVZQaFpnZHZZSG9ldmpKUnZZQ1k?oc=5",
-      "source_domain": "middle-east-online.com",
-      "publisher": "Middle East Online",
-      "date": "2026-12-29",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-30T16:55:46+00:00",
+      "collected_at": "2027-01-02T02:41:42+00:00",
       "tier": 4
     },
     {
@@ -22653,7 +22956,7 @@
       "date": "2026-12-28",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 2
     },
     {
@@ -22687,7 +22990,7 @@
       "date": "2026-12-28",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 2
     },
     {
@@ -22736,7 +23039,7 @@
       "date": "2026-12-28",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 3
     },
     {
@@ -22753,7 +23056,7 @@
       "date": "2026-12-28",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 3
     },
     {
@@ -22772,89 +23075,6 @@
       "origin": "Regional news",
       "collected_at": "2026-12-31T10:55:09+00:00",
       "tier": 3
-    },
-    {
-      "id": "4c6470a9094aa90cf66b",
-      "race_id": "saudi",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Yemeni government forces advance in Taiz , Lahij : What the latest ? | Houthis News",
-      "fact": "Indexed headline: Yemeni government forces advance in Taiz , Lahij : What the latest ? | Houthis News",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
-      "publisher": "aljazeera.com",
-      "date": "2026-12-28",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-29T13:33:15+00:00",
-      "tier": 3
-    },
-    {
-      "id": "eb6abad48c408a85ae22",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Abu Dhabi and Dubai braced for heavy rain on New Year Day as winter cold snap bites",
-      "fact": "Indexed headline: Abu Dhabi and Dubai braced for heavy rain on New Year Day as winter cold snap bites",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.thenationalnews.com/news/uae/2026/12/28/abu-dhabi-and-dubai-braced-for-heavy-rain-on-new-years-day-amid-cold-snap/",
-      "publisher": "thenationalnews.com",
-      "date": "2026-12-28",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-29T13:33:15+00:00",
-      "tier": 3
-    },
-    {
-      "id": "46151675101ea2451d0a",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Dubai suspends recreational drone flights for 3 days during New Year celebrations",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnVpWU55WjBCUFhkSUZwajUtZkdwUTZUdnplODRJaklzdlNaV2hsbWZab2VqNHA4bE9JMVNUWHE2cE84TU1mMUlPUE9jeVdpWDhFM1JGc0o1SEdrNm1IQktMNG5vSHFxYW1QTGxpdThHdzF5aE94RzV6bVlNMC1OUE9zOWFnQjBiUHNiVHBxblJEa1JVaEZVODAwZE1sMEVKSjRtTFVsX3p6cmdudVA3cmFBTHXSAbwBQVVfeXFMTWNlQk5xdU9NanNCWjlTa00xbXRZdGd3N0lqV0xDZ2lyUFd6ZTBPWV9KWm9ET0ZUd2pSTEFPbkRxUVZ3TkZNS0cxNklhRVhyU3JBU2JYX3BxN3RCTEtURG9OMXZWLS1BQnFjemxuSGV3R2VUQnpqOGFaSXJlLVZzMFE4WFo0TXlxM3JCaTExVUwwdkNud0gtRTJ5QWhSSnJKbVFLZnNwN2t2YzNxM2dSLWh5RVVMVG1zaGlCZlE?oc=5",
-      "source_domain": "www.khaleejtimes.com",
-      "publisher": "Khaleej Times",
-      "date": "2026-12-28",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-31T16:56:16+00:00",
-      "tier": 3
-    },
-    {
-      "id": "6c3a30e80ef789caeaf7",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Dubai and Middle East flight disruption: the route suspensions impacting New Year travel across the region",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNFh6c2VrQ3BWUEwtbHFFVUZ2MlIwbEttSVQtVzhNeEwtVUpsWVp1ak1yaDFMZHprZFFZWU9mR2l0SW5uaDlYT2VOOVhhYXQwclg1dGJ2VnlpOHh1eU44SllINV9jY3dQZTFyTEJvNmQzdjZrU09xVTVuRkVmOUN1cXJ2UERvbGFNQV9QR1ltbnkweTRWZF9OLWI0R21uWXU2YmRIWnBrektSbjZPRU9VclR5dm9hZWpLU1pVNGRnN2xUYVRpUTJvajVoWFVrWWhuR052Q3Z6SGg?oc=5",
-      "source_domain": "www.cntravellerme.com",
-      "publisher": "Cond\u00e9 Nast Traveller Middle East",
-      "date": "2026-12-28",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-31T07:18:58+00:00",
-      "tier": 4
-    },
-    {
-      "id": "fb15e22a5d78d0e5a743",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "UAE schools: Ministry reveals first-semester results dates for 2026-2027",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd01ZYzNCQ2x0VDZSVTBYbTRtZFBIdHhCTTJ6SHJTTmx6ZHlGTFJmcmNtbHpGR3h3YnBXRDhKUGs5bHJHLURCMlQxUTBrRjZjNXI2WF9wNkhLb08xNGRQY1BIZmtTNmFrU3lhMkxGanl6ci1kWV9kTU5uV0VVSmQwY3RJdlBPbDhJdnpkM3lNMXR3cFZSdDNqWjdqc25XSldRbG5FTDhIX0lxcDZPZzdrYlVfeEM2UQ?oc=5",
-      "source_domain": "gulfbusiness.com",
-      "publisher": "Gulf Business",
-      "date": "2026-12-28",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-29T09:02:19+00:00",
-      "tier": 4
     },
     {
       "id": "2b4c7ac1e60350a33691",
@@ -22887,7 +23107,7 @@
       "date": "2026-12-28",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:54+00:00",
+      "collected_at": "2027-01-02T02:41:42+00:00",
       "tier": 4
     },
     {
@@ -22904,23 +23124,7 @@
       "date": "2026-12-28",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
-      "tier": 4
-    },
-    {
-      "id": "d1324fcf5ba2cc0574a3",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Middle East Business : UAE to welcome 2027 with record - breaking fireworks , drone displays",
-      "fact": "Indexed headline: Middle East Business : UAE to welcome 2027 with record - breaking fireworks , drone displays",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://www.gdnonline.com:443/Details/1417044",
-      "publisher": "gdnonline.com",
-      "date": "2026-12-28",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-29T13:33:15+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 4
     },
     {
@@ -23053,23 +23257,6 @@
       "tier": 2
     },
     {
-      "id": "82e87a431ed2fb67bfac",
-      "race_id": "dubai",
-      "category": "Race news",
-      "priority": "Info",
-      "title": "Royal Ascot, Breeders' Cup & MORE! | Your 2027 Racing Calendar on Sky Sports Racing",
-      "fact": "",
-      "implication": "Read the original to judge relevance; no impact inferred.",
-      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWVsckV6ZldpOGF3LXNEcy1YMHNCQzNyU0d1b0w5WU5xSmc2ZHRpYXlLMnMwMVQ2NzV6TGVxcHJPV2pmTnZIRWRZaEJTYzNoSmpTb29vSmdqZzg3ckhIRzhrMGR4aWk3bHM1eXY3akFLTWNMWWw3Q2cxOXZiWEJpWVRHOURGajNnVFpaNjkxVGhpRmItUWJlRHVzeldZNGh5dHJwY0xVaGNkMThpaXpCWEVwM2JBZnlTbzN6dXlOa0paWXQyT2YydjRUY1NFZ2pvc2c?oc=5",
-      "source_domain": "www.racingandsports.com.au",
-      "publisher": "Racing and Sports",
-      "date": "2026-12-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Google News",
-      "collected_at": "2026-12-29T16:56:56+00:00",
-      "tier": 2
-    },
-    {
       "id": "058b6bfdd7b35e0b1048",
       "race_id": "cheltenham",
       "category": "Race news",
@@ -23119,73 +23306,6 @@
       "tier": 3
     },
     {
-      "id": "7130b79aab0a652a42e5",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Middle East war: 5 things UAE residents need to know today",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMlU0MXBzT0tNdnFCMUllWmVKQ21tejk5M2ZPeVI5R2ppSFNtNWdnb3VKZzc3NTRKMUpwdF9FRmVlRXhrVDVwbUhXRXJvZE9oV0JNR1JTbF9RbGN4UXhIYUpieGJwNFEzNFJoMm5xQVIzcXlaTHlWdC1acDBVSEpFRF9DTUdPOWxMY0Z6MWlreF96cG56LUplWjA4a2vSAawBQVVfeXFMTlNEdjZmcG1UbWFIY1NkNFgtZUtXZlQxbkdHZHFna21ocXNuel8xOFB3ZVhGLXdOR2UtWTNFRGo2TkxFcFBLU3M3eUlONzgwUkstc3B4aEpkS1lzRmM5dGZ6QTJtNU9MNXNQRTRLbDZIbUh4VGF0ck1xSExrV0hUXzhmb2RSQTdaek5XaDV3elRWNkJhUWdkcl9jeE9PMktkblYyODhvbFozZzYyYg?oc=5",
-      "source_domain": "gulfnews.com",
-      "publisher": "Gulf News",
-      "date": "2026-12-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-29T09:02:19+00:00",
-      "tier": 3
-    },
-    {
-      "id": "cdc35198861817255f7e",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "A satellite image of Jebel Ali Port in Dubai",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPek9ZM0paVU5xdVQxdERKcjBuZnc4WnJSMUZnSHRvdUpoeWg3VEVqZnZNZDlZSnRXS0tRSVRvTlBkSGJCekxyN2Z6RC13NE9Femt0b0E5N21wdnZhcVd3cUZPemRRNkFaekxtLU9mR1F6d21DczFEbEd4NnhOODVVam1UNmVOV1NHLXpUS1ZaY3ZMOXpGNmwybU1Wdmt4LXFyaU9UbllwX0k4UQ?oc=5",
-      "source_domain": "www.reuters.com",
-      "publisher": "Reuters",
-      "date": "2026-12-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-29T09:02:19+00:00",
-      "tier": 3
-    },
-    {
-      "id": "76269db336654352a460",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "UAE NYE 2027 : Record - Breaking Fireworks and Drone Shows Across Seven Emirates",
-      "fact": "Indexed headline: UAE NYE 2027 : Record - Breaking Fireworks and Drone Shows Across Seven Emirates",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://gulfnews.com/uae/nye-2027-uae-targets-world-records-with-70-minute-fireworks-4000-drones-1.500797619",
-      "publisher": "gulfnews.com",
-      "date": "2026-12-27",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-29T13:33:15+00:00",
-      "tier": 3
-    },
-    {
-      "id": "5443e96075c2db858091",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "UAE New Year\u2019s Eve 2027: Do\u2019s and don\u2019ts \u2013 what you can and cannot bring",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYm41ZW5hOGJ6YzBkVnlFbFZQYzNOVGJaTzBEdlFuTHdlMl9LdGlwQXNHeTdodlVjYTVIUktKRTdDcjByMllfSDlaYTBLUnlLMDdhekVTUGN1T1YxaktndFhadEsxSlUzMGxfQVVvNnRrNmg4WkpkODl0TW1XV1dFTHF5dFlEZ205UTlaVjJJaXIzYzlyN3FkUHhQOGlueDdONDJWRExPUWw3SDdxMXfSAcABQVVfeXFMT3RtYms4czlwektnQmhLcTBINXNzUVhnc3RIMVBLY0JfMTNvYU1GNW13SWxLcGZGTnNRUlk2Mm1BLW5qbUlvcm4xWWZUd2o3OGVDUU1GNXZpRnhZV0Fia2hVQVlHT25FM09oeVBncXdhUHFzSUI5T3V5ZVV6TFVpQ2FYajR1SElNVDNxbWJHM1FBb01jWllNakdOVElVOW5yWUFkZHJwX2pHZlhjWEt0ejlyN0YwOEZYR2FuRldXY0lq?oc=5",
-      "source_domain": "gulfnews.com",
-      "publisher": "Gulf News",
-      "date": "2026-12-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-29T07:28:46+00:00",
-      "tier": 3
-    },
-    {
       "id": "bc883ef62a08cec648c9",
       "race_id": "national",
       "category": "Race news",
@@ -23199,7 +23319,7 @@
       "date": "2026-12-27",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:54+00:00",
+      "collected_at": "2027-01-02T02:41:42+00:00",
       "tier": 3
     },
     {
@@ -23215,39 +23335,6 @@
       "date": "2026-12-27",
       "evidence": "Tennis Majors match report, 27 December, read through the source fetcher: Zverev beat Ruud 'on Sunday night in Riyadh' after Musetti beat Medvedev in the opening match; semi-finals Monday 28 December, final Wednesday 30 December. The Arab News report blocked the fetcher on two attempts, so it is not relied on",
       "origin": "Research snapshot",
-      "tier": 4
-    },
-    {
-      "id": "879906cdc082b5466e57",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Middle East Airports Open Today: Status of Dubai, Doha, Riyadh, Jeddah and Abu Dhabi as Flight Cuts Persist",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWplVWNUS2NTTjNVZXByclFDMDlRYUM0alRmb2I5SEZDT25aaHJKbUM3WHhtWDUzRXJ5eVlFQ1hfYkFzOGh3YU1idWU1dnc4SjljWXVpS3M4WXhfRHdCYlQ4N3p2RnBNdGwxWmVRT05HWmpjR1RKM3lqdmRrNWJPejg0Vkc0R095LUdZY2xJdlE?oc=5",
-      "source_domain": "www.ibtimes.com.au",
-      "publisher": "International Business Times Australia",
-      "date": "2026-12-27",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-29T01:56:06+00:00",
-      "tier": 4
-    },
-    {
-      "id": "97601271cb22de035485",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "UAE to welcome 2027 with fireworks displays targeting world records",
-      "fact": "Indexed headline: UAE to welcome 2027 with fireworks displays targeting world records",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "http://www.bignewsnetwork.com/news/279528091/uae-to-welcome-2027-with-fireworks-displays-targeting-world-records",
-      "publisher": "bignewsnetwork.com",
-      "date": "2026-12-27",
-      "evidence": "GDELT index date; headline only, unverified",
-      "origin": "GDELT",
-      "collected_at": "2026-12-29T13:33:15+00:00",
       "tier": 4
     },
     {
@@ -23454,7 +23541,7 @@
       "date": "2026-12-26",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:44+00:00",
+      "collected_at": "2027-01-02T02:41:33+00:00",
       "tier": 2
     },
     {
@@ -23471,7 +23558,7 @@
       "date": "2026-12-26",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T12:46:13+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 2
     },
     {
@@ -23488,7 +23575,7 @@
       "date": "2026-12-26",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:54+00:00",
+      "collected_at": "2027-01-02T02:41:42+00:00",
       "tier": 2
     },
     {
@@ -23524,40 +23611,6 @@
       "tier": 3
     },
     {
-      "id": "fc682649c6d11716fa1f",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Middle East war: From Kuwait drone attacks to Hormuz tensions, the latest updates for UAE residents",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZVVRQmxpLTMycnhkbFdmX25CS0RZWDkwYVlBd05fbzR5aENFeHNLaGhycVdnQmsyUDctdFJ2VFMxbnU3NHpKZXp0dUh0a0xBNmJla3hLY2dzQ01OWFByNi1Lc3VoZFU5bmRrQVVmd0o1MldJSm5NdWFEdkd0YWJSMEV6UmpORDBBY3hhVk5JOFJWWTlUUk1sV2poNTBnME5feHpjU01iT1FfbVM1RWNoaXZub1FONzZPVjZwM3dEN21sZmNsR3Z1cmlsdE5MbVd3d0tVSXczcErSAesBQVVfeXFMTkt5Q0xnN0RBOHlSNWtTTnp0YlpILWhkRmNIQ3FTSE1fYjBGZ1BZYUZyVVJHY1lpYmpEZ3lKdXlqS0hVY1RfaHhWU1BUdXBUTTNNVlVfVHB2aWM5dEROazJPNENyZ3YtZkNPMXZXVlBUSFRBNENEeG1mU3IxX243NERYTm9JanF4NG9KM2lZV1NBTG02eGNKcDFGYXlrTW5PaUthZGpWVXZKMVhzV3k4bHpzRUp5VDI2aUNuWjA0UUs3aG1nelFrdi1vOHo0VGdaN0ZXU2hIODVkdDFBRm5XTmdvRkVydnlnbU9rcw?oc=5",
-      "source_domain": "gulfnews.com",
-      "publisher": "Gulf News",
-      "date": "2026-12-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-29T01:56:06+00:00",
-      "tier": 3
-    },
-    {
-      "id": "a8713c53d13520df98c2",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "8 fun things to do in the UAE this weekend, December 26-27",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXJacF9PNGFFUUd3cVZ5VG5UNWhPOUQydGExWTd1Rjh3V25Dd3BDaUVKRFNQVzFzT0lJTGg5M21lVzI4NFNYNmFjdS1mQnJxNE1hZ2hiSllMSmgtYW5ZbE54UDljbndkck9hakNubXNKX3pmNURtSFBhanpXNFZLd0N5UnE2a1ctbkVsY09MRDBNQ1h4Vm5HQ1F5VkZ3Qm5NaF9WOUJn0gG2AUFVX3lxTE1GeFpnSFp1RU5VRHdzLTdDbmkxNHV0MmF6WjRld1FIczIzTldPbTB5blI3UnZ0R1FtNG5qTk1MTXUtWWhHS2JscG9UX3pEUUV6RF9OZ3JGQk5xaV9DMG1vLXFPaFNmNWZMdmVKTHUxdjE3QzdzajZEeEpHVUV0dElwSUJiVW5TaFBRT0xTckhWWVplOUpuMTlHY2VXUDBjZ3RPSXJnSkdMX2ZoMTdhQ0lMTTRtalJR?oc=5",
-      "source_domain": "gulfnews.com",
-      "publisher": "Gulf News",
-      "date": "2026-12-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-29T01:56:06+00:00",
-      "tier": 3
-    },
-    {
       "id": "ch-lulamba-1226",
       "race_id": "cheltenham",
       "category": "Field",
@@ -23585,23 +23638,6 @@
       "date": "2026-12-26",
       "evidence": "Leopardstown festival guide updated with the 26 December declarations, read through the source fetcher; Horse Academy's guide also lists the 15 and the John Durkan's first three. The Racing Post page the review cited showed only a bot check",
       "origin": "Research snapshot",
-      "tier": 4
-    },
-    {
-      "id": "e3b3651fddffc4931bb6",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "UAE strongly condemns drone attacks on Kuwait launched from Iraq",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWFFYWg3ZjJiOWdyQTd1NkhJZTdZWEZnWTlxam9KT19id3oxVEZqZ1oyRmp5dFB3WVo4SXY5NkM3cHZoVm5fNlg4a1F6cmg1WWpuUGttT3RtSER6NndNUmRpZnlqR2RPZnZ6LVdwYkNHMGpSRVJmYzFRa1I4Y2czWnpXbEM4ekVhallWODh0VGh0d01SX2dlSVpVMFJtblFaQnJjOG5HLUc?oc=5",
-      "source_domain": "www.dubaieye1038.com",
-      "publisher": "Dubai Eye 103.8",
-      "date": "2026-12-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-29T09:02:19+00:00",
       "tier": 4
     },
     {
@@ -23669,7 +23705,7 @@
       "date": "2026-12-26",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:49+00:00",
+      "collected_at": "2027-01-02T02:41:38+00:00",
       "tier": 4
     },
     {
@@ -23686,24 +23722,7 @@
       "date": "2026-12-26",
       "evidence": "Google News search result; headline only, unverified",
       "origin": "Google News",
-      "collected_at": "2027-01-01T21:19:54+00:00",
-      "tier": 4
-    },
-    {
-      "id": "a4f7416e1413577f69ce",
-      "race_id": "dubai",
-      "category": "Geopolitical",
-      "priority": "Review",
-      "title": "Is Dubai International Airport closing? Not yet: the move to Al Maktoum starts with a phase due in 2032",
-      "fact": "",
-      "implication": "Check distance from the venue, affected routes and whether official advice has changed. A headline alone does not confirm disruption.",
-      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY2xHR1BsRGRCaHUtdDlUMDR3Y3FIUjZBT0xCSTFUaUV4Z25nMGlqaWp3UzhlWXFuX2hMU3JyNU5sb1dTT091amdEYXRQSlR6YUhjYU56aHNWNVBhQTVZUVVnVl9VZEw4eFB1S3l3WnZIcjBENnBUYXUtekZyaDRjSHVOMThKbU9KaWNtVTZRY01BekVzVXM1WkE1TmJraTF0VzZjVC1vZ0NmVUJUQkZEclNUV3V4R1pWczNPM2ttSQ?oc=5",
-      "source_domain": "www.nacionale.com",
-      "publisher": "Nacionale",
-      "date": "2026-12-26",
-      "evidence": "Google News search result; headline only, unverified",
-      "origin": "Regional news",
-      "collected_at": "2026-12-27T01:09:33+00:00",
+      "collected_at": "2027-01-02T02:41:42+00:00",
       "tier": 4
     },
     {
@@ -28539,161 +28558,161 @@
       "race_id": "pegasus",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2027-01-01T21:19:44+00:00",
+      "checked_at": "2027-01-02T02:41:33+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2027-01-01T21:19:44+00:00",
+      "checked_at": "2027-01-02T02:41:33+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2027-01-01T21:19:44+00:00",
+      "checked_at": "2027-01-02T02:41:33+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2027-01-01T21:19:44+00:00",
+      "checked_at": "2027-01-02T02:41:33+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "weather",
       "state": "Outside forecast window",
-      "checked_at": "2027-01-01T21:19:44+00:00",
+      "checked_at": "2027-01-02T02:41:33+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "news",
       "state": "OK \u00b7 10 headlines",
-      "checked_at": "2027-01-01T21:19:44+00:00",
+      "checked_at": "2027-01-02T02:41:33+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "news",
       "state": "OK \u00b7 9 headlines",
-      "checked_at": "2027-01-01T21:19:47+00:00",
+      "checked_at": "2027-01-02T02:41:35+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "news",
       "state": "OK \u00b7 15 headlines",
-      "checked_at": "2027-01-01T21:19:49+00:00",
+      "checked_at": "2027-01-02T02:41:38+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "news",
-      "state": "OK \u00b7 9 headlines",
-      "checked_at": "2027-01-01T21:19:51+00:00",
+      "state": "OK \u00b7 11 headlines",
+      "checked_at": "2027-01-02T02:41:40+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "news",
-      "state": "OK \u00b7 10 headlines",
-      "checked_at": "2027-01-01T21:19:54+00:00",
+      "state": "OK \u00b7 9 headlines",
+      "checked_at": "2027-01-02T02:41:42+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "regional",
       "state": "OK \u00b7 12 headlines",
-      "checked_at": "2027-01-01T21:19:56+00:00",
+      "checked_at": "2027-01-02T02:41:45+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "regional",
       "state": "OK \u00b7 12 headlines",
-      "checked_at": "2027-01-01T21:19:58+00:00",
+      "checked_at": "2027-01-02T02:41:47+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:FCDO travel advice: Saudi Arabia",
-      "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "state": "OK \u00b7 2 changes",
+      "checked_at": "2027-01-02T02:41:50+00:00",
       "error": null
     },
     {
       "race_id": "dubai",
       "feed": "watch:FCDO travel advice: UAE",
-      "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "state": "OK \u00b7 2 changes",
+      "checked_at": "2027-01-02T02:41:51+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:FCDO travel advice: Hong Kong",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "checked_at": "2027-01-02T02:41:52+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:FCDO travel advice: USA",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "checked_at": "2027-01-02T02:41:52+00:00",
       "error": null
     },
     {
       "race_id": "hkir",
       "feed": "watch:Hong Kong Jockey Club racing news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:01+00:00",
+      "checked_at": "2027-01-02T02:41:53+00:00",
       "error": null
     },
     {
       "race_id": "saudi",
       "feed": "watch:Jockey Club of Saudi Arabia",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:05+00:00",
+      "checked_at": "2027-01-02T02:41:56+00:00",
       "error": null
     },
     {
       "race_id": "pegasus",
       "feed": "watch:Pegasus World Cup news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:05+00:00",
+      "checked_at": "2027-01-02T02:41:57+00:00",
       "error": null
     },
     {
       "race_id": "cheltenham",
       "feed": "watch:Cheltenham Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:05+00:00",
+      "checked_at": "2027-01-02T02:41:58+00:00",
       "error": null
     },
     {
       "race_id": "national",
       "feed": "watch:Aintree Racecourse news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:06+00:00",
+      "checked_at": "2027-01-02T02:41:58+00:00",
       "error": null
     },
     {
       "race_id": "global",
       "feed": "watch:Japan Racing Association overseas news",
       "state": "OK \u00b7 0 changes",
-      "checked_at": "2027-01-01T21:20:07+00:00",
+      "checked_at": "2027-01-02T02:41:59+00:00",
       "error": null
     },
     {
       "race_id": null,
       "feed": "outlook",
       "state": "OK",
-      "checked_at": "2027-01-01T21:20:07+00:00",
+      "checked_at": "2027-01-02T02:41:59+00:00",
       "error": null
     }
   ],
@@ -30331,9 +30350,42 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "answer_changes": [
+    {
+      "date": "2027-01-02",
+      "race_id": "dubai",
+      "kind": "run",
+      "title": "United States raises its advice for United Arab Emirates",
+      "detail": "Now level 4 of 4: Do Not Travel. It was level 3: Reconsider Travel.",
+      "source": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html"
+    },
+    {
+      "date": "2027-01-02",
+      "race_id": "saudi",
+      "kind": "run",
+      "title": "United States raises its advice for Saudi Arabia",
+      "detail": "Now level 4 of 4: Do Not Travel. It was level 3: Reconsider Travel.",
+      "source": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html"
+    },
+    {
+      "date": "2027-01-02",
+      "race_id": "dubai",
+      "kind": "run",
+      "title": "FCDO travel advice: UAE: the areas covered have changed",
+      "detail": "Now: no areas listed.",
+      "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
+    },
+    {
+      "date": "2027-01-02",
+      "race_id": "saudi",
+      "kind": "run",
+      "title": "FCDO travel advice: Saudi Arabia: the areas covered have changed",
+      "detail": "Now: all travel to within 10km of the border with Yemen; all but essential travel to the rest of Saudi Arabia.",
+      "source": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+    },
     {
       "date": "2026-12-27",
       "race_id": "saudi",
